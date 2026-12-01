@@ -259,7 +259,8 @@ async function main() {
 
     const update: Record<string, unknown> = {
       sources,
-      tags: [...new Set([...(keepDoc.tags || []), ...absorbed.flatMap((doc) => doc.tags || []), "merged-duplicate"])],
+      // A field-override-only entry (a corrected toll, say) merged nothing, so it is not a "merged-duplicate".
+      tags: [...new Set([...(keepDoc.tags || []), ...absorbed.flatMap((doc) => doc.tags || []), ...(absorbed.length ? ["merged-duplicate"] : [])])],
       casualties: { ...casualties, ...explicitCasualties },
       casualtyMeta: { ...casualtyMeta, ...explicitMeta },
       status: pair.set?.status ?? (absorbed.some((doc) => doc.status === "confirmed") || keepDoc.status === "confirmed" ? "confirmed" : keepDoc.status),
