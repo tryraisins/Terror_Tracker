@@ -25,6 +25,7 @@
     "merge:incidents": "npx tsx scripts/merge-incidents.ts",
     "adjudicate:duplicates": "npx tsx scripts/adjudicate-duplicate-reviews.ts",
     "triage:reviews": "npx tsx scripts/triage-incident-reviews.ts",
+    "dismiss:duplicates": "npx tsx scripts/dismiss-duplicate-reviews.ts",
     "repair:attack-date-types": "npx tsx scripts/normalize-attack-date-types.ts",
     "repair:attack-date-types:apply": "npx tsx scripts/normalize-attack-date-types.ts --apply"
   },

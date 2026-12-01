@@ -4,6 +4,7 @@ import Attack from "./models/Attack";
 import { ingestSearchLedAttacks, reextractSearchLedSource, type SearchLedReport, type SearchLedIngestResult, type SearchLedReviewLead } from "./search-led-discovery";
 import type { RawAttackData } from "./free-news";
 import type { IAttack } from "./models/Attack";
+import { isUnknownPlace, lgaCompatible, placesPlausiblySame } from "./location-identity";
 
 /**
  * The widest window any scheduled scan asks for: the Sunday catch-up uses 336
@@ -83,6 +84,40 @@ export async function persistDuplicateReviewPairs(pairs: Array<{ reportA: IAttac
   return queued;
 }
 
+/**
+ * A held duplicate lead's key includes the model's free-text rationale, which is
+ * worded differently on every scan, so the same article held against the same
+ * record minted a new pending row each scan (one rally attack reached 64 rows),
+ * and dismissing a row never stopped the next scan queueing it again.
+ */
+const HELD_LEAD_DATE_TOLERANCE_MS = 2 * 86_400_000;
+
+type StoredLeadCandidate = { date?: unknown; location?: { town?: string; lga?: string } } | null | undefined;
+
+/** A settlement the report only gives as its LGA ("Ughelli North" in Ughelli North) is no settlement. */
+function settlementUnspecified(town: string | undefined, lga: string | undefined): boolean {
+  return isUnknownPlace(town) || (!isUnknownPlace(lga) && placesPlausiblySame(town, lga));
+}
+
+/**
+ * Whether an earlier row for this article and record already covers the lead:
+ * same day (give or take a news day), and a settlement and LGA that cannot
+ * disagree. A different settlement or a different day is a different event, so a
+ * roundup's other events still queue. Never merges anything; it only decides
+ * whether a new queue row adds information.
+ */
+export function heldLeadAlreadyCovered(prior: StoredLeadCandidate, lead: StoredLeadCandidate): boolean {
+  if (!prior?.location || !lead?.location) return false;
+  const a = new Date(prior.date as string | number | Date).getTime();
+  const b = new Date(lead.date as string | number | Date).getTime();
+  if (!Number.isFinite(a) || !Number.isFinite(b) || Math.abs(a - b) > HELD_LEAD_DATE_TOLERANCE_MS) return false;
+  const lgaOk = isUnknownPlace(prior.location.lga) || isUnknownPlace(lead.location.lga) || lgaCompatible(prior.location.lga, lead.location.lga);
+  const townOk = settlementUnspecified(prior.location.town, prior.location.lga)
+    || settlementUnspecified(lead.location.town, lead.location.lga)
+    || placesPlausiblySame(prior.location.town, lead.location.town);
+  return lgaOk && townOk;
+}
+
 function reviewKind(lead: SearchLedReviewLead): "extraction" | "fetch" | "late_report" {
   if (/fetch|http|reader|timeout/i.test(lead.reason) && !lead.articleText) return "fetch";
   return /outside.*(?:window|horizon)|late.report/i.test(lead.reason) ? "late_report" : "extraction";
@@ -104,6 +139,16 @@ export async function persistIncidentReviews(report: SearchLedReport, ingest?: S
     if (!/^https?:\/\//i.test(lead.url)) continue;
     const reviewKey = createIncidentReviewKey({ sourceUrl: lead.url, kind: lead.kind, reason: lead.reason });
     const sourceUrl = normalizeIncidentReviewSourceUrl(lead.url);
+    if (lead.kind === "duplicate" && lead.existingId && lead.candidates?.length) {
+      // Pending or already decided, an earlier row for this article, record and
+      // event is the same question. Touch it and move on; a dismissal stays final.
+      const priors = await IncidentReview.find({ sourceUrl, kind: "duplicate", "sourceEvidence.existingId": lead.existingId }).select("candidates").lean();
+      const covering = priors.find((prior) => heldLeadAlreadyCovered((prior.candidates as StoredLeadCandidate[] | null)?.[0], lead.candidates?.[0] as StoredLeadCandidate));
+      if (covering) {
+        await IncidentReview.updateOne({ _id: covering._id }, { $set: { lastSeenAt: now } });
+        continue;
+      }
+    }
     // Include budgets from past reasons, so a changed extraction error cannot reset retries.
     const prior = await IncidentReview.findOne({ sourceUrl, kind: lead.kind }).sort({ attempts: -1 }).select("attempts").lean();
     const attempts = prior?.attempts || 0;
