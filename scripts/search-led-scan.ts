@@ -94,16 +94,26 @@ async function run() {
       Math.ceil(report.urlsFetched * readPositiveNumber("SCAN_FETCH_FAILURE_TOLERANCE_RATIO", 0.1)),
     );
 
+    // A DeepSeek call that errors fails open (the heuristic candidate is kept, and a
+    // multi-event article is held as a retryable lead), so one timeout in ~140 calls
+    // loses nothing. Only an outage, where errors pass the budget, is INCOMPLETE.
+    const deepseekErrorBudget = Math.max(
+      readPositiveNumber("SCAN_MAX_DEEPSEEK_ERRORS", 3),
+      Math.ceil(report.deepseekCalls * readPositiveNumber("SCAN_DEEPSEEK_ERROR_TOLERANCE_RATIO", 0.1)),
+    );
     const failedStates = report.jurisdictions.filter((item) => item.status === "FAILED").map((item) => item.state);
-    const hardIncomplete = report.queriesRun !== states.length
-      || failedStates.length > 0
-      || ingest.errors > 0
-      || reviewRetries.errors > 0
-      || report.deepseekErrors > 0
-      || report.fetchFailures.length > fetchFailureBudget;
+    const incompleteReasons = [
+      report.queriesRun !== states.length ? `only ${report.queriesRun}/${states.length} state queries ran` : "",
+      failedStates.length > 0 ? `failed states: ${failedStates.join(", ")}` : "",
+      ingest.errors > 0 ? `${ingest.errors} ingest errors` : "",
+      reviewRetries.errors > 0 ? `${reviewRetries.errors} review retry errors` : "",
+      report.deepseekErrors > deepseekErrorBudget ? `${report.deepseekErrors} DeepSeek errors over ${report.deepseekCalls} calls (budget ${deepseekErrorBudget})` : "",
+      report.fetchFailures.length > fetchFailureBudget ? `${report.fetchFailures.length} fetch failures (budget ${fetchFailureBudget})` : "",
+    ].filter(Boolean);
+    const hardIncomplete = incompleteReasons.length > 0;
     const coverageStatus = hardIncomplete
       ? "INCOMPLETE"
-      : report.fetchFailures.length > 0 || report.feedFailures.length > 0 || report.jurisdictions.some((item) => item.status === "DEGRADED")
+      : report.fetchFailures.length > 0 || report.feedFailures.length > 0 || report.deepseekErrors > 0 || report.jurisdictions.some((item) => item.status === "DEGRADED")
         ? "DEGRADED"
         : report.reviewLeads.length > 0 || ingest.reviewRequired.length > 0 || storedDuplicateReviews > 0
           ? "REVIEW_REQUIRED"
@@ -113,6 +123,7 @@ async function run() {
       runId,
       runFinishedAt: new Date().toISOString(),
       coverageStatus,
+      incompleteReasons,
       searchLaneAlerts,
       reviewQueued,
       reviewRetries,
@@ -198,7 +209,7 @@ async function run() {
 
     console.log("Done.");
     if (coverageStatus === "INCOMPLETE") {
-      throw new Error("Scan coverage is incomplete; inspect the uploaded report and rerun after resolving provider or article-fetch failures.");
+      throw new Error(`Scan coverage is incomplete: ${incompleteReasons.join("; ")}. Inspect the uploaded report and rerun after resolving provider or article-fetch failures.`);
     }
   } catch (error) {
     // Preserve a completed INCOMPLETE report; unexpected failures must never look like a healthy scan.

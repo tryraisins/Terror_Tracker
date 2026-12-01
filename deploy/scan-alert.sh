@@ -64,8 +64,14 @@ if [ -f "$LATEST" ]; then
     BUDGET=$(jq -r '.fetchFailureBudget // "unknown"' "$LATEST")
     STATES=$(jq -r '(.statesScanned // []) | length' "$LATEST")
 
+    REASONS=$(jq -r '(.incompleteReasons // []) | join("; ")' "$LATEST")
+    [ -n "$REASONS" ] || REASONS="not recorded (report predates incompleteReasons)"
+
     SUMMARY="scan $STATUS"
     DETAIL=$(printf '%s\n' \
+      "Why: $REASONS" \
+      "Action: none needed if the 20-minute retry comes back COMPLETE or DEGRADED; investigate only if it fails too." \
+      "" \
       "Coverage status: $STATUS" \
       "Run: $RUN_ID" \
       "Finished: $FINISHED" \

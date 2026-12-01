@@ -11,7 +11,8 @@
 
 import { RawAttackData, briefingWindowFromText, dateEvidenceFromText, hasOnlyNonEventDates } from "./free-news";
 import { normalizeStateName } from "./normalize-state";
-import { plausiblePlaceVariant } from "./location-identity";
+import { isUnknownPlace, plausiblePlaceVariant, sameLga } from "./location-identity";
+import { sharedArticleCount } from "./event-signals";
 import { screenIncidentCandidate } from "./incident-scope";
 import { normalizeIncidentDate } from "./incident-date";
 import type { LocationPrecision } from "./incident-uncertainty";
@@ -57,7 +58,7 @@ export interface DuplicateCheckIncident {
   location: { state: string; lga: string; town: string };
   group: string;
   casualties: { killed: number | null; injured: number | null; kidnapped: number | null; displaced: number | null };
-  sources?: Array<{ title?: string; publisher?: string }>;
+  sources?: Array<{ title?: string; publisher?: string; url?: string }>;
 }
 
 export function isDeepSeekCleanupEnabled(): boolean {
@@ -87,6 +88,13 @@ export async function assessIncidentDuplicate(
   }
 
   const view = incidentView;
+  // Computed here so the model does not have to infer them from truncated
+  // records. Same cost class as the rest of the payload: one short line.
+  const signals = {
+    sharedArticles: sharedArticleCount(reportA.sources, reportB.sources),
+    settlementNamed: { reportA: !isUnknownPlace(reportA.location.town), reportB: !isUnknownPlace(reportB.location.town) },
+    sameLga: sameLga(reportA.location.lga, reportB.location.lga),
+  };
 
   try {
     const response = await fetch(`${DEEPSEEK_BASE_URL}/chat/completions`, {
@@ -102,7 +110,7 @@ export async function assessIncidentDuplicate(
           },
           {
             role: "user",
-            content: `Decide whether REPORT A and REPORT B describe the same real-world attack or abduction episode. Independent news URLs and different headlines are expected and MUST NOT count as evidence that events are distinct. Compare the original event date or supported date interval, specific town and LGA, victim counts, named victims/participants, and event descriptions. An exact day inside a broader range is only compatible evidence, not proof of identity. Adjacent or overlapping dates with incomplete identity evidence require review_required. Events in the same state or LGA, or involving the same armed group, are not duplicates without a specific event-level link. If evidence is incomplete or conflicts materially, choose review_required. Never infer facts absent from these records.\n\nReturn JSON: {"classification":"same_event"|"distinct_events"|"review_required","reason":"short evidence-based reason"}\n\nREPORT A:\n${JSON.stringify(view(reportA), null, 2)}\n\nREPORT B:\n${JSON.stringify(view(reportB), null, 2)}`,
+            content: `Decide whether REPORT A and REPORT B describe the same real-world attack or abduction episode. Independent news URLs and different headlines are expected and MUST NOT count as evidence that events are distinct. Compare the original event date or supported date interval, specific town and LGA, victim counts, named victims/participants, and event descriptions. An exact day inside a broader range is only compatible evidence, not proof of identity. Adjacent or overlapping dates with incomplete identity evidence require review_required. Events in the same state or LGA, or involving the same armed group, are not duplicates without a specific event-level link; the same day, the same victim count and kind, and a matching account of the attack together are such a link. A report whose town is "Unknown" only knows the LGA, so it is compatible with any settlement inside that LGA: a missing settlement is absent evidence, never a different place. Names that differ only by a district or estate qualifier ("Ibara GRA, Abeokuta" and "Abeokuta") are one place, and the LGA of a city that spans several is often guessed differently by different outlets, so an LGA disagreement alone does not make events distinct. SIGNALS were computed from the records: sharedArticles counts articles both reports cite. A shared article raises the likelihood but is not proof, because roundups cover several events, so confirm both describe the same victims and settlement. Choose distinct_events only when a named victim, settlement, date or count conflicts. If evidence is incomplete or conflicts materially, choose review_required. Never infer facts absent from these records.\n\nReturn JSON: {"classification":"same_event"|"distinct_events"|"review_required","reason":"short evidence-based reason"}\n\nSIGNALS:\n${JSON.stringify(signals)}\n\nREPORT A:\n${JSON.stringify(view(reportA), null, 2)}\n\nREPORT B:\n${JSON.stringify(view(reportB), null, 2)}`,
           },
         ],
         temperature: 0,

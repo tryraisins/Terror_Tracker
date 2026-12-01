@@ -30,7 +30,8 @@ import { isSuppressedSourceHost } from "./news-source-registry";
 import { assessIncidentDuplicate, cleanAndConfirmIncident, isDeepSeekCleanupEnabled } from "./deepseek";
 import { incidentDateIntervalsOverlap, incidentDateKey, normalizeIncidentDate } from "./incident-date";
 import { discoverRegisteredFeedArticles, type DiscoveryFeedFailure } from "./discovery-feeds";
-import { lgaCompatible, normalizePlaceTokens, placesPlausiblySame, sameLga, sameSpecificLocation } from "./location-identity";
+import { isUnknownPlace, lgaCompatible, normalizePlaceTokens, placesPlausiblySame, sameLga, sameSpecificLocation } from "./location-identity";
+import { titlesShareEvent } from "./event-signals";
 
 export type SearchLedReviewLead = {
   url: string;
@@ -960,7 +961,10 @@ export async function ingestSearchLedAttacks(
       }
 
       const lgaConflictWorthComparing = (record: (typeof possibleMatches)[number]): boolean => {
-        if (hasSpecificTown && sameSpecificLocation(town, record.location?.town || "")) return true;
+        // Tolerant on purpose, like the gate below: this only decides whether the
+        // model is asked, and an LGA disagreement is still held, never merged.
+        // "Ibara GRA, Abeokuta" against "Abeokuta" is the same city.
+        if (hasSpecificTown && placesPlausiblySame(town, record.location?.town || "")) return true;
         return (record.sources || []).some((source) => candidateUrls.includes(normalizeSourceUrl(source.url)));
       };
 
@@ -977,7 +981,14 @@ export async function ingestSearchLedAttacks(
         // (a news-day date mistaken for the event date). Such a pair reaches the
         // model, and a "same_event" verdict across days is still only held.
         const sameTownLabel = hasSpecificTown && placesPlausiblySame(town, record.location?.town || "");
-        const tolerance = sameTownLabel ? SEMANTIC_DUPLICATE_WINDOW_MS : 24 * 60 * 60 * 1000;
+        // A report that names only the LGA cannot disagree with one that names a
+        // settlement inside it, and the two often differ in date by a news day.
+        // The wide window is spent only when the headlines also share an event
+        // (no model call is made for an unrelated pair), and a same-event verdict
+        // across days is still only held.
+        const oneSideLgaOnly = compatibleLga && hasSpecificTown !== !isUnknownPlace(record.location?.town || "");
+        const widenWindow = sameTownLabel || (oneSideLgaOnly && titlesShareEvent(candidate.title, record.title || ""));
+        const tolerance = widenWindow ? SEMANTIC_DUPLICATE_WINDOW_MS : 24 * 60 * 60 * 1000;
         if (recordDate && sameState && compatibleLga && incidentDateIntervalsOverlap(candidateDate, recordDate, tolerance)) return true;
         // The LGA is often the model's guess for a city that spans several
         // ("Abeokuta" placed in Abeokuta North by one report, South by another).
