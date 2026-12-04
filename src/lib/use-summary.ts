@@ -6,13 +6,22 @@ import type { SummaryPayload } from "./summary";
 // One request per page view, shared by the shell's status card and the page itself.
 let pending: Promise<SummaryPayload> | null = null;
 
+// A stalled request would otherwise hold every page that shares it on the skeleton
+// until a full reload, so each attempt is bounded and one retry is made before the
+// page shows its error state.
+const ATTEMPT_TIMEOUT_MS = 15_000;
+
+async function requestSummary(): Promise<SummaryPayload> {
+  const response = await fetch("/api/summary", { cache: "no-store", signal: AbortSignal.timeout(ATTEMPT_TIMEOUT_MS) });
+  if (!response.ok) throw new Error("Summary request failed");
+  return response.json() as Promise<SummaryPayload>;
+}
+
 function fetchSummary(force = false) {
   if (!pending || force) {
-    pending = fetch("/api/summary", { cache: "no-store" }).then((response) => {
-      if (!response.ok) throw new Error("Summary request failed");
-      return response.json() as Promise<SummaryPayload>;
-    });
-    pending.catch(() => { pending = null; });
+    const attempt = requestSummary().catch(() => requestSummary());
+    pending = attempt;
+    attempt.catch(() => { if (pending === attempt) pending = null; });
   }
   return pending;
 }
