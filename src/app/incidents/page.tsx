@@ -40,18 +40,40 @@ export default function IncidentsPage() {
   const searchRef = useRef<HTMLInputElement>(null);
   const [searchInput, setSearchInput] = useState(""); const [search, setSearch] = useState(""); const [state, setState] = useState(""); const [status, setStatus] = useState(""); const [casualtyType, setCasualtyType] = useState(""); const [startDate, setStartDate] = useState(""); const [endDate, setEndDate] = useState(""); const [sort, setSort] = useState("date_desc"); const [page, setPage] = useState(1);
 
+  // The whole list state lives in the URL, so a reload, a shared link or Back from a record
+  // restores the same list. Read once on mount, then mirror every change with replaceState.
+  const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
-    if (typeof window === "undefined") return;
     const params = new URLSearchParams(window.location.search);
-    const fromMap = params.get("state"); const fromSearch = params.get("search");
-    if (fromMap) { setState(fromMap); setShowFilters(true); }
-    if (fromSearch) { setSearchInput(fromSearch); setSearch(fromSearch); }
-    if (params.get("focus") === "search") searchRef.current?.focus();
+    const read = (key: string) => params.get(key) ?? "";
+    const day = (key: string) => /^\d{4}-\d{2}-\d{2}$/.test(read(key)) ? read(key) : "";
+    const task = window.setTimeout(() => {
+      if (read("state")) setState(read("state"));
+      if (read("search")) { setSearchInput(read("search")); setSearch(read("search")); }
+      if (STATUS_FILTER_OPTIONS.some((option) => option.value === read("status"))) setStatus(read("status"));
+      if (CASUALTY_FILTER_OPTIONS.some((option) => option.value === read("impact"))) setCasualtyType(read("impact"));
+      setStartDate(day("from")); setEndDate(day("to"));
+      if (SORT_OPTIONS.some((option) => option.value === read("sort"))) setSort(read("sort"));
+      const requested = Number(read("page")); if (Number.isInteger(requested) && requested > 1) setPage(requested);
+      if (read("state") || read("status") || read("impact") || read("from") || read("to")) setShowFilters(true);
+      if (read("focus") === "search") searchRef.current?.focus();
+      setHydrated(true);
+    }, 0);
+    return () => window.clearTimeout(task);
   }, []);
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (search) params.set("search", search); if (state) params.set("state", state); if (status) params.set("status", status); if (casualtyType) params.set("impact", casualtyType);
+    if (startDate) params.set("from", startDate); if (endDate) params.set("to", endDate); if (sort !== "date_desc") params.set("sort", sort); if (page > 1) params.set("page", String(page));
+    const next = `${window.location.pathname}${params.size ? `?${params}` : ""}`;
+    if (next !== `${window.location.pathname}${window.location.search}`) window.history.replaceState(window.history.state, "", next);
+  }, [hydrated, search, state, status, casualtyType, startDate, endDate, sort, page]);
   // Only the newest request may update the page; a slower, older response (for example the
   // unfiltered first load before a ?search= deep link applies) must not overwrite filtered results.
   const latestRequest = useRef(0);
   const load = useCallback(async () => {
+    if (!hydrated) return;
     const requestId = ++latestRequest.current;
     setLoading(true); setFailed(false); setOffline(typeof navigator !== "undefined" && !navigator.onLine);
     try {
@@ -62,9 +84,9 @@ export default function IncidentsPage() {
       if (requestId !== latestRequest.current) return;
       setRecords(payload.attacks ?? []); setPagination(payload.pagination ?? null); setTotals(payload.totals ?? null);
     } catch { if (requestId === latestRequest.current) setFailed(true); } finally { if (requestId === latestRequest.current) setLoading(false); }
-  }, [page, search, state, status, casualtyType, startDate, endDate, sort]);
-  useEffect(() => { load(); }, [load]);
-  useEffect(() => { const timer = window.setTimeout(() => { setSearch(searchInput); setPage(1); }, 350); return () => window.clearTimeout(timer); }, [searchInput]);
+  }, [hydrated, page, search, state, status, casualtyType, startDate, endDate, sort]);
+  useEffect(() => { const task = window.setTimeout(() => { void load(); }, 0); return () => window.clearTimeout(task); }, [load]);
+  useEffect(() => { const timer = window.setTimeout(() => { if (searchInput !== search) { setSearch(searchInput); setPage(1); } }, 350); return () => window.clearTimeout(timer); }, [searchInput, search]);
 
   const rows = useMemo(() => records.map(toSummaryRow), [records]);
   const today = useMemo(() => lagosToday(), []);
@@ -73,6 +95,13 @@ export default function IncidentsPage() {
   const hasFilters = Boolean(search || state || status || casualtyType || startDate || endDate || sort !== "date_desc");
   const activeCount = [state, status, casualtyType, startDate || endDate].filter(Boolean).length;
   const rangeLabel = dateRangeLabel(startDate, endDate);
+  const chips: [string, () => void][] = [
+    ...(search ? [[`Search: \u201c${search}\u201d`, () => { setSearchInput(""); setSearch(""); }] as [string, () => void]] : []),
+    ...(state ? [[state, () => setState("")] as [string, () => void]] : []),
+    ...(status ? [[STATUS_FILTER_OPTIONS.find((option) => option.value === status)?.label ?? status, () => setStatus("")] as [string, () => void]] : []),
+    ...(casualtyType ? [[CASUALTY_FILTER_OPTIONS.find((option) => option.value === casualtyType)?.label ?? casualtyType, () => setCasualtyType("")] as [string, () => void]] : []),
+    ...(rangeLabel ? [[rangeLabel, () => { setStartDate(""); setEndDate(""); }] as [string, () => void]] : []),
+  ];
   const sortLabel = SORT_OPTIONS.find((option) => option.value === sort)?.label.toLowerCase() ?? "newest first";
   const quickRanges = [["Last 7 days", lagosDay(6), lagosDay()], ["Last 30 days", lagosDay(29), lagosDay()], ["This year", `${lagosDay().slice(0, 4)}-01-01`, lagosDay()]] as const;
   const firstShown = pagination && pagination.total ? (pagination.page - 1) * PAGE_SIZE + 1 : 0;
@@ -101,7 +130,7 @@ export default function IncidentsPage() {
       <div className="summary-line">
         <span><b>{pagination?.total.toLocaleString("en-NG") ?? "–"}</b> {pagination?.total === 1 ? "incident" : "incidents"}<span className="sr-only">, {sortLabel}</span></span>
         {totals ? <><span className="pill pill--k"><span className="key" />{totals.killed.toLocaleString("en-NG")} killed</span><span className="pill pill--a"><span className="key" />{totals.kidnapped.toLocaleString("en-NG")} abducted</span><span className="pill">{totals.injured.toLocaleString("en-NG")} injured</span></> : null}
-        {hasFilters ? <>{search ? <span className="chip">&ldquo;{search}&rdquo;</span> : null}{state ? <span className="chip">{state}</span> : null}{status ? <span className="chip">{STATUS_FILTER_OPTIONS.find((option) => option.value === status)?.label ?? status}</span> : null}{casualtyType ? <span className="chip">{CASUALTY_FILTER_OPTIONS.find((option) => option.value === casualtyType)?.label}</span> : null}{rangeLabel ? <span className="chip">{rangeLabel}</span> : null}<button type="button" className="text-link" onClick={clear}>Clear all</button></> : null}
+        {hasFilters ? <>{chips.map(([label, remove]) => <span key={label} className="chip">{label}<button type="button" aria-label={`Remove filter: ${label}`} onClick={() => { remove(); setPage(1); }}>×</button></span>)}<button type="button" className="text-link" onClick={clear}>Clear all</button></> : null}
       </div>
       {loading && !records.length ? <div className="feed" role="status" aria-live="polite"><span className="sr-only">Loading incident records</span>{Array.from({ length: 6 }, (_, i) => <div key={i} className="skeleton" style={{ minHeight: 190 }} />)}</div> : null}
       {failed && !records.length ? <ErrorState offline={offline} retry={load} /> : null}
