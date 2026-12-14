@@ -57,7 +57,7 @@ export function ShareActions({ row }: { row: Shareable }) {
   </>;
 }
 
-const ShareContext = createContext<(row: Shareable) => void>(() => undefined);
+export const ShareContext = createContext<(row: Shareable) => void>(() => undefined);
 
 export function ShareProvider({ children }: { children: ReactNode }) {
   const [row, setRow] = useState<Shareable | null>(null);

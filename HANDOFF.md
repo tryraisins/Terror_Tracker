@@ -1,6 +1,19 @@
 # Project Handoff
 
-## Public pages stuck on the loading skeleton, 2026-12-04 (latest)
+## V6 incident page and V5 refinements, 2026-12-14 (latest)
+
+- **What.** The user asked to improve individual incident pages and the overall design. The decision was to refine V5, not restyle it. The user approved comps in `design/v6-comps/` (gitignored; preview `v6-comps` on port 5179) and chose crimson for killed. The new rules are in DESIGN.md. Not committed, not deployed.
+- **Incident page** (`src/app/incidents/[id]/IncidentDetailClient.tsx`). It is one fact-sheet card: a coloured status label, place, LGA and state, the date, a lead sentence, tinted tiles for reported figures only (with their quotes), "Who/Where/When" in plain sentences, a sources card (first three plus "Show all", with duplicate AMP and www links collapsed), a one-line history, and a rail with the state's year plus a compact share box. On Mbalwaha at 1280px wide the page went from 3,595px to 1,654px tall.
+- **Copy** (`src/lib/incident-copy.ts`, new). Every sentence is built from record fields, with no inference. Attacker wording handles "Unknown X", "Suspected X", generic nouns and named groups. Numbers one to nine are written as words. Source de-dup is display-only and never writes data. `casualtyDetail` and `displayValue` in `incident-view.ts` are unchanged; the detail page no longer uses `casualtyDetail`.
+- **Colour.** Killed is now crimson `#d0607a` (`--killed`, `MEASURES.killed`, the share image pill). Injured is amber `#c58b2e`. Displaced stays grey. Status labels use green, amber and grey tokens. The dataviz validator passes killed, abducted and injured together on `#181b1a`. Crimson is too close to attacks red for one chart, so the two are never plotted together.
+- **Charts** (`ColumnChart` in `src/components/Viz.tsx`). Bars are neutral; the peak bar takes the measure colour; the unfinished current month is hatched, starred and noted. A new `compact` prop is used in the incident rail. **Cards:** a pill always carries a number, injured gets a pill, and "No toll in the reports yet" is quiet text.
+- **Incidents list** (`src/app/incidents/page.tsx`). The full filter state is in the URL (`search, state, status, impact, from, to, sort, page`), and every active filter is a removable chip. The list waits for the URL read before its first fetch. The `set-state-in-effect` lint error that already existed was fixed by deferring the load, as the detail page does.
+- **Proof.** `node scratch/v6-incident-e2e/e2e.mjs http://localhost:3107` passed 129/129 against a local production build (`next start`, real DB, read-only). It writes `results.json` and `shots/`, and uses `playwright-core` from the npx cache plus system Chrome (override with `PLAYWRIGHT_CORE` / `CHROME_PATH`). tsc, focused eslint and `npm run build` pass. A keyboard pass covered Show all, source links, and the share sheet opening, closing on Escape and returning focus.
+- **Gotcha.** The first `npm run build` served stale CSS from Turbopack's cache (the old `inc-hero` rules). `rm -rf .next` and a rebuild fixed it. Check that the built CSS contains `fact-head` before trusting a build.
+- **Not verified.** Real Safari/iOS, admin screens, production after deploy.
+- **Data gaps seen, not fixed.** Agbungbu (6b1f28b1…) has `killed: null` although its title says "kill passenger". Mbalwaha (6b19e26c…) has `kidnapped: null` although outlets report a 9-year-old girl abducted. `dateEvidence` and location notes are stored lower-cased, so the quotes read "tuesday", "osun state".
+
+## Public pages stuck on the loading skeleton, 2026-12-04
 
 - **Symptom.** The overview stayed on its skeleton until a reload, after which the data appeared at once. The overview, map, patterns, states and incident pages, plus the shell, all wait on `/api/summary` through `src/lib/use-summary.ts`. Its fetch had no timeout, so one stalled request left the page on the skeleton indefinitely.
 - **Fix.** Each attempt is now capped at 15 s (`AbortSignal.timeout`) with one automatic retry; after that the page shows its existing error state with Retry. Not deployed.

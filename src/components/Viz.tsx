@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { DownIcon, Locator, mapStateName, UpIcon } from "./icons";
 import { ShareButton, abductedText, killedText } from "./Share";
 import { NIGERIA_MAP_DATA } from "@/lib/mapData";
 import {
   BINS, EMPTY_FILL, MEASURES, MEASURE_KEYS, PERIODS, PERIOD_KEYS, MONTHS,
-  agoLabel, binFill, binLabels, buckets, dayLabel, fillFor, fmt, inkFor, placeLine, placeName, stateSlug, total,
+  agoLabel, binFill, binLabels, buckets, dayLabel, fillFor, fmt, inkFor, ordinal, placeLine, placeName, stateSlug, total,
   type Measure, type Period, type SummaryRow,
 } from "@/lib/summary";
 
@@ -81,10 +81,12 @@ export function DataTable({ head, rows }: { head: string[]; rows: (string | numb
   return <table className="dtable"><thead><tr>{head.map((cell, i) => <th key={cell} className={i ? "n" : undefined}>{cell}</th>)}</tr></thead><tbody>{rows.map((row) => <tr key={String(row[0])}>{row.map((cell, i) => <td key={i} className={i ? "n" : undefined}>{typeof cell === "number" ? fmt(cell) : cell}</td>)}</tr>)}</tbody></table>;
 }
 
-/** One measure, one colour, value axis with nice steps, a tooltip per column with all three measures. */
-export function ColumnChart({ rows, period, measure, today, height = 300, note }: { rows: SummaryRow[]; period: Period; measure: Measure; today: string; height?: number; note?: { index: number; text: string } }) {
+/** Neutral columns; only the peak (the column a title names) takes the measure colour, and an
+ *  unfinished current month is hatched and starred. Value axis with nice steps, a tooltip per column. */
+export function ColumnChart({ rows, period, measure, today, height = 300, note, compact = false }: { rows: SummaryRow[]; period: Period; measure: Measure; today: string; height?: number; note?: { index: number; text: string }; compact?: boolean }) {
   const [ref, width] = useWidth<HTMLDivElement>();
   const [hover, setHover] = useState<number | null>(null);
+  const hatch = `hatch-${useId().replace(/:/g, "")}`;
   const data = buckets(period, today).map((bucket) => { const items = rows.filter(bucket.test); return { ...bucket, v: total(items, measure), a: items.length, k: total(items, "killed"), ab: total(items, "abducted") }; });
   // Phones get a shorter plot so the panel stays within one screen.
   const W = width || 600, H = width && width < 600 ? Math.min(height, 220) : height, padL = 40, padB = 28, padT = 16, plotH = H - padB - padT, n = data.length;
@@ -97,14 +99,18 @@ export function ColumnChart({ rows, period, measure, today, height = 300, note }
   const every = n > 20 ? 5 : n > 12 ? 2 : 1;
   const ticks: number[] = []; for (let t = 0; t <= top + 1e-9; t += step) ticks.push(t);
   const shown = hover != null ? data[hover] : null;
+  const peak = data.reduce((best, d, i) => d.v > data[best].v ? i : best, 0);
+  const monthEnd = new Date(Date.UTC(Number(today.slice(0, 4)), Number(today.slice(5, 7)), 0)).getUTCDate();
+  const partial = period === "year" && Number(today.slice(8, 10)) < monthEnd ? n - 1 : -1;
   return <div className="chart" ref={ref}>
-    {width ? <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${MEASURES[measure].label} per ${period === "year" ? "month" : period === "d90" ? "week" : "day"}`}>
+    {width ? <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${MEASURES[measure].label} per ${period === "year" ? "month" : period === "d90" ? "week" : "day"}${partial >= 0 ? `; ${data[partial].long} is incomplete` : ""}`}>
+      <defs><pattern id={hatch} width={6} height={6} patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width={6} height={6} fill="#2a2f2d" /><line x1={0} y1={0} x2={0} y2={6} stroke="#8a938e" strokeWidth={2} /></pattern></defs>
       {ticks.map((t) => <g key={t}><line x1={padL} x2={W} y1={y(t)} y2={y(t)} stroke="#2a2f2d" /><text x={padL - 10} y={y(t) + 4} textAnchor="end" fontSize={12} fill="#8a938e">{fmt(t)}</text></g>)}
       {data.map((d, i) => {
         const x = padL + i * bw + (bw - b) / 2, h = (d.v / top) * plotH, r = Math.min(4, b / 2, h);
         return <g key={d.long}>
-          {h > 0 ? <path d={`M${x} ${y(0)}V${y(d.v) + r}q0 -${r} ${r} -${r}H${x + b - r}q${r} 0 ${r} ${r}V${y(0)}Z`} fill={MEASURES[measure].color} opacity={hover != null && hover !== i ? 0.55 : 1} /> : null}
-          {i % every === 0 || i === n - 1 ? <text x={x + b / 2} y={H - 8} textAnchor="middle" fontSize={12} fill="#8a938e">{d.label}</text> : null}
+          {h > 0 ? <path d={`M${x} ${y(0)}V${y(d.v) + r}q0 -${r} ${r} -${r}H${x + b - r}q${r} 0 ${r} ${r}V${y(0)}Z`} data-bar={i === partial ? "partial" : i === peak ? "peak" : "plain"} fill={i === partial ? `url(#${hatch})` : i === peak ? MEASURES[measure].color : "#59605c"} stroke={i === partial ? "#8a938e" : undefined} strokeWidth={i === partial ? 1.2 : undefined} opacity={hover != null && hover !== i ? 0.55 : 1} /> : null}
+          {i % every === 0 || i === n - 1 ? <text x={x + b / 2} y={H - 8} textAnchor="middle" fontSize={12} fill="#8a938e">{compact ? d.label.charAt(0) : d.label}{i === partial ? "*" : ""}</text> : null}
           <rect x={padL + i * bw} y={padT} width={bw} height={plotH} fill="transparent" onMouseEnter={() => setHover(i)} onMouseLeave={() => setHover(null)} />
         </g>;
       })}
@@ -115,7 +121,8 @@ export function ColumnChart({ rows, period, measure, today, height = 300, note }
         return <g><line x1={x} x2={x + 14 * dir} y1={y(d.v) + 6} y2={y(d.v) + 6} stroke="#8a938e" /><text x={x + 18 * dir} y={y(d.v) + 10} textAnchor={right ? "start" : "end"} fontSize={12} fill="#edf0ee" fontWeight={600} paintOrder="stroke" stroke="#181b1a" strokeWidth={5}>{note.text}</text></g>;
       })() : null}
     </svg> : <div style={{ height: H }} />}
-    <p className="date-scope-note">Date ranges crossing a chart interval are excluded from its columns.</p>
+    {partial >= 0 ? <p className="chart-partial">* {data[partial].long.replace(" (so far)", "")} so far, to the {ordinal(Number(today.slice(8, 10)))}.</p> : null}
+    {compact ? null : <p className="date-scope-note">Date ranges crossing a chart interval are excluded from its columns.</p>}
     {shown && hover != null ? <div className="tip" style={{ left: Math.min(Math.max(padL + hover * bw + bw / 2 - 80, 0), W - 170), top: Math.max(y(shown.v) - 96, 0) }}>
       <b>{shown.long}</b><div className="r"><span>Attacks</span><span>{fmt(shown.a)}</span></div><div className="r"><span>People killed</span><span>{fmt(shown.k)}</span></div><div className="r"><span>People abducted</span><span>{fmt(shown.ab)}</span></div>
     </div> : null}
@@ -155,9 +162,10 @@ export function Heatmap({ rows, measure, today, top = 12 }: { rows: SummaryRow[]
   </div></div>;
 }
 
-export function Pills({ row, empty = "Toll not reported" }: { row: Pick<SummaryRow, "k" | "ab" | "ko" | "abo">; empty?: string }) {
-  if (!row.k && !row.ab) return <span className="pill">{empty}</span>;
-  return <>{row.k ? <span className="pill pill--k"><span className="key" />{killedText(row)} killed</span> : null}{row.ab ? <span className="pill pill--a"><span className="key" />{abductedText(row)} abducted</span> : null}</>;
+/** A pill always carries a number; a record without figures says so in quiet text. */
+export function Pills({ row, empty = "No toll in the reports yet" }: { row: Pick<SummaryRow, "k" | "ab" | "ko" | "abo"> & { i?: number | null }; empty?: string }) {
+  if (!row.k && !row.ab && !row.i) return <span className="pill-none">{empty}</span>;
+  return <>{row.k ? <span className="pill pill--k">{killedText(row)} killed</span> : null}{row.ab ? <span className="pill pill--a">{abductedText(row)} abducted</span> : null}{row.i ? <span className="pill pill--i">{fmt(row.i)} injured</span> : null}</>;
 }
 
 export function IncidentCard({ row, today }: { row: SummaryRow; today: string }) {
@@ -173,7 +181,7 @@ export function IncidentCard({ row, today }: { row: SummaryRow; today: string })
 
 export function RowItem({ row }: { row: SummaryRow }) {
   return <li><Link href={`/incidents/${row.id}`}><Locator state={row.s} /><span style={{ minWidth: 0 }}><span className="t">{placeName(row)}, {row.s}</span><span className="s">{dayLabel(row)}. {row.t}</span></span>
-    {row.k ? <span className="pill pill--k">{killedText(row)} killed</span> : row.ab ? <span className="pill pill--a">{abductedText(row)} abducted</span> : <span className="pill">No toll yet</span>}</Link></li>;
+    {row.k ? <span className="pill pill--k">{killedText(row)} killed</span> : row.ab ? <span className="pill pill--a">{abductedText(row)} abducted</span> : <span className="pill-none">No toll yet</span>}</Link></li>;
 }
 
 
