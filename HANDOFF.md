@@ -1,8 +1,14 @@
 # Project Handoff
 
+## Junk sweep of records dated 14-22 Dec, 2026-12-22
+
+- **Cause.** From the 19 Dec 11:01 UTC scan, every DeepSeek cleanup call failed (`scan_runs.counts.deepseekErrors` equals `deepseekCalls`; review rows record `HTTP 402`), and `applyDeepSeekCleanup` keeps the regex candidate on failure. Junk keeps arriving until the account is funded or the server runs the fail-closed change (PR 9). Records dated before 14 Dec but admitted in the outage are being checked in another session.
+- **Applied** (user-approved): 11 records absorbed, 12 corrected in place, 17 soft-deleted, 2 inserted (Igugu `6b2a79269844876906edf289`, Debiro villages `6b2a79269844876906edf28a`). Active 1267 to 1241. The four judgement calls (Osun cattle theft, Bauchi custody, Cross River assault, Ogun missing man) were kept at the user's request.
+- **Proof.** `node scratch/junk-sweep-20261222/verify.mjs` against the live site: 28 removed ids return 404, 22 survivors and new records return 200 on API and page. Lists, snapshots and artifacts are in `scratch/junk-sweep-20261222/`.
+
 ## Model outage now holds reports instead of inserting them, 2026-12-22 (latest)
 
-- **Change.** A failed cleanup check (HTTP error, timeout, network error, empty or unreadable reply, or `DEEPSEEK_CLEANUP_ENABLED=true` with no key) inserts nothing and queues the report as a retryable lead, "Model check unavailable; held until the model can verify this report". `DEEPSEEK_CLEANUP_ENABLED=false`, or no key with the flag unset, behaves as before. In a pull request from `fix/hold-unchecked-reports`; not deployed.
+- **Change.** A failed cleanup check (HTTP error, timeout, network error, empty or unreadable reply, or `DEEPSEEK_CLEANUP_ENABLED=true` with no key) inserts nothing and queues the report as a retryable lead, "Model check unavailable; held until the model can verify this report". `DEEPSEEK_CLEANUP_ENABLED=false`, or no key with the flag unset, behaves as before. Merged in PR 9; deployment not checked.
 - **Run health.** A scan is INCOMPLETE (and exits non-zero) when errors pass the old budget or more than half the calls fail, retries included. The causes are in `scan_runs.modelFailures`, `incompleteReasons` and the report, e.g. `HTTP 402 x37`.
 - **Retry budget.** Before, a held lead spent its 3 attempts in under a day of outage and the sweep dismissed it. Now an unanswered call hands the attempt back, these rows are never dismissed as exhausted (old "DeepSeek cleanup failed" rows included), and a retry reads back far enough that a report held for weeks is not rejected as too old. A retry that only gets an empty or unreadable reply still spends an attempt and then waits for a person.
 - **After the account is funded,** held leads drain at `INCIDENT_REVIEW_RETRY_LIMIT` (20) per scan. Rows the old code had already dismissed during the outage are not reopened; this was not checked against production.
