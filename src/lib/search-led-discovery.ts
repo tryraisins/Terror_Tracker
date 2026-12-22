@@ -27,11 +27,14 @@ import {
 import { screenIncidentCandidate } from "./incident-scope";
 import { CasualtyMetadata, normalizeCasualtyFields } from "./incident-uncertainty";
 import { isSuppressedSourceHost } from "./news-source-registry";
-import { assessIncidentDuplicate, cleanAndConfirmIncident, isDeepSeekCleanupEnabled } from "./deepseek";
+import { assessIncidentDuplicate, cleanAndConfirmIncident, isDeepSeekCleanupEnabled, isDeepSeekCleanupMisconfigured } from "./deepseek";
 import { incidentDateIntervalsOverlap, incidentDateKey, normalizeIncidentDate } from "./incident-date";
 import { discoverRegisteredFeedArticles, type DiscoveryFeedFailure } from "./discovery-feeds";
 import { isUnknownPlace, lgaCompatible, normalizePlaceTokens, placesPlausiblySame, sameLga, sameSpecificLocation } from "./location-identity";
 import { titlesShareEvent } from "./event-signals";
+
+/** Stored on a lead whose model check never happened. The queue never spends or dismisses these on its own. */
+export const MODEL_UNAVAILABLE_REASON = "Model check unavailable; held until the model can verify this report";
 
 export type SearchLedReviewLead = {
   url: string;
@@ -76,6 +79,10 @@ export interface SearchLedReport {
   deepseekConfirmed: number;
   deepseekRejected: number;
   deepseekErrors: number;
+  /** Errors where no answer came back (HTTP error, timeout, network, missing key). */
+  deepseekUnreachable: number;
+  /** Error count by cause, for example { "HTTP 402": 37 }. */
+  deepseekFailures: Record<string, number>;
   deepseekReviewRequired: number;
 }
 
@@ -135,6 +142,8 @@ function createReport(lookbackHours: number, windowEnd = new Date()): SearchLedR
     deepseekConfirmed: 0,
     deepseekRejected: 0,
     deepseekErrors: 0,
+    deepseekUnreachable: 0,
+    deepseekFailures: {},
     deepseekReviewRequired: 0,
   };
 }
@@ -314,7 +323,7 @@ async function applyDeepSeekCleanup(
     candidates: [candidate],
   };
   const multiEventSignal = /\b(?:separate attacks?|separate incidents?|another separate|in separate|across (?:several|multiple|two|three|four) (?:communities|villages|states|locations)|in different (?:communities|villages|locations|states))\b/i.test(`${parts.title}. ${parts.lead}. ${parts.text}`);
-  if (!isDeepSeekCleanupEnabled()) {
+  if (!isDeepSeekCleanupEnabled() && !isDeepSeekCleanupMisconfigured()) {
     if (multiEventSignal) {
       report.deepseekReviewRequired++;
       addReviewLead(report, { ...reviewContext, reason: "Multiple incidents indicated but DeepSeek cleanup is disabled", retryable: true });
@@ -324,14 +333,15 @@ async function applyDeepSeekCleanup(
   }
   report.deepseekCalls++;
   const result = await cleanAndConfirmIncident(candidate, `${parts.title}. ${parts.lead}. ${parts.text}`);
-  if (result.fallback) {
+  if (result.failure) {
+    // The regex candidate alone admits road crashes, foreign news and old events,
+    // so an unchecked report is held, never inserted.
     report.deepseekErrors++;
-    if (multiEventSignal) {
-      report.deepseekReviewRequired++;
-      addReviewLead(report, { ...reviewContext, reason: "Multiple incidents indicated but DeepSeek cleanup failed", retryable: true });
-      return null;
-    }
-    return [result.incident ?? candidate];
+    if (result.failure.unreachable) report.deepseekUnreachable++;
+    report.deepseekFailures[result.failure.status] = (report.deepseekFailures[result.failure.status] || 0) + 1;
+    report.deepseekReviewRequired++;
+    addReviewLead(report, { ...reviewContext, reason: MODEL_UNAVAILABLE_REASON, retryable: true });
+    return [];
   }
   if (result.reviewRequired) {
     report.deepseekReviewRequired++;

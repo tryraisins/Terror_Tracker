@@ -51,6 +51,7 @@ export interface IScanRun extends Document {
   totalStates: number;
   completedStates: number;
   failedStates: string[];
+  modelFailures: Array<{ status: string; count: number }>;
   lookbackHours: number;
   source: string;
   jurisdictions: ScanRunJurisdiction[];
@@ -85,6 +86,8 @@ const ScanRunSchema = new Schema<IScanRun>(
     totalStates: { type: Number, required: true, min: 0, default: 0 },
     completedStates: { type: Number, required: true, min: 0, default: 0 },
     failedStates: [{ type: String, trim: true, maxlength: 100 }],
+    // Why model checks failed, for example { status: "HTTP 402", count: 37 }.
+    modelFailures: [{ _id: false, status: { type: String, maxlength: 40 }, count: { type: Number, min: 0 } }],
     lookbackHours: { type: Number, required: true, min: 1, max: 336 },
     source: { type: String, required: true, trim: true, maxlength: 100, index: true },
     jurisdictions: [

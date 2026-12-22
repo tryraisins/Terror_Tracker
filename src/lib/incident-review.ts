@@ -1,7 +1,7 @@
 import IncidentReview, { createIncidentReviewKey, normalizeIncidentReviewSourceUrl, MAX_INCIDENT_REVIEW_ATTEMPTS } from "./models/IncidentReview";
 import { normalizeIncidentDate } from "./incident-date";
 import Attack from "./models/Attack";
-import { ingestSearchLedAttacks, reextractSearchLedSource, type SearchLedReport, type SearchLedIngestResult, type SearchLedReviewLead } from "./search-led-discovery";
+import { ingestSearchLedAttacks, reextractSearchLedSource, MODEL_UNAVAILABLE_REASON, type SearchLedReport, type SearchLedIngestResult, type SearchLedReviewLead } from "./search-led-discovery";
 import type { RawAttackData } from "./free-news";
 import type { IAttack } from "./models/Attack";
 import { isUnknownPlace, lgaCompatible, placesPlausiblySame } from "./location-identity";
@@ -11,6 +11,11 @@ import { isUnknownPlace, lgaCompatible, placesPlausiblySame } from "./location-i
  * hours. A late report newer than this can still be carried by that slot.
  */
 export const WIDEST_SCAN_WINDOW_HOURS = 336;
+
+/** Rows held because the model never read the report, including the wording used before 2026-12-22. */
+function isModelOutageReason(reason: string): boolean {
+  return reason === MODEL_UNAVAILABLE_REASON || reason === "Multiple incidents indicated but DeepSeek cleanup failed";
+}
 
 /**
  * Stored review fields are bounded by the schema. A model can return a title
@@ -151,7 +156,8 @@ export async function persistIncidentReviews(report: SearchLedReport, ingest?: S
     }
     // Include budgets from past reasons, so a changed extraction error cannot reset retries.
     const prior = await IncidentReview.findOne({ sourceUrl, kind: lead.kind }).sort({ attempts: -1 }).select("attempts").lean();
-    const attempts = prior?.attempts || 0;
+    // A report the model never read always gets at least one real check, whatever earlier reasons spent.
+    const attempts = Math.min(prior?.attempts || 0, isModelOutageReason(lead.reason) ? MAX_INCIDENT_REVIEW_ATTEMPTS - 1 : MAX_INCIDENT_REVIEW_ATTEMPTS);
     const retryable = lead.retryable && ["extraction", "fetch"].includes(lead.kind) && attempts < MAX_INCIDENT_REVIEW_ATTEMPTS;
     try {
       const outcome = await IncidentReview.updateOne({ reviewKey }, {
@@ -188,7 +194,8 @@ export async function persistIncidentReviews(report: SearchLedReport, ingest?: S
 }
 
 /** Retry a small due batch through the same source evidence and duplicate gates. */
-export async function retryIncidentReviews(limit = 5) {  const result = { processed: 0, resolved: 0, dismissed: 0, held: 0, errors: 0, inserted: 0, merged: 0 };
+export async function retryIncidentReviews(limit = 5) {  const result = { processed: 0, resolved: 0, dismissed: 0, held: 0, errors: 0, inserted: 0, merged: 0,
+    modelCalls: 0, modelErrors: 0, modelFailures: {} as Record<string, number> };
   const boundedLimit = Number.isFinite(limit) ? Math.max(0, Math.min(20, Math.floor(limit))) : 5;
   const now = new Date();
   const due = await IncidentReview.find({ status: "pending", retryable: true, attempts: { $lt: MAX_INCIDENT_REVIEW_ATTEMPTS }, nextRetryAt: { $ne: null, $lte: now } })
@@ -205,7 +212,24 @@ export async function retryIncidentReviews(limit = 5) {  const result = { proces
     seenSources.add(sourceKey);
     result.processed++;
     try {
-      const { attacks, report } = await reextractSearchLedSource({ url: claimed.sourceUrl, title: claimed.title, publisher: claimed.publisher }, WIDEST_SCAN_WINDOW_HOURS);
+      // An outage can outlast the scan window. A report held for one is read back as
+      // far as it was when first seen, or it would be dropped as too old, unread.
+      const outage = isModelOutageReason(claimed.reason);
+      const heldHours = outage ? Math.max(0, Math.ceil((now.getTime() - new Date(claimed.createdAt).getTime()) / 3_600_000)) : 0;
+      const { attacks, report } = await reextractSearchLedSource(
+        { url: claimed.sourceUrl, title: claimed.title, publisher: claimed.publisher, publishedAt: claimed.publishedAt ? new Date(claimed.publishedAt).toISOString() : undefined },
+        WIDEST_SCAN_WINDOW_HOURS, WIDEST_SCAN_WINDOW_HOURS + heldHours);
+      result.modelCalls += report.deepseekCalls;
+      result.modelErrors += report.deepseekErrors;
+      for (const [status, count] of Object.entries(report.deepseekFailures)) result.modelFailures[status] = (result.modelFailures[status] || 0) + count;
+      if (report.deepseekUnreachable > 0) {
+        // Nothing was learned about this report, so the attempt is handed back.
+        await IncidentReview.updateOne({ _id: claimed._id, status: "pending" }, { $set: {
+          attempts: claimed.attempts - 1, retryable: true, nextRetryAt: new Date(Date.now() + 6 * 3600000) } });
+        await persistIncidentReviews(report);
+        result.held++;
+        continue;
+      }
       const ingest = await ingestSearchLedAttacks(attacks, "ReviewRetry");
       result.inserted += ingest.inserted;
       result.merged += ingest.merged;
@@ -216,6 +240,14 @@ export async function retryIncidentReviews(limit = 5) {  const result = { proces
       // at over a hundred rows.
       const nothingFound = attacks.length === 0 && report.reviewLeads.length === 0 && ingest.errors === 0;
       await persistIncidentReviews(report, ingest, attacks);
+      // The model has now read an outage-held report and said something other than
+      // "insert". Its verdict has its own row, so the holding row is finished.
+      const answered = outage && !resolved && !nothingFound && report.deepseekCalls > 0 && report.deepseekErrors === 0 && ingest.errors === 0;
+      if (answered && heldHours > WIDEST_SCAN_WINDOW_HOURS) {
+        // A normal retry only reaches 336 hours back and would dismiss these unread.
+        await IncidentReview.updateMany({ sourceUrl: claimed.sourceUrl, kind: "extraction", status: "pending", retryable: true, _id: { $ne: claimed._id } },
+          { $set: { retryable: false, nextRetryAt: null } });
+      }
       // Only the claimed row can change disposition; a concurrent admin dismissal wins.
       await IncidentReview.updateOne({ _id: claimed._id, status: "pending" }, { $set: resolved
         ? { status: "resolved", reviewedAt: new Date(), reviewedBy: "collector", dispositionNote: "Re-extracted and passed source admission and duplicate checks.", nextRetryAt: null, retryable: false }
@@ -228,12 +260,21 @@ export async function retryIncidentReviews(limit = 5) {  const result = { proces
             nextRetryAt: null,
             dispositionNote: "Re-read the source and it reports no eligible incident any more, so retrying cannot change the outcome.",
           }
-          : { nextRetryAt: claimed.attempts < MAX_INCIDENT_REVIEW_ATTEMPTS ? new Date(Date.now() + 6 * 3600000) : null,
-            retryable: claimed.attempts < MAX_INCIDENT_REVIEW_ATTEMPTS } });
+          : answered
+            ? {
+              status: attacks.length ? "resolved" : "dismissed",
+              reviewedAt: new Date(),
+              reviewedBy: "collector",
+              retryable: false,
+              nextRetryAt: null,
+              dispositionNote: "The model has now read this report; its verdict is recorded on a separate review row.",
+            }
+            : { nextRetryAt: claimed.attempts < MAX_INCIDENT_REVIEW_ATTEMPTS ? new Date(Date.now() + 6 * 3600000) : null,
+              retryable: claimed.attempts < MAX_INCIDENT_REVIEW_ATTEMPTS } });
       // Apply the same budget to parallel reasons from this source, preventing unbounded retry loops.
       await IncidentReview.updateMany({ sourceUrl: claimed.sourceUrl, kind: claimed.kind, attempts: { $lt: claimed.attempts } }, { $set: { attempts: claimed.attempts,
         ...(claimed.attempts >= MAX_INCIDENT_REVIEW_ATTEMPTS ? { retryable: false, nextRetryAt: null } : {}) } });
-      if (resolved) result.resolved++; else if (nothingFound) result.dismissed++; else result.held++;
+      if (resolved) result.resolved++; else if (nothingFound || answered) result.dismissed++; else result.held++;
       result.errors += ingest.errors;
     } catch {
       result.errors++;
@@ -358,7 +399,8 @@ export async function sweepIncidentReviews(now = new Date(), dryRun = false) {
         }
       }
     }
-    if ((row.attempts || 0) >= MAX_INCIDENT_REVIEW_ATTEMPTS) {
+    // A report nobody has read is never dismissed for running out of automated tries.
+    if ((row.attempts || 0) >= MAX_INCIDENT_REVIEW_ATTEMPTS && !isModelOutageReason(row.reason)) {
       exhausted.push(String(row._id));
       continue;
     }
