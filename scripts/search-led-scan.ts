@@ -94,12 +94,19 @@ async function run() {
       Math.ceil(report.urlsFetched * readPositiveNumber("SCAN_FETCH_FAILURE_TOLERANCE_RATIO", 0.1)),
     );
 
-    // A DeepSeek call that errors fails open (the heuristic candidate is kept, and a
-    // multi-event article is held as a retryable lead), so one timeout in ~140 calls
-    // loses nothing. Only an outage, where errors pass the budget, is INCOMPLETE.
+    // A DeepSeek call that errors holds its report as a retryable lead, so one
+    // timeout in ~140 calls loses nothing. An outage, where errors pass the budget
+    // or most calls fail, is INCOMPLETE. Queued retries count: they call the model too.
+    const deepseekCalls = report.deepseekCalls + reviewRetries.modelCalls;
+    const deepseekErrors = report.deepseekErrors + reviewRetries.modelErrors;
+    const failureCounts = { ...report.deepseekFailures };
+    for (const [status, count] of Object.entries(reviewRetries.modelFailures)) failureCounts[status] = (failureCounts[status] || 0) + count;
+    const modelFailures = Object.entries(failureCounts).map(([status, count]) => ({ status, count }));
+    const modelFailureText = modelFailures.map((item) => `${item.status} x${item.count}`).join(", ");
+    if (deepseekErrors > 0) console.warn(`MODEL CHECK ALERT: ${deepseekErrors} of ${deepseekCalls} calls failed (${modelFailureText}); those reports are held for retry.`);
     const deepseekErrorBudget = Math.max(
       readPositiveNumber("SCAN_MAX_DEEPSEEK_ERRORS", 3),
-      Math.ceil(report.deepseekCalls * readPositiveNumber("SCAN_DEEPSEEK_ERROR_TOLERANCE_RATIO", 0.1)),
+      Math.ceil(deepseekCalls * readPositiveNumber("SCAN_DEEPSEEK_ERROR_TOLERANCE_RATIO", 0.1)),
     );
     const failedStates = report.jurisdictions.filter((item) => item.status === "FAILED").map((item) => item.state);
     const incompleteReasons = [
@@ -107,13 +114,13 @@ async function run() {
       failedStates.length > 0 ? `failed states: ${failedStates.join(", ")}` : "",
       ingest.errors > 0 ? `${ingest.errors} ingest errors` : "",
       reviewRetries.errors > 0 ? `${reviewRetries.errors} review retry errors` : "",
-      report.deepseekErrors > deepseekErrorBudget ? `${report.deepseekErrors} DeepSeek errors over ${report.deepseekCalls} calls (budget ${deepseekErrorBudget})` : "",
+      deepseekErrors > deepseekErrorBudget || deepseekErrors * 2 > deepseekCalls ? `${deepseekErrors} DeepSeek errors over ${deepseekCalls} calls (budget ${deepseekErrorBudget}): ${modelFailureText}` : "",
       report.fetchFailures.length > fetchFailureBudget ? `${report.fetchFailures.length} fetch failures (budget ${fetchFailureBudget})` : "",
     ].filter(Boolean);
     const hardIncomplete = incompleteReasons.length > 0;
     const coverageStatus = hardIncomplete
       ? "INCOMPLETE"
-      : report.fetchFailures.length > 0 || report.feedFailures.length > 0 || report.deepseekErrors > 0 || report.jurisdictions.some((item) => item.status === "DEGRADED")
+      : report.fetchFailures.length > 0 || report.feedFailures.length > 0 || deepseekErrors > 0 || report.jurisdictions.some((item) => item.status === "DEGRADED")
         ? "DEGRADED"
         : report.reviewLeads.length > 0 || ingest.reviewRequired.length > 0 || storedDuplicateReviews > 0
           ? "REVIEW_REQUIRED"
@@ -124,6 +131,7 @@ async function run() {
       runFinishedAt: new Date().toISOString(),
       coverageStatus,
       incompleteReasons,
+      modelFailures,
       searchLaneAlerts,
       reviewQueued,
       reviewRetries,
@@ -159,13 +167,13 @@ async function run() {
     };
     await ScanRun.updateOne({ runId }, { $set: {
       finishedAt: result.runFinishedAt, coverageStatus, completedStates: states.length - failedStates.length,
-      failedStates, jurisdictions: report.jurisdictions.map(({ errors, ...jurisdiction }) => ({ ...jurisdiction, providerErrors: errors })),
+      failedStates, modelFailures, jurisdictions: report.jurisdictions.map(({ errors, ...jurisdiction }) => ({ ...jurisdiction, providerErrors: errors })),
       counts: { urlsDiscovered: report.urlsDiscovered, urlsFetched: report.urlsFetched, fetchRetries: report.fetchRetries,
         fetchFailures: report.fetchFailures.length, searchFailures: report.searchFailures.length, feedFailures: report.feedFailures.length,
         admitted: report.candidates, rejected: report.rejected, inserted: ingest.inserted + reviewRetries.inserted, merged: ingest.merged + reviewRetries.merged,
         reviewQueued, duplicateReviews: ingest.reviewRequired.length + storedDuplicateReviews, ingestErrors: ingest.errors + reviewRetries.errors,
-        braveFallbackCalls: report.braveFallbackCalls, deepseekCalls: report.deepseekCalls, deepseekConfirmed: report.deepseekConfirmed,
-        deepseekRejected: report.deepseekRejected, deepseekReviewRequired: report.deepseekReviewRequired, deepseekErrors: report.deepseekErrors },
+        braveFallbackCalls: report.braveFallbackCalls, deepseekCalls, deepseekConfirmed: report.deepseekConfirmed,
+        deepseekRejected: report.deepseekRejected, deepseekReviewRequired: report.deepseekReviewRequired, deepseekErrors },
     } }, { runValidators: true });
 
     if (process.env.SCAN_REPORT_PATH) {
@@ -194,7 +202,7 @@ async function run() {
         `- Search lane alerts: ${searchLaneAlerts.length ? searchLaneAlerts.join("; ") : "none"}`,
         `- Candidates: ${report.candidates} admitted, ${report.reviewLeads.length} sent to review, ${report.rejected} rejected`,
         `- Database: ${ingest.inserted} inserted, ${ingest.merged} merged, ${ingest.reviewRequired.length} duplicate conflicts held for review, ${ingest.errors} errors`,
-        `- DeepSeek: ${report.deepseekCalls} calls, ${report.deepseekConfirmed} confirmed, ${report.deepseekRejected} rejected, ${report.deepseekReviewRequired} held for review, ${report.deepseekErrors} errors`,
+        `- DeepSeek: ${deepseekCalls} calls, ${report.deepseekConfirmed} confirmed, ${report.deepseekRejected} rejected, ${report.deepseekReviewRequired} held for review, ${deepseekErrors} errors${modelFailureText ? ` (${modelFailureText})` : ""}`,
         "",
         "### Most common rejection reasons",
         "",

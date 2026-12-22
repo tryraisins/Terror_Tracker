@@ -38,8 +38,16 @@ export interface DeepSeekCleanupResult {
   incident?: RawAttackData;
   incidents?: RawAttackData[];
   reviewRequired?: boolean;
-  /** True when DeepSeek could not be reached/parsed and the heuristic candidate was kept. */
-  fallback?: boolean;
+  /**
+   * The check did not happen. Nothing is confirmed and no incident is returned:
+   * the caller must hold the report, never publish the unverified candidate.
+   */
+  failure?: {
+    /** "HTTP 402", "timeout", "network error", "empty reply", "unreadable reply" or "no API key". */
+    status: string;
+    /** No answer came back at all, so the fault is the service's and not this article's. */
+    unreachable: boolean;
+  };
 }
 
 export type DeepSeekDuplicateClassification = "same_event" | "distinct_events" | "review_required";
@@ -64,6 +72,11 @@ export interface DuplicateCheckIncident {
 export function isDeepSeekCleanupEnabled(): boolean {
   if (process.env.DEEPSEEK_CLEANUP_ENABLED === "false") return false;
   return Boolean(process.env.DEEPSEEK_API_KEY);
+}
+
+/** Cleanup was asked for explicitly but cannot run. Unlike a deliberate "off", this holds reports. */
+export function isDeepSeekCleanupMisconfigured(): boolean {
+  return process.env.DEEPSEEK_CLEANUP_ENABLED === "true" && !process.env.DEEPSEEK_API_KEY;
 }
 
 export function isDeepSeekDuplicateCheckEnabled(): boolean {
@@ -441,10 +454,8 @@ ARTICLE TEXT:
 ${articleText.slice(0, MAX_ARTICLE_CHARS)}`;
 }
 
-function fallback(reason: string, candidate?: RawAttackData): DeepSeekCleanupResult {
-  return candidate
-    ? { confirmed: true, reason, incident: candidate, fallback: true }
-    : { confirmed: false, reason };
+function unchecked(status: string, unreachable: boolean): DeepSeekCleanupResult {
+  return { confirmed: false, reason: `deepseek ${status}; candidate not verified`, failure: { status, unreachable } };
 }
 
 export async function cleanAndConfirmIncident(
@@ -452,11 +463,13 @@ export async function cleanAndConfirmIncident(
   articleText: string,
 ): Promise<DeepSeekCleanupResult> {
   const apiKey = process.env.DEEPSEEK_API_KEY;
+  if (isDeepSeekCleanupMisconfigured()) return unchecked("no API key", true);
   if (!isDeepSeekCleanupEnabled() || !apiKey) return { confirmed: true, reason: "deepseek disabled", incident: candidate };
 
   let parsed: Record<string, unknown>;
+  let response: Response | null = null;
   try {
-    const response = await fetch(`${DEEPSEEK_BASE_URL}/chat/completions`, {
+    response = await fetch(`${DEEPSEEK_BASE_URL}/chat/completions`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
       body: JSON.stringify({
@@ -478,7 +491,7 @@ export async function cleanAndConfirmIncident(
     });
 
     if (!response.ok) {
-      return fallback(`deepseek HTTP ${response.status}; kept heuristic candidate`, candidate);
+      return unchecked(`HTTP ${response.status}`, true);
     }
 
     const data: unknown = await response.json();
@@ -487,11 +500,12 @@ export async function cleanAndConfirmIncident(
         ? ((data as { choices: Array<{ message?: { content?: unknown } }> }).choices[0]?.message?.content ?? "")
         : "";
     if (typeof content !== "string" || !content.trim()) {
-      return fallback("deepseek empty response; kept heuristic candidate", candidate);
+      return unchecked("empty reply", false);
     }
     parsed = JSON.parse(content.replace(/```json\n?/g, "").replace(/```\n?/g, "").trim()) as Record<string, unknown>;
   } catch (error) {
-    return fallback(`deepseek error (${error instanceof Error ? error.message : String(error)}); kept heuristic candidate`, candidate);
+    if (error instanceof Error && error.name === "TimeoutError") return unchecked("timeout", true);
+    return response ? unchecked("unreadable reply", false) : unchecked("network error", true);
   }
 
   const classification = parsed.classification;

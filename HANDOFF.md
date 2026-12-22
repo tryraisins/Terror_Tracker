@@ -1,6 +1,15 @@
 # Project Handoff
 
-## V6 incident page and V5 refinements, 2026-12-14 (latest)
+## Model outage now holds reports instead of inserting them, 2026-12-22 (latest)
+
+- **Change.** A failed cleanup check (HTTP error, timeout, network error, empty or unreadable reply, or `DEEPSEEK_CLEANUP_ENABLED=true` with no key) inserts nothing and queues the report as a retryable lead, "Model check unavailable; held until the model can verify this report". `DEEPSEEK_CLEANUP_ENABLED=false`, or no key with the flag unset, behaves as before. In a pull request from `fix/hold-unchecked-reports`; not deployed.
+- **Run health.** A scan is INCOMPLETE (and exits non-zero) when errors pass the old budget or more than half the calls fail, retries included. The causes are in `scan_runs.modelFailures`, `incompleteReasons` and the report, e.g. `HTTP 402 x37`.
+- **Retry budget.** Before, a held lead spent its 3 attempts in under a day of outage and the sweep dismissed it. Now an unanswered call hands the attempt back, these rows are never dismissed as exhausted (old "DeepSeek cleanup failed" rows included), and a retry reads back far enough that a report held for weeks is not rejected as too old. A retry that only gets an empty or unreadable reply still spends an attempt and then waits for a person.
+- **After the account is funded,** held leads drain at `INCIDENT_REVIEW_RETRY_LIMIT` (20) per scan. Rows the old code had already dismissed during the outage are not reopened; this was not checked against production.
+- **Manual imports without a model** (`import-reviewed-urls`, the backfill scripts) need `DEEPSEEK_CLEANUP_ENABLED=false`; a blank key alone now holds everything.
+- **Proof.** `npx tsx scratch/e2e-model-outage/run.ts` (real scan script, collector and ingest; disposable database; local model stub, no DeepSeek or Brave call): 26/26, against 5/26 before the change. ESLint clean. `tsc` and `npm run build` pass with `scratch/` excluded; with it included they fail only on `scratch/junk-sweep-20261222/apply.ts`.
+
+## V6 incident page and V5 refinements, 2026-12-14
 
 - **What.** The user asked to improve individual incident pages and the overall design. The decision was to refine V5, not restyle it. The user approved comps in `design/v6-comps/` (gitignored; preview `v6-comps` on port 5179) and chose crimson for killed. The new rules are in DESIGN.md. Not committed, not deployed.
 - **Incident page** (`src/app/incidents/[id]/IncidentDetailClient.tsx`). It is one fact-sheet card: a coloured status label, place, LGA and state, the date, a lead sentence, tinted tiles for reported figures only (with their quotes), "Who/Where/When" in plain sentences, a sources card (first three plus "Show all", with duplicate AMP and www links collapsed), a one-line history, and a rail with the state's year plus a compact share box. On Mbalwaha at 1280px wide the page went from 3,595px to 1,654px tall.
