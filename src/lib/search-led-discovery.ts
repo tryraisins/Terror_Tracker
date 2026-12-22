@@ -192,7 +192,7 @@ export function hashFor(candidate: RawAttackData): string {
   return crypto.createHash("sha256").update(`${title}|${dateStr}|${state}|${lga}|${town}`).digest("hex");
 }
 
-function normalizeSourceUrl(value: string): string {
+export function normalizeSourceUrl(value: string): string {
   try {
     const url = new URL(value.trim());
     url.hash = "";
@@ -817,6 +817,9 @@ export async function reextractSearchLedSource(
 export async function ingestSearchLedAttacks(
   candidates: RawAttackData[],
   label = "SearchLed",
+  // Stored records the caller has read and found to be a different event. They
+  // no longer hold a candidate back, except a same-day report of the same town.
+  { distinctFrom = new Set<string>() }: { distinctFrom?: ReadonlySet<string> } = {},
 ): Promise<SearchLedIngestResult> {
   let inserted = 0;
   let merged = 0;
@@ -939,6 +942,7 @@ export async function ingestSearchLedAttacks(
         const lgaMatches = sameLga(record.location?.lga || "", lga);
         const sameTown = hasSpecificTown && sameSpecificLocation(town, record.location?.town || "");
         const recordDate = normalizeIncidentDate(record);
+        if (distinctFrom.has(String(record._id)) && incidentDateKey(record) !== incidentDateKey(candidate)) return false;
         return Boolean(recordDate && sameState && lgaMatches && sameTown && incidentDateIntervalsOverlap(candidateDate, recordDate, 24 * 60 * 60 * 1000));
       });
 
@@ -1010,6 +1014,7 @@ export async function ingestSearchLedAttacks(
       let semanticMerged = false;
       let semanticHeld = false;
       for (const record of semanticMatches) {
+        if (distinctFrom.has(String(record._id))) continue;
         const assessment = assessments < assessmentLimit
           ? await assessIncidentDuplicate(candidate, record)
           : { classification: "review_required", reason: "Pre-insert semantic duplicate assessment budget exhausted" };

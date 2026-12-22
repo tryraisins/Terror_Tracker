@@ -1,5 +1,15 @@
 # Project Handoff
 
+## Unattended Claude cloud scan, 2026-12-23
+
+- **What.** A claude.ai cloud scheduled task runs daily at 05:00 and 22:00 Lagos, searches all 37 jurisdictions for the last 96 hours and changes the database with no approval (user's request). Its brief is `scripts/cloud-scan/INSTRUCTIONS.md`.
+- **Path to the database.** The cloud session holds no database secret. It pushes `cloud-changes/request.json` or `changes.json` to a `claude/scan-data-<stamp>` branch; `.github/workflows/cloud-scan.yml` runs `scripts/cloud-scan/apply.ts` from `main` with the `MONGODB_URI` secret and commits `snapshot.json` or `result.json` back. The cloud environment needs network access Full (the user sets it).
+- **Guards.** Every change needs a quote the apply step finds again in the cited article; only records dated in the last 14 days can change; removals are soft (`_deletedBy: claude-cloud-scan`) and capped at 10, absorptions at 15; before/after snapshots are kept 30 days as a workflow artifact. Each run writes a `scan_runs` row with `source: claude-cloud`.
+- **Ingest.** `ingestSearchLedAttacks` takes an optional `distinctFrom` set; the server scan passes none, so its behaviour is unchanged. No model is called from the apply step.
+- **Proof.** `npx tsx scratch/e2e-cloud-scan/run.ts` (real apply CLI, ingest and merge tool; disposable database; no network): 24/24. `scratch/e2e-model-outage/run.ts` still 26/26.
+- **Residual risk.** A session that can push branches could also push a changed workflow that reads repository secrets. Moving `MONGODB_URI` into a GitHub environment limited to `main` would close that; not done.
+- **The server scan still runs** at 12:00 and 00:00 Lagos and holds everything while DeepSeek is unfunded. Pause or fund it once the cloud scan has proven itself.
+
 ## Junk sweep of records dated 14-22 Dec, 2026-12-22
 
 - **Cause.** From the 19 Dec 11:01 UTC scan, every DeepSeek cleanup call failed (`scan_runs.counts.deepseekErrors` equals `deepseekCalls`; review rows record `HTTP 402`), and `applyDeepSeekCleanup` keeps the regex candidate on failure. Junk keeps arriving until the account is funded or the server runs the fail-closed change (PR 9). Records dated before 14 Dec but admitted in the outage are being checked in another session.

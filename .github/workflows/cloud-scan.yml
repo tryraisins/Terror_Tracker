@@ -1,0 +1,85 @@
+name: Apply cloud scan
+
+# The daily Claude cloud scan cannot hold the database password, so it talks to
+# this workflow through a data branch: it pushes a request or a change file under
+# cloud-changes/, and this answers with a snapshot or a result on the same branch.
+# See scripts/cloud-scan/INSTRUCTIONS.md.
+on:
+  push:
+    branches: ["claude/scan-data-**"]
+
+concurrency:
+  group: cloud-scan-apply
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      # The code that runs always comes from main. The branch supplies data only.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          path: data
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Choose the task from the pushed commit
+        id: task
+        run: |
+          changed=$(git -C data diff --name-only HEAD~1 HEAD)
+          if grep -qx 'cloud-changes/changes.json' <<<"$changed"; then echo "name=apply" >> "$GITHUB_OUTPUT"
+          elif grep -qx 'cloud-changes/request.json' <<<"$changed"; then echo "name=export" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Export the recent records
+        if: steps.task.outputs.name == 'export'
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: npx tsx scripts/cloud-scan/apply.ts export --out data/cloud-changes/snapshot.json
+      - name: Apply the changes
+        if: steps.task.outputs.name == 'apply'
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: |
+          rm -f data/cloud-changes/result.json
+          npx tsx scripts/cloud-scan/apply.ts apply --input data/cloud-changes/changes.json --result data/cloud-changes/result.json --artifacts artifacts --apply
+      - name: Answer on the data branch
+        if: always() && steps.task.outputs.name != ''
+        working-directory: data
+        run: |
+          if [ "${{ steps.task.outputs.name }}" = "apply" ] && [ ! -f cloud-changes/result.json ]; then
+            echo "{\"finishedAt\":\"$(date -u +%Y-%m-%dT%H:%M:%SZ)\",\"errors\":1,\"error\":\"the apply step crashed; see the workflow log\"}" > cloud-changes/result.json
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cloud-changes
+          git diff --cached --quiet || git commit -m "Cloud scan ${{ steps.task.outputs.name }} response"
+          git push origin "HEAD:${{ github.ref_name }}"
+      - name: Keep the before and after snapshots
+        if: always() && steps.task.outputs.name == 'apply'
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-scan-${{ github.run_id }}
+          path: artifacts/
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Remove data branches older than a week
+        if: steps.task.outputs.name == 'apply'
+        working-directory: data
+        run: |
+          cutoff=$(date -u -d '7 days ago' +%Y%m%d)
+          git ls-remote --heads origin 'claude/scan-data-*' | awk '{print $2}' | while read -r ref; do
+            stamp=${ref#refs/heads/claude/scan-data-}
+            if [[ ${stamp:0:8} =~ ^[0-9]{8}$ && ${stamp:0:8} < $cutoff ]]; then git push origin --delete "$ref" || true; fi
+          done
