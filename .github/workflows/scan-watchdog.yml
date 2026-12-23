@@ -26,6 +26,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    environment: main-only
     timeout-minutes: 5
     steps:
       - name: Assert the host answers and a scan completed recently

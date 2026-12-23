@@ -1,0 +1,17 @@
+name: Cloud scan signal
+
+# A push to a data branch runs the branch's own copy of this file, so it holds no
+# secret and no write permission. Finishing it starts "Apply cloud scan", which
+# GitHub always takes from main.
+on:
+  push:
+    branches: ["claude/scan-data-**"]
+
+permissions: {}
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "data branch updated"
