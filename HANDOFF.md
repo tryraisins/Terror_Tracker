@@ -1,13 +1,22 @@
 # Project Handoff
 
+## Article body now ends where the article ends, 2026-12-23
+
+- **Cause.** The body was the first 18 `<p>` blocks of 40+ characters anywhere on the page, so short articles took in footers, sign-up forms, comments and other stories' headlines, and a quote about a different attack could verify.
+- **Fix** (`src/lib/article-body.ts`). Paragraphs stop where the element holding the article's prose closes, so inline ads and "read also" boxes do not end it. Also removed: `aside`/`footer`/`nav`/`dialog`, elements named as furniture (comments, newsletter, promo, author box), headlines linking elsewhere, "Read also:" lines, and a preloaded next story. When no paragraph below the headline reads as prose, the page is left as before.
+- **Sample.** 74 recent source pages (55 changed) and 113 more the code was not tuned on (81 changed), read-only from `attacks`. Removed paragraphs and long removed runs were read: page furniture, other stories and repeated copy; no article text found missing.
+- **Proof.** `npx tsx scratch/body-end/e2e.ts` (saved pages over local HTTP, real `fetchArticleText` and the `read-article.ts` CLI, and an expected-removal list for the 74 pages): 53/53, `scratch/body-end/report.md`. `scratch/lead-extraction/e2e.ts` gives 19/22: its three failures expect the old footer text. `tsc`, ESLint and `npm run build` pass. `scratch/` is gitignored; these files are in the `pensive-mclaren-acb306` worktree only.
+- **Cost.** About 38 ms a page on average (was 14), 205 ms at worst.
+- **Still open.** Follow-us or contact lines a publisher types inside the article remain (e.g. theeagle.com.ng, platformtimes, bigpenngr). A page whose article is not in `<p>` tags still yields its footer text (globeverge, therealmediang). An article split into blocks of *different* kinds could lose the later block (not seen on the 187 pages). The Jina reader path is untouched and unchecked. Records admitted earlier on footer or related-story text were not re-read.
+
 ## Article extractor was dropping leads, 2026-12-23
 
 - **Cause (two).** `fetchArticleText` read only `<p>` tags, and only the first 18 of 40+ characters. Some publishers set the lead as `<h3>` (applesbite), `<h4>` (peoplesdaily) or a bare `<div>` (tori.ng). On bigpenngr and capitalpost, related headlines above the `<h1>` filled all 18 slots, so the body held **no article text at all**.
 - **Fix** (`src/lib/article-body.ts`, new; used by `extractArticleParts`, so the server scan, cloud scan and adjudicator all get it). A non-`<p>` lead is added only when one of the page's description meta tags opens with it (all tags are read: applesbite has two sets and only one matches). Paragraphs above the headline are dropped, and the freed slots go only to the element holding most of the article, each cut where a browser would close the `<p>`.
 - **Sample.** 74 recent source pages from `attacks` (read-only): 55 bodies identical, 19 changed, all by gaining article text or losing site chrome.
 - **Proof.** `npx tsx scratch/lead-extraction/e2e.ts` (saved pages over local HTTP, real `fetchArticleText` and the `read-article.ts` CLI): 22/22, `scratch/lead-extraction/report.md`. `tsc`, ESLint and `npm run build` pass. The live applesbite URL now prints the lead first.
-- **State.** In a PR from `fix/article-lead-extraction`; neither scan gets the fix until it is merged to `main` (the server scan also needs the deploy). The E2E script and fixtures are under gitignored `scratch/`, so they exist only on this machine.
-- **Still open.** Footer, sign-up and related-story paragraphs *below* an article still enter the body on many publishers when the article has fewer than 18 paragraphs (unchanged behaviour), so a quote can verify against them. 16 of 90 sampled URLs refused a direct fetch; they go through the Jina reader path, which this does not touch and was not checked. Records admitted while a lead was missing were not re-read.
+- **State.** Merged to `main` in PR 12 on 2026-12-23 (the server scan also needs the deploy). The E2E script and fixtures are under gitignored `scratch/`, so they exist only on this machine.
+- **Still open.** Footer and related-story text below an article: fixed, see the section above. 16 of 90 sampled URLs refused a direct fetch; they go through the Jina reader path, which this does not touch and was not checked. Records admitted while a lead was missing were not re-read.
 
 ## Unattended Claude cloud scan, 2026-12-23
 
