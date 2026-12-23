@@ -13,6 +13,10 @@ leave the record alone.
   `main`, never edit code or workflows, and commit nothing outside `cloud-changes/`.
 - Never guess. A figure, date or place you did not read in the article is `null`,
   `"Unknown"` or left out.
+- Casualty figures count victims only: civilians and security forces. Attackers,
+  bandits or terrorists who were killed or injured may be mentioned in the
+  description but never go into `casualties` or a "N dead" title. When only
+  attackers died, leave `killed` as `null`.
 - When unsure whether to merge or remove, leave both records as they are.
 
 ## Steps
