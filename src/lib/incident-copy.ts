@@ -36,6 +36,9 @@ export type Figure =
 /** One impact as the page shows it: a number with its words, a reported zero, or no figure. */
 export function impactFigure(value: number | null | undefined, meta?: CasualtyCountMetadata): Figure {
   const quote = meta?.sourceText?.trim() || null;
+  // The collector also stores 0 for a figure no report mentions, so a zero is only
+  // a reported zero when a source quote backs it.
+  const zero: Figure = { kind: quote ? "zero" : "missing" };
   if (meta?.precision === "range") {
     const min = meta.min ?? value ?? meta.estimate ?? null;
     const max = meta.max ?? (meta.max === null ? null : value ?? meta.estimate ?? null);
@@ -44,13 +47,13 @@ export function impactFigure(value: number | null | undefined, meta?: CasualtyCo
     if (min == null && max != null) return { kind: "value", big: `Up to ${fmt(max)}`, words: `up to ${sayNumber(max)}`, single: false, quote };
     if (min != null && max != null && min !== max) return { kind: "value", big: `${fmt(min)}–${fmt(max)}`, words: `between ${sayNumber(min)} and ${sayNumber(max)}`, single: false, quote };
     const only = (min ?? max) as number;
-    return only === 0 ? { kind: "zero" } : { kind: "value", big: fmt(only), words: sayNumber(only), single: only === 1, quote };
+    return only === 0 ? zero : { kind: "value", big: fmt(only), words: sayNumber(only), single: only === 1, quote };
   }
-  if (meta?.precision === "not_reported") return { kind: "zero" };
+  if (meta?.precision === "not_reported") return zero;
   const representative = casualtyRepresentativeValue(value, meta);
   if (meta?.precision === "estimate" && representative != null) return { kind: "value", big: `About ${fmt(representative)}`, words: `about ${sayNumber(representative)}`, single: false, quote };
   if (representative == null) return { kind: "missing" };
-  if (representative === 0) return { kind: "zero" };
+  if (representative === 0) return zero;
   return { kind: "value", big: fmt(representative), words: sayNumber(representative), single: representative === 1, quote };
 }
 
