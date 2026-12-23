@@ -3,7 +3,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Status: Active](https://img.shields.io/badge/Status-Active-green.svg)
-![Next.js](https://img.shields.io/badge/Next.js-15-black)
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248)
 
@@ -46,11 +46,11 @@ An open-source intelligence (OSINT) platform dedicated to tracking, visualizing,
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: [Next.js 15](https://nextjs.org/) (App Router), [React 19](https://react.dev/), [Tailwind CSS v4](https://tailwindcss.com/)
+- **Frontend**: [Next.js 16](https://nextjs.org/) (App Router), [React 19](https://react.dev/), [Tailwind CSS v4](https://tailwindcss.com/)
 - **Backend**: Next.js API Routes (Serverless)
 - **Database**: [MongoDB](https://www.mongodb.com/) (Mongoose ODM)
 - **Collection**: Publisher RSS feeds and deterministic validation (no AI API)
-- **Animations**: [GSAP](https://greensock.com/gsap/) & CSS Keyframes
+- **Animations**: CSS Keyframes
 - **Icons**: [Heroicons](https://heroicons.com/)
 
 ## 🏁 Getting Started
@@ -94,7 +94,6 @@ Follow these instructions to set up the project locally for development and test
     FREE_SOURCE_INGEST_ENABLED=false
     # Used only by the deliberate Gemini state-recovery scan, not hourly RSS collection.
     STATE_SCAN_CONCURRENCY=3
-    GAP_SCAN_CONCURRENCY=3
 
     # Security
     CRON_SECRET=your_random_secure_string_for_cron_jobs
