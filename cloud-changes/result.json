@@ -1,8 +1,8 @@
 {
   "mode": "apply",
-  "finishedAt": "2026-12-23T21:28:25.811Z",
-  "activeBefore": 1244,
-  "activeAfter": 1246,
+  "finishedAt": "2026-12-23T21:29:39.606Z",
+  "activeBefore": 1246,
+  "activeAfter": 1247,
   "errors": 0,
   "applied": {
     "deleted": [],
@@ -10,22 +10,11 @@
     "updated": [],
     "added": [
       {
-        "id": "6b2c3cf19a29cb0e120e5f95",
-        "title": "Bandits abduct 11 people in Imara village, Mariga, Niger"
-      },
-      {
-        "id": "6b2c3cf89a29cb0e120e5f9c",
-        "title": "Gunmen attack Amaechi's convoy in Aluu, Rivers"
+        "id": "6b2c3d431c54a633dd018648",
+        "title": "Bandits abduct many residents of Kadago Gari, Mariga, Niger"
       }
     ],
     "matched": []
   },
-  "skipped": [
-    {
-      "op": "add",
-      "title": "Bandits abduct many residents of Kadago Gari, Mariga, Niger",
-      "existingId": "6b2c3cf19a29cb0e120e5f95",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    }
-  ]
+  "skipped": []
 }
