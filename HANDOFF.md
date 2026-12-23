@@ -1,5 +1,14 @@
 # Project Handoff
 
+## Article extractor was dropping leads, 2026-12-23
+
+- **Cause (two).** `fetchArticleText` read only `<p>` tags, and only the first 18 of 40+ characters. Some publishers set the lead as `<h3>` (applesbite), `<h4>` (peoplesdaily) or a bare `<div>` (tori.ng). On bigpenngr and capitalpost, related headlines above the `<h1>` filled all 18 slots, so the body held **no article text at all**.
+- **Fix** (`src/lib/article-body.ts`, new; used by `extractArticleParts`, so the server scan, cloud scan and adjudicator all get it). A non-`<p>` lead is added only when one of the page's description meta tags opens with it (all tags are read: applesbite has two sets and only one matches). Paragraphs above the headline are dropped, and the freed slots go only to the element holding most of the article, each cut where a browser would close the `<p>`.
+- **Sample.** 74 recent source pages from `attacks` (read-only): 55 bodies identical, 19 changed, all by gaining article text or losing site chrome.
+- **Proof.** `npx tsx scratch/lead-extraction/e2e.ts` (saved pages over local HTTP, real `fetchArticleText` and the `read-article.ts` CLI): 21/21, `scratch/lead-extraction/report.md`. `tsc`, ESLint and `npm run build` pass. The live applesbite URL now prints the lead first.
+- **State.** In a PR from `fix/article-lead-extraction`; neither scan gets the fix until it is merged to `main` (the server scan also needs the deploy). The E2E script and fixtures are under gitignored `scratch/`, so they exist only on this machine.
+- **Still open.** Footer, sign-up and related-story paragraphs *below* an article still enter the body on many publishers when the article has fewer than 18 paragraphs (unchanged behaviour), so a quote can verify against them. 16 of 90 sampled URLs refused a direct fetch; they go through the Jina reader path, which this does not touch and was not checked. Records admitted while a lead was missing were not re-read.
+
 ## Unattended Claude cloud scan, 2026-12-23
 
 - **What.** A claude.ai cloud scheduled task runs daily at 05:00 and 22:00 Lagos, searches all 37 jurisdictions for the last 96 hours and changes the database with no approval (user's request). Its brief is `scripts/cloud-scan/INSTRUCTIONS.md`.
