@@ -818,7 +818,9 @@ export async function ingestSearchLedAttacks(
   candidates: RawAttackData[],
   label = "SearchLed",
   // Stored records the caller has read and found to be a different event. They
-  // no longer hold a candidate back, except a same-day report of the same town.
+  // no longer hold a candidate back, including an undated record and one in
+  // another state citing the same article. A same-day report of the same town
+  // is still held.
   { distinctFrom = new Set<string>() }: { distinctFrom?: ReadonlySet<string> } = {},
 ): Promise<SearchLedIngestResult> {
   let inserted = 0;
@@ -910,6 +912,7 @@ export async function ingestSearchLedAttacks(
       // same-place lead for human review instead of treating its storage date
       // as evidence or silently inserting a possible duplicate.
       const unknownDateMatch = possibleMatches.find((record) => {
+        if (distinctFrom.has(String(record._id))) return false;
         const sameState = normalizePlaceTokens(record.location?.state || "").join(" ") === normalizePlaceTokens(candidate.location.state).join(" ");
         const sameSource = (record.sources || []).some((source) => candidateUrls.includes(normalizeSourceUrl(source.url)));
         const samePlace = hasSpecificTown && lgaCompatible(record.location?.lga || "", lga) && placesPlausiblySame(town, record.location?.town || "");
@@ -923,6 +926,7 @@ export async function ingestSearchLedAttacks(
       // A border road can be described under either state. A shared source is
       // only a reason to hold the lead, never proof that its events are equal.
       const crossStateSourceMatch = possibleMatches.find((record) => {
+        if (distinctFrom.has(String(record._id))) return false;
         const sameState = normalizePlaceTokens(record.location?.state || "").join(" ") === normalizePlaceTokens(candidate.location.state).join(" ");
         const sameSource = (record.sources || []).some((source) => candidateUrls.includes(normalizeSourceUrl(source.url)));
         const recordDate = normalizeIncidentDate(record);

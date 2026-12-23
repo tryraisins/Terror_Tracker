@@ -53,11 +53,14 @@ leave the record alone.
 6. **Send the changes.** Write `cloud-changes/changes.json`, commit it, push once,
    then `git pull` every 30 seconds until `cloud-changes/result.json` has a
    `finishedAt` later than your `generatedAt`.
-7. **Fix what was skipped, once.** For an addition held against an `existingId`:
+7. **Fix what was skipped.** For an addition held against an `existingId`:
    if it is the same event, send an `update` for that id; if you have read both and
    they are different events, resend the `add` with that id in `distinctFrom`. Fix
    mistyped quotes. Write a new `changes.json` holding only the retries, with the
-   current time in `generatedAt` and the same `statesSearched`. Leave the rest.
+   current time in `generatedAt` and the same `statesSearched`. A hold names one
+   record at a time: if a retried `add` is held against another one, read that
+   too and, if it is also different, resend with every such id in
+   `distinctFrom`. Stop after three retries. Leave the rest.
 8. **Report** in a few lines: states searched, added, updated, merged, removed,
    skipped and why.
 
