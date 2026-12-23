@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:24:59.440Z",
+  "generatedAt": "2026-12-23T21:27:15.921Z",
   "statesSearched": [
     "Adamawa",
     "Bauchi",
@@ -42,55 +42,6 @@
   "add": [
     {
       "candidate": {
-        "title": "Thugs attack PDP campaign venue in Wannune, Tarka, Benue",
-        "description": "Thugs stormed the venue of the Benue PDP governorship campaign rally at Mbakor Community Secondary School, Wannune, destroying chairs and tables and setting campaign materials ablaze. The PDP blames an APC faction loyal to the governor; no casualties were reported.",
-        "date": "2026-12-22",
-        "datePrecision": "exact_day",
-        "dateEvidence": "The alleged attack occurred during a campaign tour scheduled for Tuesday, December 22, 2026",
-        "location": {
-          "state": "Benue",
-          "lga": "Tarka",
-          "town": "Wannune",
-          "precision": "exact"
-        },
-        "group": "Suspected political thugs",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": null,
-          "displaced": null
-        },
-        "sources": [
-          {
-            "url": "https://newtelegraphng.com/pdp-rally-in-akumes-home-turns-violent-as-thugs-set-campaign-materials-ablaze/",
-            "title": "PDP Rally In Akume's Home Turns Violent As Thugs Set Campaign Materials Ablaze",
-            "publisher": "New Telegraph",
-            "publishedAt": "2026-12-22T22:55:19Z"
-          },
-          {
-            "url": "https://idomavoice.com/benue-pdp-raises-alarm-over-alleged-attack-on-campaign-venue/",
-            "title": "Benue PDP raises alarm over alleged attack on campaign venue",
-            "publisher": "Idoma Voice",
-            "publishedAt": "2026-12-22T19:01:11Z"
-          }
-        ],
-        "status": "developing",
-        "tags": []
-      },
-      "quotes": [
-        {
-          "url": "https://newtelegraphng.com/pdp-rally-in-akumes-home-turns-violent-as-thugs-set-campaign-materials-ablaze/",
-          "quote": "The rally was scheduled to hold at Mbakor Community Secondary School, Wannune, in Tarka Local Government Area"
-        },
-        {
-          "url": "https://idomavoice.com/benue-pdp-raises-alarm-over-alleged-attack-on-campaign-venue/",
-          "quote": "The alleged attack occurred during a campaign tour scheduled for Tuesday, December 22, 2026"
-        }
-      ],
-      "distinctFrom": []
-    },
-    {
-      "candidate": {
         "title": "Bandits abduct 11 people in Imara village, Mariga, Niger",
         "description": "Residents said bandits invaded Imara village in Mariga LGA on Saturday and abducted 11 people. Police had not confirmed the report.",
         "date": "2026-12-19",
@@ -126,7 +77,10 @@
           "quote": "Residents said before the Monday attack, the bandits also invaded Imara village on Saturday and abducted 11 people."
         }
       ],
-      "distinctFrom": []
+      "distinctFrom": [
+        "6b2b9b71f18f6aeacb318f7e",
+        "6b2ba26307f99c7b4ca59b06"
+      ]
     },
     {
       "candidate": {
@@ -165,12 +119,15 @@
           "quote": "Daily Trust gathered that the bandits also attacked Kadago Gari village in Ragada Area of Mariga LGA in the night on Sunday and abducted many residents."
         }
       ],
-      "distinctFrom": []
+      "distinctFrom": [
+        "6b2b9b71f18f6aeacb318f7e",
+        "6b2ba26307f99c7b4ca59b06"
+      ]
     },
     {
       "candidate": {
-        "title": "Gunshots fired at Amaechi's convoy in Aluu, Rivers",
-        "description": "Gunshots hit the convoy of ADC vice-presidential candidate Chibuike Amaechi at Aluu as he travelled to Isiokpo, shattering the rear windscreen of an SUV. He escaped unharmed. He blamed political opponents; police had not reacted at the time of the reports.",
+        "title": "Gunmen attack Amaechi's convoy in Aluu, Rivers",
+        "description": "Gunmen opened fire on the convoy of ADC vice-presidential candidate Chibuike Amaechi at Aluu as he travelled to Isiokpo, shattering the rear windscreen of an SUV. He escaped unharmed. He blamed political opponents; police had not reacted at the time of the reports.",
         "date": "2026-12-23",
         "datePrecision": "exact_day",
         "dateEvidence": "Gunmen on Wednesday opened fire on the convoy of the Vice presidential candidate of African Democratic Congress (ADC), Rt. Hon. Chibuike Amaechi, in Ikwerre Local Government Area of Rivers State.",
@@ -215,213 +172,6 @@
         }
       ],
       "distinctFrom": []
-    }
-  ],
-  "update": [
-    {
-      "id": "6b2ba26507f99c7b4ca59b0b",
-      "reason": "A second report of the same 22 December attack on FOB Zangula-Kilba says one soldier was killed and three injured (it places the junction in Borno; the official account places it in Gombi, Adamawa).",
-      "set": {
-        "casualties": {
-          "killed": 1,
-          "injured": 3
-        }
-      },
-      "addSources": [
-        {
-          "url": "https://prnigeria.com/2026/12/23/photo-airstrikes-kill-iswap/",
-          "title": "PHOTO: Airstrikes Kill 14 ISWAP Fighters After Failed Attack on Borno Base",
-          "publisher": "PRNigeria",
-          "publishedAt": "2026-12-23T09:00:00Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://prnigeria.com/2026/12/23/photo-airstrikes-kill-iswap/",
-          "quote": "However, one soldier was killed while three others sustained injuries during the encounter."
-        }
-      ]
-    },
-    {
-      "id": "6b29b321809f1a263c4f5a70",
-      "reason": "The toll of 27 counted 23 bandits; only four vigilantes were victims",
-      "set": {
-        "title": "Four vigilantes killed in gun battle with bandits at Zoma, Zamfara",
-        "description": "Vigilantes from Zoma village in Bukkuyum LGA fought bandits who were passing with stolen cattle. A councillor said four vigilantes and 23 bandits died.",
-        "casualties": {
-          "killed": 4
-        }
-      },
-      "addSources": [
-        {
-          "url": "https://www.africaninsider.com/world/clashes-bandits-vigilantes-kill-27-nigerias-north/",
-          "title": "Clashes between bandits, vigilantes kill 27 in Nigeria's north",
-          "publisher": "African Insider",
-          "publishedAt": "2026-12-22T00:00:00Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://www.africaninsider.com/world/clashes-bandits-vigilantes-kill-27-nigerias-north/",
-          "quote": "A gun battle erupted, leaving 23 bandits and four vigilantes dead, a local official said."
-        }
-      ]
-    },
-    {
-      "id": "6b2b9b71f18f6aeacb318f7e",
-      "reason": "Zamfara police confirmed the killings (25 dead, reported via AFP); higher reported toll kept",
-      "set": {
-        "status": "confirmed"
-      },
-      "addSources": [
-        {
-          "url": "https://thewillnews.com/bandits-unleash-bloody-terror-in-zamfara-niger-kill-25-abduct-women-children-destroy-farms/",
-          "title": "Bandits Unleash Bloody Terror In Zamfara, Niger, Kill 25, Abduct Women, Children, Destroy Farms",
-          "publisher": "TheWill",
-          "publishedAt": "2026-12-23T00:00:00Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://thewillnews.com/bandits-unleash-bloody-terror-in-zamfara-niger-kill-25-abduct-women-children-destroy-farms/",
-          "quote": "Zamfara Police Command confirmed the incident, saying 24 people were killed at the scene, while another victim died later in hospital, bringing the confirmed death toll to 25."
-        }
-      ]
-    },
-    {
-      "id": "6b2a77661fd1e74b1f684fd6",
-      "reason": "Daily Trust reports the same family abduction (church premises at Crunsher end of Felele-Lokoja)",
-      "set": {},
-      "addSources": [
-        {
-          "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
-          "title": "Suspected bandits kill 4, abduct 4 others in Kogi",
-          "publisher": "Daily Trust",
-          "publishedAt": "2026-12-21T07:36:08Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
-          "quote": "In a similar development, armed hoodlums on Saturday reportedly attacked a Cherubim and Seraphim Church at Crunsher end of Felele-Lokoja, and abducted four people in the ensuing attack."
-        }
-      ]
-    },
-    {
-      "id": "6b2b9b8ef18f6aeacb318f9f",
-      "reason": "Misdated: Zik Nwaikiri was shot on Sunday 29 November 2026 (Premium Times, published Monday 30 November), not 20 December.",
-      "set": {
-        "date": "2026-11-29",
-        "datePrecision": "exact_day",
-        "dateEvidence": "He was reportedly killed on Sunday evening, shortly after attending the Rainbow Coalition Thanksgiving service (Premium Times, published Monday 30 November 2026)."
-      },
-      "addSources": [
-        {
-          "url": "https://www.premiumtimesng.com/regional/south-south-regional/929070-2027-political-campaign-director-shot-dead-in-rivers.html",
-          "title": "2027: Political campaign director shot dead in Rivers",
-          "publisher": "Premium Times",
-          "publishedAt": "2026-11-30T16:06:12Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://www.premiumtimesng.com/regional/south-south-regional/929070-2027-political-campaign-director-shot-dead-in-rivers.html",
-          "quote": "He was reportedly killed on Sunday evening, shortly after attending the Rainbow Coalition Thanksgiving service at St Michael’s Anglican Church in Omoku."
-        }
-      ]
-    },
-    {
-      "id": "6b2b9bfbf2642845b275bfde",
-      "reason": "Misdated: Bariture Beka was shot on Saturday 28 November 2026, not 19 December.",
-      "set": {
-        "date": "2026-11-28",
-        "datePrecision": "exact_day",
-        "dateEvidence": "The victim was reportedly ambushed and shot dead while walking along a road in the community on Saturday night, November 28, 2026."
-      },
-      "addSources": [
-        {
-          "url": "https://www.revelationagents.com/gunmen-kill-youth-in-ogoni-community-as-council-chairman-condemns-killing/",
-          "title": "Gunmen kill youth in Ogoni community as council chairman condemns killing",
-          "publisher": "Revelation Agents",
-          "publishedAt": "2026-11-30T12:00:00Z"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://www.revelationagents.com/gunmen-kill-youth-in-ogoni-community-as-council-chairman-condemns-killing/",
-          "quote": "The victim was reportedly ambushed and shot dead while walking along a road in the community on Saturday night, November 28, 2026."
-        }
-      ]
-    },
-    {
-      "id": "6b29b313809f1a263c4f5a64",
-      "reason": "Source names the place: MCC Road, Abayi, Aba.",
-      "set": {
-        "location": {
-          "state": "Abia",
-          "lga": "Unknown",
-          "town": "Abayi, Aba",
-          "precision": "exact"
-        }
-      },
-      "addSources": [],
-      "quotes": [
-        {
-          "url": "https://www.premiumtimesng.com/news/top-news/933939-gunmen-kill-soldier-in-abia.html",
-          "quote": "The soldier, Emeka Ikonne, was shot dead after he and his colleagues reportedly foiled an attempt by attackers to rob a Point of Sale (PoS) operator along MCC Road, Abayi in Aba, Abia State."
-        }
-      ]
-    },
-    {
-      "id": "6b2ba383bfabf8758a0ca5cd",
-      "reason": "Police briefing shows the two dead on Opebi Link Bridge were theft suspects and the injured man was an arrested suspect, so there are no victim casualties",
-      "set": {
-        "title": "Police gun battle with suspected cable thieves on Opebi Link Bridge, Lagos",
-        "description": "Police said operatives foiled an attempted theft of armoured cables at an Etisalat premises in Oregun, Ikeja, early on 22 December and pursued the suspects to Opebi Link Bridge, where a gun battle followed. Two suspects were killed and a third was arrested with a gunshot injury. No victim casualties were reported by police.",
-        "date": "2026-12-22",
-        "datePrecision": "exact_day",
-        "dateEvidence": "The Command, in the early hours of Tuesday 22/12/2026, foiled an attempted theft of armoured cables",
-        "casualties": {
-          "killed": null,
-          "injured": null
-        },
-        "status": "confirmed"
-      },
-      "addSources": [
-        {
-          "url": "https://tribuneonlineng.com/lagos-police-kill-two-suspected-robbers-arrest-30-others/",
-          "title": "Lagos: Police kill two suspected robbers, arrest 30 others",
-          "publisher": "Tribune Online"
-        },
-        {
-          "url": "https://thewhistler.ng/lagos-police-kill-two-suspected-armed-robbers-in-gun-battle/",
-          "title": "Lagos Police Kill Two Suspected Armed Robbers In Gun Battle",
-          "publisher": "The Whistler"
-        }
-      ],
-      "quotes": [
-        {
-          "url": "https://tribuneonlineng.com/lagos-police-kill-two-suspected-robbers-arrest-30-others/",
-          "quote": "Two (2) of the suspects were neutralised, one arrested with gunshot injury, and currently receiving medical attention."
-        },
-        {
-          "url": "https://thewhistler.ng/lagos-police-kill-two-suspected-armed-robbers-in-gun-battle/",
-          "quote": "Fatai said two of the suspects were killed during the exchange of gunfire, while another was arrested with gunshot injuries and taken for medical attention."
-        }
-      ]
-    }
-  ],
-  "merge": [],
-  "delete": [
-    {
-      "id": "6b2b03fd74bedc0bf78e5bba",
-      "reason": "Old event re-reported: the worshippers were abducted on August 21; the 17 December item is the governor admitting it",
-      "quotes": [
-        {
-          "url": "https://allafrica.com/stories/202612180140.html",
-          "quote": "Daily Trust reported that terrorists in their numbers carried out coordinated attacks on Dekara, Gbezhin, Sabon-Gida and Kpenya on August 21 and moved over 500 worshippers into the Kainji National Park Forest."
-        }
-      ]
     }
   ]
 }
