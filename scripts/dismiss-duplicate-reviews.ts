@@ -36,21 +36,14 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import IncidentReview from "../src/lib/models/IncidentReview";
 import Attack from "../src/lib/models/Attack";
+import { REVIEW_CASES as CASES, coveringRecordConflict, type ReviewCase as Case } from "../src/lib/review-closure";
 
 dotenv.config({ path: ".env.local" });
-
-const CASES = {
-  same_event: "Same event already recorded",
-  distinct_events: "Distinct events",
-  promoted: "Promoted",
-} as const;
-type Case = keyof typeof CASES;
 
 type Decision = { case: Case; note: string; rows?: string[]; existing?: string; record?: string };
 type Outcome = { id: string; status: "dismiss" | "skip"; case?: Case; reason?: string; record?: string; title?: string };
 
 const REVIEWED_BY = "dismiss-duplicate-reviews";
-const MAX_DATE_GAP_MS = 3 * 86_400_000;
 
 function arg(name: string): string | undefined {
   const index = process.argv.indexOf(`--${name}`);
@@ -160,14 +153,10 @@ async function main() {
     }
     if (decision.case === "same_event" && record) {
       const candidate = (row.candidates as Array<{ date?: unknown; location?: { state?: string } }> | null)?.[0];
-      const candidateState = (candidate?.location?.state || row.state || "").toLowerCase();
-      if (candidateState && record.location?.state && candidateState !== String(record.location.state).toLowerCase()) {
-        outcomes.push({ id, status: "skip", reason: `candidate is in ${candidateState}, record in ${record.location.state}; a different state is not a duplicate`, title: row.title });
-        continue;
-      }
-      const gap = Math.abs(new Date(candidate?.date as string).getTime() - new Date(record.date).getTime());
-      if (!allowDateGap && Number.isFinite(gap) && gap > MAX_DATE_GAP_MS) {
-        outcomes.push({ id, status: "skip", reason: `candidate date is ${(gap / 86_400_000).toFixed(1)} days from the record; confirm the event date and pass --allow-date-gap`, title: row.title });
+      const conflict = coveringRecordConflict(candidate, row.state, record, { allowDateGap });
+      if (conflict) {
+        const reason = conflict.kind === "date" ? `${conflict.message}; confirm the event date and pass --allow-date-gap` : conflict.message;
+        outcomes.push({ id, status: "skip", reason, title: row.title });
         continue;
       }
     }

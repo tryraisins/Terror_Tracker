@@ -6,6 +6,8 @@
  *   npx tsx scripts/cloud-scan/apply.ts export --out snapshot.json
  *   npx tsx scripts/cloud-scan/apply.ts apply --input changes.json --result result.json [--apply]
  *
+ * It also closes rows of the review queue the server scan fills (reviews.ts).
+ *
  * Nobody reviews a change before it lands and the cloud session reads untrusted
  * web pages, so every change is checked here: each needs a quote that this
  * process finds again in the cited article, only recent records can be changed,
@@ -29,8 +31,10 @@ import { normalizeIncidentDate } from "../../src/lib/incident-date";
 import { CASUALTY_PRECISION_VALUES, LOCATION_PRECISION_VALUES } from "../../src/lib/incident-uncertainty";
 import { screenIncidentCandidate } from "../../src/lib/incident-scope";
 import { placesPlausiblySame } from "../../src/lib/location-identity";
+import { REVIEW_CASES, type ReviewCase } from "../../src/lib/review-closure";
 import { VALID_STATE_NAMES } from "../../src/lib/normalize-state";
 import { fetchArticleText, hashFor, ingestSearchLedAttacks, normalizeSourceUrl } from "../../src/lib/search-led-discovery";
+import { closeRow, coverProblem, isStoredPair, leaveRow, loadRow, placesAgree, queuedRows, redact, REVIEW_ROW_CAP, rowProblem, rowUrls, snapshotRows, type Row } from "./reviews";
 
 const ACTOR = "claude-cloud-scan";
 const DAY = 86_400_000;
@@ -39,7 +43,7 @@ const LOOKBACK_HOURS = 96;
 const MAX_ADD_AGE_DAYS = 7;
 /** Existing records older than this are out of the cloud scan's reach. */
 const MAX_EDIT_AGE_DAYS = 14;
-const CAPS = { delete: 10, absorb: 15, update: 40, add: 100 };
+const CAPS = { delete: 10, absorb: 15, update: 40, add: 100, close: 40 };
 
 const STATES = [...VALID_STATE_NAMES] as string[];
 const id = z.string().regex(/^[a-f0-9]{24}$/);
@@ -95,7 +99,12 @@ const changeFile = z.strictObject({
     }).partial().default({}),
     addSources: z.array(source).max(20).default([]),
   })).default([]),
-  add: z.array(z.strictObject({ candidate, quotes, distinctFrom: z.array(id).default([]) })).default([]),
+  add: z.array(z.strictObject({ candidate, quotes, distinctFrom: z.array(id).default([]), row: id.optional() })).default([]),
+  reviews: z.array(z.strictObject({
+    row: id, case: z.enum(Object.keys(REVIEW_CASES) as [ReviewCase, ...ReviewCase[]]), record: id.optional(),
+    note: z.string().trim().min(20).max(500), quotes,
+  })).default([]),
+  leave: z.array(id).default([]),
 });
 
 type Quote = z.infer<typeof quotes>[number];
@@ -110,11 +119,10 @@ const writeJson = (file: string, value: unknown) => {
   fs.mkdirSync(path.dirname(path.resolve(file)), { recursive: true });
   fs.writeFileSync(file, JSON.stringify(value, null, 2));
 };
-/** The result file is committed to a public branch: keep database addresses out of it. */
-const redact = (text: string) => text.replace(/mongodb(\+srv)?:\/\/\S+|\S+\.mongodb\.net\S*/g, "[database]");
 const recordedAt = (doc: Doc): number => new Date(doc.dateRange?.end || doc.date).getTime();
 const editable = (doc: Doc) => recordedAt(doc) >= Date.now() - MAX_EDIT_AGE_DAYS * DAY;
 const urlKeys = (sources: Array<{ url: string }> = []) => new Set(sources.map((item) => normalizeSourceUrl(item.url)));
+const rowKeys = (row: Row) => urlKeys(rowUrls(row).map((url) => ({ url })));
 
 const pages = new Map<string, Promise<string | null>>();
 function pageText(url: string): Promise<string | null> {
@@ -149,8 +157,14 @@ async function exportSnapshot(out: string) {
   // Removed records are listed so the scan does not add them back. The branch is
   // public, so the audit fields (why and by whom) stay in the database.
   const removed = await collection.find({ ...recent, _deleted: true }, { projection: { title: 1, date: 1, location: 1, ...sources } }).toArray();
-  writeJson(out, { exportedAt: new Date().toISOString(), states: STATES, windowHours: LOOKBACK_HOURS, editableSince: since.toISOString(), limits: { ...CAPS, maxAddAgeDays: MAX_ADD_AGE_DAYS }, active, removed });
-  console.log(`Exported ${active.length} active and ${removed.length} removed records to ${out}`);
+  const { reviews, reviewBacklog, recordIds } = await queuedRows();
+  const listed = new Set([...active, ...removed].map((doc) => String(doc._id)));
+  // Records a queued row points at that fall outside the two lists above.
+  const reviewRecords = await collection.find({ _id: { $in: recordIds.filter((value) => !listed.has(value)).map((value) => new mongoose.Types.ObjectId(value)) } }, {
+    projection: { title: 1, date: 1, "location.state": 1, "location.lga": 1, "location.town": 1, casualties: 1, _deleted: 1, ...sources },
+  }).toArray();
+  writeJson(out, { exportedAt: new Date().toISOString(), states: STATES, windowHours: LOOKBACK_HOURS, editableSince: since.toISOString(), limits: { ...CAPS, maxAddAgeDays: MAX_ADD_AGE_DAYS, reviewRows: REVIEW_ROW_CAP }, active, removed, reviews, reviewRecords, reviewBacklog });
+  console.log(`Exported ${active.length} active and ${removed.length} removed records and ${reviews.length} queued rows to ${out}`);
 }
 
 /** Runs the guarded merge tool for one entry, so a bad entry cannot block the rest. */
@@ -181,11 +195,13 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
   const load = (value: string) => collection.findOne({ _id: oid(value) }) as Promise<Doc | null>;
   if (write) await assertActiveAttackDateIntegrity("Cloud scan preflight");
 
+  const rowIds = [...new Set([...changes.reviews.map((e) => e.row), ...changes.add.flatMap((e) => e.row ?? []), ...changes.leave])];
+  writeJson(path.join(artifacts, "reviews-before.json"), await snapshotRows(rowIds));
   const referenced = [...changes.delete.map((e) => e.id), ...changes.update.map((e) => e.id), ...changes.merge.flatMap((e) => [e.keep, ...e.absorb])];
   writeJson(path.join(artifacts, "before.json"), await collection.find({ _id: { $in: referenced.map(oid) } }).toArray());
   const activeBefore = await collection.countDocuments({ _deleted: { $ne: true } });
 
-  const applied = { deleted: [] as string[], merged: [] as Array<{ keep: string; absorbed: string[] }>, updated: [] as string[], added: [] as Array<{ id: string; title: string }>, matched: [] as string[] };
+  const applied = { deleted: [] as string[], merged: [] as Array<{ keep: string; absorbed: string[] }>, updated: [] as string[], added: [] as Array<{ id: string; title: string }>, matched: [] as string[], closed: [] as Array<{ row: string; case: ReviewCase; record?: string }>, left: [] as string[] };
   const skipped: Array<Record<string, unknown>> = [];
   let errors = 0;
   const skip = (op: string, subject: Record<string, unknown>, why: string) => skipped.push({ op, ...subject, reason: why });
@@ -197,6 +213,41 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       console.error(`${op} failed:`, error);
       skip(op, subject, redact(`error: ${error instanceof Error ? error.message : String(error)}`).slice(0, 600));
     }
+  };
+
+  const finishRow = async (row: string, how: { status: "resolved" | "dismissed"; case: ReviewCase; note: string; record?: string }) => {
+    if (applied.closed.some((done) => done.row === row)) return skip("close", { row }, "already closed in this run");
+    if (applied.closed.length >= CAPS.close) return skip("close", { row }, `over the ${CAPS.close} closures per run limit`);
+    if (write && !(await closeRow(row, { ...how, by: ACTOR }))) return skip("close", { row }, "row is no longer pending");
+    applied.closed.push({ row, case: how.case, record: how.record });
+  };
+
+  /**
+   * Closes the row an add came from, once that add is in the database. `addedId`
+   * is null when ingest matched the add to a record that was already there.
+   */
+  const closeFromAdd = async (rowId: string, incident: z.infer<typeof candidate>, addedId: string | null) => {
+    const subject = { row: rowId };
+    const row = await loadRow(rowId);
+    const problem = rowProblem(row) ?? (isStoredPair(row!) ? "a stored pair is closed by a merge or a distinct_events entry" : null);
+    if (problem) return skip("close", subject, problem);
+    const cited = rowKeys(row!);
+    if (!incident.sources.some((item) => cited.has(normalizeSourceUrl(item.url)))) return skip("close", subject, "the added record does not cite this row's article");
+    let record: Doc | null = addedId ? await load(addedId) : null;
+    if (!write) record = { ...incident, date: normalizeIncidentDate(incident)!.date };
+    else if (addedId === null) {
+      const matches = (await collection.find({ _deleted: { $ne: true }, "location.state": incident.location.state, "sources.url": { $in: incident.sources.map((item) => item.url) } }).toArray() as Doc[])
+        .filter((doc) => !coverProblem(row!, doc));
+      if (matches.length !== 1) return skip("close", subject, "the add matched a stored record that could not be identified; send a reviews entry naming it");
+      record = matches[0];
+    }
+    const mismatch = coverProblem(row!, record);
+    if (mismatch) return skip("close", subject, mismatch);
+    const added = addedId !== null;
+    await finishRow(rowId, {
+      status: added ? "resolved" : "dismissed", case: added ? "promoted" : "same_event", record: record?._id ? String(record._id) : undefined,
+      note: added ? "The cloud scan added this event after reading the article." : "The cloud scan's add matched a stored record.",
+    });
   };
 
   for (const entry of changes.delete) {
@@ -228,6 +279,9 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (![keep, ...pending].every(editable)) return void skip("merge", subject, `older than the ${MAX_EDIT_AGE_DAYS}-day edit window`);
       if (pending.some((doc) => doc.location.state !== keep.location.state || Math.abs(recordedAt(doc) - recordedAt(keep)) > 7 * DAY)) {
         return void skip("merge", subject, "records differ in state or are more than 7 days apart");
+      }
+      if (pending.some((doc) => !placesAgree(keep.location, doc.location))) {
+        return void skip("merge", subject, "the records name a different settlement or LGA; leave both");
       }
       for (const doc of pending) {
         if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("merge", subject, `no quote could be verified in the sources of ${String(doc._id)}`);
@@ -274,7 +328,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
 
   for (const entry of changes.add) {
     const item = entry.candidate;
-    const subject = { title: item.title };
+    const subject = { title: item.title, ...(entry.row ? { row: entry.row } : {}) };
     await attempt("add", subject, async () => {
       const when = normalizeIncidentDate(item);
       if (!when) return void skip("add", subject, "no usable event date");
@@ -293,19 +347,63 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (gone) return void skip("add", { ...subject, existingId: String(gone._id) }, "matches a removed record");
       await new Attack({ ...incident, date: when.date, datePrecision: when.datePrecision, dateRange: when.dateRange, hash }).validate();
       if (applied.added.length >= CAPS.add) return void skip("add", subject, `over the ${CAPS.add} additions per run limit`);
-      if (!write) return void applied.added.push({ id: "", title: item.title });
+      if (!write) {
+        applied.added.push({ id: "", title: item.title });
+        if (entry.row) await closeFromAdd(entry.row, incident, "");
+        return;
+      }
       const outcome = await ingestSearchLedAttacks([incident], "ClaudeCloudScan", { distinctFrom: new Set(entry.distinctFrom) });
       if (outcome.errors) throw new Error("ingest failed, see the workflow log");
       if (outcome.reviewRequired.length) return void skip("add", { ...subject, existingId: outcome.reviewRequired[0].existingId }, `held: ${outcome.reviewRequired[0].reason}`);
-      if (outcome.merged) return void applied.matched.push(item.title);
+      if (outcome.merged) {
+        applied.matched.push(item.title);
+        if (entry.row) await closeFromAdd(entry.row, incident, null);
+        return;
+      }
       const created = await collection.findOne({ hash });
       applied.added.push({ id: String(created?._id), title: item.title });
+      if (entry.row) await closeFromAdd(entry.row, incident, String(created?._id));
+    });
+  }
+
+  for (const entry of changes.reviews) {
+    const subject = { row: entry.row };
+    await attempt("close", subject, async () => {
+      const row = await loadRow(entry.row);
+      const problem = rowProblem(row);
+      if (problem) return void skip("close", subject, problem);
+      const quoted = async (keys: Set<string>) => (await verifiedUrls(entry.quotes, keys)).size > 0;
+      if (isStoredPair(row!)) {
+        if (entry.case !== "distinct_events") return void skip("close", subject, "both records are live; merge them instead, which closes this row");
+        const pair = await Promise.all([row!.sourceEvidence.existingId, row!.sourceEvidence.candidateId].map((value) => load(String(value))));
+        if (pair.some((doc) => !doc || doc._deleted)) return void skip("close", subject, "a record of this stored pair is gone; the review sweep handles it");
+        for (const doc of pair) {
+          if (!(await quoted(urlKeys(doc!.sources)))) return void skip("close", subject, "a stored pair needs a quote from the sources of both records");
+        }
+        return finishRow(entry.row, { status: "dismissed", case: entry.case, note: entry.note });
+      }
+      // A lead is only closed against a live record that holds its event.
+      const heldAgainst = String(row!.sourceEvidence?.existingId || "");
+      const recordId = entry.record ?? (entry.case === "same_event" ? heldAgainst : "");
+      if (!recordId) return void skip("close", subject, "name the record that holds this event; an event that is not recorded is added with \"row\", not closed");
+      if (entry.case === "distinct_events" && recordId === heldAgainst) return void skip("close", subject, "the record the row was held against cannot hold the distinct event; add it with \"row\"");
+      const mismatch = coverProblem(row!, await load(recordId));
+      if (mismatch) return void skip("close", subject, mismatch);
+      if (!(await quoted(rowKeys(row!)))) return void skip("close", subject, "no quote could be verified in the row's own article");
+      await finishRow(entry.row, { status: "dismissed", case: entry.case, note: entry.note, record: recordId });
+    });
+  }
+
+  for (const rowId of [...new Set(changes.leave)].slice(0, REVIEW_ROW_CAP)) {
+    await attempt("leave", { row: rowId }, async () => {
+      if (!write || (await leaveRow(rowId))) applied.left.push(rowId);
     });
   }
 
   const activeAfter = await collection.countDocuments({ _deleted: { $ne: true } });
   const touched = [...referenced, ...applied.added.map((e) => e.id).filter(Boolean)];
   writeJson(path.join(artifacts, "after.json"), await collection.find({ _id: { $in: touched.map(oid) } }).toArray());
+  writeJson(path.join(artifacts, "reviews-after.json"), await snapshotRows(rowIds));
 
   if (write) {
     await assertActiveAttackDateIntegrity("Cloud scan postflight");
@@ -322,7 +420,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
   }
 
   writeJson(resultFile, { mode: write ? "apply" : "dry-run", finishedAt: new Date().toISOString(), activeBefore, activeAfter, errors, applied, skipped });
-  console.log(`${write ? "Applied" : "Dry run"}: ${applied.added.length} added, ${applied.updated.length} updated, ${applied.merged.length} merges, ${applied.deleted.length} removed, ${applied.matched.length} already recorded, ${skipped.length} skipped, ${errors} errors`);
+  console.log(`${write ? "Applied" : "Dry run"}: ${applied.added.length} added, ${applied.updated.length} updated, ${applied.merged.length} merges, ${applied.deleted.length} removed, ${applied.matched.length} already recorded, ${applied.closed.length} rows closed, ${applied.left.length} left, ${skipped.length} skipped, ${errors} errors`);
   if (errors) process.exitCode = 1;
 }
 
