@@ -8,7 +8,8 @@
 - **Ingest.** `ingestSearchLedAttacks` takes an optional `distinctFrom` set; the server scan passes none, so its behaviour is unchanged. No model is called from the apply step.
 - **Proof.** `npx tsx scratch/e2e-cloud-scan/run.ts` (real apply CLI, ingest and merge tool; disposable database; no network): 24/24. `scratch/e2e-model-outage/run.ts` still 26/26.
 - **Secrets are tied to `main` (2026-12-23).** Every job that reads a secret declares `environment: main-only`, whose branch policy allows only `main`. A data branch now runs the secret-free `cloud-scan-signal.yml`; its completion starts `cloud-scan.yml` from `main` (`workflow_run`).
-- **Still open until both are done:** (1) the secrets are still repository secrets, readable by any branch workflow, until the owner adds them to `main-only` and deletes the repository copies; (2) `main` is unprotected, so a branch workflow granted `contents: write` could push code to `main`. A ruleset requiring a pull request, with admin bypass, closes that.
+- **`main` is protected (2026-12-23).** Ruleset "Protect main" requires a pull request with one approval; repository admins bypass it. A branch workflow with `contents: write` was refused (GH013). Merging your own PR now needs the bypass checkbox, or `gh pr merge --admin`.
+- **Still open:** the secrets are still repository secrets, readable by any branch workflow, until the owner adds them to `main-only` and deletes the repository copies. `DEPLOY_SSH_KEY` may need a new key pair installed on the host.
 - **The server scan still runs** at 12:00 and 00:00 Lagos and holds everything while DeepSeek is unfunded. Pause or fund it once the cloud scan has proven itself.
 
 ## Junk sweep of records dated 14-22 Dec, 2026-12-22
