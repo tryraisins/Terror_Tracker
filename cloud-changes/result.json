@@ -1,0 +1,83 @@
+{
+  "mode": "apply",
+  "finishedAt": "2026-12-23T09:59:47.235Z",
+  "activeBefore": 1228,
+  "activeAfter": 1236,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b2a77651fd1e74b1f684fd4",
+      "6b29b329809f1a263c4f5a79",
+      "6b28697ce46c764abfcda42c"
+    ],
+    "added": [
+      {
+        "id": "6b2b9b71f18f6aeacb318f7e",
+        "title": "Bandits kill at least 28 villagers gathering firewood near Kuncin Kalgo, Zamfara"
+      },
+      {
+        "id": "6b2b9b73f18f6aeacb318f85",
+        "title": "Bandits kill three and abduct more than 20 in Sabon Garin, Kaura Namoda"
+      },
+      {
+        "id": "6b2b9b77f18f6aeacb318f8a",
+        "title": "Two killed as political thugs clash with vigilantes at APC rally in Kagara"
+      },
+      {
+        "id": "6b2b9b7af18f6aeacb318f91",
+        "title": "Bandits kill one and abduct 10 in Kafarma A, Kagarko"
+      },
+      {
+        "id": "6b2b9b7bf18f6aeacb318f95",
+        "title": "Residents repel bandit attack on Alkammu, Wurno; four feared dead"
+      },
+      {
+        "id": "6b2b9b8cf18f6aeacb318f9a",
+        "title": "Gunfire disrupts NDC governorship rally in Nsukka, Enugu"
+      },
+      {
+        "id": "6b2b9b8ef18f6aeacb318f9f",
+        "title": "Gunmen kill Go-Round community chairman Zik Nwaikiri in Omoku"
+      },
+      {
+        "id": "6b2b9b8ff18f6aeacb318fa5",
+        "title": "One killed, one injured in cult clash at Igando carnival, Lagos"
+      }
+    ],
+    "matched": []
+  },
+  "skipped": [
+    {
+      "op": "add",
+      "title": "Bandits abduct at least 39 people, mostly wedding guests, in Mariga, Niger",
+      "existingId": "6b2b9b71f18f6aeacb318f7e",
+      "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
+    },
+    {
+      "op": "add",
+      "title": "Gunmen kill travellers and burn vehicle between Wawa and Lumma, Borgu",
+      "existingId": "6b2b03fd74bedc0bf78e5bba",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "add",
+      "title": "Gunmen shoot young man dead in Nyowii-Lueku, Khana",
+      "existingId": "6b2b9b8ef18f6aeacb318f9f",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "add",
+      "title": "Gunmen posing as customers kill shop owner on Agbara-Lusada Road, Ogun",
+      "existingId": "6b27e9baabc46b2ac7c25053",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "add",
+      "title": "Troops repel terrorist attack on base at Zangula-Kilba Junction, Gombi; 14 attackers killed",
+      "existingId": "6ac54022b99874b6e39ac42c",
+      "reason": "held: A plausible existing incident has no established event date; event identity requires source review."
+    }
+  ]
+}
