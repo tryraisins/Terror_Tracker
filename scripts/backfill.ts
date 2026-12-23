@@ -2,7 +2,6 @@ import { config } from "dotenv";
 config({ path: ".env.local" });
 
 import { GoogleGenerativeAI } from "@google/generative-ai";
-import crypto from "crypto";
 import mongoose from "mongoose";
 
 // Duplicate of required models and libs since tsx with relative imports is easiest.

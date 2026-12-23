@@ -53,7 +53,6 @@ function asDate(value) { const date = value ? new Date(value) : null; return dat
 function iso(value) { return asDate(value)?.toISOString() || null; }
 function normalizeUrl(value) { try { const url = new URL(String(value)); url.hash = ""; for (const key of [...url.searchParams.keys()]) if (/^(utm_|fbclid|gclid|ref|output)/i.test(key)) url.searchParams.delete(key); return url.toString().replace(/\/$/, "").toLowerCase(); } catch { return String(value || "").trim().replace(/\/$/, "").toLowerCase(); } }
 function stripHtml(value) { return String(value || "").replace(/<(script|style|svg|noscript|nav|footer|form)[^>]*>[\s\S]*?<\/\1>/gi, " ").replace(/<br\s*\/?\s*>/gi, "\n").replace(/<[^>]+>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/\s+/g, " ").trim(); }
-function monthKey(value) { return iso(value)?.slice(0, 7) || null; }
 function inScope(value) { const date = asDate(value); return Boolean(date && date >= SCOPE_START && date < SCOPE_END_EXCLUSIVE); }
 function unknown(value) { return !value || /^(unknown|n\/a|unspecified)$/i.test(String(value).trim()); }
 function unique(values) { return [...new Set(values.filter(Boolean))]; }
