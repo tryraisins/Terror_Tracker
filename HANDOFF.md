@@ -4,9 +4,9 @@
 
 - **Cause.** The collector stores 0 with precision `not_reported` when a source says nothing, and `impactFigure` (`src/lib/incident-copy.ts`) worded that as "The reports say no one was …".
 - **Fix.** A stored 0 is a reported zero only when it has `casualtyMeta.<field>.sourceText`; otherwise it reads "No figure in the reports for …". Positive figures are unchanged.
-- **Records corrected (user-approved, already live).** Ten records given figures or "unknown" where their sources reported people harmed; a building collapse soft-deleted; two Barkin Ladi follow-up records folded into `6b1696f4071c85699b7e185e`. Active records 1,236. Report and snapshots: `scratch/footer-audit/zeros/` in the main checkout.
+- **Records corrected (user-approved, live).** Sources reported people harmed on nine records stored as zero; a building collapse was soft-deleted; three follow-up records were folded into the Barkin Ladi record `6b1696f4071c85699b7e185e`, and the Gora record `6aef4297cfe90cc6ae8d3bdd` into Goron Namaye `6aae7ce792479bd42a5d9aad`; the Bargaja record `69c860218644e9af8ac29459` got a source-based description and moved to 12 January. Active records 1,235. Report and snapshots: `scratch/footer-audit/zeros/` in the main checkout.
 - **Proof.** `npx tsx scratch/zero-wording/e2e.ts http://localhost:<port>` against a production build: 15/15. Pages printing the claim go from 125 to 2.
-- **Open, for a person to decide.** `6b2bb47ca31c30491fdd6151` (62 killed) looks like an earlier count of the same Barkin Ladi attacks as `6b1696f4…`. The descriptions of `69c860218644e9af8ac29459` (names a Gudu market its source does not) and `6aef4297cfe90cc6ae8d3bdd` (the publisher's own about-text) are wrong. Two `not_reported` zeros with a note in `sourceText` (`6aa7fa051dd1d6064fa3e289`, `6aef17614eb3d454f18fba1c`) still print "no one was killed" wherever a positive figure sits beside them.
+- **Open, for a person to decide.** Two `not_reported` zeros with a note in `sourceText` (`6aa7fa051dd1d6064fa3e289`, `6aef17614eb3d454f18fba1c`) still print "no one was killed" wherever a positive figure sits beside them. The old Bargaja description reported two traders killed at Durusar Gawo market, Gudu LGA; no record covers it and no source for it has been checked.
 
 ## Dead code removal, 2026-12-23
 
