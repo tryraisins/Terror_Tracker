@@ -9,7 +9,7 @@
 - **Proof.** `npx tsx scratch/e2e-cloud-scan/run.ts` (real apply CLI, ingest and merge tool; disposable database; no network): 24/24. `scratch/e2e-model-outage/run.ts` still 26/26.
 - **Secrets are tied to `main` (2026-12-23).** Every job that reads a secret declares `environment: main-only`, whose branch policy allows only `main`. A data branch now runs the secret-free `cloud-scan-signal.yml`; its completion starts `cloud-scan.yml` from `main` (`workflow_run`).
 - **`main` is protected (2026-12-23).** Ruleset "Protect main" requires a pull request with one approval; repository admins bypass it. A branch workflow with `contents: write` was refused (GH013). Merging your own PR now needs the bypass checkbox, or `gh pr merge --admin`.
-- **Still open:** the secrets are still repository secrets, readable by any branch workflow, until the owner adds them to `main-only` and deletes the repository copies. `DEPLOY_SSH_KEY` may need a new key pair installed on the host.
+- **Secrets moved and deploy key rotated (2026-12-23).** All five secrets exist only in the `main-only` environment; there are no repository secrets. The old deploy key is removed from `ops@` `authorized_keys` (backups `authorized_keys.bak-20261223` and `.bak-before-old-key-removal-20261223`, both still containing the old public key); the new one is `github-actions-deploy@terror-tracker-20261223`, and no copy of its private half is kept outside GitHub. Verified: a snapshot export and two watchdog runs connected afterwards.
 - **The server scan still runs** at 12:00 and 00:00 Lagos and holds everything while DeepSeek is unfunded. Pause or fund it once the cloud scan has proven itself.
 
 ## Junk sweep of records dated 14-22 Dec, 2026-12-22
