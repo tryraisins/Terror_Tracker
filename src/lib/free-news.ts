@@ -11,6 +11,7 @@ import {
 import { normalizeStateName, VALID_STATE_NAMES } from "./normalize-state";
 import { screenIncidentCandidate } from "./incident-scope";
 import { assertActiveAttackDateIntegrity, parseIncidentDate } from "./attack-data-integrity";
+import { articleParagraphs, decodeHtml } from "./article-body";
 import { getVerifiedNewsFeeds, type RegisteredNewsFeed } from "./news-source-registry";
 import type { IncidentDatePrecision } from "./incident-date";
 
@@ -74,7 +75,6 @@ const HOSTILE_ATTACK_ON_SECURITY_HEADLINE_PATTERN = /\b(?:bandits?|terrorists?|g
 const ABSOLUTE_DATE_PATTERN = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?(?:,)?\s+20\d{2}\b|\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)(?:,)?\s+20\d{2}\b/i;
 
 function escapeRegex(value: string): string { return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-function decodeHtml(value: string): string { return value.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, "<").replace(/&gt;/gi, ">").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim(); }
 function field(xml: string, tag: string): string { return decodeHtml(xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, "i"))?.[1] || ""); }
 
 function parseFeed(xml: string): FeedItem[] {
@@ -92,16 +92,27 @@ function meta(html: string, name: string): string {
   const reversed = new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${escaped}["'][^>]*>`, "i");
   return decodeHtml(html.match(direct)?.[1] || html.match(reversed)?.[1] || "");
 }
-function articleText(html: string): string { return [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(match => decodeHtml(match[1])).filter(text => text.length >= 40).slice(0, 18).join(" ").slice(0, 8000); }
-function articleLead(html: string): string { return [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(match => decodeHtml(match[1])).filter(text => text.length >= 40).slice(0, 4).join(" ").slice(0, 2800); }
+/**
+ * Every description the page declares, from every tag: two SEO plugins can each
+ * write a set, and only one of them may carry the article's real opening.
+ */
+function descriptionsOf(html: string): string[] {
+  return (html.match(/<meta\b[^>]*>/gi) || [])
+    .filter((tag) => /(?:property|name)=["'](?:og:|twitter:)?description["']/i.test(tag))
+    .map((tag) => decodeHtml(tag.match(/\bcontent=(["'])([\s\S]*?)\1/i)?.[2] || ""))
+    .filter(Boolean);
+}
+function articleText(paragraphs: string[]): string { return paragraphs.join(" ").slice(0, 8000); }
+function articleLead(paragraphs: string[]): string { return paragraphs.slice(0, 4).join(" ").slice(0, 2800); }
 
 export function extractArticleParts(html: string, fallbackTitle: string): { title: string; description: string; lead: string; text: string; body: string } {
   const title = meta(html, "og:title") || fallbackTitle;
   const description = meta(html, "description") || meta(html, "og:description");
-  const lead = `${title}. ${description}. ${articleLead(html)}`.slice(0, 6000);
+  const paragraphs = articleParagraphs(html, title, descriptionsOf(html));
+  const lead = `${title}. ${description}. ${articleLead(paragraphs)}`.slice(0, 6000);
   // Body paragraphs only: the title and description are part of the identity hash,
   // so anything that quotes them would be quoting the match back at itself.
-  const body = articleText(html);
+  const body = articleText(paragraphs);
   const text = `${lead}. ${body}`;
   return { title, description, lead, text, body };
 }
@@ -658,8 +669,9 @@ async function processItem(item: FeedItem, publisher: string): Promise<"publishe
   const html = await response.text();
   const title = meta(html, "og:title") || item.title;
   const description = meta(html, "description") || meta(html, "og:description");
-  const lead = `${title}. ${description}. ${articleLead(html)}`.slice(0, 6000);
-  const text = `${lead}. ${articleText(html)}`;
+  const paragraphs = articleParagraphs(html, title, descriptionsOf(html));
+  const lead = `${title}. ${description}. ${articleLead(paragraphs)}`.slice(0, 6000);
+  const text = `${lead}. ${articleText(paragraphs)}`;
   const headlineRejection = sourceLedAdmissionRejection(title, lead);
   if (headlineRejection) { await record(item, publisher, "rejected", `Source-led admission gate: ${headlineRejection}.`); return "rejected"; }
   if (!hasSecurityIncidentSignal(lead)) { await record(item, publisher, "rejected", "No armed/security-incident language in the article headline and lead."); return "rejected"; }
@@ -686,7 +698,7 @@ async function processItem(item: FeedItem, publisher: string): Promise<"publishe
   const tags = ["source-led", group.toLowerCase().replace(/\W+/g, "-")];
   if (location.precision && location.precision !== "exact") tags.push("approximate-location");
   if (Object.values(casualtyMeta).some((meta) => meta?.precision === "estimate" || meta?.precision === "range")) tags.push("casualty-uncertainty");
-  const attack: RawAttackData = { title, description: (description || articleLead(html) || articleText(html)).slice(0, 5000), date: validatedIncidentDate.toISOString(), datePrecision: incidentDateEvidence.datePrecision, dateRange: incidentDateEvidence.dateRange ? { start: incidentDateEvidence.dateRange.start.toISOString(), end: incidentDateEvidence.dateRange.end.toISOString() } : undefined, dateEvidence: incidentDateEvidence.evidence, location, group, casualties: normalizedImpact.casualties, casualtyMeta: normalizedImpact.casualtyMeta, civilianCasualties: true, sources: [{ url: item.url, title, publisher, publishedAt: item.publishedAt.toISOString() }], status: incidentDateEvidence.datePrecision !== "exact_day" || Object.values(casualtyMeta).some((meta) => meta?.precision === "range" || meta?.precision === "unknown") || location.precision !== "exact" ? "developing" : "unconfirmed", tags: incidentDateEvidence.datePrecision === "exact_day" ? tags : [...tags, "date-uncertainty"] };
+  const attack: RawAttackData = { title, description: (description || articleLead(paragraphs) || articleText(paragraphs)).slice(0, 5000), date: validatedIncidentDate.toISOString(), datePrecision: incidentDateEvidence.datePrecision, dateRange: incidentDateEvidence.dateRange ? { start: incidentDateEvidence.dateRange.start.toISOString(), end: incidentDateEvidence.dateRange.end.toISOString() } : undefined, dateEvidence: incidentDateEvidence.evidence, location, group, casualties: normalizedImpact.casualties, casualtyMeta: normalizedImpact.casualtyMeta, civilianCasualties: true, sources: [{ url: item.url, title, publisher, publishedAt: item.publishedAt.toISOString() }], status: incidentDateEvidence.datePrecision !== "exact_day" || Object.values(casualtyMeta).some((meta) => meta?.precision === "range" || meta?.precision === "unknown") || location.precision !== "exact" ? "developing" : "unconfirmed", tags: incidentDateEvidence.datePrecision === "exact_day" ? tags : [...tags, "date-uncertainty"] };
   const hash = hashFor(attack); const existing = await Attack.findOne({ hash });
   if (existing) {
     const existingSource = existing.sources.find((source: { url: string; publishedAt?: Date | null }) => source.url.replace(/\/$/, "") === item.url.replace(/\/$/, ""));
