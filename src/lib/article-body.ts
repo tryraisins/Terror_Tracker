@@ -26,8 +26,11 @@ const CLOSED_PARAGRAPH = new RegExp(`<p\\b[^>]*>([\\s\\S]*?)(?=<\\/p\\b|<(?:${BL
 
 type Block = { at: number; tag: string; inParagraph: boolean; text: string };
 
+const ENTITIES: Record<string, string> = { "&amp;": "&", "&quot;": '"', "&#39;": "'", "&apos;": "'", "&lt;": "<", "&gt;": ">" };
+
 export function decodeHtml(value: string): string {
-  return value.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, "<").replace(/&gt;/gi, ">").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+  // One pass: decoding "&amp;" first would turn "&amp;lt;b&amp;gt;" into a tag and strip the text.
+  return value.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&(?:amp|quot|#39|apos|lt|gt);/gi, (entity) => ENTITIES[entity.toLowerCase()]).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 }
 
 const bare = (value: string) => value.toLowerCase().replace(/&#?\w+;/g, " ").replace(/[^\p{L}\p{N}]/gu, "");
