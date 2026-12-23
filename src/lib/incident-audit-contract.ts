@@ -1,7 +1,5 @@
 import { createHash } from "crypto";
 
-export const CROSSWALK_AUDIT_RUN_ID = "crosswalk-2026-01-to-08" as const;
-
 export const CANONICAL_NIGERIA_JURISDICTIONS = [
   "Abia", "Adamawa", "Akwa Ibom", "Anambra", "Bauchi", "Bayelsa",
   "Benue", "Borno", "Cross River", "Delta", "Ebonyi", "Edo", "Ekiti",
@@ -9,18 +7,6 @@ export const CANONICAL_NIGERIA_JURISDICTIONS = [
   "Katsina", "Kebbi", "Kogi", "Kwara", "Lagos", "Nasarawa", "Niger",
   "Ogun", "Ondo", "Osun", "Oyo", "Plateau", "Rivers", "Sokoto",
   "Taraba", "Yobe", "Zamfara",
-] as const;
-
-export type CanonicalNigeriaJurisdiction =
-  (typeof CANONICAL_NIGERIA_JURISDICTIONS)[number];
-
-export const UNRESOLVED_REASON_CODES = [
-  "DATE_CONFLICT",
-  "DATE_NOT_STATED",
-  "LOCATION_INSUFFICIENT",
-  "ORIGINAL_INCIDENT_UNCLEAR",
-  "POSSIBLE_DUPLICATE",
-  "SOURCE_ACCESS_LIMITATION",
 ] as const;
 
 export const REVISED_2026_AUDIT_POLICY = {

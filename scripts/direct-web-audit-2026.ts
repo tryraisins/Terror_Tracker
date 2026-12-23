@@ -319,39 +319,6 @@ function buildSearchTasks(args: Args): SearchTask[] {
   return args.queryLimit ? tasks.slice(0, args.queryLimit) : tasks;
 }
 
-function decodeHtml(value: string): string {
-  return value
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-    .replace(/&amp;/gi, "&")
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&lt;/gi, "<")
-    .replace(/&gt;/gi, ">")
-    .replace(/<[^>]*>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function field(xml: string, tag: string): string {
-  return decodeHtml(xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, "i"))?.[1] || "");
-}
-
-function parseRss(xml: string): RssItem[] {
-  const blocks = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
-  return blocks.map((block) => {
-    const sourceMatch = block.match(/<source\b[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
-    const url = field(block, "link") || field(block, "guid");
-    return {
-      title: field(block, "title"),
-      url,
-      sourceName: decodeHtml(sourceMatch?.[2] || ""),
-      sourceUrl: sourceMatch?.[1] || null,
-      publishedAt: field(block, "pubDate") ? new Date(field(block, "pubDate")).toISOString() : null,
-      provider: "google",
-    };
-  }).filter((item) => item.title && /^https?:\/\//i.test(item.url));
-}
-
 function domainFromUrl(url: string | null): string | null {
   if (!url) return null;
   try {
@@ -459,34 +426,6 @@ async function writeText(file: string, value: string): Promise<void> {
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-async function fetchText(url: string, timeoutMs: number): Promise<{ status: number; text: string }> {
-  const controller = new AbortController();
-  let timer: NodeJS.Timeout | undefined;
-  try {
-    const response = await Promise.race([
-      fetch(url, {
-        headers: { "user-agent": USER_AGENT },
-        signal: controller.signal,
-      }),
-      new Promise<never>((_, reject) => {
-        timer = setTimeout(() => {
-          controller.abort();
-          reject(new Error(`Fetch timed out after ${timeoutMs}ms`));
-        }, timeoutMs);
-      }),
-    ]);
-    const text = await Promise.race([
-      response.text(),
-      new Promise<never>((_, reject) => {
-        setTimeout(() => reject(new Error(`Response body timed out after ${timeoutMs}ms`)), timeoutMs);
-      }),
-    ]);
-    return { status: response.status, text };
-  } finally {
-    if (timer) clearTimeout(timer);
-  }
 }
 
 function candidateResolutionKey(candidate: CandidateLedger): string {

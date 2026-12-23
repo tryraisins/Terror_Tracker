@@ -53,8 +53,3 @@ export async function verifySession() {
     return null;
   }
 }
-
-export async function logout() {
-  const cookieStore = await cookies();
-  cookieStore.delete(COOKIE_NAME);
-}

@@ -1,5 +1,11 @@
 # Project Handoff
 
+## Dead code removal, 2026-12-23
+
+- **Removed.** Components, models and exports nothing imported; nine one-off scripts whose work was finished in 2026; starter SVGs; `gsap` and the direct `date-fns` dependency; unread CSS and environment variables. No route, collection or ingestion rule changed.
+- **Kept on purpose.** `netlify.toml` and `@netlify/plugin-nextjs`: Netlify still builds `main` and `terrortracker.netlify.app` still answers. The manual Gemini scans (`recent-scan.ts`, `backfill-72h.ts`, `backfill.ts`, `src/lib/ingest-attacks.ts`): they still run, but they bypass the evidence gates in `search-led-discovery.ts`.
+- **Verified.** `tsc` and `npm run build` pass with an unchanged route list; on disposable databases `e2e-cloud-scan` 29/29 and `e2e-model-outage` 26/26. ESLint errors and `lead-extraction` 19/22 were failing before this change and are not fixed by it. Pages with real records and the admin screens were not viewed in a browser.
+
 ## Records citing Daily Trust corrected, 2026-12-23
 
 - **Done (user-approved).** All 146 active records citing Daily Trust were checked against the full article text. 41 were corrected, `69d3a36f57b0d18937b8e8ec` (Otuokpoti, no cited source mentions it) was soft-deleted, and the Unguwan Lalle attack was split out of `6a966e02a83adf70ab8f838d` as `6b2be785d9266ecfed85f275`. Active records stay 1,242.
