@@ -1,0 +1,723 @@
+{
+ "generatedAt": "2026-12-23T09:57:55Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Bandits kill at least 28 villagers gathering firewood near Kuncin Kalgo, Zamfara",
+    "description": "Armed men on motorcycles ambushed villagers gathering firewood on the Kuncin Kalgo to Danjibga route in Tsafe LGA. Amnesty reported at least 28 killed, more than 11 wounded and at least 59 abducted; Reuters-quoted locals counted 24 dead and residents told Daily Trust more than 30.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Amnesty International said the attack occurred on Monday",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Tsafe",
+     "town": "Kuncin Kalgo",
+     "precision": "surrounding_area"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 28,
+     "injured": 11,
+     "kidnapped": 59,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://saharareporters.com/2026/12/22/least-28-villagers-killed-59-abducted-while-gathering-firewood-zamfara-says-amnesty",
+      "title": "At least 28 villagers killed, 59 abducted while gathering firewood in Zamfara, says Amnesty",
+      "publisher": "SaharaReporters",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     },
+     {
+      "url": "https://www.thecable.ng/gunmen-kill-24-villagers-abduct-over-40-in-zamfara-niger-state-attacks/",
+      "title": "Gunmen kill 24 villagers, abduct over 40 in Zamfara, Niger state attacks",
+      "publisher": "TheCable",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     },
+     {
+      "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+      "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "casualtyMeta": {
+     "killed": {
+      "precision": "range",
+      "min": 28,
+      "max": null
+     },
+     "injured": {
+      "precision": "range",
+      "min": 11,
+      "max": null
+     },
+     "kidnapped": {
+      "precision": "range",
+      "min": 59,
+      "max": null
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://saharareporters.com/2026/12/22/least-28-villagers-killed-59-abducted-while-gathering-firewood-zamfara-says-amnesty",
+     "quote": "in which at least 28 villagers were reportedly killed and more than 11 others wounded while gathering firewood"
+    },
+    {
+     "url": "https://www.thecable.ng/gunmen-kill-24-villagers-abduct-over-40-in-zamfara-niger-state-attacks/",
+     "quote": "gunmen riding motorcycles killed 24 villagers and injured 11 others who were gathering firewood along the Kunchin-Kalgo route in Tsafe LGA on Monday"
+    },
+    {
+     "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+     "quote": "have been reportedly killed by bandits in Kuncin Kalgo village, Tsafe Local Government Area of Zamfara State"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Bandits abduct at least 39 people, mostly wedding guests, in Mariga, Niger",
+    "description": "Gunmen on motorcycles raided Unguwan Dogo Danga in Mariga LGA on Monday evening while a wedding was taking place and took away dozens of residents and guests.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "invaded the community in large numbers around 5pm on Monday, December 21, 2026",
+    "location": {
+     "state": "Niger",
+     "lga": "Mariga",
+     "town": "Unguwan Dogo Danga",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 39,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+      "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     },
+     {
+      "url": "https://www.thecable.ng/gunmen-kill-24-villagers-abduct-over-40-in-zamfara-niger-state-attacks/",
+      "title": "Gunmen kill 24 villagers, abduct over 40 in Zamfara, Niger state attacks",
+      "publisher": "TheCable",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "casualtyMeta": {
+     "kidnapped": {
+      "precision": "range",
+      "min": 39,
+      "max": null
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+     "quote": "bandits have reportedly kidnapped dozens of wedding guests at Unguwan-Dogo-Danga, an agrarian community in Mariga LGA of Niger State"
+    },
+    {
+     "url": "https://www.thecable.ng/gunmen-kill-24-villagers-abduct-over-40-in-zamfara-niger-state-attacks/",
+     "quote": "gunmen on motorcycles invaded Dogo Danga village on Monday evening and abducted more than 40 people, including guests at a wedding"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Bandits kill three and abduct more than 20 in Sabon Garin, Kaura Namoda",
+    "description": "Suspected bandits raided Sabon Garin in Kaura Namoda town on Monday night, killing three people and taking away more than 20, mainly women.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The attack occurred Monday night, according to local sources in the community",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Kaura Namoda",
+     "town": "Sabon Garin",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 3,
+     "injured": null,
+     "kidnapped": 20,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://blueprint.ng/zamfara-bandits-kill-3-abduct-over-20-in-kaura-namoda/",
+      "title": "Zamfara: Bandits kill 3, abduct over 20 in Kaura Namoda",
+      "publisher": "Blueprint",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "casualtyMeta": {
+     "kidnapped": {
+      "precision": "range",
+      "min": 20,
+      "max": null
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/zamfara-bandits-kill-3-abduct-over-20-in-kaura-namoda/",
+     "quote": "Suspected bandits have invaded Sabon Garin Kaura Namoda in Kaura Namoda local government headquarters of Zamfara state, killing three people and abducting more than 20 others"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Two killed as political thugs clash with vigilantes at APC rally in Kagara",
+    "description": "Suspected political thugs and local vigilantes clashed at an APC governorship rally in Kagara. Police confirmed two dead and one other wounded by gunfire; some witnesses gave higher tolls of four to six.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident occurred at about 1pm on Tuesday, December 22, 2026",
+    "location": {
+     "state": "Niger",
+     "lga": "Rafi",
+     "town": "Kagara",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": 2,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/3-die-during-rally-in-niger-cross-river/",
+      "title": "3 die during rally in Niger, Cross River",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     },
+     {
+      "url": "https://tribuneonlineng.com/two-killed-others-wounded-as-vigilante-hoodlums-clash-at-apc-rally-in-niger/",
+      "title": "Two killed, others wounded as vigilante, hoodlums clash at APC rally in Niger",
+      "publisher": "Tribune Online",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": [
+     "political-violence"
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/3-die-during-rally-in-niger-cross-river/",
+     "quote": "Two persons have lost their lives in a violent clash between suspected political thugs and vigilantes during APC Governorship rally on Tuesday in Kagara"
+    },
+    {
+     "url": "https://tribuneonlineng.com/two-killed-others-wounded-as-vigilante-hoodlums-clash-at-apc-rally-in-niger/",
+     "quote": "The suspects were taken to General Hospital, Kagara, where two died, while one was referred to another hospital"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen kill travellers and burn vehicle between Wawa and Lumma, Borgu",
+    "description": "Gunmen attacked a commercial vehicle travelling between Wawa and Lumma on Thursday evening, killing several passengers including a woman and a young child, and set it on fire. The exact toll was not established.",
+    "date": "2026-12-17",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Gunmen on Thursday evening burned a vehicle and killed several passengers",
+    "location": {
+     "state": "Niger",
+     "lga": "Borgu",
+     "town": "Wawa-Lumma road",
+     "precision": "surrounding_area"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 4,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://gazettengr.com/gunmen-ambush-travellers-kill-several-people-burn-vehicle-in-niger/",
+      "title": "Gunmen ambush travellers, kill several people, burn vehicle in Niger",
+      "publisher": "Peoples Gazette",
+      "publishedAt": "2026-12-19T12:00:00Z"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": [],
+    "casualtyMeta": {
+     "killed": {
+      "precision": "range",
+      "min": 4,
+      "max": null
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://gazettengr.com/gunmen-ambush-travellers-kill-several-people-burn-vehicle-in-niger/",
+     "quote": "Gunmen on Thursday evening burned a vehicle and killed several passengers travelling between Wawa and Lumma communities in Borgu council area"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Bandits kill one and abduct 10 in Kafarma A, Kagarko",
+    "description": "Armed bandits raided Kafarma A, an outstation of a Catholic parish in Kagarko LGA, around 1am, killing one person, injuring another and abducting 10 residents, according to the parish priest.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "In the early hours of Tuesday, 22nd December, 2026, at approximately 1:00 a.m., armed bandits invaded the community",
+    "location": {
+     "state": "Kaduna",
+     "lga": "Kagarko",
+     "town": "Kafarma A",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": 10,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://newtelegraphng.com/bandits-kill-1-abduct-10-catholic-outstation-worshippers-in-kaduna-midnight-raid/",
+      "title": "Bandits kill 1, abduct 10 Catholic outstation worshippers in Kaduna midnight raid",
+      "publisher": "New Telegraph",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://newtelegraphng.com/bandits-kill-1-abduct-10-catholic-outstation-worshippers-in-kaduna-midnight-raid/",
+     "quote": "ten persons were abducted, one person was killed, and another person sustained injuries during the attack"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Residents repel bandit attack on Alkammu, Wurno; four feared dead",
+    "description": "Bandits attacked Alkammu around 10pm and fought residents and vigilantes for hours. A resident was shot dead, others were hurt, and vigilantes reportedly killed three of the attackers.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The bandits reportedly stormed the community around 10pm on Tuesday",
+    "location": {
+     "state": "Sokoto",
+     "lga": "Wurno",
+     "town": "Alkammu",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 4,
+     "injured": 3,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/3-bandits-vigilante-feared-killed-as-sokoto-residents-repel-attack/",
+      "title": "3 bandits, vigilante feared killed as Sokoto residents repel attack",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/3-bandits-vigilante-feared-killed-as-sokoto-residents-repel-attack/",
+     "quote": "Three suspected bandits and a member of a local vigilante group were feared killed when residents of Alkammu community in Wurno Local Government Area of Sokoto State repelled an attack"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunfire disrupts NDC governorship rally in Nsukka, Enugu",
+    "description": "Gunmen fired during an NDC governorship campaign rally near St. Theresa's school in Nsukka, scattering supporters. Police reported no casualty and opened an investigation.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "where the party was holding its campaign rally on Tuesday, December 22, 2026",
+    "location": {
+     "state": "Enugu",
+     "lga": "Nsukka",
+     "town": "Nsukka",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": 0,
+     "injured": 0,
+     "kidnapped": 0,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://thesun.ng/enugu-cp-orders-probe-into-shooting-that-disrupted-ndc-rally/",
+      "title": "Enugu CP orders probe into shooting that disrupted NDC rally",
+      "publisher": "The Sun",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     },
+     {
+      "url": "https://saharareporters.com/2026/12/22/gunmen-open-fire-ndc-governorship-rally-enugu-candidate-ohaa-accuses-governor-mbah-apc",
+      "title": "Gunmen open fire at NDC governorship rally in Enugu",
+      "publisher": "SaharaReporters",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": [
+     "political-violence"
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://thesun.ng/enugu-cp-orders-probe-into-shooting-that-disrupted-ndc-rally/",
+     "quote": "has ordered a thorough investigation into a shooting incident that disrupted the National Democratic Congress (NDC) campaign rally in Nsukka"
+    },
+    {
+     "url": "https://saharareporters.com/2026/12/22/gunmen-open-fire-ndc-governorship-rally-enugu-candidate-ohaa-accuses-governor-mbah-apc",
+     "quote": "disrupted a governorship campaign rally of the Nigeria Democratic Congress (NDC) at St. Theresa"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen kill Go-Round community chairman Zik Nwaikiri in Omoku",
+    "description": "Gunmen shot dead the chairman of Go-Round community in front of his hotel in Omoku, hours after he attended a political thanksgiving event. Police confirmed an investigation.",
+    "date": "2026-12-20",
+    "datePrecision": "exact_day",
+    "dateEvidence": "shot dead at about 7:45pm on Sunday",
+    "location": {
+     "state": "Rivers",
+     "lga": "Ogba/Egbema/Ndoni",
+     "town": "Omoku",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://leadership.ng/2027-gunmen-kill-community-leader-hours-after-attending-rainbow-coalition-event-in-rivers/",
+      "title": "Gunmen kill community leader hours after attending Rainbow Coalition event in Rivers",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://leadership.ng/2027-gunmen-kill-community-leader-hours-after-attending-rainbow-coalition-event-in-rivers/",
+     "quote": "Unknown gunmen on Sunday evening shot dead the chairman of Go-Round community in Omoku"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen shoot young man dead in Nyowii-Lueku, Khana",
+    "description": "Gunmen ambushed and shot dead Bariture Beka as he walked along a road in Nyowii-Lueku community on Saturday night. The Khana council chairman condemned the killing.",
+    "date": "2026-12-19",
+    "datePrecision": "exact_day",
+    "dateEvidence": "unknown gunmen on Saturday, shot dead a young man",
+    "location": {
+     "state": "Rivers",
+     "lga": "Khana",
+     "town": "Nyowii-Lueku",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://leadership.ng/2027-gunmen-kill-community-leader-hours-after-attending-rainbow-coalition-event-in-rivers/",
+      "title": "Gunmen kill community leader hours after attending Rainbow Coalition event in Rivers",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://leadership.ng/2027-gunmen-kill-community-leader-hours-after-attending-rainbow-coalition-event-in-rivers/",
+     "quote": "shot dead a young man, identified as Mr Bariture Beka, in Nyowii-Lueku Community, Khana local"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "One killed, one injured in cult clash at Igando carnival, Lagos",
+    "description": "Rival cult members fought with weapons at a carnival in the Isuti area of Igando; one was hacked to death and another injured. Police arrested one person.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "at a carnival in Lagos State’s Igando area on Monday",
+    "location": {
+     "state": "Lagos",
+     "lga": "Unknown",
+     "town": "Igando",
+     "precision": "exact"
+    },
+    "group": "Cultists",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://chronicle.ng/cultists-kill-one-injure-another-during-lago-clash/",
+      "title": "Cultists kill one, injure another during Lagos carnival clash",
+      "publisher": "Chronicle NG",
+      "publishedAt": "2026-12-23T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://chronicle.ng/cultists-kill-one-injure-another-during-lago-clash/",
+     "quote": "A clash by cultists has left one person dead and another injured at a carnival in Lagos State"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen posing as customers kill shop owner on Agbara-Lusada Road, Ogun",
+    "description": "Armed men pretending to be customers shot dead a boutique owner at Orita Edu as he was closing and took some clothing. Police confirmed the killing; a cult motive is not established.",
+    "date": "2026-12-18",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident reportedly occurred on Friday, December 18",
+    "location": {
+     "state": "Ogun",
+     "lga": "Unknown",
+     "town": "Orita Edu",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://remotv.com.ng/gunmen-kill-boutique-owner-along-agbara-lusada-road/",
+      "title": "Gunmen kill boutique owner along Agbara-Lusada Road",
+      "publisher": "REMO TV",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     },
+     {
+      "url": "https://www.tori.ng/news/329304/gunmen-pose-as-customers-shoot-ogun-shop-owner-dea.html",
+      "title": "Gunmen pose as customers, shoot Ogun shop owner dead",
+      "publisher": "Tori News",
+      "publishedAt": "2026-12-21T12:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://remotv.com.ng/gunmen-kill-boutique-owner-along-agbara-lusada-road/",
+     "quote": "has been shot dead by unidentified gunmen at Orita Edu, along the Agbara"
+    },
+    {
+     "url": "https://www.tori.ng/news/329304/gunmen-pose-as-customers-shoot-ogun-shop-owner-dea.html",
+     "quote": "A shop owner named Chukwudi has been shot and killed by armed men in the Orita Edu area"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Troops repel terrorist attack on base at Zangula-Kilba Junction, Gombi; 14 attackers killed",
+    "description": "Terrorists attacked a military forward operating base at Zangula-Kilba Junction in the early hours. The military said troops repelled them and killed 14 attackers.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the encounter occurred in the early hours of 22 December",
+    "location": {
+     "state": "Adamawa",
+     "lga": "Gombi",
+     "town": "Zangula-Kilba Junction",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": 14,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.premiumtimesng.com/news/top-news/934187-troops-repel-ambush-kill-14-terrorists-in-adamawa-official.html",
+      "title": "Troops repel ambush, kill 14 terrorists in Adamawa",
+      "publisher": "Premium Times",
+      "publishedAt": "2026-12-22T12:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.premiumtimesng.com/news/top-news/934187-troops-repel-ambush-kill-14-terrorists-in-adamawa-official.html",
+     "quote": "came under attack by terrorists. He said the troops swiftly repelled the attack with superior firepower, killing 14 terrorists"
+    }
+   ]
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2a77651fd1e74b1f684fd4",
+   "reason": "Later report names the village attacked",
+   "set": {
+    "location": {
+     "state": "Plateau",
+     "lga": "Barkin Ladi",
+     "town": "Shullum Ba'asin",
+     "precision": "exact"
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://leadership.ng/gunmen-kill-6-in-fresh-plateau-attack-despite-security-warning/",
+     "title": "Gunmen kill 6 in fresh Plateau attack despite security warning",
+     "publisher": "Leadership",
+     "publishedAt": "2026-12-23T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/gunmen-kill-6-in-fresh-plateau-attack-despite-security-warning/",
+     "quote": "Six persons have been killed in a fresh attack on Shullum Ba"
+    }
+   ]
+  },
+  {
+   "id": "6b29b329809f1a263c4f5a79",
+   "reason": "Report names the village attacked, Dzurok",
+   "set": {
+    "location": {
+     "state": "Adamawa",
+     "lga": "Michika",
+     "town": "Dzurok",
+     "precision": "exact"
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://dailytrust.com/boko-haram-kills-2-in-adamawa-community/",
+     "title": "Boko Haram kills 2 in Adamawa community",
+     "publisher": "Daily Trust",
+     "publishedAt": "2026-12-22T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/boko-haram-kills-2-in-adamawa-community/",
+     "quote": "during a midnight attack on Sunday by suspected Boko Haram terrorists in Dzurok village, Michika Local Government Area of Adamawa State"
+    }
+   ]
+  },
+  {
+   "id": "6b28697ce46c764abfcda42c",
+   "reason": "Name the village and replace a description that is raw page text",
+   "set": {
+    "location": {
+     "state": "Kogi",
+     "lga": "Lokoja",
+     "town": "Tsanawa",
+     "precision": "exact"
+    },
+    "description": "Suspected bandits attacked Tsanawa community in Kupa District, Lokoja LGA, around noon on Saturday 19 December, killing four people, injuring several others and rustling cattle."
+   },
+   "addSources": [
+    {
+     "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
+     "title": "Suspected bandits kill 4, abduct 4 others in Kogi",
+     "publisher": "Daily Trust",
+     "publishedAt": "2026-12-21T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
+     "quote": "attacked Tsanawa Community in Kupa District in Lokoja Local Government Area of Kogi State, killing four people and injuring several residents"
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": []
+}
