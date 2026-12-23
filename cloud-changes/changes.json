@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:27:15.921Z",
+  "generatedAt": "2026-12-23T21:28:53.457Z",
   "statesSearched": [
     "Adamawa",
     "Bauchi",
@@ -42,48 +42,6 @@
   "add": [
     {
       "candidate": {
-        "title": "Bandits abduct 11 people in Imara village, Mariga, Niger",
-        "description": "Residents said bandits invaded Imara village in Mariga LGA on Saturday and abducted 11 people. Police had not confirmed the report.",
-        "date": "2026-12-19",
-        "datePrecision": "exact_day",
-        "dateEvidence": "Residents said before the Monday attack, the bandits also invaded Imara village on Saturday and abducted 11 people.",
-        "location": {
-          "state": "Niger",
-          "lga": "Mariga",
-          "town": "Imara",
-          "precision": "exact"
-        },
-        "group": "Bandits",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": 11,
-          "displaced": null
-        },
-        "sources": [
-          {
-            "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
-            "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
-            "publisher": "Daily Trust",
-            "publishedAt": "2026-12-23T05:21:16Z"
-          }
-        ],
-        "status": "developing",
-        "tags": []
-      },
-      "quotes": [
-        {
-          "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
-          "quote": "Residents said before the Monday attack, the bandits also invaded Imara village on Saturday and abducted 11 people."
-        }
-      ],
-      "distinctFrom": [
-        "6b2b9b71f18f6aeacb318f7e",
-        "6b2ba26307f99c7b4ca59b06"
-      ]
-    },
-    {
-      "candidate": {
         "title": "Bandits abduct many residents of Kadago Gari, Mariga, Niger",
         "description": "Bandits attacked Kadago Gari village in the Ragada area of Mariga LGA on Sunday night and abducted many residents. No figure was given and police had not confirmed it.",
         "date": "2026-12-20",
@@ -121,57 +79,9 @@
       ],
       "distinctFrom": [
         "6b2b9b71f18f6aeacb318f7e",
-        "6b2ba26307f99c7b4ca59b06"
+        "6b2ba26307f99c7b4ca59b06",
+        "6b2c3cf19a29cb0e120e5f95"
       ]
-    },
-    {
-      "candidate": {
-        "title": "Gunmen attack Amaechi's convoy in Aluu, Rivers",
-        "description": "Gunmen opened fire on the convoy of ADC vice-presidential candidate Chibuike Amaechi at Aluu as he travelled to Isiokpo, shattering the rear windscreen of an SUV. He escaped unharmed. He blamed political opponents; police had not reacted at the time of the reports.",
-        "date": "2026-12-23",
-        "datePrecision": "exact_day",
-        "dateEvidence": "Gunmen on Wednesday opened fire on the convoy of the Vice presidential candidate of African Democratic Congress (ADC), Rt. Hon. Chibuike Amaechi, in Ikwerre Local Government Area of Rivers State.",
-        "location": {
-          "state": "Rivers",
-          "lga": "Ikwerre",
-          "town": "Aluu",
-          "precision": "exact"
-        },
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": null,
-          "displaced": null
-        },
-        "sources": [
-          {
-            "url": "https://dailytrust.com/gunmen-attack-amaechis-convoy-in-rivers/",
-            "title": "Gunmen attack Amaechi's convoy in Rivers",
-            "publisher": "Daily Trust",
-            "publishedAt": "2026-12-23T19:22:39Z"
-          },
-          {
-            "url": "https://thesun.ng/rivers-amaechi-escapes-death-as-gunmen-open-fire-on-convoy/",
-            "title": "Rivers: Amaechi escapes death as gunmen open fire on convoy",
-            "publisher": "The Sun",
-            "publishedAt": "2026-12-23T17:54:15Z"
-          }
-        ],
-        "status": "developing",
-        "tags": []
-      },
-      "quotes": [
-        {
-          "url": "https://dailytrust.com/gunmen-attack-amaechis-convoy-in-rivers/",
-          "quote": "Daily Trust gathered that the incident occurred at Aluu, as Amaechi was on his way to Isiokpo, headquarters of Ikwerre Local Government Area, for a political engagement."
-        },
-        {
-          "url": "https://thesun.ng/rivers-amaechi-escapes-death-as-gunmen-open-fire-on-convoy/",
-          "quote": "Amaechi escaped unharmed, but the rear windscreen of the SUV he was driving was damaged by bullets, as seen in the video."
-        }
-      ],
-      "distinctFrom": []
     }
   ]
 }
