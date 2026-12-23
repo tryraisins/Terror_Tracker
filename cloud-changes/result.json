@@ -1,28 +1,21 @@
 {
   "mode": "apply",
-  "finishedAt": "2026-12-23T21:26:44.779Z",
+  "finishedAt": "2026-12-23T21:28:25.811Z",
   "activeBefore": 1244,
-  "activeAfter": 1244,
+  "activeAfter": 1246,
   "errors": 0,
   "applied": {
-    "deleted": [
-      "6b2b03fd74bedc0bf78e5bba"
-    ],
+    "deleted": [],
     "merged": [],
-    "updated": [
-      "6b2ba26507f99c7b4ca59b0b",
-      "6b29b321809f1a263c4f5a70",
-      "6b2b9b71f18f6aeacb318f7e",
-      "6b2a77661fd1e74b1f684fd6",
-      "6b2b9b8ef18f6aeacb318f9f",
-      "6b2b9bfbf2642845b275bfde",
-      "6b29b313809f1a263c4f5a64",
-      "6b2ba383bfabf8758a0ca5cd"
-    ],
+    "updated": [],
     "added": [
       {
-        "id": "6b2c3c93bd6430985c937be4",
-        "title": "Thugs attack PDP campaign venue in Wannune, Tarka, Benue"
+        "id": "6b2c3cf19a29cb0e120e5f95",
+        "title": "Bandits abduct 11 people in Imara village, Mariga, Niger"
+      },
+      {
+        "id": "6b2c3cf89a29cb0e120e5f9c",
+        "title": "Gunmen attack Amaechi's convoy in Aluu, Rivers"
       }
     ],
     "matched": []
@@ -30,20 +23,9 @@
   "skipped": [
     {
       "op": "add",
-      "title": "Bandits abduct 11 people in Imara village, Mariga, Niger",
-      "existingId": "6b2b9b71f18f6aeacb318f7e",
-      "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
-    },
-    {
-      "op": "add",
       "title": "Bandits abduct many residents of Kadago Gari, Mariga, Niger",
-      "existingId": "6b2b9b71f18f6aeacb318f7e",
-      "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
-    },
-    {
-      "op": "add",
-      "title": "Gunshots fired at Amaechi's convoy in Aluu, Rivers",
-      "reason": "outside scope: no specific violent incident or abduction event in the source narrative"
+      "existingId": "6b2c3cf19a29cb0e120e5f95",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     }
   ]
 }
