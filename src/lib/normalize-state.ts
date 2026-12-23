@@ -11,8 +11,6 @@ const CANONICAL_STATES = [
   "Plateau", "Rivers", "Sokoto", "Taraba", "Yobe", "Zamfara",
 ] as const;
 
-export type NigerianState = (typeof CANONICAL_STATES)[number];
-
 /** Lowercase lookup map for fast matching */
 const STATE_LOOKUP = new Map<string, string>(
   CANONICAL_STATES.map((s) => [s.toLowerCase(), s]),

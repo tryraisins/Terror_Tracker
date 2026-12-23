@@ -88,21 +88,6 @@ export function locationLabel(location: IncidentRecord["location"], compact = fa
   return compact ? [known[0], state].filter(Boolean).join(", ") : [...known, state].filter(Boolean).join(" - ");
 }
 
-export function locationPrecisionLabel(location: IncidentRecord["location"]) {
-  switch (location.precision || "exact") {
-    case "surrounding_area":
-      return "surrounding area";
-    case "approximate_lga":
-      return "approximate LGA";
-    case "approximate_state":
-      return "state-level";
-    case "unknown":
-      return "location uncertain";
-    default:
-      return "exact location";
-  }
-}
-
 export function displayValue(
   value: number | null | undefined,
   zeroLabel = "No reported impact",
@@ -123,16 +108,6 @@ export function displayValue(
   if (estimate == null) return "Unknown";
   if (estimate === 0) return zeroLabel;
   return estimate.toLocaleString("en-NG");
-}
-
-export function casualtyDetail(value: number | null | undefined, meta?: CasualtyCountMetadata) {
-  if (meta?.precision === "range" && meta.max == null) return "minimum reported count";
-  if (meta?.precision === "range") return "reported range";
-  if (meta?.precision === "estimate") return "estimated figure";
-  if (meta?.precision === "exact") return "exact reported figure";
-  if (meta?.precision === "not_reported" || value === 0) return "not reported for this impact";
-  if (value == null) return "impact reported; figure unknown";
-  return "reported figure";
 }
 
 export function impactParts(casualties: IncidentRecord["casualties"], casualtyMeta?: CasualtyMetadata) {
