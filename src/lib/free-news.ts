@@ -11,7 +11,7 @@ import {
 import { normalizeStateName, VALID_STATE_NAMES } from "./normalize-state";
 import { screenIncidentCandidate } from "./incident-scope";
 import { assertActiveAttackDateIntegrity, parseIncidentDate } from "./attack-data-integrity";
-import { articleParagraphs, decodeHtml } from "./article-body";
+import { ARTICLE_CONTAINER, articleParagraphs, decodeHtml } from "./article-body";
 import { getVerifiedNewsFeeds, type RegisteredNewsFeed } from "./news-source-registry";
 import type { IncidentDatePrecision } from "./incident-date";
 
@@ -112,7 +112,8 @@ export function extractArticleParts(html: string, fallbackTitle: string): { titl
   const lead = `${title}. ${description}. ${articleLead(paragraphs)}`.slice(0, 6000);
   // Body paragraphs only: the title and description are part of the identity hash,
   // so anything that quotes them would be quoting the match back at itself.
-  const body = articleText(paragraphs);
+  // A named article element holds the article only, so a long one is kept whole.
+  const body = ARTICLE_CONTAINER.test(html) ? paragraphs.join(" ").slice(0, 20000) : articleText(paragraphs);
   const text = `${lead}. ${body}`;
   return { title, description, lead, text, body };
 }

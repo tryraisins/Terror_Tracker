@@ -1,5 +1,13 @@
 # Project Handoff
 
+## Daily Trust articles are read whole, 2026-12-23
+
+- **Cause.** Some Daily Trust stories are pasted in as nested `<div>`s, so only the bold lead came through. Separately, the 18-paragraph cap cut 12 of 60 sampled Daily Trust articles short.
+- **Fix** (`src/lib/article-body.ts`, `containerParagraphs`). On a page with `<article class="… article__body">`, every text block in that element is the body, whatever its tag, with no paragraph cap (20,000 characters in `fetchArticleText`). Removed: the sponsored-link advert box, the WhatsApp promo (a link wrapping a paragraph), related-headline lists, "Read also:" lines, figures and headings.
+- **Sample.** 60 Daily Trust pages: 15 changed; only the WhatsApp promo was removed (3 pages) and all added text was read. 172 pages from other publishers cited in `attacks` (read-only): none changed; none has that element.
+- **Proof.** `npx tsx scratch/dailytrust/e2e.ts --live` (saved and live pages, synthetic cases, real `fetchArticleText` and the `read-article.ts` CLI): 29/29, was 10/29 before the fix; `scratch/dailytrust/report.md`. `scratch/body-end/e2e.ts` 53/53, `scratch/lead-extraction/e2e.ts` 19/22 as before. Also copied to the main checkout on this machine.
+- **Note.** The CLI still prints only the first 6,000 characters, so a quote from late in a long article has to be copied from the page. Records citing Daily Trust were not re-read; no database record was changed.
+
 ## Article body now ends where the article ends, 2026-12-23
 
 - **Cause.** The body was the first 18 `<p>` blocks of 40+ characters anywhere on the page, so short articles took in footers, sign-up forms, comments and other stories' headlines, and a quote about a different attack could verify.
