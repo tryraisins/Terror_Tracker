@@ -14,6 +14,10 @@
  * - The body ends where the article ends. That is the close of the element that
  *   holds its prose, so inline ads and "read also" boxes do not end it early.
  *   Page furniture and headlines that link to other stories are never prose.
+ *
+ * Daily Trust is the exception: its template names the article element, and text
+ * pasted into it can be all <div>s. Everything in that element is read, however
+ * it is tagged and however long, except adverts and headlines.
  */
 
 const MAX_PARAGRAPHS = 18;
@@ -31,6 +35,8 @@ const FURNITURE_TAGS = new Set(["aside", "dialog", "footer", "nav"]);
 /** Class and id words for page furniture. Narrow on purpose: "share" and "sidebar" turn up on article wrappers ("no-share", "has-sidebar"). */
 const FURNITURE_NAME = /comment|newsletter|subscri|copy[-_]?right|footer|related|read[-_]?(?:also|als|more)|call_to_action|promo|author[-_]?(?:box|bio|info|profile)|authors-boxes|saboxplugin|after[-_]content|disclaim/i;
 const OTHER_STORY_LABEL = /^(?:read also|also read|see also)\s*[:|–—-]/i;
+/** The start tag of Daily Trust's article element. */
+export const ARTICLE_CONTAINER = /<article\b[^>]*\sclass\s*=\s*["'][^"'>]*(?<![\w-])article__body(?![\w-])[^>]*>/i;
 
 type Block = { at: number; tag: string; inParagraph: boolean; text: string };
 type Element = { tag: string; at: number; end: number; closed: boolean; names: string[]; parent: Element | null };
@@ -45,6 +51,8 @@ export function decodeHtml(value: string): string {
 
 const bare = (value: string) => value.toLowerCase().replace(/&#?\w+;/g, " ").replace(/[^\p{L}\p{N}]/gu, "");
 const words = (value: string) => new Set(value.toLowerCase().replace(/&#?\w+;/g, " ").match(/[\p{L}\p{N}]{3,}/gu) || []);
+/** A standfirst often has no full stop, and evidence is checked sentence by sentence. */
+const asSentence = (text: string) => (/[.!?…:”"’']$/.test(text) ? text : `${text}.`);
 
 function opensWith(descriptions: string[], text: string): boolean {
   const found = bare(text);
@@ -118,15 +126,19 @@ function walk(markup: string): { blocks: Block[]; elements: Element[]; paragraph
   return { blocks, elements, paragraphElements };
 }
 
+/** A "read also" line, a bare link or an advert, judged by its own words. */
+function isPointer(inner: string, text: string): boolean {
+  // An unclosed <p> can take in many real paragraphs; a phrase in one must not drop them all.
+  const short = text.length < 400;
+  if (short && OTHER_STORY_LABEL.test(text)) return true;
+  if (!/<a\b/i.test(inner)) return false;
+  const unlinked = decodeHtml(inner.replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, " "));
+  return !/[\p{L}\p{N}]{2}/u.test(unlinked) || (short && /\bclick here\b/i.test(text));
+}
+
 /** A paragraph that is a way to another story, or an advert, and not part of this one. */
 function pointsElsewhere(markup: string, paragraph: Paragraph): boolean {
-  // An unclosed <p> can take in many real paragraphs; a phrase in one must not drop them all.
-  const short = paragraph.text.length < 400;
-  if (short && OTHER_STORY_LABEL.test(paragraph.text)) return true;
-  if (/<a\b/i.test(paragraph.inner)) {
-    const unlinked = decodeHtml(paragraph.inner.replace(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi, " "));
-    if (!/[\p{L}\p{N}]{2}/u.test(unlinked) || (short && /\bclick here\b/i.test(paragraph.text))) return true;
-  }
+  if (isPointer(paragraph.inner, paragraph.text)) return true;
   return /<a\b[^>]*>\s*$/i.test(markup.slice(Math.max(0, paragraph.at - 600), paragraph.at)) &&
     /^\s*(?:<\/p\s*>)?\s*<\/a\b/i.test(markup.slice(paragraph.end, paragraph.end + 100));
 }
@@ -254,6 +266,47 @@ function articleOnly(
   return { source: `${source}</p>`, isProse };
 }
 
+/** The text of Daily Trust's article element, block by block; null on any other page. */
+function containerParagraphs(markup: string, elements: Element[]): string[] | null {
+  const open = markup.match(ARTICLE_CONTAINER);
+  if (!open) return null;
+  const start = open.index! + open[0].length;
+  // The next close, not the matching one: pasted markup leaves stray </div>s that upset nesting.
+  const end = markup.indexOf("</article", start);
+  if (end < 0) return null;
+  const inside = markup.slice(0, end);
+  const found = (pattern: RegExp) => [...inside.matchAll(pattern)]
+    .filter((match) => match.index >= start)
+    .map((match) => ({ at: match.index, end: match.index + match[0].length }));
+
+  // An advert is a link wrapped round whole paragraphs, or the box around a sponsored link.
+  const wrappingLinks = found(/<a\b[^>]*\shref\s*=[^>]*>(?:(?!<a\b)[\s\S])*?<\/a\s*>/gi)
+    .filter((link) => /<(?:p|div|h[1-6])\b/i.test(inside.slice(link.at, link.end)));
+  const sponsoredBoxes = found(/<a\b[^>]*\srel\s*=\s*["'][^"']*\bsponsored\b[^>]*>/gi).flatMap((link) =>
+    elements.filter((element) => element.tag === "div" && element.at >= start && element.at < link.at && link.at < element.end).slice(-1));
+  const furniture = elements.filter((element) => element.at >= start && element.at < end &&
+    (FURNITURE_TAGS.has(element.tag) || element.names.some((name) => FURNITURE_NAME.test(name))));
+  // Whatever holds most of the text is the article, however it looks.
+  const total = decodeHtml(inside.slice(start)).length;
+  const adverts = [...wrappingLinks, ...sponsoredBoxes, ...furniture]
+    .filter((range) => decodeHtml(inside.slice(range.at, range.end)).length < total / 2);
+
+  const source = blank(inside, [...adverts, ...found(/<(figure|h[1-6])\b[\s\S]*?<\/\1\s*>/gi)]);
+  const paragraphs = source.slice(start)
+    .split(new RegExp(`<\\/?(?:${BLOCK_TAGS}|li|t[dhr])\\b[^>]*>`, "i"))
+    .map((inner) => ({ inner, text: decodeHtml(inner) }))
+    .filter(({ inner, text }) => text.length >= MIN_PARAGRAPH_LENGTH && !isPointer(inner, text))
+    .map(({ text }) => text);
+  if (!paragraphs.length) return null;
+
+  // The template's standfirst sits above the article element.
+  const standfirst = decodeHtml(markup.slice(0, start).match(/<p\b[^>]*\sclass\s*=\s*["']excerpt["'][^>]*>([\s\S]*?)<\/p>/i)?.[1] || "");
+  if (standfirst.length >= MIN_PARAGRAPH_LENGTH && !bare(paragraphs.join(" ")).includes(bare(standfirst))) {
+    paragraphs.unshift(asSentence(standfirst));
+  }
+  return paragraphs;
+}
+
 /** The article's paragraphs in page order, lead included. */
 export function articleParagraphs(html: string, title: string, descriptions: string[]): string[] {
   const paragraph = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
@@ -262,6 +315,8 @@ export function articleParagraphs(html: string, title: string, descriptions: str
   const headline = headlineOffset(markup, title);
   const afterHeadline = (source: string) => paragraphsIn(source, CLOSED_PARAGRAPH).filter((found) => found.at > (headline ?? -1));
   const { blocks, elements, paragraphElements } = walk(markup);
+  const contained = containerParagraphs(markup, elements);
+  if (contained) return contained;
   const { source, isProse } = articleOnly(html, markup, headline, elements, paragraphElements, afterHeadline(markup));
   let selected = paragraphsIn(source, paragraph).filter(isProse).slice(0, MAX_PARAGRAPHS);
   if (headline === null) return selected.map((found) => found.text);
@@ -292,8 +347,7 @@ export function articleParagraphs(html: string, title: string, descriptions: str
     block.text.length >= MIN_LEAD_LENGTH && opensWith(descriptions, block.text) &&
     !bare(title).startsWith(bare(block.text)) && !read.includes(bare(block.text)));
   if (lead) {
-    // A standfirst often has no full stop, and evidence is checked sentence by sentence.
-    const text = /[.!?…:”"’']$/.test(lead.text) ? lead.text : `${lead.text}.`;
+    const text = asSentence(lead.text);
     selected = [...selected, { at: lead.at, end: lead.at, inner: text, text }].sort((a, b) => a.at - b.at);
   }
   return selected.map((paragraph) => paragraph.text);
