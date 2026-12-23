@@ -1,5 +1,14 @@
 # Project Handoff
 
+## The server's post-scan queue drain is removed, 2026-12-24
+
+- **Cause.** `run-scan.sh` ran `drain-duplicate-queue.ts --apply` after every scan, and it wrote with no working model. A failed claim extraction returns empty claims and a failed identity check returns `review_required`, so `adjudicate-backfill.ts` decided from place and date alone: `promote` (insert), `same_event` (attach and resolve), or, on a toll conflict, dismiss. A lead with no record nearby is promoted without any model call.
+- **Choice.** The step is removed from `deploy/run-scan.sh`. A model pre-check would not cover a failure halfway through, or the verdicts that never ask the model, and a per-row fix means changing three scripts and deploying an image. Timers, the scan and the drain scripts' behaviour are unchanged; the drain can still be run by hand and is just as unsafe there.
+- **Proof.** `npx tsx scratch/e2e-drain-off/run.ts` (the real `run-scan.sh` with stub `docker` and `flock`, so the real drain, adjudicator, applier and promote scripts run; disposable database; model answering 402; no model or publisher request): 22/22. The script from `27512df` promoted, attached and dismissed; this one leaves the database byte-identical on daily, weekly and failed-scan runs. `tsc` and focused ESLint pass; `npm run build` was not run (it cannot resolve `next` in a git worktree, and no app file changed). `scratch/` is gitignored; `scratch/e2e-drain-off/` is also copied to the main checkout.
+- **Not live until copied by hand.** Merging builds and deploys images, which does not touch `/srv/terror-tracker/run-scan.sh`. Compare the host's copy with the repository's, then replace it (mode 755). It takes effect at the next slot; until then the drain runs after every scan.
+- **Effect.** Held duplicate leads stay pending on the server side. The cloud scan takes them over once PR 20 is merged.
+- **Record `6b2b03fd74bedc0bf78e5bba`** (Niger, 500 worshippers, dated 17 December), which this drain inserted, was an old event: the [cited article](https://allafrica.com/stories/202612180140.html) says the abduction was on 21 August and that the governor admitted it on 17 December. The cloud scan soft-deleted it at 21:25 UTC on 23 December, and the August attack is on record as `6a92aa01a9b079ce76311133` (500 abducted; the article also cites a community list of 547). Neither record was edited here.
+
 ## A zero needs a quote before the page says "no one was", 2026-12-23
 
 - **Cause.** The collector stores 0 with precision `not_reported` when a source says nothing, and `impactFigure` (`src/lib/incident-copy.ts`) worded that as "The reports say no one was …".
