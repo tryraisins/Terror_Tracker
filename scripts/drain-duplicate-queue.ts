@@ -1,7 +1,9 @@
 /**
- * Automatic duplicate-queue pass. Runs after a scan so held leads do not
- * accumulate: export the pending held duplicate leads, adjudicate them against
- * the stored record they collided with, then apply the decisions.
+ * Duplicate-queue pass: export the pending held duplicate leads, adjudicate
+ * them against the stored record they collided with, then apply the decisions.
+ *
+ * Nothing schedules it. When model calls fail it still inserts, attaches and
+ * dismisses, so do not run it with `--apply` unless the model is answering.
  *
  * Bounded on purpose: `--limit` caps how many rows one run touches, because
  * each row costs two article fetches and a model call. Anything it cannot
