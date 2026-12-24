@@ -1,0 +1,457 @@
+{
+ "generatedAt": "2026-12-24T21:16:57Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara",
+  "FCT"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Armed men kill two vigilante youths in Alaglanu, Otukpo",
+    "description": "Suspected armed herders attacked Alaglanu community in Ugboju-Icho Ward, Otukpo LGA, on Wednesday night and killed two young members of a local vigilante group. The state police commissioner confirmed the deaths.",
+    "date": "2026-12-23",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident occurred on Wednesday night",
+    "location": {
+     "state": "Benue",
+     "lga": "Otukpo",
+     "town": "Alaglanu",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/suspected-herders-kill-two-vigilante-youths-in-benue/",
+      "title": "Suspected herders kill two vigilante youths in Benue",
+      "publisher": "Tribune Online"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/suspected-herders-kill-two-vigilante-youths-in-benue/",
+     "quote": "Suspected Fulani herdsmen have killed two youths, who were members of a local vigilante group, during a fresh attack on Alaglanu community in Ugboju-Icho Ward of Otukpo Local Government Area of Benue State."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Six soldiers and CJTF members injured in IED ambush at Ali-Gambari, Monguno",
+    "description": "Three improvised explosive devices exploded along the Monguno-Maiduguri road at Ali-Gambari on 23 December and troops then repelled a suspected ambush. Four soldiers and two Civilian Joint Task Force members were reported injured.",
+    "date": "2026-12-23",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident happened on December 23",
+    "location": {
+     "state": "Borno",
+     "lga": "Monguno",
+     "town": "Ali-Gambari",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": null,
+     "injured": 6,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.bizinsider.org/six-injured-as-troops-foil-terrorist-ambush-in-borno/",
+      "title": "Six injured as troops foil terrorist ambush in Borno",
+      "publisher": "BizInsider",
+      "publishedAt": "2026-12-24T18:44:06Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.bizinsider.org/six-injured-as-troops-foil-terrorist-ambush-in-borno/",
+     "quote": "four soldiers and two members of the Civilian Joint Task Force, CJTF, sustained injuries during the incident."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Armed men attack Gidan Miko village, Sabon Birni; troops rescue two abducted",
+    "description": "An army operational report says troops of 13 Battalion responded to an attack on Gidan Miko village in Sabon Birni LGA on 21 December, exchanged fire with the attackers and rescued two people who had been kidnapped.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "responded to a terrorist attack on Gidan Miko village in Sabon Birni Local Government Area of Sokoto on Dec. 21",
+    "location": {
+     "state": "Sokoto",
+     "lga": "Sabon Birni",
+     "town": "Gidan Miko",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 2,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailynigerian.com/troops-rescue-victims/",
+      "title": "Troops rescue 7 victims, neutralise 3 terrorists in fresh operations",
+      "publisher": "Daily Nigerian",
+      "publishedAt": "2026-12-24T14:55:21Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailynigerian.com/troops-rescue-victims/",
+     "quote": "troops of 13 Battalion responded to a terrorist attack on Gidan Miko village in Sabon Birni Local Government Area of Sokoto on Dec. 21."
+    }
+   ]
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2c3cf89a29cb0e120e5f9c",
+   "reason": "ADC reports a police officer in the security detail was shot",
+   "set": {
+    "casualties": {
+     "injured": 1
+    }
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/23/rivers-adc-alleges-attack-on-amaechi-says-security-aide-shot",
+     "quote": "He also alleged that a police officer attached to Amaechi\u2019s security detail, identified as Donald Pedro, was shot and was receiving treatment at a DSS office in Port Harcourt. According to Enyi, the security operatives pursued Amaechi towards Omagwa and"
+    }
+   ]
+  },
+  {
+   "id": "6b29b311809f1a263c4f5a60",
+   "reason": "Second outlet confirms the Gambus Kasuwa killings",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack",
+     "title": "Pregnant woman, family members killed in fresh Plateau attack",
+     "publisher": "Daily Trust"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack",
+     "quote": "A pregnant woman and two other others have been killed while one other person sustained injuries in Gambus Kasuwa community of Mangu local government area of Plateau state. They were murdered when gunmen invaded the herding community located near a boarder"
+    }
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "row": "6b2a5b8ab4d156070ca0c8dc",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Same day and the two Bokkos ambush sites (Horop road and Kaban road) already recorded.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/three-farmers-killed-in-fresh-attack-on-plateau-community",
+     "quote": "the first attack occurred at about 9:30 a.m. along the Bokkos-Horop Road, while another incident was recorded at Nina, along the route to Kaban, at about 11:30 a.m. Giving further details, Ronbuk said survivors reported that several armed men ambushed them at"
+    }
+   ]
+  },
+  {
+   "row": "6b2a5b89b4d156070ca0c8d9",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack on 21 December that is already recorded.",
+   "quotes": [
+    {
+     "url": "https://nigerianeye.com/2026/12/five-suspected-bandits-killed-as-sokoto.html",
+     "quote": "The incident occurred on Monday, December 21, 2026, when the attackers reportedly invaded the community at about 9 a.m., triggering a confrontation that lasted nearly an hour. The councillor representing the area, Abubakar Muhammad, confirmed the incident,"
+    }
+   ]
+  },
+  {
+   "row": "6b2a5914b4d156070ca0c44a",
+   "case": "same_event",
+   "record": "6b188f7dcdf8d03dcc4a1714",
+   "note": "Same Gidan Bango and Yantabau night raid in Wurno already recorded.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/bandits-kill-two-abduct-villagers-in-sokoto",
+     "quote": "Suspected bandits have killed two persons, injured two others and abducted some villagers in a renewed attack on two communities in Wurno Local Government Area of Sokoto State. The affected communities are Yantabau and Gidan Bango, where the attackers"
+    }
+   ]
+  },
+  {
+   "row": "6b29b338b4d156070c9fe55a",
+   "case": "same_event",
+   "record": "6b29b311809f1a263c4f5a60",
+   "note": "Same Gambus Kasuwa killings of 20 December already recorded.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack",
+     "quote": "A pregnant woman and two other others have been killed while one other person sustained injuries in Gambus Kasuwa community of Mangu local government area of Plateau state. They were murdered when gunmen invaded the herding community located near a boarder"
+    }
+   ]
+  },
+  {
+   "row": "6b29b337b4d156070c9fe557",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack on 21 December that is already recorded.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747925-sokoto-attack-residents-kill-suspected-bandits-recover-motorcycles",
+     "quote": "The councillor representing the area, Abubakar Muhammad, said the attackers arrived at around 9am and were met with armed resistance from local residents. The confrontation lasted close to an hour before the bandits withdrew. Six motorcycles were recovered"
+    }
+   ]
+  },
+  {
+   "row": "6b29b337b4d156070c9fe556",
+   "case": "same_event",
+   "record": "6b25bec1f56e3ef6075f5d10",
+   "note": "Same killing of the NURTW Apomu branch chairman already recorded.",
+   "quotes": [
+    {
+     "url": "https://pmnewsnigeria.com/2026/12/18/nurtw-branch-chairman-killed-in-osun-park-attack",
+     "quote": "The Chairman of the National Union of Road Transport Workers (NURTW), Apomu branch in Isokan Local Government Area of Osun State, Kazeem Ahmed, popularly known as Omo Kekere, was on Thursday killed by yet-to-be-identified gunmen. One other person, identified"
+    }
+   ]
+  },
+  {
+   "row": "6b29b335b4d156070c9fe54e",
+   "case": "same_event",
+   "record": "6b231c974c9f17d5c50ecfb0",
+   "note": "Same 15 December attack on PDP chieftain Chigozie Omege already recorded.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/pdp-chieftain-attacked-abducted-in-ebonyi",
+     "quote": "Omege, the Deputy Director-General (Ebonyi North) of the Anyi G\u2019Emeya Campaign Council, was allegedly attacked in the early hours of Tuesday, December 15, 2026 by suspected political thugs and taken away while reportedly sustaining serious injuries. His"
+    }
+   ]
+  },
+  {
+   "row": "6b29b335b4d156070c9fe54a",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa, Kupa District attack of 19 December already recorded.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612210198.html",
+     "quote": "attack occurred around noon on Saturday, December 19, leaving several other people seriously injured. It said the injured victims were receiving treatment in hospitals in Lokoja, while some cattle were also reported missing. Follow us on WhatsApp | LinkedIn"
+    }
+   ]
+  },
+  {
+   "row": "6b29b335b4d156070c9fe549",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa attack of 19 December already recorded; the church abduction it also mentions is recorded as the Crusher case.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612210405.html",
+     "quote": "Armed hoodlums suspected to be bandits have reportedly attacked Tsanawa Community in Kupa District in Lokoja Local Government Area of Kogi State, killing four people and injuring several residents in the process. Locals reported that the incident happened"
+    }
+   ]
+  },
+  {
+   "row": "6b2c5531d74e1ca3dd7fde5b",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo, Tsafe firewood ambush already recorded.",
+   "quotes": [
+    {
+     "url": "https://dailynigerian.com/bandits-ambush-villagers",
+     "quote": "More than 30 people have reportedly been killed by armed bandits during a three-day attack on residents of Kuncin Kalgo village in Tsafe Local Government Area of Zamfara State. The attackers, suspected to be loyal to notorious bandit leader Ado Aliero,"
+    }
+   ]
+  },
+  {
+   "row": "6b2c552dd74e1ca3dd7fde4b",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo, Tsafe attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://usmuslims.com/over-30-villagers-killed-in-fresh-bandit-attack-in-northwest-nigeria-388865h.htm",
+     "quote": "The attackers carried out multiple raids over the past three days targeting residents of the Kunchin-Kalgo community in the Tsafe Local Government Area, according to survivors and community sources. One of the survivors, Ahmed Kabiru, told Anadolu on"
+    }
+   ]
+  },
+  {
+   "row": "6b2c552ad74e1ca3dd7fde47",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same Ilu-Abo abduction of three residents already recorded.",
+   "quotes": [
+    {
+     "url": "https://kiosknews.app/article/1becfa8bfd776f0f",
+     "quote": "Some gunmen reportedly attacked the Ilu-Abo Community in the Akure North Local Government Area of Ondo State on Monday evening and abducted three residents of the community. The victims, who are members of the same family, were said to have been kidnapped on"
+    }
+   ]
+  },
+  {
+   "row": "6b2c5524d74e1ca3dd7fde35",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo ambush; the Niger wedding abduction in the article is also recorded (Unguwan Dogo Danga).",
+   "quotes": [
+    {
+     "url": "https://gsmglobalnews.com/article/d20261222-zamfara1.html",
+     "quote": "In Tsafe Local Government Area of Zamfara State, gunmen on motorcycles attacked villagers who were gathering firewood near Kunchin-Kalgo, killing at least 24 people and wounding 11. The same evening, dozens of gunmen on motorcycles stormed Dogo Danga village"
+    }
+   ]
+  },
+  {
+   "row": "6b2c5522d74e1ca3dd7fde2f",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo ambush; the Niger abduction in the article is also recorded (Unguwan Dogo Danga).",
+   "quotes": [
+    {
+     "url": "https://riotimesonline.com/nigeria-zamfara-niger-gunmen-kill-24-abduct-40",
+     "quote": "Gunmen killed at least 24 villagers gathering firewood in Zamfara state, northwest Nigeria, on Monday 21 December 2026. The same evening, residents said, other gunmen abducted around 40 people from a village in Niger state, in north-central Nigeria. The US"
+    }
+   ]
+  },
+  {
+   "row": "6b2c5521d74e1ca3dd7fde2e",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo, Tsafe ambush already recorded.",
+   "quotes": [
+    {
+     "url": "https://newsbreak.com/the-independent-517119/5085736486211-gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area. Such ambushes are common in rural northern Nigeria, where armed groups operate largely unchecked by overstretched"
+    }
+   ]
+  },
+  {
+   "row": "6b2c551fd74e1ca3dd7fde2d",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo, Tsafe ambush already recorded.",
+   "quotes": [
+    {
+     "url": "https://newsbreak.com/leader-telegram-1593251/5085734877376-gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area. Such ambushes are common in rural northern Nigeria , where armed groups operate largely unchecked by overstretched"
+    }
+   ]
+  },
+  {
+   "row": "6b2c551ed74e1ca3dd7fde2c",
+   "case": "same_event",
+   "record": "6b2c3cf89a29cb0e120e5f9c",
+   "note": "Same 23 December attack on the Amaechi convoy in Ikwerre already recorded.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/23/rivers-adc-alleges-attack-on-amaechi-says-security-aide-shot",
+     "quote": "He also alleged that a police officer attached to Amaechi\u2019s security detail, identified as Donald Pedro, was shot and was receiving treatment at a DSS office in Port Harcourt. According to Enyi, the security operatives pursued Amaechi towards Omagwa and"
+    }
+   ]
+  },
+  {
+   "row": "6b2c551dd74e1ca3dd7fde26",
+   "case": "same_event",
+   "record": "6b2517058080db3a4454aa63",
+   "note": "Same Tunfure, Kirfi abduction already recorded.",
+   "quotes": [
+    {
+     "url": "https://dailytimesng.com/bauchi-police-rescue-kidnap-victim-within-24-hours-arrest-suspect-in-kirfi",
+     "quote": "About four unknown gunmen invaded the home of a 50-year-old man at Tunfure, via Lariski Village in Kirfi LGA, at about 4 a.m. on December 17, 2026. They abducted him to an unknown destination. A good Samaritan reported the incident at the Lariski Police"
+    }
+   ]
+  },
+  {
+   "row": "6b2c551cd74e1ca3dd7fde25",
+   "case": "same_event",
+   "record": "6b29b329809f1a263c4f5a79",
+   "note": "Same Dzurok, Michika attack of 20 December already recorded.",
+   "quotes": [
+    {
+     "url": "https://newsbreak.com/news/5085587176398-insurgents-kill-two-injure-four-destroy-church-houses-shops-in-adamawa",
+     "quote": "Suspected Boko Haram terrorists have attacked Dzurok community in Michika Local Government Area of Adamawa State, killing two people and injuring four others. The injured victims were rushed to a health facility for medical attention. It was gathered that the"
+    }
+   ]
+  },
+  {
+   "row": "6b29b335b4d156070c9fe548",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "This is the Jama'ar Iya, Lere raid recorded separately, not the ADC rally record it was held against.",
+   "quotes": [
+    {
+     "url": "https://iqna.ir/en/news/3500239/bandits-kill-imam-abduct-20-in-nigeria",
+     "quote": "When they realised he was unwilling to let them go, they shot him inside the house and took seven members of his family away,\u201d he said.\nYunusa added that the attackers invaded another compound, where they abducted Alhaji Dan Akiro and seven members of his"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2a5b8bb4d156070ca0c8e0",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2a5b8ab4d156070ca0c8dd",
+  "6b2a5b8ab4d156070ca0c8db",
+  "6b2a5b8ab4d156070ca0c8da",
+  "6b2a5b89b4d156070ca0c8d7",
+  "6b2a5906b4d156070ca0c439",
+  "6b29b336b4d156070c9fe54f",
+  "6b29afffb4d156070c9fdef0",
+  "6b2c5523d74e1ca3dd7fde34",
+  "6b2c5523d74e1ca3dd7fde33",
+  "6b2c5523d74e1ca3dd7fde32",
+  "6b2c5522d74e1ca3dd7fde30",
+  "6b2c551ed74e1ca3dd7fde28",
+  "6b2c551ed74e1ca3dd7fde27",
+  "6b2c551bd74e1ca3dd7fde1f",
+  "6b2c551bd74e1ca3dd7fde1c",
+  "6b2c5518d74e1ca3dd7fde12",
+  "6b2c532ed74e1ca3dd7fda73"
+ ]
+}
