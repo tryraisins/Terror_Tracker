@@ -34,16 +34,6 @@ const dayOf = (value: unknown) => {
   return value && !Number.isNaN(date.getTime()) ? date.toISOString().slice(0, 10) : null;
 };
 
-/**
- * The settlement rule for anything the scan merges or closes. The shared rules
- * drop words like "community" only in lower case, so both sides are lowered here
- * rather than loosening what ingest does.
- */
-export function placesAgree(a: Row | undefined, b: Row | undefined): boolean {
-  const lower = (at: Row | undefined) => ({ town: String(at?.town || "").toLowerCase(), lga: String(at?.lga || "").toLowerCase() });
-  return locationsCanAgree(lower(a), lower(b));
-}
-
 /** Every article a row cites. A quote that closes it must come from one of these. */
 export function rowUrls(row: Row): string[] {
   return [row.sourceUrl, ...(row.candidates || []).flatMap((c: Row) => (c.sources || []).map((s: Row) => s.url))].filter(Boolean);
@@ -71,7 +61,7 @@ export function coverProblem(row: Row, record: RecordDoc | null): string | null 
   const lead = row.candidates?.[0];
   const conflict = coveringRecordConflict(lead, row.state, record);
   if (conflict) return conflict.message;
-  if (lead?.location && !placesAgree(lead.location, record.location)) {
+  if (lead?.location && !locationsCanAgree(lead.location, record.location || {})) {
     const place = (at: Row) => `${at?.town || "Unknown"}, ${at?.lga || "Unknown"}`;
     return `the lead (${clip(place(lead.location), 120)}) and the record (${clip(place(record.location), 120)}) name a different settlement or LGA; leave both`;
   }

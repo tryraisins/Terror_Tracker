@@ -30,11 +30,11 @@ import { assertActiveAttackDateIntegrity, parseIncidentDate } from "../../src/li
 import { normalizeIncidentDate } from "../../src/lib/incident-date";
 import { CASUALTY_PRECISION_VALUES, LOCATION_PRECISION_VALUES } from "../../src/lib/incident-uncertainty";
 import { screenIncidentCandidate } from "../../src/lib/incident-scope";
-import { placesPlausiblySame } from "../../src/lib/location-identity";
+import { locationsCanAgree, placesPlausiblySame } from "../../src/lib/location-identity";
 import { REVIEW_CASES, type ReviewCase } from "../../src/lib/review-closure";
 import { VALID_STATE_NAMES } from "../../src/lib/normalize-state";
 import { fetchArticleText, hashFor, ingestSearchLedAttacks, normalizeSourceUrl } from "../../src/lib/search-led-discovery";
-import { closeRow, coverProblem, isStoredPair, leaveRow, loadRow, placesAgree, queuedRows, redact, REVIEW_ROW_CAP, rowProblem, rowUrls, snapshotRows, type Row } from "./reviews";
+import { closeRow, coverProblem, isStoredPair, leaveRow, loadRow, queuedRows, redact, REVIEW_ROW_CAP, rowProblem, rowUrls, snapshotRows, type Row } from "./reviews";
 
 const ACTOR = "claude-cloud-scan";
 const DAY = 86_400_000;
@@ -280,7 +280,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (pending.some((doc) => doc.location.state !== keep.location.state || Math.abs(recordedAt(doc) - recordedAt(keep)) > 7 * DAY)) {
         return void skip("merge", subject, "records differ in state or are more than 7 days apart");
       }
-      if (pending.some((doc) => !placesAgree(keep.location, doc.location))) {
+      if (pending.some((doc) => !locationsCanAgree(keep.location || {}, doc.location || {}))) {
         return void skip("merge", subject, "the records name a different settlement or LGA; leave both");
       }
       for (const doc of pending) {
