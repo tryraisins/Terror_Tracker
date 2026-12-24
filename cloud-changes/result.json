@@ -1,0 +1,159 @@
+{
+  "mode": "apply",
+  "finishedAt": "2026-12-24T04:20:25.038Z",
+  "activeBefore": 1247,
+  "activeAfter": 1248,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b2b9b71f18f6aeacb318f7e",
+      "6b29b321809f1a263c4f5a72",
+      "6b2c3cf89a29cb0e120e5f9c"
+    ],
+    "added": [
+      {
+        "id": "6b2c9d4e97dc03ea4ec0d0ff",
+        "title": "Thugs attack Benjamin Kalu campaign gathering in Itumbuzo, Bende"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2c553ad74e1ca3dd7fde7c",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde7b",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde7a",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde79",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2bad0df3ba2014964797d1",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde76",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde74",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde73",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde72",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde71",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2c553ad74e1ca3dd7fde6f",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2b03cab4d156070ca1c420",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2a5b8db4d156070ca0c8e6",
+        "case": "same_event",
+        "record": "6b29b329809f1a263c4f5a79"
+      },
+      {
+        "row": "6b2a5b8db4d156070ca0c8e5",
+        "case": "same_event",
+        "record": "6b29b321809f1a263c4f5a72"
+      },
+      {
+        "row": "6b2a5b8db4d156070ca0c8e4",
+        "case": "same_event",
+        "record": "6b231c974c9f17d5c50ecfb0"
+      },
+      {
+        "row": "6b2a5b8db4d156070ca0c8e3",
+        "case": "distinct_events",
+        "record": "6b290ff85a8858a31e27f9f2"
+      },
+      {
+        "row": "6b2c5531d74e1ca3dd7fde59",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2c552dd74e1ca3dd7fde4c",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2c552bd74e1ca3dd7fde4a",
+        "case": "same_event",
+        "record": "6b29b313809f1a263c4f5a64"
+      },
+      {
+        "row": "6b2c5531d74e1ca3dd7fde58",
+        "case": "same_event",
+        "record": "6b2b9b8cf18f6aeacb318f9a"
+      }
+    ],
+    "left": [
+      "6b2c553ad74e1ca3dd7fde78",
+      "6b2c553ad74e1ca3dd7fde77",
+      "6b2a5b8cb4d156070ca0c8e2",
+      "6b2c5c7dd74e1ca3dd7feafc",
+      "6b2c5a64d74e1ca3dd7fe713",
+      "6b2c5a52d74e1ca3dd7fe6ff",
+      "6b2c5a51d74e1ca3dd7fe6fe",
+      "6b2c5a44d74e1ca3dd7fe6ed",
+      "6b2c5a42d74e1ca3dd7fe6e9",
+      "6b2c5a40d74e1ca3dd7fe6e8",
+      "6b2c5a2dd74e1ca3dd7fe6c3",
+      "6b2c5532d74e1ca3dd7fde62",
+      "6b2c5531d74e1ca3dd7fde5d",
+      "6b2c5531d74e1ca3dd7fde5c",
+      "6b2c552fd74e1ca3dd7fde4f",
+      "6b2c552fd74e1ca3dd7fde4e",
+      "6b2c552ad74e1ca3dd7fde49"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "add",
+      "title": "NDC campaign team attacked in Ibeju-Lekki, Lagos",
+      "reason": "outside scope: sports or travel report rather than a security incident"
+    },
+    {
+      "op": "add",
+      "title": "Violence breaks out at APC rally at Lagos Trade Fair Complex",
+      "reason": "outside scope: no specific violent incident or abduction event in the source narrative"
+    },
+    {
+      "op": "close",
+      "row": "6b2c553ad74e1ca3dd7fde75",
+      "reason": "a stored pair needs a quote from the sources of both records"
+    },
+    {
+      "op": "close",
+      "row": "6b2c5531d74e1ca3dd7fde5b",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b2c552dd74e1ca3dd7fde4b",
+      "reason": "candidate is in lagos, record in Zamfara; a different state is not a duplicate"
+    }
+  ]
+}
