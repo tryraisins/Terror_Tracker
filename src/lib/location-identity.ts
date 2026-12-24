@@ -29,8 +29,10 @@ function cleanPlace(value: string): string {
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/\([^)]*\)/g, " ")
-    .replace(GENERIC_PLACE_WORDS, " ")
+    // Lower-case first: GENERIC_PLACE_WORDS is written in lower case, and
+    // publishers usually capitalise "Community" or "Town" as part of the name.
     .toLowerCase()
+    .replace(GENERIC_PLACE_WORDS, " ")
     .trim();
 }
 
