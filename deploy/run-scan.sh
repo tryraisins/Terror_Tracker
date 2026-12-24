@@ -57,14 +57,11 @@ find "$REPORTS" -name 'scan-*.json' -type f -mtime +30 -delete 2>/dev/null || tr
 
 echo "scan finished with status $STATUS"
 
-# Keep the duplicate queue moving. A bounded adjudication pass runs after every
-# scan; best effort, because a queue problem must not fail a healthy scan.
-mkdir -p /var/log/terror-tracker/queue-drain
-chown 1000:1000 /var/log/terror-tracker/queue-drain 2>/dev/null || true
-docker rm -f terror-queue-slot >/dev/null 2>&1 || true
-docker compose --env-file .env.deploy --profile scan run --rm --no-deps \
-  --name terror-queue-slot scan npx tsx scripts/drain-duplicate-queue.ts --limit 12 --apply \
-  || echo "duplicate queue drain failed (see /var/log/terror-tracker/queue-drain)" >&2
+# The duplicate queue drain (scripts/drain-duplicate-queue.ts) is not run here.
+# It still inserts, attaches and dismisses when every model call fails: an empty
+# answer reads as "no claim link", and most verdicts follow from the place and
+# date rules alone. Do not put it back until a failed model call leaves the row
+# pending and unwritten.
 
 # Tell the operator once a day if a search lane is down. A notification only:
 # it must not change the scan's exit status or arm a retry.

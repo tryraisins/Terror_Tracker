@@ -76,6 +76,15 @@ slots). `run-scan.sh --weekly` passes those three values through `-e` so the
 weekly catch-up behaves exactly as before. The two daily slots use the values in
 `scan.env`.
 
+## The post-scan queue drain is off
+
+`run-scan.sh` no longer runs `scripts/drain-duplicate-queue.ts`. When model calls
+fail, the drain still inserts, attaches and dismisses, so held duplicate leads now
+stay pending until something else decides them.
+
+CI deploys the images only. After a change to `run-scan.sh`, copy it to the host
+by hand (step 5 above); it takes effect at the next slot, with no restart.
+
 ## Alerts
 
 | Unit | Sends through Resend | Arms a retry |
