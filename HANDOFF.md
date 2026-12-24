@@ -6,8 +6,8 @@
 - **Fix.** Lower-case first. No other rule changed.
 - **Behaviour changes besides the fix.** "Area A" / "Area B", and two reports naming only "Community", used to merge without a model; both are now held. "Kajuru Town" / "Kauru Town" no longer reach the model through the shared word "town". "Binnari Town" / "Binari Town" used to merge through the same anchor and now go to the model check. "New Village" now merges with "New Town", as the lower-case spellings already did; no stored pair has that shape.
 - **Effect on stored data (read-only).** Duplicate audit on the same 1,247 records, old and new rules: 147 pairs and 73 clusters both ways, none added, removed or rescored. Over 1,244 saved records: no verdict changed within 14 days (3,229 same-state pairs); at any date gap 11 of 33,902 changed (6 newly plausible, 5 now equivalent, each the same name with and without "Village").
-- **Proof.** `npx tsx --env-file=<.env.local> scratch/place-case/e2e.ts` (real `ingestSearchLedAttacks`, disposable database, model off): 23/23, was 7/23. `e2e-model-outage` 26/26. `e2e-cloud-scan` 32/38: the 6 failures are its review-queue checks, which need pull request 20. `tsc`, ESLint on the file and `npm run build` pass. Risks, difference and scripts in `scratch/place-case/`, also copied to the main checkout.
-- **Pull request 20.** Once both are in, the lower-casing in `placesAgree` (`scripts/cloud-scan/reviews.ts`) does nothing and can go.
+- **Proof.** `npx tsx --env-file=<.env.local> scratch/place-case/e2e.ts` (real `ingestSearchLedAttacks`, disposable database, model off): 23/23, was 7/23. `e2e-model-outage` 26/26. `e2e-cloud-scan` 73/73 on the tree with pull requests 20 and 21 merged in. `tsc`, ESLint on the file and `npm run build` pass. Risks, difference and scripts in `scratch/place-case/`, also copied to the main checkout.
+- **With pull request 20.** Its `placesAgree` wrapper in `scripts/cloud-scan/` lower-cased both sides to get round this; it is removed and the two callers use `locationsCanAgree`.
 
 ## The server's post-scan queue drain is removed, 2026-12-24
 
