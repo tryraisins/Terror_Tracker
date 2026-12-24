@@ -4,7 +4,7 @@ import Attack from "./models/Attack";
 import { ingestSearchLedAttacks, reextractSearchLedSource, MODEL_UNAVAILABLE_REASON, type SearchLedReport, type SearchLedIngestResult, type SearchLedReviewLead } from "./search-led-discovery";
 import type { RawAttackData } from "./free-news";
 import type { IAttack } from "./models/Attack";
-import { isUnknownPlace, lgaCompatible, placesPlausiblySame } from "./location-identity";
+import { locationsCanAgree } from "./location-identity";
 
 /**
  * The widest window any scheduled scan asks for: the Sunday catch-up uses 336
@@ -99,11 +99,6 @@ const HELD_LEAD_DATE_TOLERANCE_MS = 2 * 86_400_000;
 
 type StoredLeadCandidate = { date?: unknown; location?: { town?: string; lga?: string } } | null | undefined;
 
-/** A settlement the report only gives as its LGA ("Ughelli North" in Ughelli North) is no settlement. */
-function settlementUnspecified(town: string | undefined, lga: string | undefined): boolean {
-  return isUnknownPlace(town) || (!isUnknownPlace(lga) && placesPlausiblySame(town, lga));
-}
-
 /**
  * Whether an earlier row for this article and record already covers the lead:
  * same day (give or take a news day), and a settlement and LGA that cannot
@@ -116,11 +111,7 @@ export function heldLeadAlreadyCovered(prior: StoredLeadCandidate, lead: StoredL
   const a = new Date(prior.date as string | number | Date).getTime();
   const b = new Date(lead.date as string | number | Date).getTime();
   if (!Number.isFinite(a) || !Number.isFinite(b) || Math.abs(a - b) > HELD_LEAD_DATE_TOLERANCE_MS) return false;
-  const lgaOk = isUnknownPlace(prior.location.lga) || isUnknownPlace(lead.location.lga) || lgaCompatible(prior.location.lga, lead.location.lga);
-  const townOk = settlementUnspecified(prior.location.town, prior.location.lga)
-    || settlementUnspecified(lead.location.town, lead.location.lga)
-    || placesPlausiblySame(prior.location.town, lead.location.town);
-  return lgaOk && townOk;
+  return locationsCanAgree(prior.location, lead.location);
 }
 
 function reviewKind(lead: SearchLedReviewLead): "extraction" | "fetch" | "late_report" {

@@ -76,7 +76,29 @@
 - **Secrets are tied to `main` (2026-12-23).** Every job that reads a secret declares `environment: main-only`, whose branch policy allows only `main`. A data branch now runs the secret-free `cloud-scan-signal.yml`; its completion starts `cloud-scan.yml` from `main` (`workflow_run`).
 - **`main` is protected (2026-12-23).** Ruleset "Protect main" requires a pull request with one approval; repository admins bypass it. A branch workflow with `contents: write` was refused (GH013). Merging your own PR now needs the bypass checkbox, or `gh pr merge --admin`.
 - **Secrets moved and deploy key rotated (2026-12-23).** All five secrets exist only in the `main-only` environment; there are no repository secrets. The old deploy key is removed from `ops@` `authorized_keys` (backups `authorized_keys.bak-20261223` and `.bak-before-old-key-removal-20261223`, both still containing the old public key); the new one is `github-actions-deploy@terror-tracker-20261223`, and no copy of its private half is kept outside GitHub. Verified: a snapshot export and two watchdog runs connected afterwards.
-- **The server scan still runs** at 12:00 and 00:00 Lagos and holds everything while DeepSeek is unfunded. Pause or fund it once the cloud scan has proven itself.
+- **The server scan still runs** at 12:00 and 00:00 Lagos and holds everything while DeepSeek is unfunded. See "Is the server scan worth running" below.
+
+### The cloud scan now does the duplicate check (2026-12-23, branch `feat/cloud-scan-duplicate-check`)
+
+Not live until the pull request is merged: the workflow runs `apply.ts` and the scan reads `INSTRUCTIONS.md` from `main`.
+
+- **Snapshot.** `reviews` holds up to 40 pending rows from the last 14 days: `kind: "duplicate"` rows and `extraction` rows whose reason is exactly "Model check unavailable…". `reviewRecords` describes records they point at that are in neither list. No stored article text, held reason or note is exported (`scripts/cloud-scan/reviews.ts`).
+- **Two choices beyond the request.** The two kinds split the cap (20 each, unused places passed over): on the day it was built, newest-first over both would have listed 38 unread reports, 2 stored pairs and none of 152 held leads. And the scan sends `leave` for rows it cannot decide, which sets `cloudCheckedAt` so unread rows come first next time; an unread report that is not an incident can never be closed here and would otherwise keep its place.
+- **Closing.** `add[].row` closes a row once the add lands (`resolved`); `reviews[]` closes against a live record (`dismissed`, `same_event`, `distinct_events`, `promoted`); a stored pair is `distinct_events` or a `merge`. Capped at 40. Each needs a quote found again in the row's own article. Rows are copied to `reviews-before.json` / `reviews-after.json` without article text. The state and 3-day guard is now `src/lib/review-closure.ts`, shared with `dismiss-duplicate-reviews.ts`.
+- **New refusal on merges.** `apply.ts` now refuses a `merge` of records naming different settlements or LGAs (`placesAgree`). Spellings beyond the shared rules stay split.
+- **Proof.** `npx tsx scratch/e2e-cloud-scan/run.ts`: 73/73 (real CLI, disposable database on the Atlas cluster, publisher fetches stubbed); failure list in `scratch/e2e-cloud-scan/FAILURE-MODES.md`. `e2e-model-outage` 26/26. `probe-held-lead.ts`: the refactored `heldLeadAlreadyCovered` gives identical answers on 65,536 pairs (`scratch/e2e-queue-guard.ts` is no longer on disk). `tsc` and focused ESLint clean; `npm run build` passes with `scratch` excluded, and fails without that on another session's untracked `scratch/footer-audit/zeros/e2e/e2e.ts`.
+- **First run, read-only export on 2026-12-23 about 19:40 Lagos.** 40 rows: 17 held leads, 3 stored pairs, 20 unread reports, from a backlog of 167 duplicate and 167 unread. 13 of the 17 held leads would pass the guards against the record they were held against. 17 older rows worded "Multiple incidents indicated but DeepSeek cleanup failed" are not listed.
+
+### Is the server scan worth running (checked 2026-12-23, not changed)
+
+- **Adds nothing itself.** The four runs since 2026-12-23 00:00 Lagos inserted 0 and merged 0; they only queue rows, about 120 unread reports a day against the 40 the cloud scan will take, and use 37 Brave calls each.
+- **Its post-scan drain still writes with no working model.** `run-scan.sh` runs `drain-duplicate-queue.ts --apply`, which works the same held leads oldest first. It inserted four records after the last four runs; three were later merged away as duplicates. The fourth, `6b2b03fd74bedc0bf78e5bba` (Niger, "500 Worshippers Abducted After 119 Days", dated 2026-12-17), is still live and reads like an old event re-reported; its article has not been checked.
+- **Little unique discovery so far (a rough proxy).** Of 167 unread reports, 105 had a record in the same place within 2 days, 40 were older than 7 days, 22 had neither.
+- **Recommendation:** pause it after the cloud scan has done a few runs with the new steps. Pausing means `terror-scan.timer`, `terror-scan-weekly.timer`, the retry timer and `scan-deadman.timer`; the deterministic queue sweep stops with it (`npm run triage:reviews -- --apply` by hand), and public freshness then depends on cloud runs that searched all 37 states.
+
+### Seen on the way, not fixed
+
+- `location-identity.ts` strips "community", "village" and the like only in lower case, so ingest does not treat "Dan Gulbi Community" and "Dangulbi" as one place. Fixing it changes identity rules and needs the duplicate-cluster check in `AGENTS.md`.
 
 ## Junk sweep of records dated 14-22 Dec, 2026-12-22
 

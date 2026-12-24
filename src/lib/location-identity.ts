@@ -221,6 +221,24 @@ export function sameLga(a: string | null | undefined, b: string | null | undefin
   return placesEquivalent(a, b);
 }
 
+/** A settlement the report only gives as its LGA ("Ughelli North" in Ughelli North) is no settlement. */
+function settlementUnspecified(town: string | null | undefined, lga: string | null | undefined): boolean {
+  return isUnknownPlace(town) || (!isUnknownPlace(lga) && placesPlausiblySame(town, lga));
+}
+
+/**
+ * Whether two placements can be the same spot: the LGAs do not disagree and,
+ * where both name a settlement, the names are plausibly one. It only ever rules
+ * a pair out; agreeing here is no evidence that two reports are one event.
+ */
+export function locationsCanAgree(
+  a: { town?: string | null; lga?: string | null },
+  b: { town?: string | null; lga?: string | null },
+): boolean {
+  return lgaCompatible(a.lga, b.lga)
+    && (settlementUnspecified(a.town, a.lga) || settlementUnspecified(b.town, b.lga) || placesPlausiblySame(a.town, b.town));
+}
+
 /**
  * Find a place name in a text that is plausibly the same settlement but not the
  * same spelling, e.g. "Binari" for "Binnari".
