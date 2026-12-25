@@ -1,9 +1,9 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-25T21:21:08.331Z",
-  "activeBefore": 1260,
-  "activeAfter": 1263,
+  "finishedAt": "2026-12-25T21:23:50.495Z",
+  "activeBefore": 1263,
+  "activeAfter": 1265,
   "errors": 0,
   "applied": {
     "deleted": [],
@@ -11,160 +11,30 @@
     "updated": [],
     "added": [
       {
-        "id": "6b2edd72b354b439335df031",
-        "title": "Suspected Boko Haram kill two in Kubutava, Hong, Adamawa"
+        "id": "6b2ede95cd48d35ef1417ddb",
+        "title": "Suspected Boko Haram attack Ghantsa, Madagali on Christmas Eve"
       },
       {
-        "id": "6b2edd79b354b439335df038",
-        "title": "Bandits abduct six in Juji, Chikun, Kaduna"
-      },
-      {
-        "id": "6b2edda4b354b439335df03d",
-        "title": "Bandits abduct children in Birnin Magaji and Iyaka, Gummi, Zamfara"
+        "id": "6b2edea1cd48d35ef1417de1",
+        "title": "Mob attacks vigilante squad headquarters in Ilorin, Kwara"
       }
     ],
     "matched": [],
     "closed": [
       {
-        "row": "6b286158b4d156070c9dfd01",
-        "case": "distinct_events",
-        "record": "6b290ff85a8858a31e27f9f2"
-      },
-      {
-        "row": "6b286158b4d156070c9dfcff",
-        "case": "distinct_events",
-        "record": "6b290ff85a8858a31e27f9f2"
-      },
-      {
-        "row": "6b285e6db4d156070c9df877",
+        "row": "6b2866b6b4d156070c9e06cb",
         "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b27e284b4d156070c9d4c47",
+        "row": "6b285f5cb4d156070c9df972",
         "case": "same_event",
-        "record": "6b270fb156648ad7a48290a0"
-      },
-      {
-        "row": "6b27e284b4d156070c9d4c45",
-        "case": "distinct_events",
-        "record": "6b2ec9b3884aad8597e18818"
-      },
-      {
-        "row": "6b27e283b4d156070c9d4c43",
-        "case": "same_event",
-        "record": "6b1b32d699d3f1acef8c175b"
-      },
-      {
-        "row": "6b27e283b4d156070c9d4c41",
-        "case": "same_event",
-        "record": "6b1dd6b3243cf34199e5f1a4"
-      },
-      {
-        "row": "6b2bad05f3ba2014964797ab",
-        "case": "same_event",
-        "record": "6b2a77651fd1e74b1f684fd4"
-      },
-      {
-        "row": "6b2bad03f3ba2014964797a6",
-        "case": "same_event",
-        "record": "6b2ba26507f99c7b4ca59b0b"
-      },
-      {
-        "row": "6b2bacfef3ba201496479798",
-        "case": "same_event",
-        "record": "6b2a77661fd1e74b1f684fd6"
-      },
-      {
-        "row": "6b2bacfaf3ba201496479790",
-        "case": "same_event",
-        "record": "6b2b9b7bf18f6aeacb318f95"
-      },
-      {
-        "row": "6b2bacf1f3ba201496479779",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2bacf0f3ba201496479778",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2baceef3ba201496479775",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2baceef3ba201496479774",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b28615eb4d156070c9dfd0c",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b27e289b4d156070c9d4c50",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b27e289b4d156070c9d4c4f",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b27e289b4d156070c9d4c4e",
-        "case": "distinct_events"
+        "record": "6b1696f4071c85699b7e185e"
       }
     ],
-    "left": [
-      "6b2866d3b4d156070c9e06ef",
-      "6b286157b4d156070c9dfcfd",
-      "6b286156b4d156070c9dfcfb",
-      "6b286154b4d156070c9dfcf9",
-      "6b27e7eab4d156070c9d5642",
-      "6b27e283b4d156070c9d4c40",
-      "6b2bad05f3ba2014964797ad",
-      "6b2bad05f3ba2014964797ac",
-      "6b2bad04f3ba2014964797a9",
-      "6b2bad01f3ba2014964797a2",
-      "6b2bad00f3ba2014964797a1",
-      "6b2bad00f3ba2014964797a0",
-      "6b2bad00f3ba20149647979d",
-      "6b2bacfcf3ba201496479797",
-      "6b2bacfcf3ba201496479796",
-      "6b2bacfcf3ba201496479795",
-      "6b2bacf7f3ba20149647978a",
-      "6b2baceff3ba201496479777"
-    ]
+    "left": []
   },
   "skipped": [
-    {
-      "op": "add",
-      "title": "Suspected Boko Haram attack Ghantsa, Madagali on Christmas Eve",
-      "existingId": "6b2edd72b354b439335df031",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    },
-    {
-      "op": "add",
-      "title": "Mob attacks vigilante squad headquarters in Ilorin, Kwara",
-      "reason": "no quote could be verified in the candidate's sources"
-    },
-    {
-      "op": "add",
-      "title": "Violence breaks out at APC rally at Lagos Trade Fair Complex",
-      "reason": "outside scope: no specific violent incident or abduction event in the source narrative"
-    },
-    {
-      "op": "close",
-      "row": "6b2866b6b4d156070c9e06cb",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b285f5cb4d156070c9df972",
-      "reason": "no quote could be verified in the row's own article"
-    },
     {
       "op": "close",
       "row": "6b286157b4d156070c9dfcfc",
