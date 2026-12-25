@@ -7,7 +7,7 @@
  *   npx tsx scripts/cloud-scan/apply.ts apply --input changes.json --result result.json [--apply]
  *
  * It also closes rows of the review queue (reviews.ts). The request and the change
- * file name a mode, daily, weekly or queue, which sets how far back a run reaches.
+ * file name a mode, daily, weekly, queue or confirm, which sets how far back a run reaches.
  *
  * Nobody reviews a change before it lands and the cloud session reads untrusted
  * web pages, so every change is checked here: each needs a quote that this
@@ -32,10 +32,12 @@ import { normalizeIncidentDate } from "../../src/lib/incident-date";
 import { CASUALTY_PRECISION_VALUES, LOCATION_PRECISION_VALUES } from "../../src/lib/incident-uncertainty";
 import { screenIncidentCandidate } from "../../src/lib/incident-scope";
 import { locationsCanAgree, placesPlausiblySame } from "../../src/lib/location-identity";
+import { normalizeForQuote } from "../../src/lib/quote-grounding";
 import { sweepIncidentReviews } from "../../src/lib/incident-review";
 import { VALID_STATE_NAMES } from "../../src/lib/normalize-state";
 import { hashFor, ingestSearchLedAttacks, normalizeSourceUrl, readArticle } from "../../src/lib/search-led-discovery";
-import { CLOUD_CASES, closeRow, coverProblem, isStoredPair, leaveRow, loadRow, MODES, queuedRows, redact, rowProblem, rowUrls, snapshotRows, unreadCoverProblem, type CloudCase, type Mode, type Row } from "./reviews";
+import { CONFIRM_RECORDS, confirmUpdateProblem, markChecked, queueSuspectPairs, recordsToConfirm } from "./confirm";
+import { CLOUD_CASES, closeRow, coverProblem, isQueuedPair, isStoredPair, leaveRow, loadRow, MODES, queuedRows, redact, rowProblem, rowUrls, snapshotRows, unreadCoverProblem, type CloudCase, type Mode, type Row } from "./reviews";
 
 const ACTOR = "claude-cloud-scan";
 const DAY = 86_400_000;
@@ -105,6 +107,7 @@ const changeFile = z.strictObject({
     note: z.string().trim().min(20).max(500), quotes,
   })).default([]),
   leave: z.array(id).default([]),
+  checked: z.array(id).max(CONFIRM_RECORDS).default([]),
 });
 
 type Quote = z.infer<typeof quotes>[number];
@@ -123,14 +126,14 @@ const recordedAt = (doc: Doc): number => new Date(doc.dateRange?.end || doc.date
 const urlKeys = (sources: Array<{ url: string }> = []) => new Set(sources.map((item) => normalizeSourceUrl(item.url)));
 const rowKeys = (row: Row) => urlKeys(rowUrls(row).map((url) => ({ url })));
 
-type Page = { text: string | null; error: string };
+type Page = { text: string | null; words: string; error: string };
 const pages = new Map<string, Promise<Page>>();
 function readPage(url: string): Promise<Page> {
   let page = pages.get(url);
   if (!page) {
     page = readArticle(url).then(
-      ({ article, error }) => ({ text: article && normalized(article.text), error }),
-      (error) => ({ text: null, error: String(error) }),
+      ({ article, error }) => ({ text: article && normalized(article.text), words: normalizeForQuote(article?.text || ""), error }),
+      (error) => ({ text: null, words: "", error: String(error) }),
     );
     pages.set(url, page);
   }
@@ -161,6 +164,12 @@ async function verifiedUrls(list: Quote[], allowed: Set<string>): Promise<Set<st
   return found;
 }
 
+/** The quotes that are really in their articles, with the article's words. */
+async function provenQuotes(list: Quote[]) {
+  const pagesRead = await Promise.all(list.map((item) => readPage(item.url)));
+  return list.flatMap((item, index) => pagesRead[index].text?.includes(normalized(item.quote)) ? [{ ...item, page: pagesRead[index].words }] : []);
+}
+
 /** The mode a request asks for. Anything unreadable or unknown gets the narrowest. */
 function requestedMode(file: string | undefined): Mode {
   try {
@@ -177,9 +186,9 @@ async function exportSnapshot(out: string, mode: Mode) {
   const recent = { $or: [{ date: { $gte: since } }, { "dateRange.end": { $gte: since } }] };
   const collection = Attack.collection;
   const sources = { "sources.url": 1, "sources.title": 1, "sources.publisher": 1 };
-  const active = await collection.find({ ...recent, _deleted: { $ne: true } }, {
-    projection: { title: 1, description: 1, date: 1, datePrecision: 1, dateRange: 1, location: 1, group: 1, casualties: 1, status: 1, tags: 1, ...sources },
-  }).sort({ date: -1 }).toArray();
+  const fields = { title: 1, description: 1, date: 1, datePrecision: 1, dateRange: 1, location: 1, group: 1, casualties: 1, status: 1, tags: 1, ...sources } as const;
+  if (mode === "confirm") return exportConfirmation(out, fields);
+  const active = await collection.find({ ...recent, _deleted: { $ne: true } }, { projection: fields }).sort({ date: -1 }).toArray();
   // Removed records are listed so the scan does not add them back. The branch is
   // public, so the audit fields (why and by whom) stay in the database.
   const removed = await collection.find({ ...recent, _deleted: true }, { projection: { title: 1, date: 1, location: 1, ...sources } }).toArray();
@@ -191,6 +200,17 @@ async function exportSnapshot(out: string, mode: Mode) {
   }).toArray();
   writeJson(out, { exportedAt: new Date().toISOString(), mode, states: STATES, windowHours: lookbackHours, editableSince: since.toISOString(), limits: { ...capsFor(mode), maxAddAgeDays: addAgeDays, reviewRows: rows }, active, removed, reviews, reviewRecords, reviewBacklog });
   console.log(`Exported ${active.length} active and ${removed.length} removed records and ${reviews.length} queued rows to ${out}`);
+}
+
+/** A confirmation run gets a few whole records, its pairs, and one line on every other record. */
+async function exportConfirmation(out: string, fields: Record<string, 1>) {
+  const { records, waiting } = await recordsToConfirm(fields);
+  const { reviews, reviewBacklog, recordIds } = await queuedRows("confirm");
+  const reviewRecords = await Attack.collection.find({ _id: { $in: recordIds.map((value) => new mongoose.Types.ObjectId(value)) } }, { projection: { ...fields, _deleted: 1 } }).toArray();
+  const all = await Attack.collection.find({ _deleted: { $ne: true } }, { projection: { title: 1, date: 1, location: 1, "casualties.killed": 1 } }).sort({ date: -1 }).toArray();
+  const index = all.map((doc) => [String(doc._id), new Date(doc.date).toISOString().slice(0, 10), doc.location?.state, doc.location?.lga, doc.location?.town, doc.casualties?.killed ?? null, doc.title].join(" | "));
+  writeJson(out, { exportedAt: new Date().toISOString(), mode: "confirm", limits: { ...capsFor("confirm"), delete: 0, add: 0 }, confirm: records, reviews, reviewRecords, reviewBacklog: { ...reviewBacklog, unconfirmed: waiting }, index });
+  console.log(`Exported ${records.length} of ${waiting} records to confirm and ${reviews.length} pairs to ${out}`);
 }
 
 /** Runs the guarded merge tool for one entry, so a bad entry cannot block the rest. */
@@ -285,6 +305,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
 
   for (const entry of changes.delete) {
     await attempt("delete", { id: entry.id }, async () => {
+      if (mode === "confirm") return void skip("delete", { id: entry.id }, "a confirmation run does not remove records; report it instead");
       const doc = await load(entry.id);
       if (!doc) return void skip("delete", { id: entry.id }, "record not found");
       if (doc._deleted) return void skip("delete", { id: entry.id }, "already removed");
@@ -319,6 +340,11 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       for (const doc of pending) {
         if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("merge", subject, `no quote could be verified in the sources of ${String(doc._id)}${await quoteProblems(entry.quotes)}`);
       }
+      if (mode === "confirm") {
+        const queued = await Promise.all(pending.map((doc) => isQueuedPair(entry.keep, String(doc._id))));
+        if (queued.includes(false)) return void skip("merge", subject, "a confirmation run only merges a pair listed in reviews; report it instead");
+        if (!(await verifiedUrls(entry.quotes, urlKeys(keep.sources))).size) return void skip("merge", subject, `no quote could be verified in the sources of ${entry.keep}${await quoteProblems(entry.quotes)}`);
+      }
       if (absorbedCount + pending.length > caps.absorb) return void skip("merge", subject, `over the ${caps.absorb} absorbed records per run limit`);
       if (write) {
         const failure = runMergeTool({ keep: entry.keep, absorb: entry.absorb, reason: entry.reason }, artifacts, `merge-${index}`);
@@ -341,6 +367,10 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       const unproven = entry.addSources.filter((item) => !stored.has(normalizeSourceUrl(item.url)) && !verified.has(normalizeSourceUrl(item.url)));
       if (!verified.size || unproven.length) return void skip("update", subject, `quotes could not be verified in the cited sources${await quoteProblems(entry.quotes)}`);
       if (!Object.keys(entry.set).length && !entry.addSources.length) return void skip("update", subject, "nothing to change");
+      if (mode === "confirm") {
+        const problem = confirmUpdateProblem(doc, entry, await provenQuotes(entry.quotes));
+        if (problem) return void skip("update", subject, problem);
+      }
       if (applied.updated.length >= caps.update) return void skip("update", subject, `over the ${caps.update} updates per run limit`);
       // The merge tool writes raw documents, so validate the result here first.
       const next: Doc = {
@@ -363,6 +393,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
     const item = entry.candidate;
     const subject = { title: item.title, ...(entry.row ? { row: entry.row } : {}) };
     await attempt("add", subject, async () => {
+      if (mode === "confirm") return void skip("add", subject, "a confirmation run does not add records; report it instead");
       if (mode === "queue" && !entry.row) return void skip("add", subject, "a queue run only adds events that answer a queued row");
       const when = normalizeIncidentDate(item);
       if (!when) return void skip("add", subject, "no usable event date");
@@ -446,6 +477,10 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
   // The server ran this after each of its scans. A queue run has now taken that over.
   const swept = write && mode === "queue" ? await sweepIncidentReviews() : undefined;
 
+  const checked = write && mode === "confirm" ? await markChecked([...new Set([...changes.checked, ...applied.updated])]) : undefined;
+  // Every run looks for new pairs, so one it just created is waiting for the next confirmation run.
+  const pairsQueued = write ? await queueSuspectPairs() : undefined;
+
   const activeAfter = await collection.countDocuments({ _deleted: { $ne: true } });
   const touched = [...referenced, ...applied.added.map((e) => e.id).filter(Boolean)];
   writeJson(path.join(artifacts, "after.json"), await collection.find({ _id: { $in: touched.map(oid) } }).toArray());
@@ -454,8 +489,8 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
   if (write) {
     await assertActiveAttackDateIntegrity("Cloud scan postflight");
   }
-  // A queue run searches for nothing, so it is not a scan and must not look like a failed one.
-  if (write && mode !== "queue") {
+  // These two search no states, so they are not scans and must not look like failed ones.
+  if (write && mode !== "queue" && mode !== "confirm") {
     const searched = [...new Set(changes.statesSearched.filter((s) => STATES.includes(s)))];
     const complete = searched.length === STATES.length;
     await ScanRun.updateOne({ runId: `cloud:${changes.generatedAt}` }, { $set: {
@@ -468,7 +503,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
     } }, { upsert: true, runValidators: true });
   }
 
-  writeJson(resultFile, { mode: write ? "apply" : "dry-run", scan: mode, finishedAt: new Date().toISOString(), activeBefore, activeAfter, errors, applied, skipped, ...(swept ? { swept } : {}) });
+  writeJson(resultFile, { mode: write ? "apply" : "dry-run", scan: mode, finishedAt: new Date().toISOString(), activeBefore, activeAfter, errors, applied, skipped, ...(swept ? { swept } : {}), ...(checked === undefined ? {} : { checked }), pairsQueued });
   console.log(`${write ? "Applied" : "Dry run"}: ${applied.added.length} added, ${applied.updated.length} updated, ${applied.merged.length} merges, ${applied.deleted.length} removed, ${applied.matched.length} already recorded, ${applied.closed.length} rows closed, ${applied.left.length} left, ${skipped.length} skipped, ${errors} errors`);
   if (errors) process.exitCode = 1;
 }

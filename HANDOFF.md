@@ -1,5 +1,15 @@
 # Project Handoff
 
+## Confirmation run and duplicate pair finder, 2026-12-25
+
+- **Gap.** 890 of 1,264 active records were `unconfirmed` or `developing` and 591 had one source, but no run revisited a record older than 14 to 45 days. Duplicates among stored records were looked for by eye, inside the same windows.
+- **Confirmation mode** (`confirm`, `scripts/cloud-scan/confirm.ts`). 40 records and 15 stored pairs a run, any event 4 to 400 days old that is not `confirmed`. Never-checked records come first, newest event first; a record comes back after 30 days while its event is under 180 days old (`confirmCheckedAt` on the record). It cannot add or remove records.
+- **Extra checks on its updates.** The article must name the record's settlement or LGA and be published after the event; `confirmed` needs a quote in which a named official or agency states it (an unnamed "military source" does not count); each new figure must be in a quote; a different place or a date move over 7 days is refused and goes in the report.
+- **Pair finder** (`queueSuspectPairs`). Every applied run ends by queueing stored pairs worth comparing as `incident_reviews` rows (`classification: "pair_finder"`): places that can agree plus a matching settlement, LGA, toll or source, with more needed as the dates move apart (up to 45 days). It never merges, and never re-queues a pair that already has a row. Only the confirmation run is offered these rows. Pairs more than 7 days apart still cannot be merged by any run.
+- **Live preview, read-only.** 873 records to confirm (about 22 daily runs) and 44 new pairs, besides 27 already decided.
+- **Proof.** `node node_modules/tsx/dist/cli.mjs --env-file=.env.local scratch/e2e-cloud-scan/confirm.ts` 30/30, `modes.ts` 28/28, `run.ts` 73/73 (`PART=scan`, `queue` and `caps` run its three independent parts side by side). Failure modes 34 to 49 in `FAILURE-MODES.md` there.
+- **Needs** a fourth cloud task whose prompt names the mode `confirm`; it works only once this is on `main`.
+
 ## Article reader: pages wrongly marked unreadable, 2026-12-25
 
 - **Symptom.** The first live queue run (2026-12-25, 2 added, 10 updated, 56 rows closed) left 49 of its 80 rows, most as `UNREADABLE`.

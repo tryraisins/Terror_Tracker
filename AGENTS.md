@@ -49,6 +49,10 @@ npm run dismiss:duplicates -- --decisions <decisions.json> --apply
 5. **Held leads are not automatically duplicates.** A queued candidate may be a separate event that was never inserted. If the source describes a different settlement, victim set or date, promote it with `promote-review-lead.ts` instead of dismissing it.
 6. **Verify against the real surface.** Absorbed ids must return 404 from `/api/attacks/<id>`; survivors must return 200 with the merged sources. Check the rendered incident page.
 
+## Confirmation run
+
+The cloud scan's `confirm` mode (`scripts/cloud-scan/confirm.ts`) looks for later reports on stored records that are not `confirmed`, and settles the stored pairs `queueSuspectPairs` queues at the end of every applied run. It edits old records with nobody watching, so keep `confirmUpdateProblem` at least as strict as it is: the article names the place, the quote states the figure, and an official or agency states the confirmation. The finder only proposes a comparison; do not let it merge. Its proof is `scratch/e2e-cloud-scan/confirm.ts`.
+
 ## Review queue rules
 
 `sweepIncidentReviews` runs at the end of every cloud queue run (and of a server scan, if one is run) and applies only deterministic dispositions: captured sources, stale references, exhausted retry budgets, and conclusive content rejections (no Nigerian state, no incident date, not an incident, scope rejection, fact-check). It never dismisses a non-retryable lead just because automation gave up, and it never closes an evidence-grounding failure; those stay pending as leads.
