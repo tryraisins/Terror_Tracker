@@ -1,0 +1,619 @@
+{
+ "generatedAt": "2026-12-25T21:15:32Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Suspected Boko Haram kill two in Kubutava, Hong, Adamawa",
+    "description": "Suspected Boko Haram fighters attacked Kubutava late on 24 December, killing two residents. They looted and burnt two shops and burnt three houses before troops and vigilantes forced them back.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "attackers struck the community at about 11:25 pm Thursday",
+    "location": {
+     "state": "Adamawa",
+     "lga": "Hong",
+     "town": "Kubutava",
+     "precision": "exact"
+    },
+    "group": "Boko Haram",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
+      "title": "Six killed, houses burnt in fresh B/Haram attack on Adamawa communities",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-25"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
+     "quote": "Suspected Boko Haram terrorists have killed two people, burnt two shops and three houses during an attack on Kubutava community of Hong Local Government area of Adamawa State."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Suspected Boko Haram attack Ghantsa, Madagali on Christmas Eve",
+    "description": "Suspected Boko Haram fighters attacked Ghantsa in Gulak ward late on 24 December and burnt houses. TVC reported two dead, a community leader and a vigilante; Daily Trust reported four dead.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The attack, which occurred on Thursday, December 24, 2026",
+    "location": {
+     "state": "Adamawa",
+     "lga": "Madagali",
+     "town": "Ghantsa",
+     "precision": "exact"
+    },
+    "group": "Boko Haram",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tvcnews.tv/two-killed-34-houses-destroyed-as-boko-haram-attacks-adamawa-community-on-christmas-eve",
+      "title": "Two Killed, 34 Houses Destroyed As Boko Haram Attacks Adamawa Community On Christmas Eve",
+      "publisher": "TVC News",
+      "publishedAt": "2026-12-25"
+     },
+     {
+      "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
+      "title": "Six killed, houses burnt in fresh B/Haram attack on Adamawa communities",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-25"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "casualtyMeta": {
+     "killed": {
+      "precision": "range",
+      "min": 2,
+      "max": 4,
+      "note": "TVC News reports two killed, Daily Trust four."
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://tvcnews.tv/two-killed-34-houses-destroyed-as-boko-haram-attacks-adamawa-community-on-christmas-eve",
+     "quote": "Two people have been killed and 34 houses destroyed following an attack by suspected Boko Haram insurgents on Ghantsa Community in Madagali Local Government Area of Adamawa State."
+    },
+    {
+     "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
+     "quote": "four people, including a local vigilante group commander, Buba Paul, were reportedly killed in another Thursday mid-night attack by suspected Boko Haram insurgents in Ghantsa community"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Bandits abduct six in Juji, Chikun, Kaduna",
+    "description": "Bandits raided Juji community in the early hours of 24 December and abducted six people, about five of them children. Police had not issued a statement.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "early hours of Thursday, December 24, 2026",
+    "location": {
+     "state": "Kaduna",
+     "lga": "Chikun",
+     "town": "Juji",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 6,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://leadership.ng/again-bandits-kidnap-6-in-kaduna-community/",
+      "title": "Again, Bandits Kidnap 6 In Kaduna Community",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-24"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://leadership.ng/again-bandits-kidnap-6-in-kaduna-community/",
+     "quote": "The attack reportedly occurred in the early hours of Thursday, December 24, 2026, when the assailants stormed the community while residents were asleep"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Mob attacks vigilante squad headquarters in Ilorin, Kwara",
+    "description": "A large armed group said to be members of the 'California Boys' attacked the Jisoro vigilante squad headquarters in Oke-Oja on 22 December, damaging vehicles and property. A senior police officer and other security personnel were reportedly injured; police arrested six suspects.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The attack, which reportedly occurred on Tuesday, December 22",
+    "location": {
+     "state": "Kwara",
+     "lga": "Unknown",
+     "town": "Oke-Oja, Ilorin",
+     "precision": "exact"
+    },
+    "group": "California Boys",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://channelstv.com/2026/12/24/police-arrest-six-after-attack-on-vigilante-squad-headquarters-in-kwara",
+      "title": "Police Arrest Six After Attack On Vigilante Squad Headquarters In Kwara",
+      "publisher": "Channels TV",
+      "publishedAt": "2026-12-24"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/24/police-arrest-six-after-attack-on-vigilante-squad-headquarters-in-kwara",
+     "quote": "The attack, which reportedly occurred on Tuesday, December 22, was allegedly carried out by members of a group known as"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Bandits abduct children in Birnin Magaji and Iyaka, Gummi, Zamfara",
+    "description": "Armed bandits invaded Birnin Magaji and Iyaka villages and abducted women and children. Police say they rescued 21 children; the statement did not account for the women. Reports differ on whether the raid was on 24 or 25 December.",
+    "date": "2026-12-25",
+    "datePrecision": "date_range",
+    "dateEvidence": "the report on December 25, 2026",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Gummi",
+     "town": "Birnin Magaji and Iyaka",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 21,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/police-rescue-21-abducted-children-neutralise-bandits-in-zamfara/",
+      "title": "Police rescue 21 abducted children, neutralise bandits in Zamfara",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-25"
+     },
+     {
+      "url": "https://leadership.ng/police-rescue-21-children-kill-bandits-in-zamfara/",
+      "title": "Police Rescue 21 Children, Kill Bandits In Zamfara",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-25"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "dateRange": {
+     "start": "2026-12-24",
+     "end": "2026-12-25"
+    },
+    "casualtyMeta": {
+     "kidnapped": {
+      "precision": "range",
+      "min": 21,
+      "max": null,
+      "note": "21 rescued children; abducted women not counted."
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/police-rescue-21-abducted-children-neutralise-bandits-in-zamfara/",
+     "quote": "intelligence reports that armed bandits had invaded Birnin Magaji and Iyaka villages in Gummi LGA, abducting women and children."
+    },
+    {
+     "url": "https://leadership.ng/police-rescue-21-children-kill-bandits-in-zamfara/",
+     "quote": "operatives of the Anti-Kidnapping Unit acted on intelligence on Friday that armed bandits had invaded Birnin Magaji and Iyaka villages"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Violence breaks out at APC rally at Lagos Trade Fair Complex",
+    "description": "A pro-Tinubu rally at the Lagos International Trade Fair Complex turned violent on 22 December after traders chanted for Peter Obi. Men fought with sticks and poles and police used tear gas; no verified injury count was reported.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "descended into violence on Tuesday",
+    "location": {
+     "state": "Lagos",
+     "lga": "Unknown",
+     "town": "Lagos International Trade Fair Complex",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://thetrumpet.ng/lagos-apc-rally-clash-traders-peter-obi-trade-fair-complex/",
+      "title": "Lagos APC rally turns violent after traders chant Peter Obi's name",
+      "publisher": "The Trumpet",
+      "publishedAt": "2026-12-22"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://thetrumpet.ng/lagos-apc-rally-clash-traders-peter-obi-trade-fair-complex/",
+     "quote": "A rally organised by supporters of President Bola Tinubu at the Lagos International Trade Fair Complex descended into violence on Tuesday"
+    }
+   ],
+   "distinctFrom": []
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2866b6b4d156070c9e06cb",
+   "case": "same_event",
+   "note": "Same early-December Barkin Ladi attacks already recorded with their toll.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/over-3000-displaced-1000-houses-destroyed-in-fresh-attacks-on-plateau-communities",
+     "quote": "The fresh attacks on Plateau Communities have left more than 3,000 displaced and 1,000 houses destroyed."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b285f5cb4d156070c9df972",
+   "case": "same_event",
+   "note": "Follow-up on the same Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/plateau-attacks-communities-decry-inadequate-security-demand-urgent-govt-intervention",
+     "quote": "death toll following attacks has risen to 98 persons killed from 80 earlier reported"
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b286158b4d156070c9dfd01",
+   "case": "distinct_events",
+   "note": "The Jama'ar Iya raid is held by the Lere record, not by the ADC rally record.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/breaking-bandits-kill-2-abduct-over-20-in-kaduna-community-attack",
+     "quote": "Bandits have killed two people and abducted more than 20 residents during an attack on Jama’ar Iya community"
+    }
+   ],
+   "record": "6b290ff85a8858a31e27f9f2"
+  },
+  {
+   "row": "6b286158b4d156070c9dfcff",
+   "case": "distinct_events",
+   "note": "The Jama'ar Iya raid is held by the Lere record, not by the ADC rally record.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community",
+     "quote": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community"
+    }
+   ],
+   "record": "6b290ff85a8858a31e27f9f2"
+  },
+  {
+   "row": "6b286157b4d156070c9dfcfc",
+   "case": "same_event",
+   "note": "Both Bokkos ambushes in the article are recorded: Horop road (this record) and Kaban road.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/gunmen-kill-five-in-fresh-ambushes-on-plateau-communities",
+     "quote": "where two people were killed"
+    }
+   ],
+   "record": "6b25bebcf56e3ef6075f5d0c"
+  },
+  {
+   "row": "6b285e6db4d156070c9df877",
+   "case": "same_event",
+   "note": "Same attack on the three Gashala communities in Hong.",
+   "quotes": [
+    {
+     "url": "https://newtelegraphng.com/adamawa-adc-guber-candidate-condemns-fresh-attack-on-hoba-communities",
+     "quote": "The attacks reportedly affected Gashala Kufom, Gashala Mamuda and Gashala Zugba communities"
+    }
+   ],
+   "record": "6b15ecf8b40e6ebd65e02364"
+  },
+  {
+   "row": "6b27e284b4d156070c9d4c47",
+   "case": "same_event",
+   "note": "Same shooting of youth activist Yelwa in Lamingo, Jos North.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/gunmen-kill-youth-activist-in-plateau",
+     "quote": "Unidentified gunmen have shot dead Ezekiel Musa Yelwa, a youth activist, in front of his residence"
+    }
+   ],
+   "record": "6b270fb156648ad7a48290a0"
+  },
+  {
+   "row": "6b27e284b4d156070c9d4c45",
+   "case": "distinct_events",
+   "note": "The Oke-Ila attack in Ifedayo is held by its own record, not the Agbungbu record.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/osun-gunmen-kill-3-abduct-commuters-in-twin-attacks",
+     "quote": "The twin attacks on residents of Sekona in Ede south and Oke-Ila in Ifedayo Local Government Area"
+    }
+   ],
+   "record": "6b2ec9b3884aad8597e18818"
+  },
+  {
+   "row": "6b27e283b4d156070c9d4c43",
+   "case": "same_event",
+   "note": "Same killing of a mother and two sons in Enanjile, Otukpo.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/regional/north-central/931686-gunmen-kill-mother-two-sons-in-benue-attack.html",
+     "quote": "Gunmen have killed a woman and her two sons in Enanjile community"
+    }
+   ],
+   "record": "6b1b32d699d3f1acef8c175b"
+  },
+  {
+   "row": "6b27e283b4d156070c9d4c41",
+   "case": "same_event",
+   "note": "Same weekend raid on Kungurki, Kaura Namoda.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/zamfara-6-killed-women-children-abducted",
+     "quote": "in an attack on Kungurki community, Kaura Namoda Local Government Area of Zamfara State"
+    }
+   ],
+   "record": "6b1dd6b3243cf34199e5f1a4"
+  },
+  {
+   "row": "6b2bad05f3ba2014964797ab",
+   "case": "same_event",
+   "note": "Same Monday night killing of six in Fann District, Barkin Ladi.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/news/top-news/934315-six-killed-in-plateau-as-gunmen-strike-despite-security-buildup.html",
+     "quote": "Gunmen have killed six people in a fresh attack on Fan District of Barkin Ladi Local Government Area"
+    }
+   ],
+   "record": "6b2a77651fd1e74b1f684fd4"
+  },
+  {
+   "row": "6b2bad03f3ba2014964797a6",
+   "case": "same_event",
+   "note": "Same 22 December Zangula-Kilba Junction base attack.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612230092.html",
+     "quote": "killed 14 terrorists during coordinated ground and air operations at Zangula-Kilba Junction in Gombi Local Government Area"
+    }
+   ],
+   "record": "6b2ba26507f99c7b4ca59b0b"
+  },
+  {
+   "row": "6b2bacfef3ba201496479798",
+   "case": "same_event",
+   "note": "Kogi abduction of four sisters is this record; the Ondo abduction in the article is also recorded.",
+   "quotes": [
+    {
+     "url": "https://thepointng.com/gunmen-kidnap-four-sisters-three-others-in-kogi-ondo",
+     "quote": "Gunmen abducted seven people in separate attacks in Kogi and Ondo"
+    }
+   ],
+   "record": "6b2a77661fd1e74b1f684fd6"
+  },
+  {
+   "row": "6b2bacfaf3ba201496479790",
+   "case": "same_event",
+   "note": "Same repelled attack on Alkammu, Wurno.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612230043.html",
+     "quote": "when residents of Alkammu community in Wurno Local Government Area of Sokoto State repelled an attack"
+    }
+   ],
+   "record": "6b2b9b7bf18f6aeacb318f95"
+  },
+  {
+   "row": "6b2bacf1f3ba201496479779",
+   "case": "same_event",
+   "note": "Kuncin Kalgo ambush is this record; the Dogo Danga abduction is also recorded.",
+   "quotes": [
+    {
+     "url": "https://piqmarkets.com/story/gunmen-kill-24-and-abduct-more-than-40-in-northern-nigeria-attacks",
+     "quote": "Gunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ],
+   "record": "6b2b9b71f18f6aeacb318f7e"
+  },
+  {
+   "row": "6b2bacf0f3ba201496479778",
+   "case": "same_event",
+   "note": "Same Kuncin Kalgo ambush.",
+   "quotes": [
+    {
+     "url": "https://antigua.news/2026/12/23/nigeria-zamfara-kunchin-kalgo-ambush-villagers-firewood-kidnappings",
+     "quote": "Gunmen on motorbikes have killed at least 24 people in an ambush in north-western Nigeria"
+    }
+   ],
+   "record": "6b2b9b71f18f6aeacb318f7e"
+  },
+  {
+   "row": "6b2baceef3ba201496479775",
+   "case": "same_event",
+   "note": "Same multi-day Kuncin Kalgo attacks.",
+   "quotes": [
+    {
+     "url": "https://aa.com.tr/en/africa/over-30-villagers-killed-in-fresh-bandit-attack-in-northwest-nigeria/4167963",
+     "quote": "The attackers carried out multiple raids over the past three days targeting residents of the Kunchin-Kalgo community"
+    }
+   ],
+   "record": "6b2b9b71f18f6aeacb318f7e"
+  },
+  {
+   "row": "6b2baceef3ba201496479774",
+   "case": "same_event",
+   "note": "Same Kuncin Kalgo ambush of 21 December.",
+   "quotes": [
+    {
+     "url": "https://uk.news.yahoo.com/least-24-killed-dozens-kidnapped-214444070.html",
+     "quote": "At least 24 people were killed and 59 others were kidnapped in a deadly attack in northwestern Nigeria"
+    }
+   ],
+   "record": "6b2b9b71f18f6aeacb318f7e"
+  },
+  {
+   "row": "6b28615eb4d156070c9dfd0c",
+   "case": "distinct_events",
+   "note": "A home abduction in Bwari and a street stabbing in Asokoro, different victims.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/9-suspected-kidnappers-invade-abuja-community-abduct-woman",
+     "quote": "About nine suspected kidnappers have invaded One Man Village, near Bmuko-Dutse in Bwari Area Council"
+    },
+    {
+     "url": "https://blueprint.ng/attack-on-journalist-fct-cp-orders-targeted-raids-investigation/",
+     "quote": "a News Central Television reporter, was attacked by suspected armed robbers along Power House Road, Asokoro, Abuja"
+    }
+   ]
+  },
+  {
+   "row": "6b27e289b4d156070c9d4c50",
+   "case": "distinct_events",
+   "note": "Different Hong communities, dates and victims: Gashala villages and Mbalwaha.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612070130.html",
+     "quote": "Suspected Boko Haram terrorists have killed eight people, abducted 10 others and burnt several houses and worship centres during an attack on three communities"
+    },
+    {
+     "url": "https://leadership.ng/boko-haram-kill-14-abduct-9-year-old-girl-in-adamawa",
+     "quote": "Fourteen people have been killed and a nine-year-old girl abducted following a Boko Haram attack on Mbalwaha community"
+    }
+   ]
+  },
+  {
+   "row": "6b27e289b4d156070c9d4c4f",
+   "case": "distinct_events",
+   "note": "The December mass attacks and a November shooting of cattle traders at Chit, Hiepang.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "quote": "has risen to 98 persons killed, while 11 others remain missing"
+    },
+    {
+     "url": "https://dailytrust.com/cattle-trader-killed-two-others-injured-in-plateau",
+     "quote": "gunmen opened fire on cattle traders around Chit, Hiepang community"
+    }
+   ]
+  },
+  {
+   "row": "6b27e289b4d156070c9d4c4e",
+   "case": "distinct_events",
+   "note": "Different villages, dates and victims in Karim Lamido: Ndela and Gona Hayatu.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/police-confirm-bandits-killed-officer-enoch-richard-in-ndela-karim-lamido",
+     "quote": "confirmed the killing of Police Officer Enoch Richard by suspected bandits during a midnight attack on the Ndela community"
+    },
+    {
+     "url": "https://tarabanews.ng/troops-repel-terrorist-attack-in-taraba-evacuate-civilians",
+     "quote": "reportedly came under attack by suspected terrorists in Gona Hayatu"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2866d3b4d156070c9e06ef",
+  "6b286157b4d156070c9dfcfd",
+  "6b286156b4d156070c9dfcfb",
+  "6b286154b4d156070c9dfcf9",
+  "6b27e7eab4d156070c9d5642",
+  "6b27e283b4d156070c9d4c40",
+  "6b2bad05f3ba2014964797ad",
+  "6b2bad05f3ba2014964797ac",
+  "6b2bad04f3ba2014964797a9",
+  "6b2bad01f3ba2014964797a2",
+  "6b2bad00f3ba2014964797a1",
+  "6b2bad00f3ba2014964797a0",
+  "6b2bad00f3ba20149647979d",
+  "6b2bacfcf3ba201496479797",
+  "6b2bacfcf3ba201496479796",
+  "6b2bacfcf3ba201496479795",
+  "6b2bacf7f3ba20149647978a",
+  "6b2baceff3ba201496479777"
+ ]
+}
