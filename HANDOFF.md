@@ -6,7 +6,8 @@
 - **Cause.** The fallback reader (`r.jina.ai`) allows 20 requests a minute per address. The run asked for about 80 pages at once and `fetchWithRetry` retried a 429 after 250 ms. Daily Post, the biggest group, refuses data-centre addresses, so from the cloud it depends on that reader.
 - **Fix.** `src/lib/article-access.ts` spaces reader requests (18 a minute per process) and waits out a 429 twice. A bot check sent as HTTP 200, or a page with no article text, now goes on to the reader. A bot check or error page returned by the reader is no longer taken as the article. `readArticle` gives the reason, and `read-article.ts` prints it after `UNREADABLE:` and reads six pages at a time.
 - **Not worked around, on purpose.** Sites that show a bot check to the reader as well (Sahara Reporters, Parallel Facts, Washington Times, Dubawa, ThePrint) stay unreadable; the run looks for the same story at another outlet. The Fact and 21st Century Chronicle were down or timing out on 2026-12-25.
-- **Proof.** `npx tsx scratch/unreadable/e2e.ts` 21/21 (7/21 before the fix); failure modes in `scratch/unreadable/FAILURE-MODES.md`. Not yet proven from the cloud session itself: check the next queue run's unreadable count.
+- **Save step.** In the second queue run one apply job refused 13 changes as "quotes could not be verified", though 11 of the 13 quotes verified minutes later from another GitHub runner. The job had not logged why; a runner address refused by the sites and the reader is likely, not proven. A refusal now says `could not open <host> (<reason>)` or `the quote is not in the text of <host>`, and the run resends the first kind unchanged.
+- **Proof.** `scratch/unreadable/e2e.ts` 21/21 (7/21 before the fix) and `scratch/unreadable/e2e-apply.ts` 4/4 (real apply CLI, disposable database); failure modes in `scratch/unreadable/FAILURE-MODES.md`.
 
 ## Claude runs all collection; weekly and queue runs added, 2026-12-24
 

@@ -34,7 +34,7 @@ import { screenIncidentCandidate } from "../../src/lib/incident-scope";
 import { locationsCanAgree, placesPlausiblySame } from "../../src/lib/location-identity";
 import { sweepIncidentReviews } from "../../src/lib/incident-review";
 import { VALID_STATE_NAMES } from "../../src/lib/normalize-state";
-import { fetchArticleText, hashFor, ingestSearchLedAttacks, normalizeSourceUrl } from "../../src/lib/search-led-discovery";
+import { hashFor, ingestSearchLedAttacks, normalizeSourceUrl, readArticle } from "../../src/lib/search-led-discovery";
 import { CLOUD_CASES, closeRow, coverProblem, isStoredPair, leaveRow, loadRow, MODES, queuedRows, redact, rowProblem, rowUrls, snapshotRows, unreadCoverProblem, type CloudCase, type Mode, type Row } from "./reviews";
 
 const ACTOR = "claude-cloud-scan";
@@ -123,14 +123,30 @@ const recordedAt = (doc: Doc): number => new Date(doc.dateRange?.end || doc.date
 const urlKeys = (sources: Array<{ url: string }> = []) => new Set(sources.map((item) => normalizeSourceUrl(item.url)));
 const rowKeys = (row: Row) => urlKeys(rowUrls(row).map((url) => ({ url })));
 
-const pages = new Map<string, Promise<string | null>>();
-function pageText(url: string): Promise<string | null> {
+type Page = { text: string | null; error: string };
+const pages = new Map<string, Promise<Page>>();
+function readPage(url: string): Promise<Page> {
   let page = pages.get(url);
   if (!page) {
-    page = fetchArticleText(url).then((article) => (article ? normalized(article.text) : null), () => null);
+    page = readArticle(url).then(
+      ({ article, error }) => ({ text: article && normalized(article.text), error }),
+      (error) => ({ text: null, error: String(error) }),
+    );
     pages.set(url, page);
   }
   return page;
+}
+
+/** What went wrong with each quote, so the run knows whether to resend it or correct it. */
+async function quoteProblems(list: Quote[]): Promise<string> {
+  const problems = new Set<string>();
+  for (const { url, quote } of list) {
+    const host = URL.canParse(url) ? new URL(url).hostname : url;
+    const page = await readPage(url);
+    if (page.text === null) problems.add(`could not open ${host} (${page.error})`);
+    else if (!page.text.includes(normalized(quote))) problems.add(`the quote is not in the text of ${host}`);
+  }
+  return problems.size ? `: ${[...problems].join("; ")}` : "";
 }
 
 /** Normalized URLs, among the allowed ones, whose quote is really in the article. */
@@ -140,7 +156,7 @@ async function verifiedUrls(list: Quote[], allowed: Set<string>): Promise<Set<st
     const key = normalizeSourceUrl(item.url);
     if (!allowed.has(key)) continue;
     const wanted = normalized(item.quote);
-    if (wanted.length >= 25 && (await pageText(item.url))?.includes(wanted)) found.add(key);
+    if (wanted.length >= 25 && (await readPage(item.url)).text?.includes(wanted)) found.add(key);
   }
   return found;
 }
@@ -273,7 +289,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (!doc) return void skip("delete", { id: entry.id }, "record not found");
       if (doc._deleted) return void skip("delete", { id: entry.id }, "already removed");
       if (!editable(doc)) return void skip("delete", { id: entry.id }, `older than the ${editAgeDays}-day edit window`);
-      if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("delete", { id: entry.id }, "no quote could be verified in the record's own sources");
+      if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("delete", { id: entry.id }, `no quote could be verified in the record's own sources${await quoteProblems(entry.quotes)}`);
       if (applied.deleted.length >= caps.delete) return void skip("delete", { id: entry.id }, `over the ${caps.delete} removals per run limit`);
       if (write) {
         await collection.updateOne({ _id: doc._id, _deleted: { $ne: true } }, { $set: { _deleted: true, _deletedReason: entry.reason, _deletedAt: new Date(), _deletedBy: ACTOR, updatedAt: new Date() } });
@@ -301,7 +317,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
         return void skip("merge", subject, "the records name a different settlement or LGA; leave both");
       }
       for (const doc of pending) {
-        if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("merge", subject, `no quote could be verified in the sources of ${String(doc._id)}`);
+        if (!(await verifiedUrls(entry.quotes, urlKeys(doc.sources))).size) return void skip("merge", subject, `no quote could be verified in the sources of ${String(doc._id)}${await quoteProblems(entry.quotes)}`);
       }
       if (absorbedCount + pending.length > caps.absorb) return void skip("merge", subject, `over the ${caps.absorb} absorbed records per run limit`);
       if (write) {
@@ -323,7 +339,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       const verified = await verifiedUrls(entry.quotes, allowed);
       const stored = urlKeys(doc.sources);
       const unproven = entry.addSources.filter((item) => !stored.has(normalizeSourceUrl(item.url)) && !verified.has(normalizeSourceUrl(item.url)));
-      if (!verified.size || unproven.length) return void skip("update", subject, "quotes could not be verified in the cited sources");
+      if (!verified.size || unproven.length) return void skip("update", subject, `quotes could not be verified in the cited sources${await quoteProblems(entry.quotes)}`);
       if (!Object.keys(entry.set).length && !entry.addSources.length) return void skip("update", subject, "nothing to change");
       if (applied.updated.length >= caps.update) return void skip("update", subject, `over the ${caps.update} updates per run limit`);
       // The merge tool writes raw documents, so validate the result here first.
@@ -356,7 +372,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (scope) return void skip("add", subject, `outside scope: ${scope}`);
       const verified = await verifiedUrls(entry.quotes, urlKeys(item.sources));
       const sources = item.sources.filter((s) => verified.has(normalizeSourceUrl(s.url)));
-      if (!sources.length) return void skip("add", subject, "no quote could be verified in the candidate's sources");
+      if (!sources.length) return void skip("add", subject, `no quote could be verified in the candidate's sources${await quoteProblems(entry.quotes)}`);
       const incident = { ...item, sources };
       const hash = hashFor(incident);
       const nearby = await collection.find({ _deleted: true, "location.state": incident.location.state, date: { $gte: new Date(when.date.getTime() - DAY), $lte: new Date(when.date.getTime() + DAY) } }).toArray() as Doc[];
@@ -403,7 +419,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       if (entry.case === "not_incident") {
         if (mode !== "queue") return void skip("close", subject, "only a queue run may close a row as not an incident");
         if (row!.kind === "duplicate") return void skip("close", subject, "a duplicate row is closed against a record, not as no incident");
-        if (!(await quoted(rowKeys(row!)))) return void skip("close", subject, "no quote could be verified in the row's own article");
+        if (!(await quoted(rowKeys(row!)))) return void skip("close", subject, `no quote could be verified in the row's own article${await quoteProblems(entry.quotes)}`);
         return finishRow(entry.row, { status: "dismissed", case: entry.case, note: entry.note });
       }
       // A lead is only closed against a live record that holds its event.
@@ -416,7 +432,7 @@ async function applyChanges(input: string, resultFile: string, artifacts: string
       const unread = !ownQuote && row!.kind === "fetch";
       const mismatch = (unread ? unreadCoverProblem : coverProblem)(row!, record);
       if (mismatch) return void skip("close", subject, mismatch);
-      if (!ownQuote && !(unread && (await quoted(urlKeys(record!.sources))))) return void skip("close", subject, "no quote could be verified in the row's own article");
+      if (!ownQuote && !(unread && (await quoted(urlKeys(record!.sources))))) return void skip("close", subject, `no quote could be verified in the row's own article${await quoteProblems(entry.quotes)}`);
       await finishRow(entry.row, { status: "dismissed", case: entry.case, note: entry.note, record: recordId });
     });
   }

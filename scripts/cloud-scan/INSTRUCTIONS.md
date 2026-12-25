@@ -131,8 +131,11 @@ cost the whole run.
    `finishedAt` later than your `generatedAt`.
 9. **Fix what was skipped.** For an addition held against an `existingId`:
    if it is the same event, send an `update` for that id; if you have read both and
-   they are different events, resend the `add` with that id in `distinctFrom`. Fix
-   mistyped quotes. A held `add` that had a `row` keeps it on the retry, and a
+   they are different events, resend the `add` with that id in `distinctFrom`. A
+   refusal that says `could not open` is not a mistake in your quote: the machine
+   that saves changes was refused the page. Resend that entry unchanged, since each
+   push gets a new machine. `not in the text` means the quote is wrong: copy it
+   again from `read-article.ts`. A held `add` that had a `row` keeps it on the retry, and a
    refused `close` can be retried once its quote or record id is fixed; otherwise
    put the row in `leave`. Write a new `changes.json` holding only the retries, with the
    current time in `generatedAt` and the same `statesSearched`. A hold names one
