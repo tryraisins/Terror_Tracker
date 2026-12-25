@@ -530,7 +530,7 @@ function readableBody(html: string, viaJina: boolean, fallbackTitle: string): st
   // sentence boundaries. Strip the header block and keep the line structure.
   return html
     .split("\n")
-    .filter((line) => !/^\s*(?:Title|URL Source|Published Time|Markdown Content|Warning):/i.test(line))
+    .filter((line) => !/^\s*(?:Title|URL Source|Final URL|Published Time|Markdown Content|Warning):/i.test(line))
     .join("\n")
     .replace(/^[#>*\-\s]+/gm, "")
     .replace(/[*_`]/g, "")
