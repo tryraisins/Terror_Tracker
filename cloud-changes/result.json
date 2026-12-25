@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-25T21:00:03.234Z",
+  "finishedAt": "2026-12-25T21:01:59.928Z",
   "activeBefore": 1256,
   "activeAfter": 1256,
   "errors": 0,
@@ -9,18 +9,43 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b20788bc82c12d6419c6b75",
-      "6b231c974c9f17d5c50ecfb0"
+      "6b25bebcf56e3ef6075f5d0c",
+      "6b25bebdf56e3ef6075f5d0e",
+      "6b23c54a660adf7425cc6791"
     ],
     "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b28699bb4d156070c9e0b3e",
+        "row": "6b28699eb4d156070c9e0b42",
         "case": "not_incident"
       },
       {
-        "row": "6b286997b4d156070c9e0b34",
+        "row": "6b28699ab4d156070c9e0b3c",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b27168eb4d156070c9c1e67",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b27168db4d156070c9c1e61",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b270fb9b4d156070c9c1545",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b270fb3b4d156070c9c153a",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b266e43b4d156070c9ae2fb",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b25bed0b4d156070c99b7d2",
         "case": "not_incident"
       }
     ],
@@ -28,74 +53,49 @@
   },
   "skipped": [
     {
-      "op": "update",
-      "id": "6b290ff85a8858a31e27f9f2",
-      "reason": "quotes could not be verified in the cited sources"
+      "op": "add",
+      "title": "Bandits kill resident and abduct relatives in Kwarau, Kaduna",
+      "row": "6b2666e8b4d156070c9ad3fd",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     },
     {
-      "op": "update",
-      "id": "6b1696f4071c85699b7e185e",
-      "reason": "quotes could not be verified in the cited sources"
+      "op": "add",
+      "title": "Bandits abduct woman in Anchau Gari, Kubau, Kaduna",
+      "row": "6b2666e8b4d156070c9ad3fd",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     },
     {
-      "op": "update",
-      "id": "6b0e9135958804257e9cd52b",
-      "reason": "quotes could not be verified in the cited sources"
+      "op": "add",
+      "title": "Gunmen shoot man dead at his home in Gawarza, Plateau",
+      "row": "6b2666e6b4d156070c9ad3f0",
+      "existingId": "6b1b32d999d3f1acef8c1763",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     },
     {
-      "op": "update",
-      "id": "6b231ca34c9f17d5c50ecfec",
-      "reason": "quotes could not be verified in the cited sources"
+      "op": "add",
+      "title": "Farmer found killed on his farm at Aponmu, Ondo",
+      "row": "6b2666e4b4d156070c9ad3e2",
+      "reason": "outside scope: no organized armed/security-incident context"
     },
     {
-      "op": "update",
-      "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources"
+      "op": "add",
+      "title": "Gunmen kill resident and abduct six in Seibore, Kaura Namoda",
+      "row": "6b266e41b4d156070c9ae2f1",
+      "existingId": "6b231cb24c9f17d5c50ed002",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     },
     {
-      "op": "update",
-      "id": "6b1fd021851c7ec19f00f42f",
-      "reason": "quotes could not be verified in the cited sources"
-    },
-    {
-      "op": "update",
-      "id": "6b19e26c4f9e58f327c54d2e",
-      "reason": "quotes could not be verified in the cited sources"
-    },
-    {
-      "op": "update",
-      "id": "6b0e0430ca28639d63925193",
-      "reason": "quotes could not be verified in the cited sources"
-    },
-    {
-      "op": "close",
-      "row": "6b27e278b4d156070c9d4c07",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b27168fb4d156070c9c1e69",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b2666e4b4d156070c9ad3e0",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b27e9cbb4d156070c9d59bc",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b27168eb4d156070c9c1e64",
-      "reason": "no quote could be verified in the row's own article"
+      "op": "add",
+      "title": "Assailants kill mother of three at her home in Kwanar Fegi, Kano",
+      "row": "6b27168db4d156070c9c1e62",
+      "reason": "outside scope: no organized armed/security-incident context"
     }
   ],
   "swept": {
-    "scanned": 1366,
-    "capturedSources": 2,
+    "scanned": 1356,
+    "capturedSources": 8,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
