@@ -1,0 +1,261 @@
+{
+ "generatedAt": "2026-12-25T20:58:39Z",
+ "mode": "queue",
+ "statesSearched": [],
+ "add": [],
+ "update": [
+  {
+   "id": "6b290ff85a8858a31e27f9f2",
+   "reason": "Eagle Online reports the same Jama'ar Iya raid",
+   "addSources": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "title": "Bandits kill Imam, abduct 20 in Kaduna community |",
+     "publisher": "theeagleonline.com.ng"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State"
+    }
+   ]
+  },
+  {
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Channels TV report on the Barkin Ladi attacks",
+   "addSources": [
+    {
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "title": "Death Toll In Plateau Multiple Attacks Rises To 98, 11 Still Missing",
+     "publisher": "Channels TV"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "quote": "The death toll following attacks on some communities in Plateau State has risen to 98 persons killed, while 11 others remain missing"
+    }
+   ]
+  },
+  {
+   "id": "6b0e9135958804257e9cd52b",
+   "reason": "Report on the Borgu attack and reprisal",
+   "addSources": [
+    {
+     "url": "https://africa.dailynewsegypt.com/at-least-64-killed-in-attacks-on-fulani-communities-in-nigerias-niger-state",
+     "title": "At Least 64 Killed in Attacks on Fulani Communities in Nigeria’s Niger State",
+     "publisher": "DNE Africa"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/at-least-64-killed-in-attacks-on-fulani-communities-in-nigerias-niger-state",
+     "quote": "At least 64 people were killed in attacks on Fulani communities in north-central Nigeria"
+    }
+   ]
+  },
+  {
+   "id": "6b231ca34c9f17d5c50ecfec",
+   "reason": "Police confirmation of the doctor's killing",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/police-confirm-killing-of-medical-doctor-in-benue-hospital-attack",
+     "title": "Police Confirm Killing Of Medical Doctor In Benue Hospital Attack",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/police-confirm-killing-of-medical-doctor-in-benue-hospital-attack",
+     "quote": "The Benue State Police Command has confirmed the killing of a medical doctor, Dr Edache Ochola, during an attack on his hospital in Aukpa Adoka"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Follow-up report on the Ogga school attack",
+   "addSources": [
+    {
+     "url": "https://thegatewaypundit.com/2026/12/gunmen-kill-teacher-abduct-25-students-nigerian-school",
+     "title": "Gunmen Kill Teacher, Abduct 25 Students From Nigerian School During Classes. Thirteen Still Held * The Gateway Pundit * by Antonio Graceffo",
+     "publisher": "thegatewaypundit.com"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://thegatewaypundit.com/2026/12/gunmen-kill-teacher-abduct-25-students-nigerian-school",
+     "quote": "Gunmen attacked Agunbelewo Secondary School in Ogga, in the Yagba West Local Government Area of Nigeria’s Kogi State"
+    }
+   ]
+  },
+  {
+   "id": "6b1fd021851c7ec19f00f42f",
+   "reason": "Police statement on the attack on Amadin Uyi",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "title": "FCT Police Order Raids After Attack On News Central Reporter",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "quote": "Uyi was reportedly attacked on Friday night, December 11, 2026, along Power House Road, Asokoro, by two unidentified men riding on a motorcycle."
+    }
+   ]
+  },
+  {
+   "id": "6b19e26c4f9e58f327c54d2e",
+   "reason": "Governor's visit to Mbalwaha after the attack",
+   "addSources": [
+    {
+     "url": "https://channelstv.com/2026/12/14/gov-fintiri-bans-night-motorcycle-operations-in-adamawa-community",
+     "title": "Gov Fintiri Bans Night Motorcycle Operations In Adamawa Community",
+     "publisher": "Channels Television"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/14/gov-fintiri-bans-night-motorcycle-operations-in-adamawa-community",
+     "quote": "Governor Fintiri said his government had banned motorcycle operations in Gaya, Banshika, and Garaha wards"
+    }
+   ]
+  },
+  {
+   "id": "6b0e0430ca28639d63925193",
+   "reason": "Army statement on the Lokpaukwu attack and operation",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/arny-justifies-operation-in-umunneochi",
+     "title": "Army Justifies Operation In Umunneochi",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/arny-justifies-operation-in-umunneochi",
+     "quote": "the operation became necessary following a deadly attack on security personnel by suspected members of the proscribed Indigenous People of Biafra (IPOB)"
+    }
+   ]
+  },
+  {
+   "id": "6b20788bc82c12d6419c6b75",
+   "reason": "Police confirmation of the Gigani killings",
+   "addSources": [
+    {
+     "url": "https://primetimes.com.ng/2026/12/police-confirmed-killing-of-5-persons-in-latest-bandits-attack-in-sokoto",
+     "title": "Police Confirmed Killing Of 5 Persons In Latest Bandits Attack In Sokoto",
+     "publisher": "primetimes.com.ng"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://primetimes.com.ng/2026/12/police-confirmed-killing-of-5-persons-in-latest-bandits-attack-in-sokoto",
+     "quote": "Five people have been killed by suspected bandits who attacked Gigani village in Rabah Local Government Area of Sokoto State, the police have confirmed"
+    }
+   ]
+  },
+  {
+   "id": "6b231c974c9f17d5c50ecfb0",
+   "reason": "Report on the injuries to Omege",
+   "addSources": [
+    {
+     "url": "https://dailynewsngr.com.ng/2026/12/17/from-rally-to-hospital-bed-omeges-horror-story-shocks-ebonyi",
+     "title": "From Rally to Hospital Bed: Omege’s Horror Story Shocks Ebonyi",
+     "publisher": "https://dailynewsngr.com.ng/"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://dailynewsngr.com.ng/2026/12/17/from-rally-to-hospital-bed-omeges-horror-story-shocks-ebonyi",
+     "quote": "Omege, a chieftain of the Peoples Democratic Party (PDP), sustained serious head and hand injuries in the attack"
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b27e278b4d156070c9d4c07",
+   "case": "not_incident",
+   "note": "A court report on death sentences for kidnappers; it reports no new attack.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/imo-court-sentences-five-kidnap-convicts-to-death-over-nysc-members-abduction",
+     "quote": "An Imo State High Court has sentenced five persons convicted in separate kidnapping cases to death by hanging"
+    }
+   ]
+  },
+  {
+   "row": "6b27168fb4d156070c9c1e69",
+   "case": "not_incident",
+   "note": "A court report on death sentences for kidnappers; it reports no new attack.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/3-sentenced-to-death-in-imo-for-kidnap-of-nysc-members",
+     "quote": "Justice Emeka Orafu of the Imo high court on Tuesday sentenced three suspects to death"
+    }
+   ]
+  },
+  {
+   "row": "6b2666e4b4d156070c9ad3e0",
+   "case": "same_event",
+   "note": "The stabbing of News Central reporter Amadin Uyi on 11 December is recorded.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "quote": "Uyi was reportedly attacked on Friday night, December 11, 2026, along Power House Road, Asokoro"
+    }
+   ],
+   "record": "6b1fd021851c7ec19f00f42f"
+  },
+  {
+   "row": "6b28699bb4d156070c9e0b3e",
+   "case": "not_incident",
+   "note": "A governor's statement on cult-killing statistics; no incident is reported.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/edo-records-zero-cult-related-killings-in-two-years-says-okpebholo",
+     "quote": "Edo State Governor, Monday Okpebholo, has said the state recorded zero cult-related killings in 2025 and 2026"
+    }
+   ]
+  },
+  {
+   "row": "6b286997b4d156070c9e0b34",
+   "case": "not_incident",
+   "note": "A disease outbreak report, not an attack.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/lassa-fever-kills-283-as-infections-spread-to-123-lgas",
+     "quote": "Lassa fever has killed 283 people across Nigeria in 2026, with infections spreading to 123 Local Government Areas"
+    }
+   ]
+  },
+  {
+   "row": "6b27e9cbb4d156070c9d59bc",
+   "case": "not_incident",
+   "note": "Routine military operations in which only suspected attackers were killed.",
+   "quotes": [
+    {
+     "url": "https://thenigerianvoice.com/news/378228/nigerian-soldiers-kill-four-terrorists-in-foiled-zamfara-amb.html",
+     "quote": "Troops of the Joint Task Force (North-West), Operation Fansan Yamma, have killed four terrorists in separate operations in Kaduna and Zamfara states"
+    }
+   ]
+  },
+  {
+   "row": "6b27168eb4d156070c9c1e64",
+   "case": "not_incident",
+   "note": "A report on arrests of suspects in the already-recorded Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/14/breaking-dss-police-arrest-seven-suspected-masterminds-of-barkin-ladi-attacks",
+     "quote": "The Department of State Services (DSS) and the Nigeria Police Force have arrested seven suspects involved in the deadly attack"
+    }
+   ]
+  }
+ ],
+ "leave": []
+}
