@@ -1,6 +1,6 @@
 {
   "mode": "apply",
-  "finishedAt": "2026-12-25T04:20:58.285Z",
+  "finishedAt": "2026-12-25T04:22:14.798Z",
   "activeBefore": 1254,
   "activeAfter": 1254,
   "errors": 0,
@@ -12,14 +12,8 @@
     "matched": [],
     "closed": [],
     "left": [
-      "6b2bad06f3ba2014964797b9"
+      "6b291008b4d156070c9ef067"
     ]
   },
-  "skipped": [
-    {
-      "op": "close",
-      "row": "6b291008b4d156070c9ef067",
-      "reason": "no quote could be verified in the row's own article"
-    }
-  ]
+  "skipped": []
 }
