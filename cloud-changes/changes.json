@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:00:34Z",
+ "generatedAt": "2026-12-25T21:03:15Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -39,7 +39,9 @@
      "quote": "In Kwarau community, Igabi LGA, the attackers killed one Bello Danazumi Kwarau and abducted some members of his family."
     }
    ],
-   "distinctFrom": [],
+   "distinctFrom": [
+    "6b246e1e5f1a11f98dbe4d96"
+   ],
    "row": "6b2666e8b4d156070c9ad3fd"
   },
   {
@@ -78,7 +80,9 @@
      "quote": "The bandits also stormed Anchau Gari in Kubau LGA and abducted the wife of one Alhaji Lawan Mai Mai."
     }
    ],
-   "distinctFrom": [],
+   "distinctFrom": [
+    "6b246e1e5f1a11f98dbe4d96"
+   ],
    "row": "6b2666e8b4d156070c9ad3fd"
   },
   {
@@ -117,47 +121,10 @@
      "quote": "suspected Fulani militants shot dead a middle-aged man in Gawarza village"
     }
    ],
-   "distinctFrom": [],
-   "row": "6b2666e6b4d156070c9ad3f0"
-  },
-  {
-   "candidate": {
-    "title": "Farmer found killed on his farm at Aponmu, Ondo",
-    "description": "A 67-year-old farmer, Olayiwola Samson, was found dead with visible injuries on his farm at Aponmu Farm Settlement. Police opened a murder investigation.",
-    "date": "2026-12-11",
-    "datePrecision": "exact_day",
-    "dateEvidence": "the farmer’s lifeless body was discovered on Friday",
-    "location": {
-     "state": "Ondo",
-     "lga": "Unknown",
-     "town": "Aponmu Farm Settlement",
-     "precision": "exact"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://leadership.ng/67-year-old-farmer-killed-on-farm-in-ondo",
-      "title": "67-Year-Old Farmer Killed On Farm In Ondo",
-      "publisher": "LEADERSHIP Newspapers"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://leadership.ng/67-year-old-farmer-killed-on-farm-in-ondo",
-     "quote": "A 67-year-old farmer, identified as Olayiwola Samson, has been found dead on his farm at Aponmu Farm Settlement, along Ondo Road, Ondo State, in a suspected murder incident."
-    }
+   "distinctFrom": [
+    "6b1b32d999d3f1acef8c1763"
    ],
-   "distinctFrom": [],
-   "row": "6b2666e4b4d156070c9ad3e2"
+   "row": "6b2666e6b4d156070c9ad3f0"
   },
   {
    "candidate": {
@@ -195,116 +162,146 @@
      "quote": "One resident was, however, killed during an attack on Seibore Village before the arrival of the troops."
     }
    ],
-   "distinctFrom": [],
-   "row": "6b266e41b4d156070c9ae2f1"
-  },
-  {
-   "candidate": {
-    "title": "Assailants kill mother of three at her home in Kwanar Fegi, Kano",
-    "description": "Iya Ummi Zainab, 22, was found stabbed to death in her home in Kwanar Fegi, Bajallabe, Ungogo LGA. Her phone and money were taken.",
-    "date": "2026-11-28",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Zainab was found dead in her matrimonial home at Kwanar Fegi, Bajallabe, Ungogo Local Government Area of the state, on Saturday.",
-    "location": {
-     "state": "Kano",
-     "lga": "Ungogo",
-     "town": "Kwanar Fegi",
-     "precision": "exact"
-    },
-    "group": "Unknown",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://leadership.ng/mother-of-3-stabbed-to-death-in-kano",
-      "title": "Mother Of 3 Stabbed To Death In Kano",
-      "publisher": "LEADERSHIP Newspapers"
-     },
-     {
-      "url": "https://allafrica.com/stories/202612030429.html",
-      "title": "How We Learnt of Our Daughter's Murder - Parents of Slain Woman",
-      "publisher": "allAfrica"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://leadership.ng/mother-of-3-stabbed-to-death-in-kano",
-     "quote": "Iya Ummi Zainab, a 22-year-old housewife and mother of three, has been killed at her matrimonial home in Kwanar Fegi, Bajallabe"
-    },
-    {
-     "url": "https://allafrica.com/stories/202612030429.html",
-     "quote": "Zainab was found dead in her matrimonial home at Kwanar Fegi, Bajallabe, Ungogo Local Government Area of the state, on Saturday."
-    }
+   "distinctFrom": [
+    "6b231cb24c9f17d5c50ed002"
    ],
-   "distinctFrom": [],
-   "row": "6b27168db4d156070c9c1e62"
+   "row": "6b266e41b4d156070c9ae2f1"
   }
  ],
  "update": [
   {
-   "id": "6b25bebcf56e3ef6075f5d0c",
-   "reason": "Further reports of the Bokkos road ambushes",
+   "id": "6b290ff85a8858a31e27f9f2",
+   "reason": "Eagle Online reports the same Jama'ar Iya raid",
    "addSources": [
     {
-     "url": "https://streamlinefeed.co.ke/news/gunmen-kill-five-in-two-plateau-road-ambushes",
-     "title": "Gunmen Kill Five in Two Plateau Road Ambushes",
-     "publisher": "streamlinefeed.co.ke"
-    },
-    {
-     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
-     "title": "Two ambushes target travellers in Nigeria’s Plateau State",
-     "publisher": "afreeque.com"
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "title": "Bandits kill Imam, abduct 20 in Kaduna community |",
+     "publisher": "theeagleonline.com.ng"
     }
    ],
    "quotes": [
     {
-     "url": "https://streamlinefeed.co.ke/news/gunmen-kill-five-in-two-plateau-road-ambushes",
-     "quote": "Armed assailants killed five people and injured two others in two separate daytime road ambushes in Mushere District of Bokkos Local Government Area"
-    },
-    {
-     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
-     "quote": "Five people were killed and two others injured in two ambushes targeting travellers in Mushere district, Bokkos"
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State"
     }
    ]
   },
   {
-   "id": "6b25bebdf56e3ef6075f5d0e",
-   "reason": "TruthNigeria report of the Bokkos road ambushes",
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Channels TV report on the Barkin Ladi attacks",
    "addSources": [
     {
-     "url": "https://truthnigeria.com/2026/12/fulani-militias-kill-six-near-plateau-nasarawa-border-days-before-christmas",
-     "title": "Fulani Militias Kill Six Near Plateau-Nasarawa Border Days Before Christmas",
-     "publisher": "Truth Nigeria"
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "title": "Death Toll In Plateau Multiple Attacks Rises To 98, 11 Still Missing",
+     "publisher": "Channels TV"
     }
    ],
    "quotes": [
     {
-     "url": "https://truthnigeria.com/2026/12/fulani-militias-kill-six-near-plateau-nasarawa-border-days-before-christmas",
-     "quote": "Fulani militias killed six people on Friday in two separate attacks near the Plateau–Nasarawa border in central Nigeria, local leaders said."
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "quote": "The death toll following attacks on some communities in Plateau State has risen to 98 persons killed, while 11 others remain missing"
     }
    ]
   },
   {
-   "id": "6b23c54a660adf7425cc6791",
-   "reason": "Further report of the Mama attack",
+   "id": "6b0e9135958804257e9cd52b",
+   "reason": "Report on the Borgu attack and reprisal",
    "addSources": [
     {
-     "url": "https://afreeque.com/en/news/six-people-killed-by-gunmen-in-nasarawa-nigeria",
-     "title": "Nigeria: Armed Attack Leaves Six Dead in Nasarawa Community",
-     "publisher": "afreeque.com"
+     "url": "https://africa.dailynewsegypt.com/at-least-64-killed-in-attacks-on-fulani-communities-in-nigerias-niger-state",
+     "title": "At Least 64 Killed in Attacks on Fulani Communities in Nigeria’s Niger State",
+     "publisher": "DNE Africa"
     }
    ],
    "quotes": [
     {
-     "url": "https://afreeque.com/en/news/six-people-killed-by-gunmen-in-nasarawa-nigeria",
-     "quote": "Six people, including an Anglican priest, were reportedly killed in an attack by gunmen in the village of Mama, in Wamba Local Government Area"
+     "url": "https://africa.dailynewsegypt.com/at-least-64-killed-in-attacks-on-fulani-communities-in-nigerias-niger-state",
+     "quote": "At least 64 people were killed in attacks on Fulani communities in north-central Nigeria"
+    }
+   ]
+  },
+  {
+   "id": "6b231ca34c9f17d5c50ecfec",
+   "reason": "Police confirmation of the doctor's killing",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/police-confirm-killing-of-medical-doctor-in-benue-hospital-attack",
+     "title": "Police Confirm Killing Of Medical Doctor In Benue Hospital Attack",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/police-confirm-killing-of-medical-doctor-in-benue-hospital-attack",
+     "quote": "The Benue State Police Command has confirmed the killing of a medical doctor, Dr Edache Ochola, during an attack on his hospital in Aukpa Adoka"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Follow-up report on the Ogga school attack",
+   "addSources": [
+    {
+     "url": "https://thegatewaypundit.com/2026/12/gunmen-kill-teacher-abduct-25-students-nigerian-school",
+     "title": "Gunmen Kill Teacher, Abduct 25 Students From Nigerian School During Classes. Thirteen Still Held * The Gateway Pundit * by Antonio Graceffo",
+     "publisher": "thegatewaypundit.com"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://thegatewaypundit.com/2026/12/gunmen-kill-teacher-abduct-25-students-nigerian-school",
+     "quote": "Gunmen attacked Agunbelewo Secondary School in Ogga, in the Yagba West Local Government Area of Nigeria’s Kogi State"
+    }
+   ]
+  },
+  {
+   "id": "6b1fd021851c7ec19f00f42f",
+   "reason": "Police statement on the attack on Amadin Uyi",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "title": "FCT Police Order Raids After Attack On News Central Reporter",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "quote": "The Federal Capital Territory (FCT) Police Command has ordered targeted raids and a comprehensive investigation following the attack on a News Central Television reporter, Amadin Uyi"
+    }
+   ]
+  },
+  {
+   "id": "6b19e26c4f9e58f327c54d2e",
+   "reason": "Governor's visit to Mbalwaha after the attack",
+   "addSources": [
+    {
+     "url": "https://channelstv.com/2026/12/14/gov-fintiri-bans-night-motorcycle-operations-in-adamawa-community",
+     "title": "Gov Fintiri Bans Night Motorcycle Operations In Adamawa Community",
+     "publisher": "Channels Television"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/14/gov-fintiri-bans-night-motorcycle-operations-in-adamawa-community",
+     "quote": "Governor Fintiri said his government had banned motorcycle operations in Gaya, Banshika, and Garaha wards"
+    }
+   ]
+  },
+  {
+   "id": "6b0e0430ca28639d63925193",
+   "reason": "Army statement on the Lokpaukwu attack and operation",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/arny-justifies-operation-in-umunneochi",
+     "title": "Army Justifies Operation In Umunneochi",
+     "publisher": "LEADERSHIP Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/arny-justifies-operation-in-umunneochi",
+     "quote": "the operation became necessary following a deadly attack on security personnel by suspected members of the proscribed Indigenous People of Biafra (IPOB)"
     }
    ]
   }
@@ -313,93 +310,297 @@
  "delete": [],
  "reviews": [
   {
-   "row": "6b28699eb4d156070c9e0b42",
+   "row": "6b27e278b4d156070c9d4c07",
    "case": "not_incident",
-   "note": "An opinion column on the police and courts; no incident is reported.",
+   "note": "A court report on death sentences for kidnappers; it reports no new attack.",
    "quotes": [
     {
-     "url": "https://businessday.ng/opinion/article/decay-in-nigerias-critical-agencies-is-worsening-public-confidence",
-     "quote": "two institutions that should ordinarily provide reassurance to citizens, the police and the judiciary, have become subjects of public controversy"
+     "url": "https://leadership.ng/imo-court-sentences-five-kidnap-convicts-to-death-over-nysc-members-abduction",
+     "quote": "An Imo State High Court has sentenced five persons convicted in separate kidnapping cases to death by hanging"
     }
    ]
   },
   {
-   "row": "6b28699ab4d156070c9e0b3c",
+   "row": "6b27168fb4d156070c9c1e69",
    "case": "not_incident",
-   "note": "A feature on migrants arriving from Niger; it reports no attack.",
+   "note": "A court report on death sentences for kidnappers; it reports no new attack.",
    "quotes": [
     {
-     "url": "https://businessday.ng/life/article/when-good-neighbourliness-becomes-costly-as-arab-migrants-invade-nigerias-yobe-communities",
-     "quote": "the influx of strangers into her territories through porous borders"
+     "url": "https://leadership.ng/3-sentenced-to-death-in-imo-for-kidnap-of-nysc-members",
+     "quote": "Justice Emeka Orafu of the Imo high court on Tuesday sentenced three suspects to death"
     }
    ]
   },
   {
-   "row": "6b27168eb4d156070c9c1e67",
-   "case": "not_incident",
-   "note": "A protest about a press-freedom listing of a governor; no incident.",
+   "row": "6b2666e4b4d156070c9ad3e0",
+   "case": "same_event",
+   "note": "The stabbing of News Central reporter Amadin Uyi on 11 December is recorded.",
    "quotes": [
     {
-     "url": "https://leadership.ng/nisma-protests-ipis-retention-of-gov-umo-eno-on-book-of-infamy-demands-review",
-     "quote": "Akwa Ibom State Chapter of the Nigeria Institute of So"
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "quote": "The Federal Capital Territory (FCT) Police Command has ordered targeted raids and a comprehensive investigation following the attack on a News Central Television reporter, Amadin Uyi"
+    }
+   ],
+   "record": "6b1fd021851c7ec19f00f42f"
+  },
+  {
+   "row": "6b27e9cbb4d156070c9d59bc",
+   "case": "not_incident",
+   "note": "Routine military operations in which only suspected attackers were killed.",
+   "quotes": [
+    {
+     "url": "https://thenigerianvoice.com/news/378228/nigerian-soldiers-kill-four-terrorists-in-foiled-zamfara-amb.html",
+     "quote": "Troops of the Joint Task Force (North-West), Operation Fansan Yamma, have killed four terrorists in separate operations in Kaduna and Zamfara states"
     }
    ]
   },
   {
-   "row": "6b27168db4d156070c9c1e61",
+   "row": "6b27168eb4d156070c9c1e64",
    "case": "not_incident",
-   "note": "A party campaign rally report.",
+   "note": "A report on arrests of suspects in the already-recorded Barkin Ladi attacks.",
    "quotes": [
     {
-     "url": "https://leadership.ng/2027-apc-woos-abia-targets-95-votes-for-tinubu",
-     "quote": "The All Progressives Congress (APC) has intensified its political mobilisation in the South-East"
+     "url": "https://channelstv.com/2026/12/14/breaking-dss-police-arrest-seven-suspected-masterminds-of-barkin-ladi-attacks",
+     "quote": "The Department of State Services (DSS) and the Nigeria Police Force have arrested seven suspects involved in the deadly attack"
     }
    ]
   },
   {
-   "row": "6b270fb9b4d156070c9c1545",
-   "case": "not_incident",
-   "note": "A transport union dispute with INEC; no violence reported.",
+   "row": "6b286152b4d156070c9dfced",
+   "case": "same_event",
+   "note": "The 12 December attack on Atiku's convoy in Rivers, with two supporters reported killed, is recorded.",
    "quotes": [
     {
-     "url": "https://dailynigerian.com/inec-nurtw-faction-clash-fresh",
-     "quote": "A faction of the National Union of Road Transport Workers, NURTW, has given the Independent National Electoral Commission, INEC, seven days"
+     "url": "https://premiumtimesng.com/news/headlines/932296-alleged-attack-on-atiku-adc-releases-photographs-demands-probe-of-rivers-police-officers.html",
+     "quote": "alleged attack on its presidential candidate, Atiku Abubakar, in Rivers State on Saturday"
     }
-   ]
+   ],
+   "record": "6b1dd6b0243cf34199e5f1a2"
   },
   {
-   "row": "6b270fb3b4d156070c9c153a",
-   "case": "not_incident",
-   "note": "A military directive and operations summary, not a new attack.",
+   "row": "6b27e9cbb4d156070c9d59ba",
+   "case": "same_event",
+   "note": "Follow-up on the recorded 12 December attack on Atiku's convoy in Rivers.",
    "quotes": [
     {
-     "url": "https://prnigeria.com/2026/12/19/yuletide-cds-directs-troops",
-     "quote": "General Olufemi Oluyede, has directed troops to sustain security operations at worship centres, markets, motor parks"
+     "url": "https://thesun.ng/atiku-attack-adc-accuses-police-of-cover-up",
+     "quote": "accusing the Rivers State Police Command of attempting to cover up an alleged attack on the convoy of its presidential candidate, Atiku Abubakar"
     }
-   ]
+   ],
+   "record": "6b1dd6b0243cf34199e5f1a2"
   },
   {
-   "row": "6b266e43b4d156070c9ae2fb",
-   "case": "not_incident",
-   "note": "A report on a power project groundbreaking.",
+   "row": "6b27b833b4d156070c9d10fe",
+   "case": "same_event",
+   "note": "Party spokesperson's reaction to the recorded 12 December Rivers attack.",
    "quotes": [
     {
-     "url": "https://leadership.ng/enugu-to-get-24-hour-power-supply-governor",
-     "quote": "Enugu State is being prepared to start enjoying 18 to 24 hour electricity supply"
+     "url": "https://channelstv.com/2026/12/14/alleged-attack-on-atiku-nothing-will-stop-adc-from-rescuing-nigeria-party-spokesperson",
+     "quote": "described the alleged attack on the party"
     }
-   ]
+   ],
+   "record": "6b1dd6b0243cf34199e5f1a2"
   },
   {
-   "row": "6b25bed0b4d156070c99b7d2",
-   "case": "not_incident",
-   "note": "A governor's admission about an abduction months old, re-reported.",
+   "row": "6b27b833b4d156070c9d10fa",
+   "case": "same_event",
+   "note": "Police response to the recorded 12 December Rivers attack on Atiku.",
    "quotes": [
     {
-     "url": "https://leadership.ng/niger-governor-admits-500-worshippers-abducted-after-119-days-in-captivity",
-     "quote": "Niger State Governor, Mohammed Umaru Bago, has admitted that over 500 worshippers were abducted by terrorists"
+     "url": "https://consumerconnectng.com/?p=7718",
+     "quote": "dismisses the recent reports on an alleged attack former Vice-President"
     }
-   ]
+   ],
+   "record": "6b1dd6b0243cf34199e5f1a2"
+  },
+  {
+   "row": "6b2714c3b4d156070c9c1ad9",
+   "case": "same_event",
+   "note": "Death toll update for the recorded early-December Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://aa.com.tr/en/africa/nigeria-s-plateau-attack-death-toll-rises-to-80-many-still-missing/4149574",
+     "quote": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau State has risen to 80"
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b27bec8b4d156070c9d1d09",
+   "case": "same_event",
+   "note": "The night raid on Kungurki, Kaura Namoda, that weekend is recorded.",
+   "quotes": [
+    {
+     "url": "https://lindaikejisblog.com/2026/12/7-killed-women-children-abducted-as-bandits-attack-zamfara-community.html",
+     "quote": "Bandits have killed at least seven people and abducted several residents in an attack on Kungurki community, Kaura Namoda"
+    }
+   ],
+   "record": "6b1dd6b3243cf34199e5f1a4"
+  },
+  {
+   "row": "6b27b834b4d156070c9d10ff",
+   "case": "same_event",
+   "note": "Police confirmation of the recorded Kungurki raid.",
+   "quotes": [
+    {
+     "url": "https://beloud.com/news/152400795",
+     "quote": "The Zamfara State Police Command has confirmed that six residents were killed and several others kidnapped during a bandit raid on Kungurki community"
+    }
+   ],
+   "record": "6b1dd6b3243cf34199e5f1a4"
+  },
+  {
+   "row": "6b27b82eb4d156070c9d10ea",
+   "case": "same_event",
+   "note": "Same Kungurki raid as the record.",
+   "quotes": [
+    {
+     "url": "https://dailynigerian.com/bandits-kill-abduct-women",
+     "quote": "Bandits have killed at least six people and abducted several residents, including women and children, during an attack on Kungurki community"
+    }
+   ],
+   "record": "6b1dd6b3243cf34199e5f1a4"
+  },
+  {
+   "row": "6b2666e5b4d156070c9ad3ea",
+   "case": "same_event",
+   "note": "The 11 December killing of a priest and five residents in Mama is recorded.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/regional/north-central/932890-anglican-priest-five-people-die-in-nasarawa-attack-governor-suspends-campaign.html",
+     "quote": "Six persons, including an Anglican priest, reportedly died in Mama community in Wamba Local Government Area"
+    }
+   ],
+   "record": "6b23c54a660adf7425cc6791"
+  },
+  {
+   "row": "6b2666e5b4d156070c9ad3e9",
+   "case": "same_event",
+   "note": "Campaign suspension after the recorded 11 December Mama attack.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747072-gunmen-kill-anglican-priest-nasarawa-community",
+     "quote": "Governor Abdullahi Sule has suspended an All Progressives Congress (APC) campaign rally in Wamba Local Government Area"
+    }
+   ],
+   "record": "6b23c54a660adf7425cc6791"
+  },
+  {
+   "row": "6b2666e3b4d156070c9ad3dc",
+   "case": "same_event",
+   "note": "The 13 December bus ambush on the Sekona-Ife road is recorded.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
+     "quote": "An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria"
+    }
+   ],
+   "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b2666e1b4d156070c9ad3d5",
+   "case": "same_event",
+   "note": "Roundup of the recorded 13 December Sekona-Moro ambush and Oke-Ila killings.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun",
+     "quote": "gunmen reportedly ambushed the vehicle, shot one passenger dead and abducted others"
+    }
+   ],
+   "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b270fb2b4d156070c9c1539",
+   "case": "same_event",
+   "note": "Covers the recorded 13 December Sekona and Oke-Ila attacks.",
+   "quotes": [
+    {
+     "url": "https://newsclickng.com/news/trending-video-bandits-attack-ife-sekona-road-in-osun-kill-university-staffer-abduct-several-passengers",
+     "quote": "The attack, which reportedly occurred on December 13, 2026, involved gunmen ambushing a commercial bus and a private vehicle near Agungu village"
+    }
+   ],
+   "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b25bed1b4d156070c99b7da",
+   "case": "same_event",
+   "note": "The ADC supporters attacked in Buni Yadi are recorded.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/adc-alleges-attack-on-members-destruction-of-campaign-materials-in-yobe",
+     "quote": "The African Democratic Congress (ADC) in Yobe State has alleged that some of their members were attacked and campaign materials destroyed in Buni Yadi"
+    }
+   ],
+   "record": "6b2517188080db3a4454aa8d"
+  },
+  {
+   "row": "6b2666e9b4d156070c9ad406",
+   "case": "same_event",
+   "note": "The 18 December Horop and Kaban road ambushes in Bokkos are recorded.",
+   "quotes": [
+    {
+     "url": "https://arise.tv/five-killed-two-injured-in-fresh-gunmen-attacks-on-plateau-communities",
+     "quote": "At least five persons have been killed and two others injured in separate attacks by suspected armed militants in Mushere District"
+    }
+   ],
+   "record": "6b25bebcf56e3ef6075f5d0c"
+  },
+  {
+   "row": "6b2666e8b4d156070c9ad403",
+   "case": "same_event",
+   "note": "The 18 December Horop and Kaban road ambushes in Bokkos are recorded.",
+   "quotes": [
+    {
+     "url": "https://thisdaylive.com/2026/12/19/five-killed-two-injured-in-fresh-plateau-attacks",
+     "quote": "At least five persons have been killed and two others injured in separate attacks by suspected armed militants in Mushere District"
+    }
+   ],
+   "record": "6b25bebcf56e3ef6075f5d0c"
+  },
+  {
+   "row": "6b25bed1b4d156070c99b7dc",
+   "case": "same_event",
+   "note": "Same 18 December Mushere ambushes, with three of the victims reported.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/three-farmers-killed-in-fresh-plateau-attack-3",
+     "quote": "Three farmers were reportedly killed and others injured in a fresh attack in Mushere District"
+    }
+   ],
+   "record": "6b25bebdf56e3ef6075f5d0e"
   }
  ],
- "leave": []
+ "leave": [
+  "6b28699cb4d156070c9e0b40",
+  "6b286997b4d156070c9e0b36",
+  "6b28614eb4d156070c9dfce8",
+  "6b285ed6b4d156070c9df8e2",
+  "6b27e9d3b4d156070c9d59c5",
+  "6b27e27cb4d156070c9d4c19",
+  "6b27b834b4d156070c9d1101",
+  "6b27b82fb4d156070c9d10f2",
+  "6b27b82fb4d156070c9d10f0",
+  "6b271690b4d156070c9c1e70",
+  "6b271690b4d156070c9c1e6e",
+  "6b27168fb4d156070c9c1e6c",
+  "6b27168fb4d156070c9c1e6b",
+  "6b27168fb4d156070c9c1e6a",
+  "6b27168fb4d156070c9c1e68",
+  "6b27168eb4d156070c9c1e66",
+  "6b27168eb4d156070c9c1e65",
+  "6b27168db4d156070c9c1e62",
+  "6b27168db4d156070c9c1e5f",
+  "6b271546b4d156070c9c1b7f",
+  "6b270fb9b4d156070c9c1547",
+  "6b266e47b4d156070c9ae300",
+  "6b266e46b4d156070c9ae2fd",
+  "6b266e42b4d156070c9ae2f5",
+  "6b266e41b4d156070c9ae2f2",
+  "6b2666e7b4d156070c9ad3f4",
+  "6b2666e4b4d156070c9ad3e2",
+  "6b2666e4b4d156070c9ad3de",
+  "6b2666e2b4d156070c9ad3d8",
+  "6b25bed2b4d156070c99b7e0",
+  "6b25becfb4d156070c99b7cd"
+ ]
 }
