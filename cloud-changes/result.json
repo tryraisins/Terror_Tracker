@@ -1,44 +1,20 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-25T21:23:50.495Z",
-  "activeBefore": 1263,
+  "finishedAt": "2026-12-25T21:25:07.200Z",
+  "activeBefore": 1265,
   "activeAfter": 1265,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [],
-    "added": [
-      {
-        "id": "6b2ede95cd48d35ef1417ddb",
-        "title": "Suspected Boko Haram attack Ghantsa, Madagali on Christmas Eve"
-      },
-      {
-        "id": "6b2edea1cd48d35ef1417de1",
-        "title": "Mob attacks vigilante squad headquarters in Ilorin, Kwara"
-      }
-    ],
+    "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b2866b6b4d156070c9e06cb",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b285f5cb4d156070c9df972",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      }
-    ],
-    "left": []
+    "closed": [],
+    "left": [
+      "6b286157b4d156070c9dfcfc"
+    ]
   },
-  "skipped": [
-    {
-      "op": "close",
-      "row": "6b286157b4d156070c9dfcfc",
-      "reason": "no quote could be verified in the row's own article"
-    }
-  ]
+  "skipped": []
 }
