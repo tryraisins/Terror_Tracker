@@ -34,7 +34,9 @@ jobs:
           SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
           DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
-          STALE_HOURS: "18"
+          # The Claude scans run at 05:00 and 22:00 Lagos, up to 17 hours apart, so
+          # this must allow for one that starts or finishes late.
+          STALE_HOURS: "20"
         run: |
           set -euo pipefail
           install -m 700 -d ~/.ssh

@@ -50,7 +50,9 @@ chown -R 1000:1000 /var/log/terror-tracker
    `scan-deadman.sh`, `search-lane-alert.sh` into `/srv/terror-tracker/` and `chmod 755` the `.sh` files.
 6. **First deploy.** `docker login ghcr.io` once, then
    `/srv/terror-tracker/deploy.sh <sha>`.
-7. **Timers.** Copy `systemd/*` into `/etc/systemd/system/`, then:
+7. **Timers.** Off since 2026-12-24: Claude cloud tasks do the scanning, and the
+   server scan needs DeepSeek credit. Only to bring it back, copy `systemd/*` into
+   `/etc/systemd/system/`, then:
 
 ```bash
 systemctl daemon-reload

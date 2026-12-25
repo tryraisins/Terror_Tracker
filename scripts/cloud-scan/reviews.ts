@@ -1,26 +1,40 @@
 /**
  * The review queue as the unattended cloud scan sees it, used only by apply.ts.
  *
- * The server scan holds what it cannot verify in `incident_reviews`. The cloud
- * scan may close two kinds of those rows: held duplicate leads and reports the
- * model never read. Evidence-grounding, fetch and late-report rows stay for a
- * person. It gets the fields a decision needs, never the stored article text or
- * the notes, because the snapshot is committed to a public branch.
+ * The collector held what it could not verify in `incident_reviews`. A daily or
+ * weekly run may close two kinds of those rows: held duplicate leads and reports
+ * the model never read. A queue run works the rest: evidence-grounding, fetch and
+ * late-report rows, and anything too old for the other runs. The snapshot gets
+ * the fields a decision needs, never the stored article text or the notes,
+ * because it is committed to a public branch.
  */
 
 import mongoose from "mongoose";
 import { locationsCanAgree } from "../../src/lib/location-identity";
 import IncidentReview from "../../src/lib/models/IncidentReview";
-import { coveringRecordConflict, REVIEW_CASES, type ReviewCase } from "../../src/lib/review-closure";
+import { coveringRecordConflict, REVIEW_CASES } from "../../src/lib/review-closure";
 import { MODEL_UNAVAILABLE_REASON } from "../../src/lib/search-led-discovery";
 
-export const REVIEW_ROW_CAP = 40;
-export const REVIEW_ROW_AGE_DAYS = 14;
+/**
+ * What one run may reach. `daily` is the default and the narrowest. `weekly`
+ * looks back over the 14 days the server's Sunday scan covered. `queue` searches
+ * for nothing: it only answers rows that are already queued.
+ */
+export const MODES = {
+  daily: { lookbackHours: 96, addAgeDays: 7, editAgeDays: 14, rows: 40, rowAgeDays: 14 },
+  weekly: { lookbackHours: 336, addAgeDays: 15, editAgeDays: 35, rows: 40, rowAgeDays: 14 },
+  queue: { lookbackHours: 0, addAgeDays: 45, editAgeDays: 45, rows: 80, rowAgeDays: 60 },
+} as const;
+export type Mode = keyof typeof MODES;
+
+/** The shared cases, plus one only a queue run may use. */
+export const CLOUD_CASES = { ...REVIEW_CASES, not_incident: "No eligible incident" } as const;
+export type CloudCase = keyof typeof CLOUD_CASES;
 
 export type Row = Record<string, any>;
 export type RecordDoc = Record<string, any>;
 
-const since = () => new Date(Date.now() - REVIEW_ROW_AGE_DAYS * 86_400_000);
+const since = (mode: Mode) => new Date(Date.now() - MODES[mode].rowAgeDays * 86_400_000);
 const DUPLICATE_ROWS = { kind: "duplicate" };
 const MODEL_ROWS = { kind: "extraction", reason: MODEL_UNAVAILABLE_REASON };
 const oid = (value: string) => new mongoose.Types.ObjectId(value);
@@ -42,13 +56,13 @@ export function rowUrls(row: Row): string[] {
 export const isStoredPair = (row: Row) => Boolean(row.sourceEvidence?.candidateId);
 
 /** Why the cloud scan may not close this row, or null when it may. */
-export function rowProblem(row: Row | null): string | null {
+export function rowProblem(row: Row | null, mode: Mode): string | null {
   if (!row) return "row not found";
   if (row.status !== "pending") return `row is already ${row.status}`;
-  if (row.kind !== "duplicate" && !(row.kind === "extraction" && row.reason === MODEL_UNAVAILABLE_REASON)) {
-    return `not a row the cloud scan may close (${row.kind}); it stays for a person`;
+  if (mode !== "queue" && row.kind !== "duplicate" && !(row.kind === "extraction" && row.reason === MODEL_UNAVAILABLE_REASON)) {
+    return `not a row the cloud scan may close (${row.kind}); it is left for a queue run`;
   }
-  if (new Date(row.createdAt) < since()) return `row is older than ${REVIEW_ROW_AGE_DAYS} days`;
+  if (new Date(row.createdAt) < since(mode)) return `row is older than ${MODES[mode].rowAgeDays} days`;
   return null;
 }
 
@@ -68,23 +82,35 @@ export function coverProblem(row: Row, record: RecordDoc | null): string | null 
   return null;
 }
 
+/**
+ * An unreadable article cannot be quoted, so its row is matched by what the feed
+ * gave: the state, and a publication date from the event day to 10 days after.
+ */
+export function unreadCoverProblem(row: Row, record: RecordDoc | null): string | null {
+  if (!record || record._deleted) return "the record is missing or deleted";
+  if (!row.state || row.state !== record.location?.state) return `the row is in ${clip(row.state, 40) || "no known state"}, the record in ${record.location?.state}`;
+  const lag = new Date(row.publishedAt).getTime() - new Date(record.dateRange?.end || record.date).getTime();
+  if (!row.publishedAt || !(lag >= -86_400_000 && lag <= 10 * 86_400_000)) return "the row's publication date does not fit the record's event date";
+  return null;
+}
+
 export const loadRow = (id: string) => IncidentReview.collection.findOne({ _id: oid(id) }) as Promise<Row | null>;
 
 /** Compare-and-set: a row someone decided meanwhile is left as it is. */
-export async function closeRow(id: string, how: { status: "resolved" | "dismissed"; case: ReviewCase; note: string; record?: string; by: string }): Promise<boolean> {
+export async function closeRow(id: string, how: { status: "resolved" | "dismissed"; case: CloudCase; note: string; record?: string; by: string }): Promise<boolean> {
   const now = new Date();
   const target = how.record ? ` [record ${how.record}]` : "";
   const result = await IncidentReview.collection.updateOne({ _id: oid(id), status: "pending" }, { $set: {
     status: how.status, reviewedAt: now, reviewedBy: how.by, retryable: false, nextRetryAt: null, updatedAt: now,
-    dispositionNote: `${REVIEW_CASES[how.case]}: ${how.note}${target}`.slice(0, 2000),
+    dispositionNote: `${CLOUD_CASES[how.case]}: ${how.note}${target}`.slice(0, 2000),
   } });
   return result.modifiedCount === 1;
 }
 
 /** Marks a row the scan read and could not decide, so unread rows get the next places. */
-export async function leaveRow(id: string): Promise<boolean> {
+export async function leaveRow(id: string, mode: Mode): Promise<boolean> {
   const result = await IncidentReview.collection.updateOne(
-    { _id: oid(id), status: "pending", $or: [DUPLICATE_ROWS, MODEL_ROWS] },
+    { _id: oid(id), status: "pending", ...(mode === "queue" ? {} : { $or: [DUPLICATE_ROWS, MODEL_ROWS] }) },
     { $set: { cloudCheckedAt: new Date() } },
   );
   return result.matchedCount === 1;
@@ -102,7 +128,8 @@ function publicRow(row: Row) {
   const evidence = row.sourceEvidence || {};
   const lead = row.candidates?.[0];
   const pair = isStoredPair(row);
-  const type = pair ? "stored_pair" : row.kind === "duplicate" ? "held_lead" : "model_unavailable";
+  const type = pair ? "stored_pair" : row.kind === "duplicate" ? "held_lead"
+    : row.kind === "extraction" ? (row.reason === MODEL_UNAVAILABLE_REASON ? "model_unavailable" : "unverified") : row.kind;
   const casualties = Object.fromEntries(["killed", "injured", "kidnapped", "displaced"].map((key) =>
     [key, typeof lead?.casualties?.[key] === "number" ? lead.casualties[key] : null]));
   return {
@@ -113,6 +140,7 @@ function publicRow(row: Row) {
     url: clip(row.sourceUrl, 800),
     publisher: clip(row.publisher, 100),
     title: clip(row.title, 200),
+    state: clip(row.state, 40),
     published: dayOf(row.publishedAt),
     ...(pair ? { pair: [evidence.existingId, evidence.candidateId].filter(isId) } : {}),
     ...(!pair && isId(evidence.existingId) ? { existingId: evidence.existingId } : {}),
@@ -133,28 +161,35 @@ function publicRow(row: Row) {
  * two kinds share the cap, because reports the model never read arrive a
  * hundred at a time and would otherwise push every held lead out of it.
  */
-export async function queuedRows() {
+export async function queuedRows(mode: Mode) {
+  const cap = MODES[mode].rows;
   const projection = {
-    kind: 1, sourceUrl: 1, publisher: 1, title: 1, publishedAt: 1, createdAt: 1, cloudCheckedAt: 1,
+    kind: 1, reason: 1, state: 1, sourceUrl: 1, publisher: 1, title: 1, publishedAt: 1, createdAt: 1, cloudCheckedAt: 1,
     "sourceEvidence.existingId": 1, "sourceEvidence.candidateId": 1,
     "candidates.date": 1, "candidates.datePrecision": 1, "candidates.location.state": 1, "candidates.location.lga": 1,
     "candidates.location.town": 1, "candidates.casualties": 1, "candidates.group": 1,
   };
   const pick = (kind: Record<string, unknown>) => {
-    const filter = { ...kind, status: "pending", createdAt: { $gte: since() } };
+    const filter = { status: "pending", createdAt: { $gte: since(mode) }, ...kind };
     return Promise.all([
       // A row never looked at has no cloudCheckedAt, which sorts first.
-      IncidentReview.collection.find(filter, { projection }).sort({ cloudCheckedAt: 1, createdAt: -1 }).limit(REVIEW_ROW_CAP).toArray(),
+      IncidentReview.collection.find(filter, { projection }).sort({ cloudCheckedAt: 1, createdAt: -1 }).limit(cap).toArray(),
       IncidentReview.collection.countDocuments(filter),
     ]);
   };
-  const [[duplicates, duplicateTotal], [unread, unreadTotal]] = await Promise.all([pick(DUPLICATE_ROWS), pick(MODEL_ROWS)]);
-  const half = REVIEW_ROW_CAP / 2;
-  const takeDuplicates = Math.min(duplicates.length, Math.max(half, REVIEW_ROW_CAP - unread.length));
-  const rows = [...duplicates.slice(0, takeDuplicates), ...unread.slice(0, REVIEW_ROW_CAP - takeDuplicates)].map(publicRow);
-  return {
+  const answer = (rows: ReturnType<typeof publicRow>[], reviewBacklog: Record<string, number>) => ({
     reviews: rows,
-    reviewBacklog: { duplicate: duplicateTotal, modelUnavailable: unreadTotal },
+    reviewBacklog,
     recordIds: [...new Set(rows.flatMap((row) => [row.existingId, ...(row.pair || [])].filter(isId)))],
-  };
+  });
+  if (mode === "queue") {
+    // Everything the daily and weekly runs cannot take.
+    const [rows, total] = await pick({ $nor: [DUPLICATE_ROWS, MODEL_ROWS].map((kind) => ({ ...kind, createdAt: { $gte: since("daily") } })) });
+    return answer(rows.map(publicRow), { queue: total });
+  }
+  const [[duplicates, duplicateTotal], [unread, unreadTotal]] = await Promise.all([pick(DUPLICATE_ROWS), pick(MODEL_ROWS)]);
+  const half = cap / 2;
+  const takeDuplicates = Math.min(duplicates.length, Math.max(half, cap - unread.length));
+  const rows = [...duplicates.slice(0, takeDuplicates), ...unread.slice(0, cap - takeDuplicates)].map(publicRow);
+  return answer(rows, { duplicate: duplicateTotal, modelUnavailable: unreadTotal });
 }

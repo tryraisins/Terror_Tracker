@@ -20,6 +20,8 @@ const FOLLOW_UP_WORDS = /\b(?:rescue|rescued|release|released|freed|recovered|re
 const OPERATION_WORDS = /\b(?:deploy(?:ed|s|ment)?|patrol(?:led|s|ling)?|training|preparedness|clearance operation|security briefing|boost(?:ing)?\s+security|beef(?:ed|s|ing)?\s+up\s+security|operation\s+result|security forces?\s+(?:kill|killed|neutraliz|recover|rescue|arrest)|raid(?:ed|s|ing)?\s+(?:a|the)?\s*(?:bandit|terrorist|insurgent|gunmen)|ambush(?:ed|es|ing)?\s+(?:bandit|terrorist|insurgent|gunmen))\b/i;
 const POLICY_WORDS = /\b(?:won['’]?t\s+negotiate|will\s+not\s+negotiate|negotiate\s+with|surrender|amnesty|policy statement|commissioner\s+(?:says|warns|vows)|governor\s+(?:says|hails|commends)|government\s+(?:hails|commends|says))\b/i;
 const SPORTS_WORDS = /\b(?:football|soccer|champions?\s+league|caf|fixture|match|club|team|stadium|coach|player|league|san\s+pedro|depart(?:ed|s)?\s+for)\b/i;
+/** Words from SPORTS_WORDS that only sport uses; "team" or "club" also fits a campaign. */
+const SPORT_ONLY_WORDS = /\b(?:football|soccer|champions?\s+league|caf|fixture|stadium|coach|league|san\s+pedro)\b/i;
 const ORDINARY_CRIME_WORDS = /\b(?:phone\s+(?:snatcher|snatching|thief|theft)|stabb(?:ing|ed)|sentenc(?:ed|ing)|jail\s+term|court\s+(?:sentenc|convict|hears)|robber(?:y|s?)\s+(?:suspect|attack)?|mob\s+attack)\b/i;
 const MOB_ASSAULT = /\b(?:mob|lynch(?:ed|ing)?|vigilante justice)\b/i;
 const ARMY_ACTIVITY = /\b(?:army|troops?|soldiers?|military|police|officers?|security\s+forces?|joint\s+task\s+force|jtf|operation\s+hadin\s+kai|ophk|air\s+force|naf|defence\s+headquarters?|dhq|cjtf)\b/i;
@@ -99,7 +101,7 @@ export function screenIncidentCandidate(input: IncidentScopeInput): string | nul
     return "policy, government reaction, negotiation, or surrender report";
   }
 
-  if (SPORTS_WORDS.test(combined) && !armedContext) {
+  if (SPORTS_WORDS.test(combined) && !armedContext && !(organizedPoliticalAttack && originalEventInTitle && !SPORT_ONLY_WORDS.test(combined))) {
     return "sports or travel report rather than a security incident";
   }
 

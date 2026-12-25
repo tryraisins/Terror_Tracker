@@ -1,5 +1,17 @@
 # Project Handoff
 
+## Claude runs all collection; weekly and queue runs added, 2026-12-24
+
+- **Server scan off (user's request).** `terror-scan.timer`, `terror-scan-weekly.timer` and `scan-deadman.timer` are disabled on the host, and the 12:00 run in progress was stopped. No scheduled job calls DeepSeek or sends "scan INCOMPLETE" mail. To undo: `sudo systemctl enable --now` the same three timers.
+- **Three cloud tasks.** Daily scan 05:00 and 22:00 Lagos (unchanged), queue run daily 13:00, weekly catch-up Sunday 15:00. All follow `scripts/cloud-scan/INSTRUCTIONS.md`.
+- **Modes** (`MODES` in `scripts/cloud-scan/reviews.ts`). The request and change file name one; a missing or unknown request mode is daily. Weekly: 14-day search, adds up to 15 days old, edits up to 35. Queue: no search, 80 rows a run, rows up to 60 days old of every kind, adds and edits up to 45 days and only for a queued row. Daily limits are unchanged.
+- **Queue rules.** `not_incident` needs a quote from the row's article and cannot close a duplicate row. An unreadable article's row closes only on the same state, a publication date from 1 day before to 10 days after the event, and a quote from the record's source. A queue run ends with `sweepIncidentReviews`, which nothing else runs now, and writes no `scan_runs` row.
+- **Scope screen.** "Team" or "club" no longer rejects an attack on a campaign team as sport; football, league, stadium and similar words still do.
+- **Watchdog** fails after 20 hours without a completed scan (was 18), because the daily scans are up to 17 hours apart.
+- **Backlog when this was written:** 1,466 pending rows, about 1,100 of them outside the daily run's reach.
+- **Proof.** `scratch/e2e-cloud-scan/modes.ts` 28/28 and `run.ts` 73/73 (real apply CLI, ingest and merge tool; disposable databases; no network). Failure modes 23 to 33 in `FAILURE-MODES.md` there. No live weekly or queue run had happened yet.
+- **Lost locally.** The main checkout's `scratch/` was deleted at 12:01 on 2026-12-24 by the user's storage cleaner, so the evidence folders older entries cite there are gone unless a worktree still has a copy.
+
 ## Capitalised "Community" and "Town" are now ignored in place names, 2026-12-24
 
 - **Cause.** `cleanPlace` (`src/lib/location-identity.ts`) dropped "town", "village", "community", "area", "settlement" and "the" before lower-casing, so only lower-case spellings were dropped. "Dan Gulbi Community" did not match "Dangulbi"; five days apart it was inserted as a second record.
