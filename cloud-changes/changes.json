@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T04:20:00Z",
+ "generatedAt": "2026-12-25T04:21:14Z",
  "statesSearched": [
   "Jigawa",
   "Kaduna",
@@ -39,21 +39,7 @@
   "Edo",
   "Rivers"
  ],
- "reviews": [
-  {
-   "row": "6b291008b4d156070c9ef067",
-   "case": "distinct_events",
-   "record": "6b290ff85a8858a31e27f9f2",
-   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
-   "quotes": [
-    {
-     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "quote": "The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa"
-    }
-   ]
-  }
- ],
  "leave": [
-  "6b2bad06f3ba2014964797b9"
+  "6b291008b4d156070c9ef067"
  ]
 }
