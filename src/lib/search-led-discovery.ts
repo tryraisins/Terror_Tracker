@@ -9,6 +9,7 @@
  * DeepSeek cleanup can confirm candidates when configured.
  */
 
+import { blockedPage, blockedReaderText, readerLimited, readerSlot } from "./article-access";
 import crypto from "crypto";
 import Attack from "./models/Attack";
 import { NewsDiscoveryProvider, NewsDiscoveryResult, searchNews } from "./news-discovery";
@@ -464,17 +465,17 @@ function isReviewableRejection(reason: string): boolean {
   return /no reliable publication date|relative incident date requires|no explicit incident date|no Nigerian state|original incident date/i.test(reason);
 }
 
-async function fetchWithRetry(url: string, timeoutMs: number): Promise<{ response: Response | null; retries: number; error: string | null }> {
+async function fetchWithRetry(url: string, timeoutMs: number, attempts = 2): Promise<{ response: Response | null; retries: number; error: string | null }> {
   let retries = 0;
   let lastError: string | null = null;
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < attempts; attempt++) {
     try {
       const response = await fetch(url, {
         redirect: "follow",
         signal: AbortSignal.timeout(timeoutMs),
         headers: { "user-agent": USER_AGENT },
       });
-      if (!isTransientArticleFetchStatus(response.status) || attempt === 1) {
+      if (!isTransientArticleFetchStatus(response.status) || attempt === attempts - 1) {
         return {
           response,
           retries,
@@ -484,7 +485,7 @@ async function fetchWithRetry(url: string, timeoutMs: number): Promise<{ respons
       lastError = `HTTP ${response.status}`;
     } catch (error) {
       lastError = error instanceof Error ? error.message : String(error);
-      if (attempt === 1) return { response: null, retries, error: lastError };
+      if (attempt === attempts - 1) return { response: null, retries, error: lastError };
     }
     retries++;
     await new Promise((resolve) => setTimeout(resolve, 250 * retries));
@@ -505,56 +506,90 @@ export async function fetchArticleText(
   url: string,
   fallbackTitle = "",
 ): Promise<{ text: string; title: string; viaJina: boolean } | null> {
-  const article = await fetchArticleHtml(url);
-  if (!article.html) return null;
-
-  let body: string;
-  if (article.viaJina) {
-    // The reader prefixes metadata lines and flattens whitespace, which destroys
-    // sentence boundaries. Strip the header block and keep the line structure.
-    body = article.html
-      .split("\n")
-      .filter((line) => !/^\s*(?:Title|URL Source|Published Time|Markdown Content|Warning):/i.test(line))
-      .join("\n")
-      .replace(/^[#>*\-\s]+/gm, "")
-      .replace(/[*_`]/g, "")
-      .trim();
-  } else {
-    body = extractArticleParts(article.html, fallbackTitle).body.trim();
-  }
-
-  if (body.length < 200) return null;
-  return { text: body.slice(0, 20000), title: fallbackTitle, viaJina: article.viaJina };
+  return (await readArticle(url, fallbackTitle)).article;
 }
 
-async function fetchArticleHtml(url: string): Promise<{ html: string | null; viaJina: boolean; retries: number; error: string }> {
+/** `fetchArticleText`, with the reason when the article could not be read. */
+export async function readArticle(
+  url: string,
+  fallbackTitle = "",
+): Promise<{ article: { text: string; title: string; viaJina: boolean } | null; error: string }> {
+  let page = await fetchArticleHtml(url);
+  let body = page.html ? readableBody(page.html, page.viaJina, fallbackTitle) : "";
+  if (page.html && !page.viaJina && body.length < 200) {
+    page = await fetchThroughReader(url, "no article text found on the page");
+    body = page.html ? readableBody(page.html, true, fallbackTitle) : "";
+  }
+  if (body.length < 200) return { article: null, error: page.error || "too little article text" };
+  return { article: { text: body.slice(0, 20000), title: fallbackTitle, viaJina: page.viaJina }, error: "" };
+}
+
+function readableBody(html: string, viaJina: boolean, fallbackTitle: string): string {
+  if (!viaJina) return extractArticleParts(html, fallbackTitle).body.trim();
+  // The reader prefixes metadata lines and flattens whitespace, which destroys
+  // sentence boundaries. Strip the header block and keep the line structure.
+  return html
+    .split("\n")
+    .filter((line) => !/^\s*(?:Title|URL Source|Published Time|Markdown Content|Warning):/i.test(line))
+    .join("\n")
+    .replace(/^[#>*\-\s]+/gm, "")
+    .replace(/[*_`]/g, "")
+    .trim();
+}
+
+type FetchedArticle = { html: string | null; viaJina: boolean; retries: number; error: string };
+
+async function fetchArticleHtml(url: string): Promise<FetchedArticle> {
   const direct = await fetchWithRetry(url, FETCH_TIMEOUT_MS);
   if (direct.response?.ok && (direct.response.headers.get("content-type") || "").includes("text/html")) {
     try {
       const html = await direct.response.text();
-      if (html.length > 200) {
+      const blocked = blockedPage(html, direct.response.headers);
+      if (html.length > 200 && !blocked) {
         return { html, viaJina: false, retries: direct.retries, error: "" };
       }
-      direct.error = "publisher returned too little content";
+      direct.error = blocked || "publisher returned too little content";
     } catch (error) {
       direct.error = error instanceof Error ? error.message : String(error);
     }
+  } else if (direct.response?.headers.get("cf-mitigated") === "challenge") {
+    direct.error = `bot check (HTTP ${direct.response.status})`;
   }
   const directError = direct.error || (direct.response ? `non-HTML content type ${direct.response.headers.get("content-type") || "unknown"}` : "direct request failed");
+  return fetchThroughReader(url, directError, direct.retries);
+}
 
-  const reader = await fetchWithRetry(`https://r.jina.ai/${url}`, 20000);
-  if (reader.response?.ok) {
-    try {
-      const text = await reader.response.text();
-      if (text && text.length > 200) {
-        return { html: text, viaJina: true, retries: direct.retries + reader.retries, error: "" };
-      }
-    } catch (error) {
-      reader.error = error instanceof Error ? error.message : String(error);
+async function fetchThroughReader(url: string, directError: string, directRetries = 0): Promise<FetchedArticle> {
+  let retries = directRetries;
+  let readerError = "";
+  // A refusal for rate is waited out twice; anything else gets the usual retry.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    await readerSlot();
+    const reader = await fetchWithRetry(`https://r.jina.ai/${url}`, 20000, 1);
+    if (reader.response?.status === 429) {
+      readerLimited(reader.response);
+      readerError = "rate limit reached";
+      retries++;
+      continue;
     }
+    if (reader.response?.ok) {
+      try {
+        const text = await reader.response.text();
+        const blocked = blockedReaderText(text);
+        if (text.length > 200 && !blocked) return { html: text, viaJina: true, retries, error: "" };
+        readerError = blocked || `reader returned too little content (${reader.response.status})`;
+        break;
+      } catch (error) {
+        readerError = error instanceof Error ? error.message : String(error);
+      }
+    } else {
+      readerError = reader.error || "reader request failed";
+      if (reader.response && !isTransientArticleFetchStatus(reader.response.status)) break;
+    }
+    if (attempt > 0) break;
+    retries++;
   }
-  const readerError = reader.error || (reader.response ? `reader returned too little content (${reader.response.status})` : "reader request failed");
-  return { html: null, viaJina: false, retries: direct.retries + reader.retries, error: `publisher: ${directError}; reader: ${readerError}` };
+  return { html: null, viaJina: false, retries, error: `publisher: ${directError}; reader: ${readerError}` };
 }
 
 function partsFromMarkdown(title: string, text: string): ArticleParts {

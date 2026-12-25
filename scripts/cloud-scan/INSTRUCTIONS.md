@@ -85,8 +85,13 @@ cost the whole run.
    national ones. A state with no results still counts as searched only if the
    search ran.
 4. **Read before you use.** Open every article you rely on with `read-article.ts`.
-   Search snippets and summaries are not evidence. When an article is `UNREADABLE`
-   or shows a security check, find the same story at another outlet (allAfrica,
+   Search snippets and summaries are not evidence. Pass it all the URLs in one
+   call, in the background with the output sent to a file: it paces itself, so 80
+   pages can take about 5 minutes. Do not fetch articles with a script of your own
+   or run two copies at once; that uses up the reader's limit and good pages come
+   back `UNREADABLE`. The word is followed by the reason. `rate limit` or a timeout
+   is worth one more try later in the run; `bot check` is not, and must never be
+   worked around. When an article stays `UNREADABLE`, find the same story at another outlet (allAfrica,
    Punch, Vanguard, Premium Times, Channels) and use that. List in your report any
    incident you could not read anywhere.
 5. **Compare with the snapshot**, per state:
