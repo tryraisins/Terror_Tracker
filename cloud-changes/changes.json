@@ -1,0 +1,514 @@
+{
+ "generatedAt": "2026-12-25T04:17:06Z",
+ "statesSearched": [
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Sokoto",
+  "Zamfara",
+  "Adamawa",
+  "Bauchi",
+  "Borno",
+  "Gombe",
+  "Taraba",
+  "Yobe",
+  "Benue",
+  "Kogi",
+  "Kwara",
+  "Nasarawa",
+  "Niger",
+  "Plateau",
+  "FCT",
+  "Ekiti",
+  "Lagos",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Abia",
+  "Anambra",
+  "Ebonyi",
+  "Enugu",
+  "Imo",
+  "Akwa Ibom",
+  "Bayelsa",
+  "Cross River",
+  "Delta",
+  "Edo",
+  "Rivers"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Two killed in Ekuechi masquerade festival clash in Ihima, Kogi",
+    "description": "Rival masquerade groups clashed during the Ekuechi Festival in Ihima, Okehi LGA. Eyewitnesses alleged that vigilantes deployed to restore order opened fire, killing two residents and injuring several others.",
+    "date": "2026-12-22",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident, which occurred on Tuesday, reportedly involved rival masquerade groups from Ikuehi and Obeiba",
+    "location": {
+     "state": "Kogi",
+     "lga": "Okehi",
+     "town": "Ihima",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/two-die-vigilante-officer-injured-in-violent-ekuechi-festival-clash-in-kogi/",
+      "title": "Two die, vigilante officer injured in violent Ekuechi Festival clash in Kogi",
+      "publisher": "Tribune Online",
+      "publishedAt": "2026-12-24T00:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/two-die-vigilante-officer-injured-in-violent-ekuechi-festival-clash-in-kogi/",
+     "quote": "The incident, which occurred on Tuesday, reportedly involved rival masquerade groups from Ikuehi and Obeiba, resulting in violence that claimed the lives of two residents identified as Hudu and Waliyu."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "NDC alleges armed attack on campaigners near Lakowe, Ibeju-Lekki",
+    "description": "The Nigeria Democratic Congress alleged that attackers armed with machetes and firearms set upon its members during a billboard campaign heading to Lakowe Bus Stop, injuring several and taking belongings. The account is the party's; no police confirmation was found.",
+    "date": "2026-12-19",
+    "datePrecision": "exact_day",
+    "dateEvidence": "on their members while they were conducting a peaceful Human Billboard awareness and sensitisation campaign in Ibeju-Lekki Local Government Area of Lagos State on Saturday, 19 December 2026.",
+    "location": {
+     "state": "Lagos",
+     "lga": "Ibeju-Lekki",
+     "town": "Lakowe",
+     "precision": "surrounding_area"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/ndc-condemns-attack-on-members-in-lagos",
+      "title": "NDC condemns attack on members in Lagos",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-20T00:00:00Z"
+     },
+     {
+      "url": "https://von.gov.ng/ndc-condemns-attack-on-campaigners-in-lagos-state/",
+      "title": "NDC condemns attack on campaigners in Lagos State",
+      "publisher": "Voice of Nigeria",
+      "publishedAt": "2026-12-20T00:00:00Z"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": [
+     "political-violence",
+     "election"
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/ndc-condemns-attack-on-members-in-lagos",
+     "quote": "while they were conducting a peaceful Human Billboard awareness and sensitisation campaign in Ibeju-Lekki Local Government Area of Lagos State on Saturday, 19 December 2026."
+    },
+    {
+     "url": "https://von.gov.ng/ndc-condemns-attack-on-campaigners-in-lagos-state/",
+     "quote": "were armed with machetes and firearms and also dispossessed some campaigners of their personal belongings"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Cult clash leaves three dead in Ughelli, Delta",
+    "description": "Three youths were reported killed in a clash between rival cult groups in Ughelli, beginning on the night of 17 December and continuing into the morning of 18 December. The account rests on a local source; police had not confirmed it.",
+    "date": "2026-12-18",
+    "datePrecision": "exact_day",
+    "dateEvidence": "According him, two of the cult members were killed yesterday, while another was shot dead today early in the morning.",
+    "location": {
+     "state": "Delta",
+     "lga": "Ughelli North",
+     "town": "Ughelli",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 3,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://urhobotoday.com/delta-three-killed-in-cult-clash-a-day-after-oborevwori-lifts-curfew-in-ughelli/",
+      "title": "Delta: Three Killed In Cult Clash A Day After Oborevwori Lifts Curfew In Ughelli",
+      "publisher": "UrhoboToday",
+      "publishedAt": "2026-12-18T12:00:00Z"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://urhobotoday.com/delta-three-killed-in-cult-clash-a-day-after-oborevwori-lifts-curfew-in-ughelli/",
+     "quote": "Three youths were reported to have died in cult clash in Ughelli, Ughelli-North local government area of Delta state"
+    }
+   ],
+   "distinctFrom": []
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2a626b16fd53cc9f235874",
+   "reason": "Add corroborating reports and complete the truncated description",
+   "set": {
+    "description": "Armed men seized three residents, including a woman and her 16-year-old son, inside their compound at Ilu-Abo, Akure North, on the evening of 21 December. Police said a search-and-rescue operation was under way."
+   },
+   "addSources": [
+    {
+     "url": "https://www.channelstv.com/2026/12/22/gunmen-abduct-widow-two-others-in-ondo-community/",
+     "title": "Gunmen Abduct Widow, Two Others In Ondo Community",
+     "publisher": "Channels Television",
+     "publishedAt": "2026-12-22T00:00:00Z"
+    },
+    {
+     "url": "https://chronicle.ng/gunmen-abduct-two-children-after-killing-husband",
+     "title": "Gunmen abduct Ondo widow, two children after killing husband",
+     "publisher": "Chronicle NG",
+     "publishedAt": "2026-12-23T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/22/gunmen-abduct-widow-two-others-in-ondo-community/",
+     "quote": "Gunmen have abducted a widow and two others in Ilu-Abo, Akure North Local Government Area of Ondo State, in a fresh attack on the community."
+    },
+    {
+     "url": "https://chronicle.ng/gunmen-abduct-two-children-after-killing-husband",
+     "quote": "Gunmen attacked Ilu-Abo Community in Akure North LGA, Ondo State, on Monday evening and abducted three residents."
+    }
+   ]
+  },
+  {
+   "id": "6b2b9b8ff18f6aeacb318fa5",
+   "reason": "Add a second report of the Igando carnival clash",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://newscentraltv.com/cult-clash-at-lagos-carnival-leaves-one-dead",
+     "title": "Cult Clash at Lagos Carnival Leaves One Dead",
+     "publisher": "News Central",
+     "publishedAt": "2026-12-23T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/cult-clash-at-lagos-carnival-leaves-one-dead",
+     "quote": "A violent clash between suspected rival cult groups killed one person and injured another during a Monday carnival in the Igando area of Lagos State."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2866ebb4d156070c9e070d",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Account of the Barkin Ladi village attacks already held on this record.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/plateau-attacks-how-elderly-woman-survived-while-trapped-among-corpses",
+     "quote": "An elderly woman has survived three days trapped in the rubble of her burnt home, surrounded by corpses, after gunmen attacked communities in Barkin Ladi"
+    }
+   ]
+  },
+  {
+   "row": "6b2866d5b4d156070c9e06f3",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Presidential response to the same Barkin Ladi killings.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/plateau-attack-tinubu-orders-probe-arrest-of-killers",
+     "quote": "President Bola Ahmed Tinubu has directed a full investigation into the circumstances that led to the killings in Barkin Ladi Local Government Area of Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b29afe6b4d156070c9fded4",
+   "case": "same_event",
+   "record": "6b15ecf8b40e6ebd65e02364",
+   "note": "Same three Gashala communities in Hong LGA as the record.",
+   "quotes": [
+    {
+     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
+     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom, Hong Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b291008b4d156070c9ef069",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/21/bandits-abduct-over-20-in-kaduna-attack",
+     "quote": "Two people have been killed while more than 20 others were kidnapped after armed bandits raided Jama\u2019ar Iya community in Garu Ward"
+    }
+   ]
+  },
+  {
+   "row": "6b291008b4d156070c9ef068",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/20/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community",
+     "quote": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama\u2019ar Iya community in Garu Ward"
+    }
+   ]
+  },
+  {
+   "row": "6b291008b4d156070c9ef067",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama\u2019ar Iya community"
+    }
+   ]
+  },
+  {
+   "row": "6b291008b4d156070c9ef066",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://naijanews.com/2026/12/21/bandits-kill-islamic-cleric-in-kaduna",
+     "quote": "A Muslim cleric who reportedly tried to stop bandits from abducting his family has been shot dead during an attack on Jama\u2019ar Iya community"
+    }
+   ]
+  },
+  {
+   "row": "6b290962b4d156070c9ee86e",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/bandits-kill-kaduna-cleric-abduct-over-20-residents-in-fresh-attack",
+     "quote": "Armed bandits have killed two people, including a prominent Islamic cleric, and abducted more than 20 residents during an attack on Jama\u2019ar Iya community"
+    }
+   ]
+  },
+  {
+   "row": "6b290961b4d156070c9ee86a",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya cleric killing and abductions, not the ADC rally attack; that raid is on this record.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747761-tension-bandits-kill-islamic-cleric-law-abduct-nursing-mother-night-raid",
+     "quote": "Bandits killed two people and seized more than 20 residents during a night raid on Jama&#039;ar Iya community in Garu Ward"
+    }
+   ]
+  },
+  {
+   "row": "6b290962b4d156070c9ee86c",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa attack with four dead.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/kogi-community-raises-alarm-over-bandit-attacks",
+     "quote": "Residents of Tsanawa community in Kupa District, Lokoja Local Government Area of Kogi State, have called for urgent and sustained security intervention"
+    }
+   ]
+  },
+  {
+   "row": "6b290961b4d156070c9ee868",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa attack on 19 December with four dead.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi",
+     "quote": "Armed hoodlums suspected to be bandits have reportedly attacked Tsanawa Community in Kupa District in Lokoja Local Government Area of Kogi State"
+    }
+   ]
+  },
+  {
+   "row": "6b290962b4d156070c9ee86b",
+   "case": "same_event",
+   "record": "6b1dd6b0243cf34199e5f1a2",
+   "note": "Campaign suspension over the same two supporters killed in Rivers.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/rivers-attack-adc-suspends-campaign-for-2-days-mourns-slain-supporters",
+     "quote": "has suspended its campaign activities for two days in honour of two supporters it alleged were killed in a gun attack"
+    }
+   ]
+  },
+  {
+   "row": "6b290960b4d156070c9ee864",
+   "case": "same_event",
+   "record": "6b2517058080db3a4454aa63",
+   "note": "Same Tunfure abduction and rescue.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/bauchi-police-arrest-suspected-kidnapper-rescue-abducted-90852338",
+     "quote": "rescued a 50-year-old man abducted by gunmen in Tunfure, near Lariski village in Kirfi Local Government Area."
+    }
+   ]
+  },
+  {
+   "row": "6b2bb449f3ba20149647a1b1",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo ambush in Tsafe.",
+   "quotes": [
+    {
+     "url": "https://trtworld.com/article/68f5aba38de6",
+     "quote": "targeting residents of the Kunchin-Kalgo community in the Tsafe Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b2bad07f3ba2014964797c3",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo ambush in Tsafe.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/over-30-killed-as-bandits-ambush-villagers-in-zamfara",
+     "quote": "More than 30 residents of Kuncin Kalgo village in Tsafe Local Government Area of Zamfara State have been killed by armed bandits"
+    }
+   ]
+  },
+  {
+   "row": "6b2bb446f3ba20149647a1aa",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Reports Kuncin Kalgo and Dogo Danga attacks; both recorded.",
+   "quotes": [
+    {
+     "url": "https://kiosknews.app/article/222f7c0cc0d28cf9",
+     "quote": "Gunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ]
+  },
+  {
+   "row": "6b2bb436f3ba20149647a191",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Reports Kuncin Kalgo and Dogo Danga attacks; both recorded.",
+   "quotes": [
+    {
+     "url": "https://regionalmedianews.com/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
+     "quote": "Gunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ]
+  },
+  {
+   "row": "6b2bb43df3ba20149647a19b",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same Ilu-Abo abduction of three residents.",
+   "quotes": [
+    {
+     "url": "https://chronicle.ng/gunmen-abduct-two-children-after-killing-husband",
+     "quote": "Gunmen attacked Ilu-Abo Community in Akure North LGA, Ondo State, on Monday evening and abducted three residents."
+    }
+   ]
+  },
+  {
+   "row": "6b2bad07f3ba2014964797be",
+   "case": "same_event",
+   "record": "6b2a77661fd1e74b1f684fd6",
+   "note": "Same abduction of four sisters in Crusher, Adavi.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/gunmen-abduct-4-sisters-in-kogi-demand-n150-million-ransom",
+     "quote": "kidnapped four girls at their family&#8217;s residence in Crusher community, Adavi local government area of Kogi state"
+    }
+   ]
+  },
+  {
+   "row": "6b2bad07f3ba2014964797bd",
+   "case": "same_event",
+   "record": "6b2b9b77f18f6aeacb318f8a",
+   "note": "Same Kagara rally clash.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/niger-6-political-thugs-die-in-2027-governorship-campaign-rally-attack",
+     "quote": "The incident was said to have occurred on Tuesday as the governor&#8217;s convoy was heading to Kagara"
+    }
+   ]
+  },
+  {
+   "row": "6b2bad06f3ba2014964797b9",
+   "case": "same_event",
+   "record": "6b2b9b8ff18f6aeacb318fa5",
+   "note": "Same Igando carnival cult clash.",
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/cult-clash-at-lagos-carnival-leaves-one-dead",
+     "quote": "A violent clash between suspected rival cult groups killed one person and injured another during a Monday carnival in the Igando area"
+    }
+   ]
+  },
+  {
+   "row": "6b2bad06f3ba2014964797b2",
+   "case": "same_event",
+   "record": "6b2b9b7bf18f6aeacb318f95",
+   "note": "Same Alkammu attack.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/3-bandits-vigilante-feared-killed-as-sokoto-residents-repel-attack-2",
+     "quote": "when residents of Alkammu community in Wurno Local Government Area of Sokoto State repelled an attack."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b29affcb4d156070c9fdeed",
+  "6b290e58b4d156070c9eee61",
+  "6b290e55b4d156070c9eee57",
+  "6b290960b4d156070c9ee867",
+  "6b290960b4d156070c9ee866",
+  "6b2866e9b4d156070c9e070c",
+  "6b2866deb4d156070c9e06fb",
+  "6b2c530ed74e1ca3dd7fda4f",
+  "6b2bb438f3ba20149647a194",
+  "6b2bb27df3ba201496479e1a",
+  "6b2bb276f3ba201496479e0e",
+  "6b2bb271f3ba201496479e09",
+  "6b2bb25ef3ba201496479df0",
+  "6b2bb25bf3ba201496479de8",
+  "6b2bb24af3ba201496479dd2",
+  "6b2bad06f3ba2014964797ba",
+  "6b2bad06f3ba2014964797b6",
+  "6b2bad06f3ba2014964797b4"
+ ]
+}
