@@ -1,0 +1,4709 @@
+{
+  "exportedAt": "2026-12-25T04:10:37.431Z",
+  "states": [
+    "Abia",
+    "Adamawa",
+    "Akwa Ibom",
+    "Anambra",
+    "Bauchi",
+    "Bayelsa",
+    "Benue",
+    "Borno",
+    "Cross River",
+    "Delta",
+    "Ebonyi",
+    "Edo",
+    "Ekiti",
+    "Enugu",
+    "FCT",
+    "Gombe",
+    "Imo",
+    "Jigawa",
+    "Kaduna",
+    "Kano",
+    "Katsina",
+    "Kebbi",
+    "Kogi",
+    "Kwara",
+    "Lagos",
+    "Nasarawa",
+    "Niger",
+    "Ogun",
+    "Ondo",
+    "Osun",
+    "Oyo",
+    "Plateau",
+    "Rivers",
+    "Sokoto",
+    "Taraba",
+    "Yobe",
+    "Zamfara"
+  ],
+  "windowHours": 96,
+  "editableSince": "2026-12-11T04:10:36.113Z",
+  "limits": {
+    "delete": 10,
+    "absorb": 15,
+    "update": 40,
+    "add": 100,
+    "close": 40,
+    "maxAddAgeDays": 7,
+    "reviewRows": 40
+  },
+  "active": [
+    {
+      "_id": "6b2d8c1be955b9a397584462",
+      "title": "Six soldiers and CJTF members injured in IED ambush at Ali-Gambari, Monguno",
+      "description": "Three improvised explosive devices exploded along the Monguno-Maiduguri road at Ali-Gambari on 23 December and troops then repelled a suspected ambush. Four soldiers and two Civilian Joint Task Force members were reported injured.",
+      "date": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Borno",
+        "lga": "Monguno",
+        "town": "Ali-Gambari",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "armed terrorists",
+      "casualties": {
+        "killed": null,
+        "injured": 6,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.bizinsider.org/six-injured-as-troops-foil-terrorist-ambush-in-borno/",
+          "title": "Six injured as troops foil terrorist ambush in Borno",
+          "publisher": "BizInsider"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2d8c19e955b9a39758445e",
+      "title": "Armed men kill two vigilante youths in Alaglanu, Otukpo",
+      "description": "Suspected armed herders attacked Alaglanu community in Ugboju-Icho Ward, Otukpo LGA, on Wednesday night and killed two young members of a local vigilante group. The state police commissioner confirmed the deaths.",
+      "date": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Alaglanu",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 2,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://tribuneonlineng.com/suspected-herders-kill-two-vigilante-youths-in-benue/",
+          "title": "Suspected herders kill two vigilante youths in Benue",
+          "publisher": "Tribune Online"
+        }
+      ],
+      "status": "confirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2c9d4e97dc03ea4ec0d0ff",
+      "title": "Thugs attack Benjamin Kalu campaign gathering in Itumbuzo, Bende",
+      "description": "Suspected thugs in Labour Party clothing tried to break up a campaign gathering for Deputy Speaker Benjamin Kalu at Ndiwo, Itumbuzo. They threw stones, shattering a vehicle windscreen, and some residents were reportedly hurt. The account comes from the Deputy Speaker's camp.",
+      "date": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Abia",
+        "lga": "Bende",
+        "town": "Ndiwo, Itumbuzo",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.legit.ng/politics/1748381-suspected-labour-party-thugs-attack-benjamin-kalus-campaign-abia-state/",
+          "title": "Suspected Labour Party Thugs Attack Benjamin Kalu's Campaign in Abia State",
+          "publisher": "Legit.ng"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "political violence"
+      ]
+    },
+    {
+      "_id": "6b2c3cf89a29cb0e120e5f9c",
+      "title": "Gunmen attack Amaechi's convoy in Aluu, Rivers",
+      "description": "Gunmen opened fire on the convoy of ADC vice-presidential candidate Chibuike Amaechi in Ikwerre LGA, damaging vehicles. Amaechi escaped unharmed. The ADC alleges that police officers and local security operatives carried out the attack and that a police officer in his security detail was shot.",
+      "date": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Rivers",
+        "lga": "Ikwerre",
+        "town": "Aluu",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/gunmen-attack-amaechis-convoy-in-rivers/",
+          "title": "Gunmen attack Amaechi's convoy in Rivers",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://thesun.ng/rivers-amaechi-escapes-death-as-gunmen-open-fire-on-convoy/",
+          "title": "Rivers: Amaechi escapes death as gunmen open fire on convoy",
+          "publisher": "The Sun"
+        },
+        {
+          "url": "https://www.channelstv.com/2026/12/23/rivers-adc-alleges-attack-on-amaechi-says-security-aide-shot/",
+          "title": "Rivers ADC Alleges Attack On Amaechi, Says Security Aide Shot",
+          "publisher": "Channels TV"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b77f18f6aeacb318f8a",
+      "title": "Two killed as political thugs clash with vigilantes at APC rally in Kagara",
+      "description": "Suspected political thugs and local vigilantes clashed at an APC governorship rally in Kagara. Police confirmed two dead and one other wounded by gunfire; some witnesses gave higher tolls of four to six.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Niger",
+        "lga": "Rafi",
+        "town": "Kagara",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": 2,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/3-die-during-rally-in-niger-cross-river/",
+          "title": "3 die during rally in Niger, Cross River",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://tribuneonlineng.com/two-killed-others-wounded-as-vigilante-hoodlums-clash-at-apc-rally-in-niger/",
+          "title": "Two killed, others wounded as vigilante, hoodlums clash at APC rally in Niger",
+          "publisher": "Tribune Online"
+        }
+      ],
+      "status": "confirmed",
+      "tags": [
+        "political-violence"
+      ]
+    },
+    {
+      "_id": "6b2c3c93bd6430985c937be4",
+      "title": "Thugs attack PDP campaign venue in Wannune, Tarka, Benue",
+      "description": "Thugs stormed the venue of the Benue PDP governorship campaign rally at Mbakor Community Secondary School, Wannune, destroying chairs and tables and setting campaign materials ablaze. The PDP blames an APC faction loyal to the governor; no casualties were reported.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Benue",
+        "lga": "Tarka",
+        "town": "Wannune",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://newtelegraphng.com/pdp-rally-in-akumes-home-turns-violent-as-thugs-set-campaign-materials-ablaze/",
+          "title": "PDP Rally In Akume's Home Turns Violent As Thugs Set Campaign Materials Ablaze",
+          "publisher": "New Telegraph"
+        },
+        {
+          "url": "https://idomavoice.com/benue-pdp-raises-alarm-over-alleged-attack-on-campaign-venue/",
+          "title": "Benue PDP raises alarm over alleged attack on campaign venue",
+          "publisher": "Idoma Voice"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2ba383bfabf8758a0ca5cd",
+      "title": "Police gun battle with suspected cable thieves on Opebi Link Bridge, Lagos",
+      "description": "Police said operatives foiled an attempted theft of armoured cables at an Etisalat premises in Oregun, Ikeja, early on 22 December and pursued the suspects to Opebi Link Bridge, where a gun battle followed. Two suspects were killed and a third was arrested with a gunshot injury. No victim casualties were reported by police.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": "2026-12-21T00:00:00.000Z",
+        "end": "2026-12-22T23:59:59.999Z"
+      },
+      "location": {
+        "state": "Lagos",
+        "lga": "Ikeja",
+        "town": "Opebi Link Bridge",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Armed robbers",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://applesbite.com/two-feared-dead-in-reported-robbery-attack-on-opebi-link-bridge/",
+          "title": "Two Feared Dead in Reported Robbery Attack on Opebi Link Bridge",
+          "publisher": "Apples Bite"
+        },
+        {
+          "url": "https://tribuneonlineng.com/lagos-police-kill-two-suspected-robbers-arrest-30-others/",
+          "title": "Lagos: Police kill two suspected robbers, arrest 30 others",
+          "publisher": "Tribune Online"
+        },
+        {
+          "url": "https://thewhistler.ng/lagos-police-kill-two-suspected-armed-robbers-in-gun-battle/",
+          "title": "Lagos Police Kill Two Suspected Armed Robbers In Gun Battle",
+          "publisher": "The Whistler"
+        }
+      ],
+      "status": "confirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2ba26507f99c7b4ca59b0b",
+      "title": "Terrorists attack military base at Zangula-Kilba Junction, Gombi; troops repel them",
+      "description": "Terrorists attacked a military forward operating base at Zangula-Kilba Junction in the early hours. The military said troops repelled them and killed 14 attackers. The statement mentioned no military or civilian casualties.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Adamawa",
+        "lga": "Gombi",
+        "town": "Zangula-Kilba Junction",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "armed terrorists",
+      "casualties": {
+        "killed": 1,
+        "injured": 3,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/news/top-news/934187-troops-repel-ambush-kill-14-terrorists-in-adamawa-official.html",
+          "title": "Troops repel ambush, kill 14 terrorists in Adamawa",
+          "publisher": "Premium Times"
+        },
+        {
+          "url": "https://prnigeria.com/2026/12/23/photo-airstrikes-kill-iswap/",
+          "title": "PHOTO: Airstrikes Kill 14 ISWAP Fighters After Failed Attack on Borno Base",
+          "publisher": "PRNigeria"
+        }
+      ],
+      "status": "confirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b7af18f6aeacb318f91",
+      "title": "Bandits kill one and abduct 10 in Kafarma A, Kagarko",
+      "description": "Armed bandits raided Kafarma A, an outstation of a Catholic parish in Kagarko LGA, around 1am, killing one person, injuring another and abducting 10 residents, according to the parish priest.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kaduna",
+        "lga": "Kagarko",
+        "town": "Kafarma A",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 1,
+        "injured": 1,
+        "kidnapped": 10,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://newtelegraphng.com/bandits-kill-1-abduct-10-catholic-outstation-worshippers-in-kaduna-midnight-raid/",
+          "title": "Bandits kill 1, abduct 10 Catholic outstation worshippers in Kaduna midnight raid",
+          "publisher": "New Telegraph"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b7bf18f6aeacb318f95",
+      "title": "Residents repel bandit attack on Alkammu, Wurno; one resident killed",
+      "description": "Bandits attacked Alkammu around 10pm and fought residents and vigilantes for hours. One resident was shot dead and three others were hurt. Vigilantes reportedly killed three of the attackers.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Sokoto",
+        "lga": "Wurno",
+        "town": "Alkammu",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 1,
+        "injured": 3,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/3-bandits-vigilante-feared-killed-as-sokoto-residents-repel-attack/",
+          "title": "3 bandits, vigilante feared killed as Sokoto residents repel attack",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b8cf18f6aeacb318f9a",
+      "title": "Gunfire disrupts NDC governorship rally in Nsukka, Enugu",
+      "description": "Gunmen fired during an NDC governorship campaign rally near St. Theresa's school in Nsukka, scattering supporters. Police reported no casualty and opened an investigation.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Enugu",
+        "lga": "Nsukka",
+        "town": "Nsukka",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://thesun.ng/enugu-cp-orders-probe-into-shooting-that-disrupted-ndc-rally/",
+          "title": "Enugu CP orders probe into shooting that disrupted NDC rally",
+          "publisher": "The Sun"
+        },
+        {
+          "url": "https://saharareporters.com/2026/12/22/gunmen-open-fire-ndc-governorship-rally-enugu-candidate-ohaa-accuses-governor-mbah-apc",
+          "title": "Gunmen open fire at NDC governorship rally in Enugu",
+          "publisher": "SaharaReporters"
+        }
+      ],
+      "status": "confirmed",
+      "tags": [
+        "political-violence"
+      ]
+    },
+    {
+      "_id": "6b2a77651fd1e74b1f684fd4",
+      "title": "Gunmen kill six in night attack on Fann District, Barkin Ladi",
+      "description": "Gunmen attacked Fann District in Barkin Ladi LGA, Plateau State, at about 10pm on Monday 21 December while residents were sleeping, killing six people.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Shullum Ba'asin",
+        "precision": "exact"
+      },
+      "group": "Unknown gunmen",
+      "casualties": {
+        "killed": 6,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/gunmen-kill-6-in-fresh-plateau-attack/",
+          "title": "Gunmen kill 6 in fresh Plateau attack",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://leadership.ng/gunmen-kill-6-in-fresh-plateau-attack-despite-security-warning/",
+          "title": "Gunmen kill 6 in fresh Plateau attack despite security warning",
+          "publisher": "Leadership"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "gunmen",
+        "night-attack"
+      ]
+    },
+    {
+      "_id": "6b2d8c20e955b9a397584466",
+      "title": "Armed men attack Gidan Miko village, Sabon Birni; troops rescue two abducted",
+      "description": "An army operational report says troops of 13 Battalion responded to an attack on Gidan Miko village in Sabon Birni LGA on 21 December, exchanged fire with the attackers and rescued two people who had been kidnapped.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Sokoto",
+        "lga": "Sabon Birni",
+        "town": "Gidan Miko",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "armed terrorists",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 2,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailynigerian.com/troops-rescue-victims/",
+          "title": "Troops rescue 7 victims, neutralise 3 terrorists in fresh operations",
+          "publisher": "Daily Nigerian"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2a626b16fd53cc9f235874",
+      "title": "Gunmen Abduct Woman, Teenage Son, Another Resident In Ondo Community",
+      "description": "Gunmen have abducted a 35-year-old woman, her 16-year-old son and another resident in an attack on their residence in Ilu-Abo, Akure",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Ondo",
+        "lga": "Akure North",
+        "town": "Ilu-Abo",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": 3,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.tvcnews.tv/gunmen-abduct-woman-teenage-son-another-resident-in-ondo-community",
+          "title": "Gunmen Abduct Woman, Teenage Son, Another Resident In Ondo Community",
+          "publisher": "tvcnews.tv"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b29ba455ad88c150f1f4407",
+      "title": "Pastor's wife attacked by suspected thief in Cross River home",
+      "description": "Title: Pastor's wife attacked by suspected thief in Cross River home URL Source: https://dailypost.ng/2026/12/21/pastors-wife-attacked-by-suspected-thief-in-cross-river-home Final URL: https://dailypost.ng/2026/12/21/pastors-wife-attacked-by-suspected-thief-in-cross-river-home/ Published Time: 2026-12-21T16:16:51+01:00 Markdown Content: A pastor's wife has reportedly sustained injuries after she was attacked by a suspected female thief who allegedly broke into her residence in Ikom, Cross River State. The victim's husband, Rev Thomas Esamah, a former Superintendent of Assemblies of God Mission and pastor in Ikom District, said the incident occurred while he and his wife were attending church service. According to Esamah, his wife had briefly returned home to change clothes ahead of a dedication ceremony along Etomi Road when she reportedly encountered the suspect in her bedroom. He said the suspect, identified as Vivian Ifeanyi, allegedly attacked his wife with a side stool, breaking some of her teeth and inflicting injuries on her hand and jaw. #### Recommended Esamah, who said he was still in church when he felt compelled to return home, added that he met his wife on the floor while the suspect was allegedly attempting to hit her again with the stool. He expressed gratitude to God for what he described as a miraculous escape, saying his wife could have been killed if he had not returned home when he did. The cleric, in a narration of the incident, appealed to friends and family members to join him in thanking God for saving his wife from what he described as a potentially fatal attack. #### Recommended There was no immediate information on whether the suspect had been arrested or handed over to the police. Inquiries at the state police command on Monday did not yield any response.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Cross River",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/21/pastors-wife-attacked-by-suspected-thief-in-cross-river-home",
+          "title": "Pastor's wife attacked by suspected thief in Cross River home",
+          "publisher": "Daily Post Nigeria"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b29b329809f1a263c4f5a7b",
+      "title": "Bauchi Police Take Custody Of 16-Year-Old Girl Allegedly Abducted In Jos, Invite Father",
+      "description": "Title: Bauchi Police Take Custody Of 16-Year-Old Girl Allegedly Abducted In Jos, Invite Father URL Source: https://leadership.ng/bauchi-police-take-custody-of-16-year-old-girl-allegedly-abducted-in-jos-invite-father/ Published Time: 2026-12-21T19:48:47+01:00 Markdown Content: The Bauchi State Police Command has confirmed that a 16-year-old girl, Favour Jude Onyinachi, who was allegedly abducted in Jos, Plateau State, and taken to Bauchi State, is now in police custody and in good health. The confirmation followed the circulation of a viral video in which her parents, Mr. Jude Chibuzo Idimogu and his wife, residents of Jos, alleged that their daughter was abducted and subsequently traced to the Bauchi State Sharia Commission, where she was allegedly being held against their wishes. The Commissioner of Police, CP Sani-Omolori Aliyu, had directed a thorough, discreet and professional investigation into the allegations to ascertain the facts of the matter. In a statement issued on Monday, the Command’s spokesperson, SP Nafiu Habib, said the girl was taken into police custody following engagements with the leadership of the Commission and other relevant stakeholders. Habib said investigations were ongoing to ascertain the circumstances surrounding the girl’s movement from Jos to Bauchi State and her stay at the Commission. [Jos Father Seeks Help To Recover Missing Teenage Daughter In Bauchi](https://leadership.ng/jos-father-seeks-help-to-recover-missing-teenage-daughter-in-bauchi/) [Kidnapping: Bauchi Police Rescue 50-Year-Old Man, Arrest Suspect](https://leadership.ng/kidnapping-bauchi-police-rescue-50-year-old-man-arrest-suspect/) [Bauchi Police Recover 12 Guns, Arrest Two Suspects](https://leadership.ng/bauchi-police-recover-12-guns-arrest-two-suspects/) He invited her father, Idimogu, to report to the State Criminal Investigation Department (SCID), Bauchi, to make a statement and provide relevant information and documents to aid the investigation and determine the girl’s status in accordance with the law. The Command reaffirmed its commitment to protecting the rights of every citizen, irrespective of religion, tribe or background, and ensuring that justice is served in accordance with the laws of the Federal Republic of Nigeria. It urged members of the public to remain calm, refrain from spreading unverified information capable of inciting religious or ethnic tension and allow the police to conclude their investigation. [![Image 1: Parents of 16 yr old Favor 3](https://leadership.ng/wp-content/uploads/2026/12/Parents-of-16-yr-old-Favor-3-300x199.jpg)](https://leadership.ng/wp-content/uploads/2026/12/Parents-of-16-yr-old-Favor-3.jpg) We’ve got the edge. Get real-time reports, breaking scoops, and exclusive angles delivered straight to your phone. Don’t settle for stale news. Join **LEADERSHIP NEWS** on WhatsApp for 24/7 updates → [Join Our WhatsApp Channel](https://bit.ly/whatsappchan3) * * * * * * ![Image 2: Khalid Idris Doya](https://leadership.ng/wp-content/uploads/2026/07/khalid-idris-doya-150x150.jpeg) ### [Khalid Idris Doya](https://leadership.ng/reporter/khalid-idris-doya/) Khalid Idris Doya is a journalist with Leadership Newspaper, covering Bauchi State, with expertise in investigative journalism and a focus on community development, critical public issues, and amplifying underrepresented voices.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Bauchi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://leadership.ng/bauchi-police-take-custody-of-16-year-old-girl-allegedly-abducted-in-jos-invite-father/",
+          "title": "Bauchi Police Take Custody Of 16-Year-Old Girl Allegedly Abducted In Jos, Invite Father",
+          "publisher": "Leadership"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b29b321809f1a263c4f5a72",
+      "title": "One resident shot dead as Kwarare community repels bandit attack in Sokoto",
+      "description": "Residents of Kwarare community, Tureta LGA, Sokoto State, repelled armed men who stormed the community around 9am on Monday 21 December 2026. One resident was shot dead and some grain stores were set ablaze. A councillor said residents killed five attackers; tolls count victims only.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Sokoto",
+        "lga": "Tureta",
+        "town": "Kwarare",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 1,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/five-bandits-killed-as-residents-repel-attack-in-sokoto",
+          "title": "Five Bandits Killed as Residents Repel Attack in Sokoto",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://allafrica.com/stories/202612220020.html",
+          "title": "Residents Kill 5 Suspected Bandits, Recover 6 Motorcycles in Sokoto Community Attack",
+          "publisher": "allAfrica"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "bandits",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b2b9b71f18f6aeacb318f7e",
+      "title": "Bandits kill at least 28 villagers gathering firewood near Kuncin Kalgo, Zamfara",
+      "description": "Armed men on motorcycles ambushed villagers gathering firewood on the Kuncin Kalgo to Danjibga route in Tsafe LGA. Amnesty reported at least 28 killed, more than 11 wounded and at least 59 abducted; Reuters-quoted locals counted 24 dead and residents told Daily Trust more than 30.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Zamfara",
+        "lga": "Tsafe",
+        "town": "Kuncin Kalgo",
+        "precision": "surrounding_area",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 28,
+        "injured": 11,
+        "kidnapped": 59,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/22/least-28-villagers-killed-59-abducted-while-gathering-firewood-zamfara-says-amnesty",
+          "title": "At least 28 villagers killed, 59 abducted while gathering firewood in Zamfara, says Amnesty",
+          "publisher": "SaharaReporters"
+        },
+        {
+          "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+          "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://thewillnews.com/bandits-unleash-bloody-terror-in-zamfara-niger-kill-25-abduct-women-children-destroy-farms/",
+          "title": "Bandits Unleash Bloody Terror In Zamfara, Niger, Kill 25, Abduct Women, Children, Destroy Farms",
+          "publisher": "TheWill"
+        },
+        {
+          "url": "https://www.channelstv.com/2026/12/23/suspected-bandits-kill-25-villagers-in-zamfara-community/",
+          "title": "Suspected Bandits Kill 25 Villagers In Zamfara Community",
+          "publisher": "Channels TV"
+        }
+      ],
+      "status": "confirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b73f18f6aeacb318f85",
+      "title": "Bandits kill three and abduct more than 20 in Sabon Garin, Kaura Namoda",
+      "description": "Suspected bandits raided Sabon Garin in Kaura Namoda town on Monday night, killing three people and taking away more than 20, mainly women.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Zamfara",
+        "lga": "Kaura Namoda",
+        "town": "Sabon Garin",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 3,
+        "injured": null,
+        "kidnapped": 20,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://blueprint.ng/zamfara-bandits-kill-3-abduct-over-20-in-kaura-namoda/",
+          "title": "Zamfara: Bandits kill 3, abduct over 20 in Kaura Namoda",
+          "publisher": "Blueprint"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2b9b8ff18f6aeacb318fa5",
+      "title": "One killed, one injured in cult clash at Igando carnival, Lagos",
+      "description": "Rival cult members fought with weapons at a carnival in the Isuti area of Igando; one was hacked to death and another injured. Police arrested one person.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Igando",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Cultists",
+      "casualties": {
+        "killed": 1,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://chronicle.ng/cultists-kill-one-injure-another-during-lago-clash/",
+          "title": "Cultists kill one, injure another during Lagos carnival clash",
+          "publisher": "Chronicle NG"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2ba26307f99c7b4ca59b06",
+      "title": "Bandits abduct at least 39 people, mostly wedding guests, in Mariga, Niger",
+      "description": "Gunmen on motorcycles raided Unguwan Dogo Danga in Mariga LGA on Monday evening while a wedding was taking place and took away dozens of residents and guests.",
+      "date": "2026-12-21T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Niger",
+        "lga": "Mariga",
+        "town": "Unguwan Dogo Danga",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 39,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+          "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://www.thecable.ng/gunmen-kill-24-villagers-abduct-over-40-in-zamfara-niger-state-attacks/",
+          "title": "Gunmen kill 24 villagers, abduct over 40 in Zamfara, Niger state attacks",
+          "publisher": "TheCable"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b2a77661fd1e74b1f684fd6",
+      "title": "Gunmen abduct four sisters from family home in Crusher, Adavi",
+      "description": "Gunmen invaded a family residence in Crusher community, Adavi LGA, Kogi State, on Sunday evening, abducted four girls and demanded N150 million. Police said a manhunt had been launched.",
+      "date": "2026-12-20T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kogi",
+        "lga": "Adavi",
+        "town": "Crusher",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 4,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://tribuneonlineng.com/gunmen-abduct-four-sisters-in-kogi-demand-n150m-ransom/",
+          "title": "Gunmen abduct four sisters in Kogi, demand N150m ransom",
+          "publisher": "Nigerian Tribune"
+        },
+        {
+          "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
+          "title": "Suspected bandits kill 4, abduct 4 others in Kogi",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "kidnapping",
+        "ransom"
+      ]
+    },
+    {
+      "_id": "6b2c3d431c54a633dd018648",
+      "title": "Bandits abduct many residents of Kadago Gari, Mariga, Niger",
+      "description": "Bandits attacked Kadago Gari village in the Ragada area of Mariga LGA on Sunday night and abducted many residents. No figure was given and police had not confirmed it.",
+      "date": "2026-12-20T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Niger",
+        "lga": "Mariga",
+        "town": "Kadago Gari",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+          "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b29b329809f1a263c4f5a79",
+      "title": "B/Haram kills 2, burns houses, worship centre in Adamawa...",
+      "description": "Two people have been killed and two others injured after suspected Boko Haram terrorists attacked Dzurok village in Michika Local Government Area of Adamawa...",
+      "date": "2026-12-20T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Adamawa",
+        "lga": "Michika",
+        "town": "Dzurok",
+        "precision": "exact"
+      },
+      "group": "Boko Haram",
+      "casualties": {
+        "killed": 2,
+        "injured": 2,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/b-haram-kills-2-burns-houses-worship-centre-in-adamawa-community/",
+          "title": "B/Haram kills 2, burns houses, worship centre in Adamawa...",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://dailytrust.com/boko-haram-kills-2-in-adamawa-community/",
+          "title": "Boko Haram kills 2 in Adamawa community",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "boko-haram",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b29b313809f1a263c4f5a64",
+      "title": "Gunmen kill soldier in Abia",
+      "description": "The soldier, Emeka Ikonne, was shot dead after he and his colleagues reportedly foiled an attempt by attackers to rob a Point of Sale (PoS) operator along MCC Road, Abayi in Aba, Abia State",
+      "date": "2026-12-20T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Abia",
+        "lga": "Unknown",
+        "town": "Abayi, Aba",
+        "precision": "exact"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/news/top-news/933939-gunmen-kill-soldier-in-abia.html",
+          "title": "Gunmen kill soldier in Abia",
+          "publisher": "Premium Times Nigeria"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b29b311809f1a263c4f5a60",
+      "title": "Pregnant woman, two others killed in Gambus Kasuwa, Plateau",
+      "description": "Three people, including a pregnant woman, were killed and one other person injured after armed men attacked the Gambus Kasuwa community at Mangu LGA of Plateau.",
+      "date": "2026-12-20T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Mangu",
+        "town": "Gambus Kasuwa",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 3,
+        "injured": 1,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legit.ng/nigeria/1747912-pregnant-woman-2-killed-plateau-state-gunmen-attack-herding-community",
+          "title": "Pregnant woman, 2 others killed in Plateau state gunmen attack",
+          "publisher": "Legit.ng"
+        },
+        {
+          "url": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack",
+          "title": "Pregnant woman, family members killed in fresh Plateau attack",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b270fb156648ad7a48290a2",
+      "title": "Osun Police Recover 28 Stolen Cows After Farm Attack",
+      "description": "The Osun State Police Command has said that it had recovered 28 of 43 cows stolen by suspected cattle rustlers during an attack on a farm.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://newscentraltv.com/osun-police-recover-28-stolen-cows-after-farm-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=osun-police-recover-28-stolen-cows-after-farm-attack",
+          "title": "Osun Police Recover 28 Stolen Cows After Farm Attack",
+          "publisher": "News Central"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b2a79269844876906edf289",
+      "title": "Bandits kill four, abduct six in Igugu, Kaduna",
+      "description": "Armed men raided Igugu community, Farakwai, on the night of 19 December, killing four residents including two brothers and abducting six.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "location": {
+        "state": "Kaduna",
+        "lga": "Igabi",
+        "town": "Igugu",
+        "precision": "exact",
+        "notes": "Chirakawa District, Farakwai."
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 4,
+        "injured": null,
+        "kidnapped": 6,
+        "displaced": null
+      },
+      "status": "developing",
+      "sources": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-4-abduct-6-in-kaduna-community/",
+          "title": "Bandits kill 4, abduct 6 in Kaduna community",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "datePrecision": "exact_day",
+      "tags": [
+        "search-led",
+        "manual-review"
+      ]
+    },
+    {
+      "_id": "6b28697ce46c764abfcda42c",
+      "title": "Bandits kill four in Kogi community",
+      "description": "Suspected bandits attacked Tsanawa community in Kupa District, Lokoja LGA, around noon on Saturday 19 December, killing four people, injuring several others and rustling cattle.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kogi",
+        "lga": "Lokoja",
+        "town": "Tsanawa",
+        "precision": "exact"
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 4,
+        "injured": null,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/20/bandits-kill-four-in-kogi-community",
+          "title": "Bandits kill four in Kogi community",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community",
+          "title": "Gunmen kill four, rustle cattle in Kogi community",
+          "publisher": "Punch Newspapers"
+        },
+        {
+          "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/",
+          "title": "Suspected bandits kill 4, abduct 4 others in Kogi",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "bandits",
+        "approximate-location",
+        "merged-duplicate"
+      ]
+    },
+    {
+      "_id": "6b2a77b058d5b2f4750d0e34",
+      "title": "NDC alleges six shot at Amuwo-Odofin campaign rally",
+      "description": "The Nigeria Democratic Congress alleged that armed thugs attacked its campaign rally at 41 Road, Amuwo-Odofin, on Saturday 19 December, leaving six people with gunshot wounds. The claim is the party's; the local government disputes its account.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Lagos",
+        "lga": "Amuwo-Odofin",
+        "town": "41 Road",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": null,
+        "injured": 6,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://legit.ng/politics/1747749-2027-elections-gunmen-open-fire-ndc-supporters-lagos-rally",
+          "title": "2027 Elections: Political Thugs 'Open Fire' on NDC Supporters at Lagos Rally",
+          "publisher": "Legit.ng"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "political-violence",
+        "election"
+      ]
+    },
+    {
+      "_id": "6b2c3cf19a29cb0e120e5f95",
+      "title": "Bandits abduct 11 people in Imara village, Mariga, Niger",
+      "description": "Residents said bandits invaded Imara village in Mariga LGA on Saturday and abducted 11 people. Police had not confirmed the report.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Niger",
+        "lga": "Mariga",
+        "town": "Imara",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 11,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-30-abduct-39-in-zamfara-niger/",
+          "title": "Bandits kill 30, abduct 39 in Zamfara, Niger",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "developing",
+      "tags": []
+    },
+    {
+      "_id": "6b29b321809f1a263c4f5a70",
+      "title": "Four vigilantes killed in gun battle with bandits at Zoma, Zamfara",
+      "description": "Vigilantes from Zoma village in Bukkuyum LGA fought bandits who were passing with stolen cattle. A councillor said four vigilantes and 23 bandits died.",
+      "date": "2026-12-19T00:00:00.000Z",
+      "datePrecision": "date_range",
+      "dateRange": {
+        "start": "2026-12-19T00:00:00.000Z",
+        "end": "2026-12-20T00:00:00.000Z"
+      },
+      "location": {
+        "state": "Zamfara",
+        "lga": "Bukkuyum",
+        "town": "Zoma",
+        "precision": "exact",
+        "notes": "Toll is 23 bandits and four vigilantes."
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 4,
+        "injured": 0,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.newindianexpress.com/world/2026/Dec/21/clashes-between-bandits-vigilantes-kill-27-in-nigerias-north",
+          "title": "Clashes between bandits, vigilantes kill 27 in Nigeria&#x27;s north",
+          "publisher": "The New Indian Express"
+        },
+        {
+          "url": "https://www.africaninsider.com/world/clashes-bandits-vigilantes-kill-27-nigerias-north/",
+          "title": "Clashes between bandits, vigilantes kill 27 in Nigeria's north",
+          "publisher": "African Insider"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "bandits",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b2b9bfff2642845b275bfe3",
+      "title": "Gunmen posing as customers kill shop owner on Agbara-Lusada Road, Ogun",
+      "description": "Armed men pretending to be customers shot dead a boutique owner at Orita Edu as he was closing and took some clothing. Police confirmed the killing; a cult motive is not established.",
+      "date": "2026-12-18T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Ogun",
+        "lga": "Unknown",
+        "town": "Orita Edu",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://remotv.com.ng/gunmen-kill-boutique-owner-along-agbara-lusada-road/",
+          "title": "Gunmen kill boutique owner along Agbara-Lusada Road",
+          "publisher": "REMO TV"
+        },
+        {
+          "url": "https://www.tori.ng/news/329304/gunmen-pose-as-customers-shoot-ogun-shop-owner-dea.html",
+          "title": "Gunmen pose as customers, shoot Ogun shop owner dead",
+          "publisher": "Tori News"
+        }
+      ],
+      "status": "confirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b2a77681fd1e74b1f684fd8",
+      "title": "Troops rescue five abducted Danjanku residents in Musawa",
+      "description": "Troops on patrol in Musawa LGA, Katsina State, on 18 December encountered gunmen who had abducted residents of Danjanku village. The gunmen fled and all five captives were rescued.",
+      "date": "2026-12-18T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Katsina",
+        "lga": "Musawa",
+        "town": "Danjanku",
+        "precision": "exact",
+        "notes": "Date is the day of the military encounter; the statement gives no separate abduction day."
+      },
+      "group": "Unknown gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 5,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.channelstv.com/2026/12/20/troops-rescue-five-kidnap-victims-neutralise-terrorist-in-katsina-zamfara/",
+          "title": "Troops Rescue Five Kidnap Victims, Neutralise Terrorist In Katsina, Zamfara",
+          "publisher": "Channels Television"
+        }
+      ],
+      "status": "confirmed",
+      "tags": [
+        "kidnapping",
+        "rescue"
+      ]
+    },
+    {
+      "_id": "6b25bebcf56e3ef6075f5d0c",
+      "title": "Gunmen ambush travellers on Bokkos-Horop road, killing two",
+      "description": "Gunmen ambush travellers on Bokkos-Horop road, killing two. two people were killed in the first ambush along the Bokkos-Horop road",
+      "date": "2026-12-18T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Bokkos",
+        "town": "Horop",
+        "precision": "exact",
+        "notes": "Event location supported by source text: two people were killed in the first ambush along the Bokkos-Horop road"
+      },
+      "group": "Gunmen",
+      "casualties": {
+        "killed": 2,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/18/bloodbath-in-plateau-again-and-5-feared-dead-in-fresh-attacks",
+          "title": "Five feared dead in fresh Plateau attacks - Daily Post Nigeria",
+          "publisher": "dailypost.ng"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "ambush",
+        "armed_attack",
+        "road_attack",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b25bebdf56e3ef6075f5d0e",
+      "title": "Gunmen kill three with knives on Kaban road in Bokkos",
+      "description": "Gunmen kill three with knives on Kaban road in Bokkos. three others were reportedly killed with knives along Kaban road hours later",
+      "date": "2026-12-18T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Bokkos",
+        "town": "Kaban",
+        "precision": "exact",
+        "notes": "Event location supported by source text: three others were reportedly killed with knives along Kaban road hours later"
+      },
+      "group": "Gunmen",
+      "casualties": {
+        "killed": 3,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/18/bloodbath-in-plateau-again-and-5-feared-dead-in-fresh-attacks",
+          "title": "Five feared dead in fresh Plateau attacks - Daily Post Nigeria",
+          "publisher": "dailypost.ng"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "armed_attack",
+        "road_attack",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b270fb156648ad7a48290a0",
+      "title": "Gunmen kill Plateau youth activist",
+      "description": "Unidentified gunmen shot dead youth activist Ezekiel Musa Yelwa outside his home in Lamingo, Jos North, Plateau State. Police are yet to comment.",
+      "date": "2026-12-18T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Jos North",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/gunmen-kill-plateau-youth-activist/?utm_source=rss.punchng.com&utm_medium=web",
+          "title": "Gunmen kill Plateau youth activist",
+          "publisher": "PUNCH"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b25bec1f56e3ef6075f5d10",
+      "title": "Gunmen kill NURTW Apomu branch chairman and wound another man in Apomu, Osun state",
+      "description": "Gunmen kill NURTW Apomu branch chairman and wound another man in Apomu, Osun state. the killers went to the motor park in Apomu, where Ahmed had his office, and attacked him there",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Apomu",
+        "precision": "exact",
+        "notes": "Event location supported by source text: the killers went to the motor park in Apomu, where Ahmed had his office, and attacked him there"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.legit.ng/nigeria/1747378-osun-tension-nurtw-chairman-gunned-4yrs-father-killed",
+          "title": "Osun NURTW branch chairman killed in Apomu as police deploy to nearby towns",
+          "publisher": "Legit.ng"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "armed_attack",
+        "shooting",
+        "union_official_killed",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b2b9bf9f2642845b275bfda",
+      "title": "Gunmen kill travellers and burn vehicle between Wawa and Lumma, Borgu",
+      "description": "Gunmen attacked a commercial vehicle travelling between Wawa and Lumma on Thursday evening, killing several passengers including a woman and a young child, and set it on fire. The exact toll was not established.",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Niger",
+        "lga": "Borgu",
+        "town": "Wawa-Lumma road",
+        "precision": "surrounding_area",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 4,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://gazettengr.com/gunmen-ambush-travellers-kill-several-people-burn-vehicle-in-niger/",
+          "title": "Gunmen ambush travellers, kill several people, burn vehicle in Niger",
+          "publisher": "Peoples Gazette"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": []
+    },
+    {
+      "_id": "6b246e1e5f1a11f98dbe4d88",
+      "title": "Thugs attack Obidient Movement 'human billboard' campaigners in Owerri, Imo State",
+      "description": "Thugs attack Obidient Movement 'human billboard' campaigners in Owerri, Imo State. The attack reportedly happened at Wetheral Road by the Government House roundabout in Owerri, Imo State.",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Imo",
+        "lga": "Owerri Municipal",
+        "town": "Owerri",
+        "precision": "exact",
+        "notes": "Event location supported by source text: The attack reportedly happened at Wetheral Road by the Government House roundabout in Owerri, Imo State."
+      },
+      "group": "Unknown thugs (allegedly linked to Imo State Government House)",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/17/2027-thugs-attack-peter-obis-human-billboard-campaigners-in-imo-one-in-coma-video",
+          "title": "2027: Thugs attack Peter Obi's human billboard campaigners in Imo, one in coma [VIDEO]",
+          "publisher": "Daily Post Nigeria"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "political-violence",
+        "assault",
+        "campaigners",
+        "Imo",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b246e1e5f1a11f98dbe4d96",
+      "title": "Thugs attack ADC supporters during campaign rally in Kaduna",
+      "description": "Thugs attack ADC supporters during campaign rally in Kaduna. during a campaign rally in Kaduna State",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kaduna",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Event location supported by source text: during a campaign rally in Kaduna State"
+      },
+      "group": "Unknown thugs",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/17/2027-thugs-attack-adc-supporters-during-campaign-rally-in-kaduna-video/",
+          "title": "2027: Thugs attack ADC supporters during campaign rally in Kaduna [VIDEO]",
+          "publisher": "Daily Post"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location",
+        "political_violence",
+        "attack",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b2517058080db3a4454aa63",
+      "title": "Gunmen abduct 50-year-old man from residence in Kirfi LGA, Bauchi; victim rescued injured",
+      "description": "Gunmen abduct 50-year-old man from residence in Kirfi LGA, Bauchi; victim rescued injured. invaded his residence at Tunfure, near Lariski village",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Bauchi",
+        "lga": "Kirfi",
+        "town": "Tunfure",
+        "precision": "exact",
+        "notes": "Event location supported by source text: invaded his residence at Tunfure, near Lariski village"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": 1,
+        "kidnapped": 1,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/police-arrest-suspected-kidnapper-rescue-injured-victim-in-bauchi",
+          "title": "Police arrest suspected kidnapper, rescue injured victim in Bauchi",
+          "publisher": "punchng.com"
+        },
+        {
+          "url": "https://lagostelevision.com/police-arrest-20-year-old-suspected-kidnapper-rescue-injured-50-year-old-victim-in-bauchi",
+          "title": "Police arrest 20-Year-Old suspected kidnapper, rescue injured 50-year-old victim in Bauchi",
+          "publisher": "Lagos Television"
+        },
+        {
+          "url": "https://ng.headtopics.com/news/bauchi-police-arrest-suspected-kidnapper-rescue-abducted-90852338",
+          "title": "Bauchi Police Arrest Suspected Kidnapper, Rescue Abducted Man",
+          "publisher": "ng.headtopics.com"
+        },
+        {
+          "url": "https://leadership.ng/kidnapping-bauchi-police-rescue-50-year-old-man-arrest-suspect",
+          "title": "Kidnapping: Bauchi Police Rescue 50-Year-Old Man, Arrest Suspect",
+          "publisher": "leadership.ng"
+        },
+        {
+          "url": "https://nigerianeye.com/2026/12/police-arrest-20-year-old-suspected.html",
+          "title": "Police Arrest 20-Year-Old Suspected Kidnapper, Rescue Injured Victim in Bauchi",
+          "publisher": ""
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "kidnapping",
+        "abduction",
+        "rescue",
+        "gunmen",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b27e9baabc46b2ac7c25053",
+      "title": "SO-SAFE CORPS RESCUES MAN FROM SUSPECTED KIDNAPPING INCIDENT IN OGUN. | Ogun State Broadcasting Corporation",
+      "description": "Ogun State Broadcasting Corporation | Featured Stay informed, entertained, and inspired with Ogun Radio – your trusted source for news, music, culture, and public service broadcasting across Ogun State and beyond.",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Ogun",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://ogunradio.ng/2026/12/20/so-safe-corps-rescues-man-from-suspected-kidnapping-incident-in-ogun",
+          "title": "SO-SAFE CORPS RESCUES MAN FROM SUSPECTED KIDNAPPING INCIDENT IN OGUN. | Ogun State Broadcasting Corporation",
+          "publisher": "Ogun State Broadcasting Corporation"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b290ff85a8858a31e27f9f2",
+      "title": "Bandits kill cleric, relative, abduct nursing mother in Kaduna - Daily Post Nigeria",
+      "description": "Title: Bandits kill cleric, relative, abduct nursing mother in Kaduna URL Source: https://dailypost.ng/2026/12/20/bandits-kill-cleric-relative-abduct-nursing-mother-in-kaduna Final URL: https://dailypost.ng/2026/12/20/bandits-kill-cleric-relative-abduct-nursing-mother-in-kaduna/ Published Time: 2026-12-20T19:29:32+01:00 Markdown Content: Connect with us [![Image 1: Daily Post Nigeria](https://dailypost.ng/wp-content/uploads/2017/08/Daily_Post_Logo_Transparent_200x30-1.png)](https://dailypost.ng/) Published on December 20, 2026 ![Image 2: kaduna](https://dailypost.ng/dp-img/1200x720/cms-api/media/file/kaduna.jpg.jpg) Suspected bandits have killed two people and abducted more than 20 residents during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly stormed the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children. A nursing mother and her baby were also taken from the home of a resident, Alhaji Yahaya. According to reports, more than 20 people were abducted from the community that night. The bandits also killed the cleric’s in-law, who rushed to the house to help. #### Recommended The two victims were buried in the community on Friday, a day after the attack. Residents also said the attackers broke into about eight shops and stole food items and mobile phones before leaving. Security operatives reportedly visited the community after the attackers had left, but there is no official comment on the incident yet. ### You may like",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Jama'ar Iya",
+        "precision": "exact",
+        "notes": "Garu Ward."
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 2,
+        "injured": 0,
+        "kidnapped": 20,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/20/bandits-kill-cleric-relative-abduct-nursing-mother-in-kaduna",
+          "title": "Bandits kill cleric, relative, abduct nursing mother in Kaduna - Daily Post Nigeria",
+          "publisher": "dailypost.ng"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "bandits",
+        "approximate-location",
+        "casualty-uncertainty"
+      ]
+    },
+    {
+      "_id": "6b2517188080db3a4454aa8d",
+      "title": "Suspected political thugs attack ADC supporters in Buni Yadi, Gujba LGA, Yobe",
+      "description": "Suspected political thugs attack ADC supporters in Buni Yadi, Gujba LGA, Yobe. attacking its supporters and tearing down its campaign materials in Buni Yadi, Gujba Local Government Area",
+      "date": "2026-12-17T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Yobe",
+        "lga": "Gujba",
+        "town": "Buni Yadi",
+        "precision": "exact",
+        "notes": "Event location supported by source text: attacking its supporters and tearing down its campaign materials in Buni Yadi, Gujba Local Government Area"
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/18/adc-alleges-attack-on-members-in-yobe-demands-probe/",
+          "title": "ADC alleges attack on members in Yobe, demands probe",
+          "publisher": "Daily Post"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "political_violence",
+        "alleged",
+        "unconfirmed_by_police",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b2666d9f442943694dfdd17",
+      "title": "PDP ward campaign coordinator abducted in Okuku, Cross River",
+      "description": "Unidentified masked men abducted Michael Ogbudu, the PDP governorship campaign coordinator for Yache Ward, from their residence in Okuku, Yala LGA, on 16 December. Police confirmed the report.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Cross River",
+        "lga": "Yala",
+        "town": "Okuku",
+        "precision": "exact",
+        "notes": "Taken from their residence in Okuku."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 1,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://crossriverwatch.com/2026/12/pdp-campaign-coordinator-in-cross-river-ward-kidnapped",
+          "title": "PDP Campaign Coordinator In Cross River Ward Kidnapped - CrossRiverWatch",
+          "publisher": "CrossRiverWatch -"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b2666c5f442943694dfdd0f",
+      "title": "Gunmen kill one, injure six in Kwandasha village, Katsina",
+      "description": "Armed men attacked Kwandasha village on 16 December, killing one resident and injuring six before troops arrived.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Katsina",
+        "lga": "Unknown",
+        "town": "Kwandasha",
+        "precision": "exact",
+        "notes": "The military statement gives no LGA for Kwandasha."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 6,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/17/terrorists-kill-resident-katsina-attack-nigerian-troops-arrest-nine-suspects-recover-six",
+          "title": "Terrorists Kill Resident In Katsina Attack As Nigerian Troops Arrest Nine Suspects, Recover Six Motorcycles",
+          "publisher": "Sahara Reporters"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b231cb24c9f17d5c50ed002",
+      "title": "Armed terrorists abduct 12 in Kiyawa Quarters, Kaura Namoda; troops rescue all victims",
+      "description": "Armed terrorists abduct 12 in Kiyawa Quarters, Kaura Namoda; troops rescue all victims. following a swift response to a distress call in Kiyawa Quarters, Kaura Namoda Local Government Area of Zamfara State",
+      "date": "2026-12-16T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Zamfara",
+        "lga": "Kaura Namoda",
+        "town": "Kiyawa Quarters",
+        "precision": "exact",
+        "notes": "Event location supported by source text: following a swift response to a distress call in Kiyawa Quarters, Kaura Namoda Local Government Area of Zamfara State"
+      },
+      "group": "armed terrorists",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 12,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://prnigeria.com/2026/12/16/zamfara-operation-fansan-yamma",
+          "title": "Zamfara: Operation Fansan Yamma Troops Foil Abduction, Rescue 12 Victims - PRNigeria News",
+          "publisher": "PRNigeria News"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "abduction",
+        "kidnapping",
+        "rescue",
+        "military_response",
+        "terrorists",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b231ca34c9f17d5c50ecfec",
+      "title": "Gunmen invade Mount Zion Hospital, kill medical doctor and injure others in Otukpo LGA, Benue",
+      "description": "Gunmen invade Mount Zion Hospital, kill medical doctor and injure others in Otukpo LGA, Benue. Gunmen have invaded Mount Zion Hospital in Aukpa Adoka, Otukpo Local Government Area of Benue State",
+      "date": "2026-12-16T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Aukpa Adoka",
+        "precision": "exact",
+        "notes": "Event location supported by source text: Gunmen have invaded Mount Zion Hospital in Aukpa Adoka, Otukpo Local Government Area of Benue State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 4,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/16/gunmen-invade-hospital-kill-medical-doctor-injure-others-in-benue",
+          "title": "Gunmen invade hospital, kill medical doctor, injure others in Benue",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://blueprint.ng/gunmen-storm-benue-hospital-kill-founder-injure-patients/",
+          "title": "Gunmen storm Benue hospital, kill founder, injure patients - Blueprint Newspapers Limited",
+          "publisher": "Blueprint"
+        },
+        {
+          "url": "https://leadership.ng/just-ib-gunmen-storm-benue-hospital-kill-doctor-injure-4-others",
+          "title": "JUST IB: Gunmen Storm Benue Hospital, Kill Doctor, Injure 4 Others",
+          "publisher": "Leadership Newspapers"
+        },
+        {
+          "url": "https://dailyasset.ng/unknown-gunmen-kill-chief-medical-director-in-benue",
+          "title": "Unknown Gunmen Kill Chief Medical Director in Benue",
+          "publisher": "dailyasset.ng"
+        },
+        {
+          "url": "https://pmnewsnigeria.com/2026/12/17/gunmen-kill-benue-doctor-in-his-hospital-leave-die-like-a-cow-note",
+          "title": "Gunmen kill Benue doctor in his hospital, leave ‘die like a cow’ note",
+          "publisher": ""
+        },
+        {
+          "url": "https://gazettengr.com/private-medical-practitioners-demand-justice-for-member-killed-by-gunmen-in-benue",
+          "title": "Private medical practitioners demand justice for member killed by gunmen in Benue",
+          "publisher": "Peoples Gazette Nigeria"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "hospital_attack",
+        "armed_attack",
+        "gunmen",
+        "deepseek-verified",
+        "approximate-location",
+        "merged-duplicate"
+      ]
+    },
+    {
+      "_id": "6b231c974c9f17d5c50ecfb0",
+      "title": "Armed men attack PDP chieftain Chigozie Omege at his residence in Amike-Aba, Ebonyi LGA",
+      "description": "Armed men attack PDP chieftain Chigozie Omege at his residence in Amike-Aba, Ebonyi LGA. following an attack by armed men at his residence in Amike-Aba, Ebonyi Local Government Area",
+      "date": "2026-12-15T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Ebonyi",
+        "lga": "Ebonyi",
+        "town": "Amike-Aba",
+        "precision": "exact",
+        "notes": "Event location supported by source text: following an attack by armed men at his residence in Amike-Aba, Ebonyi Local Government Area"
+      },
+      "group": "Neighbourhood Security Watch (alleged)",
+      "casualties": {
+        "killed": 0,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/16/abducted-pdp-chieftain-hospitalised-battling-for-survivalfingered-ebonyi-govts-neibourhood-watch",
+          "title": "Abducted PDP chieftain hospitalised, battles for survival, fingers Ebonyi government's Neighbourhood Watch",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://www.newsexpressngr.com/news/338956/abducted-pdp-chieftain-battles-for-survival-in-hospital-fingers-ebonyi-security-outfit",
+          "title": "Abducted PDP chieftain battles for survival in hospital, fingers Ebonyi security outfit",
+          "publisher": "newsexpressngr.com"
+        },
+        {
+          "url": "https://thesun.ng/armed-men-attack-ebonyi-pdp-deputy-campaign-director-2",
+          "title": "Armed men attack Ebonyi PDP deputy campaign director",
+          "publisher": "The Sun Nigeria"
+        },
+        {
+          "url": "https://blueprint.ng/pdp-chieftain-attacked-abducted-in-ebonyi/",
+          "title": "PDP chieftain &#039;attacked, abducted in Ebonyi&#039; - Blueprint Newspapers Limited",
+          "publisher": "Blueprint"
+        },
+        {
+          "url": "https://alphatimes.ng/pdp-alleges-abduction-of-ebonyi-campaign-council-deputy-dg-demands-immediate-rescue",
+          "title": "PDP Alleges Abduction of Ebonyi Campaign Council Deputy DG, Demands Immediate Rescue - Alpha Times",
+          "publisher": "Alpha Times"
+        },
+        {
+          "url": "https://precisepost.ng/pdp-raises-alarm-over-alleged-abduction-assassination-attempt-on-ebonyi-chieftain",
+          "title": "PDP Raises Alarm Over Alleged Abduction, Assassination Attempt on Ebonyi Chieftain",
+          "publisher": "Precise Post Nigeria"
+        },
+        {
+          "url": "https://factsheet.ng/pdp-campaign-dpty-dg-attacked-in-ebonyi-party-raises-alarm-says-democracy-endangered-under-nwifuru",
+          "title": "PDP Campaign Dpty DG Attacked in Ebonyi, Party Raises Alarm, Says Democracy Endangered Under Nwifuru - Factsheet",
+          "publisher": "factsheet.ng"
+        },
+        {
+          "url": "https://saharareporters.com/2026/12/16/ebonyi-pdp-campaign-official-hospitalised-after-alleged-attack-governor-nwifurus",
+          "title": "Ebonyi PDP Campaign Official Hospitalised After Alleged Attack By Governor Nwifuru’s Loyalists",
+          "publisher": "Sahara Reporters"
+        },
+        {
+          "url": "https://www.arise.tv/omege-nwifurus-campaigns-have-become-platforms-for-attacks-against-opposition/",
+          "title": "Omege: Nwifuru&#8217;s Campaigns Have Become Platforms For Attacks Against Opposition,",
+          "publisher": "Arise News"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "attack",
+        "politician",
+        "vigilante",
+        "hospitalised",
+        "deepseek-verified",
+        "abduction",
+        "political_violence",
+        "approximate-location",
+        "merged-duplicate"
+      ]
+    },
+    {
+      "_id": "6b2666c5f442943694dfdd0d",
+      "title": "Two killed, houses burnt in Emu-Ebendo and Obodougwa violence, Delta",
+      "description": "Renewed violence between Emu-Ebendo and Obodougwa communities in Ndokwa West on 15 December left two people dead and houses and vehicles burnt, police said.",
+      "date": "2026-12-15T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Delta",
+        "lga": "Ndokwa West",
+        "town": "Emu-Ebendo",
+        "precision": "exact",
+        "notes": "Police name Emu-Ebendo and Obodougwa."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 2,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://newnationalstar.com/families-displaced-killed-as-renewed-violence-rocks-delta-communities",
+          "title": "Families Displaced, Killed As Renewed Violence Rocks Delta Communities - New National Star",
+          "publisher": "New National Star"
+        },
+        {
+          "url": "https://punchng.com/two-killed-houses-vehicles-burnt-in-renewed-delta-community-clash",
+          "title": "Two killed, houses, vehicles burnt in renewed Delta community clash",
+          "publisher": ""
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b21cb240b94daae32fe2b45",
+      "title": "Gunmen invade One Man Village residence, abduct businessman's wife",
+      "description": "Gunmen invade One Man Village residence, abduct businessman's wife. invaded One Man Village, near Bmuko-Dutse in Bwari Area Council of the Federal Capital Territory (FCT)",
+      "date": "2026-12-14T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "FCT",
+        "lga": "Bwari",
+        "town": "One Man Village",
+        "precision": "exact",
+        "notes": "Event location supported by source text: invaded One Man Village, near Bmuko-Dutse in Bwari Area Council of the Federal Capital Territory (FCT)"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 1,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://leadership.ng/9-suspected-kidnappers-invade-abuja-community-abduct-woman",
+          "title": "9 Suspected Kidnappers Invade Abuja Community, Abduct Woman",
+          "publisher": "Leadership Newspapers"
+        },
+        {
+          "url": "https://newsexpressngr.com/news/338753/gunmen-invade-abuja-community-abduct-woman",
+          "title": "Gunmen invade Abuja community, abduct woman",
+          "publisher": "newsexpressngr.com"
+        },
+        {
+          "url": "https://dailytrust.com/gunmen-abduct-woman-in-abuja-community",
+          "title": "Gunmen abduct woman in Abuja community",
+          "publisher": "Daily Trust"
+        },
+        {
+          "url": "https://ntm.ng/2026/12/16/fct-gunmen-abduct-woman-in-bwari",
+          "title": "FCT: Gunmen Abduct Woman In Bwari - Naija Times",
+          "publisher": "Naija Times"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "kidnapping",
+        "armed_attack",
+        "abduction",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b27b819b984650d38fb5b9a",
+      "title": "Five-year-old twins kidnapped by Lagos house help regain freedom |",
+      "description": "The command spokesperson, SP Abimbola Adebisi, disclosed this in a statement on Monday.",
+      "date": "2026-12-14T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 0,
+        "injured": 0,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://theeagleonline.com.ng/five-year-old-twins-kidnapped-by-lagos-house-help-regain-freedom",
+          "title": "Five-year-old twins kidnapped by Lagos house help regain freedom |",
+          "publisher": "theeagleonline.com.ng"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location"
+      ]
+    },
+    {
+      "_id": "6b23c54d660adf7425cc6794",
+      "title": "Suspected militia attack on Ofoke community, Apa LGA, Benue State",
+      "description": "Suspected militia attack on Ofoke community, Apa LGA, Benue State. a suspected militia attack on residents of Ofoke community in Apa Local Government Area of Benue State",
+      "date": "2026-12-14T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Benue",
+        "lga": "Apa",
+        "town": "Ofoke",
+        "precision": "exact",
+        "notes": "Event location supported by source text: a suspected militia attack on residents of Ofoke community in Apa Local Government Area of Benue State"
+      },
+      "group": "Suspected militia",
+      "casualties": {
+        "killed": null,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/17/suspected-militia-attack-benue-community-as-troops-recover-dane-gun",
+          "title": "Suspected militia attack Benue community as troops recover Dane gun",
+          "publisher": "Daily Post Nigeria"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "armed_attack",
+        "militia",
+        "troops_response",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b207897c82c12d6419c6bd8",
+      "title": "Suspected hoodlums attack vehicle conveying Fulani herders returning from Bukuru Cattle Market, Barkin Ladi",
+      "description": "Suspected hoodlums attack vehicle conveying Fulani herders returning from Bukuru Cattle Market, Barkin Ladi. along the Kassa axis of Barkin Ladi Local Government Area of Plateau State",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Event location supported by source text: along the Kassa axis of Barkin Ladi Local Government Area of Plateau State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailytrust.com/plateau-herders-attacked-while-returning-from-cattle-market/",
+          "title": "Plateau: Herders attacked while returning from cattle market",
+          "publisher": "Daily Trust"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location",
+        "armed_attack",
+        "herders",
+        "road_attack",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b20788bc82c12d6419c6b75",
+      "title": "Bandits kill five in Gigani village, Rabah LGA, Sokoto",
+      "description": "Bandits kill five in Gigani village, Rabah LGA, Sokoto. Suspected bandits attacked Gigani village in the Rabah Local Government Area of Sokoto State",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Sokoto",
+        "lga": "Rabah",
+        "town": "Gigani",
+        "precision": "exact",
+        "notes": "Event location supported by source text: Suspected bandits attacked Gigani village in the Rabah Local Government Area of Sokoto State"
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 5,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.legit.ng/nigeria/1746721-bandits-attack-sokoto-community-kill-residents",
+          "title": "Bandits kill five in Sokoto community, steal camels and other livestock",
+          "publisher": "Legit.ng"
+        },
+        {
+          "url": "https://punchng.com/suspected-bandits-kill-five-in-sokoto-community-rustle-camels-sheep/?utm_source=rss.punchng.com&utm_medium=web",
+          "title": "Suspected bandits kill five in Sokoto community, rustle camels, sheep",
+          "publisher": "PUNCH"
+        },
+        {
+          "url": "https://afreeque.com/en/news/bandits-kill-five-people-in-nigeria-s-sokoto-state",
+          "title": "Nigeria: Sokoto village attacked as armed men make off with livestock",
+          "publisher": "afreeque.com"
+        },
+        {
+          "url": "https://punchng.com/suspected-bandits-kill-five-in-sokoto-community-rustle-camels-sheep/?amp",
+          "title": "Suspected bandits kill five in Sokoto community, rustle camels, sheep",
+          "publisher": "Punch Newspapers"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "bandits",
+        "bandit_attack",
+        "livestock_theft",
+        "sokoto",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b207881c82c12d6419c6b34",
+      "title": "Bandits abduct housewife and assault husband in Kebbi attack",
+      "description": "Bandits abduct housewife and assault husband in Kebbi attack. The incident occurred at Dan’Dace, Dutsen Dari, in the Koko/Besse Local Government Area of the state.",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kebbi",
+        "lga": "Koko/Besse",
+        "town": "Dan'Dace, Dutsen Dari",
+        "precision": "exact",
+        "notes": "Event location supported by source text: The incident occurred at Dan’Dace, Dutsen Dari, in the Koko/Besse Local Government Area of the state."
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": null,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://peoplesdaily.ng/bandits-abduct-housewife-assault-husband-in-kebbi-attack",
+          "title": "Bandits abduct housewife, assault husband in Kebbi attack",
+          "publisher": "Sukubo re-elected NYCN President as Diri, IGP urge youth to avoid crimes, violence"
+        },
+        {
+          "url": "https://www.spyetv.com.ng/2026/12/kebbi-troops-launch-rescue-operation-as.html",
+          "title": "Kebbi: Troops Launch Rescue Operation as Terrorists Abduct Woman in Midnight Attack",
+          "publisher": "spyetv.com.ng"
+        },
+        {
+          "url": "https://theeagle.com.ng/bandits-abduct-kebbi-housewife-assault-husband",
+          "title": "Bandits Abduct Kebbi Housewife, Assault Husband In Midnight Attack",
+          "publisher": "theeagle.com.ng"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "bandits",
+        "abduction",
+        "assault",
+        "rescue_operation",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b1fd020851c7ec19f00f3ce",
+      "title": "Gunmen attack NDC ward meeting in Ikpoba-Okha, Edo State, injuring several",
+      "description": "Gunmen attack NDC ward meeting in Ikpoba-Okha, Edo State, injuring several. during a ward meeting in Ikpoba-Okha Local Government Area",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Edo",
+        "lga": "Ikpoba-Okha",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Event location supported by source text: during a ward meeting in Ikpoba-Okha Local Government Area"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/14/panic-in-edo-as-gunmen-attack-ndc-meeting-several-injured-video",
+          "title": "Panic in Edo as gunmen attack NDC meeting, several injured [VIDEO]",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://thesun.ng/gunmen-attack-ndc-meeting-injure-3-in-edo",
+          "title": "Gunmen attack NDC meeting, injure 3 in Edo",
+          "publisher": "The Sun Nigeria"
+        },
+        {
+          "url": "https://newtelegraphng.com/edo-suspected-thugs-attack-ndc-meeting-venue-shoot-3-members",
+          "title": "Edo: Suspected Thugs Attack NDC Meeting Venue, Shoot 3 Members",
+          "publisher": "New Telegraph"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location",
+        "shooting",
+        "political_meeting",
+        "gunmen_attack",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b1f28b10082fb45967688dd",
+      "title": "Gunmen attack commercial bus at Agbungbu, kill passenger, abduct others",
+      "description": "Gunmen attack commercial bus at Agbungbu, kill passenger, abduct others. attacking a commercial bus at Agbungbu village along the Ife-Ede Road in Osun State",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Agbungbu",
+        "precision": "exact",
+        "notes": "Event location supported by source text: attacking a commercial bus at Agbungbu village along the Ife-Ede Road in Osun State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 1,
+        "injured": 0,
+        "kidnapped": 12,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/gunmen-attack-osun-bus-kill-passenger-abduct-others",
+          "title": "Gunmen attack Osun bus, kill passenger, abduct others",
+          "publisher": "punchng.com"
+        },
+        {
+          "url": "https://afreeque.com/en/news/bus-attack-kills-passenger-in-osun-nigeria",
+          "title": "Osun bus attack triggers a major search operation",
+          "publisher": "afreeque.com"
+        },
+        {
+          "url": "https://gazettengr.com/osun-gunmen-ambush-bus-kidnap-many-travellers",
+          "title": "Osun gunmen ambush bus, kidnap many travellers - Peoples Gazette Nigeria",
+          "publisher": "Peoples Gazette Nigeria"
+        },
+        {
+          "url": "https://3news.com/news/world/osun-bus-attack-adeleke-rescue",
+          "title": "Gunmen attack commercial bus in Osun, Adeleke orders search for missing passengers",
+          "publisher": "3News"
+        },
+        {
+          "url": "https://allafrica.com/stories/202612140169.html",
+          "title": "Nigeria: One Feared Dead, Others Kidnapped As Armed Men Attack Travelers in Osun",
+          "publisher": "allAfrica.com"
+        },
+        {
+          "url": "https://newtelegraphng.com/insecurity-adeleke-orders-manhunt-after-attack-on-osogbo-ife-road",
+          "title": "Insecurity: Adeleke Orders Manhunt After Attack On Osogbo-Ife Road",
+          "publisher": "New Telegraph"
+        },
+        {
+          "url": "https://dailypost.ng/2026/12/14/gov-adeleke-orders-security-operation-after-abduction-of-passengers-in-osun-bus-attack",
+          "title": "Gov Adeleke orders security operation after abduction of passengers in Osun bus attack",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://www.beloud.com/news/152255873",
+          "title": "One feared dead, others kidnapped as armed men attack travelers in Osun, Osun, Edunabon Beloud",
+          "publisher": "beloud.com"
+        },
+        {
+          "url": "https://www.beloud.com/news/152282570",
+          "title": "Osun gunmen ambush bus, kidnap many travellers, Katsina, Katsina Beloud",
+          "publisher": "beloud.com"
+        },
+        {
+          "url": "https://gistsmate.com/gunmen-attack-osun-bus-kll-passenger-abduct-others",
+          "title": "Gunmen Attack Osun Bus, K¡ll Passenger, Abduct Others - GISTSMATE",
+          "publisher": "gistsmate"
+        },
+        {
+          "url": "https://irohinodua.org/terrorists-strike-in-osun-abduct-passengers-kill-one",
+          "title": "Terrorists strike in Osun, abduct passengers, kill one - IROHIN ODUA",
+          "publisher": "irohinodua.org"
+        },
+        {
+          "url": "https://www.premiumtimesng.com/regional/ssouth-west/932364-adeleke-orders-search-for-missing-passengers-after-osun-bus-attack.html",
+          "title": "Adeleke orders search for missing passengers after Osun bus attack",
+          "publisher": "Premium Times Nigeria"
+        },
+        {
+          "url": "https://www.thenigerianvoice.com/amp/news/377967/bandits-attack-gov-adeleke-orders-immediate-rescue-operati.html",
+          "title": "Bandits Attack: Gov. Adeleke Orders Immediate Rescue Operation After Deadly Attack on Osun Commercial Bus",
+          "publisher": "Nigerian Voice"
+        },
+        {
+          "url": "https://chronicle.ng/gunmen-abduct-kill-osun-bus-attack",
+          "title": "Gunmen abduct passengers, kill one in Osun bus attack",
+          "publisher": "chronicle.ng"
+        },
+        {
+          "url": "https://punchng.com/oyebamiji-places-children-of-passenger-killed-by-suspected-bandits-on-scholarship",
+          "title": "Gunmen attack commercial bus on Ife-Ede Road, killing one passenger and abducting others",
+          "publisher": ""
+        },
+        {
+          "url": "https://newnationalstar.com/adeleke-orders-rescue-of-8-abducted-in-osun-bus-attack",
+          "title": "Adeleke Orders Rescue Of 8 Abducted In Osun Bus Attack - New National Star",
+          "publisher": "New National Star"
+        },
+        {
+          "url": "https://www.beloud.com/news/152256477",
+          "title": "Gunmen attack Osun bus, kill passenger, abduct others, Ekiti, Osun Beloud",
+          "publisher": "beloud.com"
+        },
+        {
+          "url": "https://thewillnews.com/gunmen-kill-passenger-abduct-travellers-in-osun",
+          "title": "Gunmen kill passenger and abduct travellers from commercial bus along Sekona-Moro axis, Osun State",
+          "publisher": ""
+        },
+        {
+          "url": "https://independent.ng/ooni-condemns-kidnapping-incident-in-osun",
+          "title": "Ooni Condemns Kidnapping Incident In Osun",
+          "publisher": "Independent Newspaper Nigeria"
+        },
+        {
+          "url": "https://saharareporters.com/2026/12/14/osun-highway-attack-eyewitness-reveals-how-bandits-killed-one-traveller-abducted-12",
+          "title": "Bandits attack travellers on Osogbo-Ife Road, killing one and abducting 12",
+          "publisher": "saharareporters.com"
+        },
+        {
+          "url": "https://www.galaxytvonline.com/news/local-news/abducted-osun-chiefs-students-regain-freedom-after-ransom-payment",
+          "title": "Six abducted Osun chiefs, students regain freedom",
+          "publisher": "Galaxy Television"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "attack",
+        "abduction",
+        "road",
+        "bus",
+        "deepseek-verified",
+        "bandits",
+        "kidnapping",
+        "highway_attack",
+        "review-promoted",
+        "armed_attack",
+        "bus_attack",
+        "approximate-location",
+        "merged-duplicate"
+      ]
+    },
+    {
+      "_id": "6b1f28af0082fb45967688d7",
+      "title": "Kidnappers kill Nasarawa Eggon man and daughter despite ransom payment",
+      "description": "Kidnappers kill Nasarawa Eggon man and daughter despite ransom payment. A resident of Nasarawa Eggon Local Government Area of Nasarawa State, Alhaji Ashuku Abo, and his daughter have reportedly been killed by their abductors",
+      "date": "2026-12-13T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Nasarawa",
+        "lga": "Nasarawa Eggon",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Event location supported by source text: A resident of Nasarawa Eggon Local Government Area of Nasarawa State, Alhaji Ashuku Abo, and his daughter have reportedly been killed by their abductors"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/13/kidnappers-kill-nasarawa-eggon-man-daughter-despite-ransom-payment",
+          "title": "Kidnappers kill Nasarawa Eggon man, daughter despite ransom payment",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://newsypeople.com/news/kidnapped-father-and-daughter-killed-despite-ransom-payment-in-nasarawa",
+          "title": "Abducted father and daughter killed despite ransom payment in Nasarawa Eggon",
+          "publisher": ""
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location",
+        "kidnapping",
+        "murder",
+        "ransom",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b21215ef293a6a32e656eae",
+      "title": "Five kidnap victims escaped captors and were rescued by troops in Patigi LGA, Kwara",
+      "description": "Five kidnap victims escaped captors and were rescued by troops in Patigi LGA, Kwara. escaped from their abductors in Patigi Local Government Area of Kwara State",
+      "date": "2026-12-12T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kwara",
+        "lga": "Patigi",
+        "town": "Ndanaku",
+        "precision": "exact",
+        "notes": "Event location supported by source text: escaped from their abductors in Patigi Local Government Area of Kwara State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": 5,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://securityfocus.ng/2026/12/15/five-kidnap-victims-escaped-from-captors-in-kwara",
+          "title": "Five kidnap victims escaped from captors in Kwara",
+          "publisher": "Security Focus"
+        },
+        {
+          "url": "https://www.lindaikejisblog.com/2026/12/five-kidnap-victims-escaped-from-captors-in-kwara.html",
+          "title": "Five kidnap victims escaped from captors in Kwara",
+          "publisher": "lindaikejisblog.com"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "kidnapping",
+        "rescue",
+        "escape",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b1dd6b0243cf34199e5f1a2",
+      "title": "Gunmen attack Atiku Abubakar's campaign entourage in Rivers State, killing two supporters",
+      "description": "Gunmen attack Atiku Abubakar's campaign entourage in Rivers State, killing two supporters. attacked the entourage of former Vice-President Atiku Abubakar in Rivers State",
+      "date": "2026-12-12T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Rivers",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Event location supported by source text: attacked the entourage of former Vice-President Atiku Abubakar in Rivers State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 2,
+        "injured": 0,
+        "kidnapped": 0,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
+          "title": "Two killed as gunmen attack Atiku’s entourage in Rivers, ADC says",
+          "publisher": "Premium Times Nigeria"
+        },
+        {
+          "url": "https://ibomfocus.com/adc-governors-forum",
+          "title": "ADC Governors’ Forum Condemns Attack on Atiku’s Convoy, Says Two Supporters Killed in Rivers",
+          "publisher": "IbomFocus"
+        },
+        {
+          "url": "https://dailypost.ng/2026/12/13/adc-rivers-rally-thats-not-what-tinubu-wants-apc-condemns-attack-on-atiku/",
+          "title": "ADC Rivers rally: 'That's not what Tinubu wants' - APC condemns attack on Atiku",
+          "publisher": "Daily Post"
+        },
+        {
+          "url": "https://www.channelstv.com/2026/12/12/apc-condemns-alleged-attack-on-atiku-calls-for-arrest-of-perpetrators",
+          "title": "APC Condemns Alleged Attack On Atiku, Calls For Arrest Of Perpetrators",
+          "publisher": "Channels Television"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/africa/gunmen-attack-nigerian-opposition-presidential-candidate-atikus-convoy-kill-2-supporters/4157477",
+          "title": "Gunmen attack Nigerian opposition presidential candidate Atiku&#x27;s convoy, kill 2 supporters",
+          "publisher": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://thesun.ng/rivers-attack-adc-suspends-campaign-for-2-days-mourns-slain-supporters",
+          "title": "Rivers attack: ADC suspends campaign for 2 days, mourns",
+          "publisher": "The Sun Nigeria"
+        },
+        {
+          "url": "https://f.aa.com.tr/en/africa/gunmen-attack-nigerian-opposition-presidential-candidate-atikus-convoy-kill-2-supporters/4157477",
+          "title": "Gunmen attack Nigerian opposition presidential candidate Atiku&#x27;s convoy, kill 2 supporters",
+          "publisher": "Anadolu Ajansı"
+        },
+        {
+          "url": "https://dailynigerian.com/atiku-suspends-campaign",
+          "title": "2027: Atiku suspends campaign activities after Rivers attack, loss of 2 supporters &#8212; Daily Nigerian",
+          "publisher": "Daily Nigerian"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "approximate-location",
+        "attack",
+        "political-violence",
+        "campaign",
+        "gunmen",
+        "deepseek-verified",
+        "merged-duplicate"
+      ]
+    },
+    {
+      "_id": "6b1f28b10082fb45967688db",
+      "title": "Bandits ambush and kill CJTF commander and four others in Zaria LGA, Kaduna",
+      "description": "Bandits ambush and kill CJTF commander and four others in Zaria LGA, Kaduna. bandits ambushed them in Maɗachi community, Zaria Local Government Area of Kaduna State",
+      "date": "2026-12-12T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Kaduna",
+        "lga": "Zaria",
+        "town": "Maɗachi",
+        "precision": "exact",
+        "notes": "Event location supported by source text: bandits ambushed them in Maɗachi community, Zaria Local Government Area of Kaduna State"
+      },
+      "group": "Bandits",
+      "casualties": {
+        "killed": 5,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/13/bandits-kill-cjtf-commander-four-others-in-kaduna",
+          "title": "Bandits kill CJTF commander, four others in Kaduna",
+          "publisher": "Daily Post Nigeria"
+        },
+        {
+          "url": "https://theleaderng.com/bandits-kill-five-cjtf-members-commander-in-kaduna-ambush",
+          "title": "Bandits kill five CJTF members, commander in Kaduna ambush",
+          "publisher": "theleaderng.com"
+        },
+        {
+          "url": "https://www.dailypost-ng.com/2026/12/bandits-kill-5-including-cjtf-commander.html",
+          "title": "Bandits kill 5 including CJTF commander in Kaduna",
+          "publisher": "DAILY POST"
+        },
+        {
+          "url": "https://wazobiareportersng.com.ng/2026/12/13/bandits-kill-cjtf-commander-four-others",
+          "title": "Bandits Kill CJTF Commander, Four Others - Wazobia Reporters Ng",
+          "publisher": "Wazobia Reporters"
+        },
+        {
+          "url": "https://www.dailypost-ng.com/2026/12/bandits-kill-5-including-cjtf-commander.html?m=1",
+          "title": "Bandits kill 5 including CJTF commander in Kaduna",
+          "publisher": "DAILY POST"
+        },
+        {
+          "url": "https://newsbulletin.com.ng/2026/12/bandits-kill-cjtf-commander-four-others-in-kaduna-ambush",
+          "title": "Bandits Kill CJTF Commander, Four Others in Kaduna Ambush - News Bulletin Nigeria",
+          "publisher": "News Bulletin Nigeria"
+        }
+      ],
+      "status": "unconfirmed",
+      "tags": [
+        "search-led",
+        "bandits",
+        "banditry",
+        "ambush",
+        "CJTF",
+        "security-personnel",
+        "deepseek-verified"
+      ]
+    },
+    {
+      "_id": "6b1dd6b3243cf34199e5f1a4",
+      "title": "Gunmen kill 10, abduct several in Kungurki Ward, Kaura Namoda LGA, Zamfara",
+      "description": "Gunmen kill 10, abduct several in Kungurki Ward, Kaura Namoda LGA, Zamfara. during an attack on Kungurki Ward in Kaura Namoda Local Government Area of Zamfara State",
+      "date": "2026-12-11T00:00:00.000Z",
+      "datePrecision": "date_range",
+      "dateRange": {
+        "start": "2026-12-11T00:00:00.000Z",
+        "end": "2026-12-12T00:00:00.000Z"
+      },
+      "location": {
+        "state": "Zamfara",
+        "lga": "Kaura Namoda",
+        "town": "Kungurki Ward",
+        "precision": "exact",
+        "notes": "Event location supported by source text: during an attack on Kungurki Ward in Kaura Namoda Local Government Area of Zamfara State"
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": 10,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": 0
+      },
+      "sources": [
+        {
+          "url": "https://dailynigerian.com/gunmen-kill-abduct-zamfara",
+          "title": "Gunmen kill 10, abduct several in Zamfara community, Amnesty condemns attack &#8212; Daily Nigerian",
+          "publisher": "Daily Nigerian"
+        },
+        {
+          "url": "https://dailypost.ng/2026/12/14/zamfara-police-confirm-six-killed-several-abducted-in-bandit-attack",
+          "title": "Police confirm six killed, several abducted in Zamfara bandit attack - Daily Post Nigeria",
+          "publisher": "dailypost.ng"
+        }
+      ],
+      "status": "developing",
+      "tags": [
+        "search-led",
+        "unknown-gunmen",
+        "casualty-uncertainty",
+        "attack",
+        "abduction",
+        "gunmen",
+        "amnesty",
+        "deepseek-verified",
+        "bandits",
+        "approximate-location",
+        "merged-duplicate"
+      ]
+    }
+  ],
+  "removed": [
+    {
+      "_id": "6b2078dc5ac871465f748b0b",
+      "title": "Bandits attack travellers on Osogbo-Ife Road, killing one and abducting 12",
+      "date": "2026-12-14T00:00:00.000Z",
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Agungu",
+        "precision": "exact",
+        "notes": "Event location supported by source text: The attack reportedly occurred around Agungu, between Edunabon and Sekona communities, along the Osogbo-Ife Road in Osun State."
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/14/osun-highway-attack-eyewitness-reveals-how-bandits-killed-one-traveller-abducted-12",
+          "title": "Bandits attack travellers on Osogbo-Ife Road, killing one and abducting 12",
+          "publisher": "saharareporters.com"
+        },
+        {
+          "url": "https://allafrica.com/stories/202612140169.html",
+          "title": "Armed men attack travellers along Sekona-Ife road, Osun State",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "_id": "6b2121cbf239a36da68a32af",
+      "title": "Gunmen attack bus between Sekona and Moro, kill one and abduct passengers",
+      "date": "2026-12-13T00:00:00.000Z",
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Sekona-Moro road",
+        "precision": "exact",
+        "notes": "Event location supported by source text: Gunmen have attacked an 18-seater bus travelling between Sekona and Moro in Osun State"
+      },
+      "sources": [
+        {
+          "url": "https://chronicle.ng/gunmen-abduct-kill-osun-bus-attack",
+          "title": "Gunmen attack bus between Sekona and Moro, kill one and abduct passengers",
+          "publisher": "chronicle.ng"
+        }
+      ]
+    },
+    {
+      "_id": "6b21cb260b94daae32fe2b4b",
+      "title": "PDP chieftain Chief Chigozie Omege allegedly attacked and abducted in Abakaliki",
+      "date": "2026-12-15T00:00:00.000Z",
+      "location": {
+        "state": "Ebonyi",
+        "lga": "Abakaliki",
+        "town": "Abakaliki",
+        "precision": "exact",
+        "notes": "Event location supported by source text: following a reported attack on him in Abakaliki"
+      },
+      "sources": [
+        {
+          "url": "https://blueprint.ng/pdp-chieftain-attacked-abducted-in-ebonyi/",
+          "title": "PDP chieftain &#039;attacked, abducted in Ebonyi&#039; - Blueprint Newspapers Limited",
+          "publisher": "Blueprint"
+        },
+        {
+          "url": "https://alphatimes.ng/pdp-alleges-abduction-of-ebonyi-campaign-council-deputy-dg-demands-immediate-rescue",
+          "title": "PDP Alleges Abduction of Ebonyi Campaign Council Deputy DG, Demands Immediate Rescue - Alpha Times",
+          "publisher": "Alpha Times"
+        },
+        {
+          "url": "https://precisepost.ng/pdp-raises-alarm-over-alleged-abduction-assassination-attempt-on-ebonyi-chieftain",
+          "title": "PDP Raises Alarm Over Alleged Abduction, Assassination Attempt on Ebonyi Chieftain",
+          "publisher": "Precise Post Nigeria"
+        },
+        {
+          "url": "https://factsheet.ng/pdp-campaign-dpty-dg-attacked-in-ebonyi-party-raises-alarm-says-democracy-endangered-under-nwifuru",
+          "title": "PDP Campaign Dpty DG Attacked in Ebonyi, Party Raises Alarm, Says Democracy Endangered Under Nwifuru - Factsheet",
+          "publisher": "factsheet.ng"
+        }
+      ]
+    },
+    {
+      "_id": "6b23c54d660adf7425cc6796",
+      "title": "Sea pirates abduct 17 passengers from commercial boat on Calabar-Oron waterways",
+      "date": "2026-12-17T00:00:00.000Z",
+      "location": {
+        "state": "Cross River",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Event location supported by source text: suspected sea pirates abducted 17 passengers along the Calabar-Oron waterways"
+      },
+      "sources": [
+        {
+          "url": "https://therecorder.com.ng/blog/tag/kidnap/page/4",
+          "title": "Sea pirates kidnap 17 passengers on Calabar-Oron waterways",
+          "publisher": "The Recorder"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666ccf442943694dfdd11",
+      "title": "2027: I stopped killings, kidnapping, cultism in Edo - Okpebholo",
+      "date": "2026-12-15T00:00:00.000Z",
+      "location": {
+        "state": "Edo",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/15/2027-i-stopped-killings-kidnappings-cultism-in-edo-gov-okpebholo",
+          "title": "2027: I stopped killings, kidnapping, cultism in Edo - Okpebholo",
+          "publisher": "Daily Post Nigeria"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666cef442943694dfdd13",
+      "title": "Police confirm six killed, several abducted in Zamfara bandit attack - Daily Post Nigeria",
+      "date": "2026-12-14T00:00:00.000Z",
+      "location": {
+        "state": "Zamfara",
+        "lga": "Kaura Namoda",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://dailypost.ng/2026/12/14/zamfara-police-confirm-six-killed-several-abducted-in-bandit-attack",
+          "title": "Police confirm six killed, several abducted in Zamfara bandit attack - Daily Post Nigeria",
+          "publisher": "dailypost.ng"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666d0f442943694dfdd15",
+      "title": "Hadin Kai: Air Strikes Destroy Terrorists&#039; Logistics Assets, Kill Fighters - PRNigeria News",
+      "date": "2026-12-16T00:00:00.000Z",
+      "location": {
+        "state": "Borno",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://prnigeria.com/2026/12/16/hadin-kai-air-strikes",
+          "title": "Hadin Kai: Air Strikes Destroy Terrorists&#039; Logistics Assets, Kill Fighters - PRNigeria News",
+          "publisher": "PRNigeria News"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666ddf442943694dfdd1b",
+      "title": "IGP sends AIG to Kogi as 13 abducted students remain missing",
+      "date": "2026-12-12T00:00:00.000Z",
+      "location": {
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://www.galaxytvonline.com/news/politics/kogi-abduction-igp-deploys-aig-as-13-students-remain-in-captivity",
+          "title": "IGP sends AIG to Kogi as 13 abducted students remain missing",
+          "publisher": "Galaxy Television"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666def442943694dfdd1d",
+      "title": "Retired NSCDC Boss Allegedly Killed by Wife in Gombe Domestic Dispute, Police Confirm",
+      "date": "2026-12-13T00:00:00.000Z",
+      "location": {
+        "state": "Gombe",
+        "lga": "Akko",
+        "town": "Gombe Domestic Dispute",
+        "precision": "exact",
+        "notes": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.thenigerianvoice.com/news/378110/retired-nscdc-boss-allegedly-killed-by-wife-in-gombe-do.html",
+          "title": "Retired NSCDC Boss Allegedly Killed by Wife in Gombe Domestic Dispute, Police Confirm",
+          "publisher": "Nigerian Voice"
+        },
+        {
+          "url": "https://www.thenigerianvoice.com/news/378110/retired-nscdc-boss-allegedly-killed-by-wife-in-gombe-domesti.html",
+          "title": "Retired NSCDC Boss Allegedly Killed by Wife in Gombe Domestic Dispute, Police Confirm",
+          "publisher": "Nigerian Voice"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666def442943694dfdd1f",
+      "title": "Ekiti Doctor, Wife Killed In Road Crash While Returning From RCCG Camp To Be Buried December 22",
+      "date": "2026-12-18T00:00:00.000Z",
+      "location": {
+        "state": "Ekiti",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/18/ekiti-doctor-wife-killed-road-crash-while-returning-rccg-camp-be-buried-december-22",
+          "title": "Ekiti Doctor, Wife Killed In Road Crash While Returning From RCCG Camp To Be Buried December 22",
+          "publisher": "Sahara Reporters"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666def442943694dfdd21",
+      "title": "Private medical practitioners demand justice for member killed by gunmen in Benue",
+      "date": "2026-12-18T00:00:00.000Z",
+      "location": {
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://gazettengr.com/private-medical-practitioners-demand-justice-for-member-killed-by-gunmen-in-benue",
+          "title": "Private medical practitioners demand justice for member killed by gunmen in Benue",
+          "publisher": "Peoples Gazette Nigeria"
+        }
+      ]
+    },
+    {
+      "_id": "6b2666e0f442943694dfdd23",
+      "title": "Niger Governor Bago Admits Over 500 Abducted by Terrorists, Reverses Earlier Denial",
+      "date": "2026-12-17T00:00:00.000Z",
+      "location": {
+        "state": "Niger",
+        "lga": "Borgu",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://ng.headtopics.com/news/niger-governor-bago-admits-over-500-abducted-by-terrorists-90848445",
+          "title": "Niger Governor Bago Admits Over 500 Abducted by Terrorists, Reverses Earlier Denial",
+          "publisher": "ng.headtopics.com"
+        }
+      ]
+    },
+    {
+      "_id": "6b270fa156648ad7a4829094",
+      "title": "Joint military offensive neutralize scores of terrorists, Rescue 15 kidnapped victims",
+      "date": "2026-12-15T00:00:00.000Z",
+      "location": {
+        "state": "Taraba",
+        "lga": "Karim Lamido",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://globeverge.com/world/joint-military-offensive-neutralize-scores-of-terrorists-rescue-15-kid-jaa3w1",
+          "title": "Joint military offensive neutralize scores of terrorists, Rescue 15 kidnapped victims",
+          "publisher": "globeverge.com"
+        }
+      ]
+    },
+    {
+      "_id": "6b270fa956648ad7a4829099",
+      "title": "Burna Boy gun video: Lagos Police reveal update ontop Nigerian artiste Damini Ogulu afta alleged viral attack - BBC News Pidgin",
+      "date": "2026-12-18T00:00:00.000Z",
+      "location": {
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.com/pidgin/articles/c6vg2g48x30yo",
+          "title": "Burna Boy gun video: Lagos Police reveal update ontop Nigerian artiste Damini Ogulu afta alleged viral attack - BBC News Pidgin",
+          "publisher": "BBC"
+        }
+      ]
+    },
+    {
+      "_id": "6b270faf56648ad7a482909c",
+      "title": "2027: Makinde, Obi, Kwankwaso visit Plateau attack victims as group threatens election boycott",
+      "date": "2026-12-16T00:00:00.000Z",
+      "location": {
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/news/top-news/933068-2027-makinde-obi-kwankwaso-visit-plateau-attack-victims-as-group-threatens-election-boycott.html",
+          "title": "2027: Makinde, Obi, Kwankwaso visit Plateau attack victims as group threatens election boycott",
+          "publisher": "Premium Times Nigeria"
+        }
+      ]
+    },
+    {
+      "_id": "6b27167b807a9447bc116ab2",
+      "title": "Nigeria Ranks World's Second-Deadliest Conflict Zone After Ukraine, One Person Killed Every 34 Minutes – Report",
+      "date": "2026-12-14T00:00:00.000Z",
+      "location": {
+        "state": "Borno",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/14/nigeria-ranks-worlds-second-deadliest-conflict-zone-after-ukraine-one-person-killed",
+          "title": "Nigeria Ranks World's Second-Deadliest Conflict Zone After Ukraine, One Person Killed Every 34 Minutes – Report",
+          "publisher": "Sahara Reporters"
+        }
+      ]
+    },
+    {
+      "_id": "6b271688807a9447bc116abd",
+      "title": "Bandits cut off my son’s hand before killing 17 villagers — Plateau farmer",
+      "date": "2026-12-14T00:00:00.000Z",
+      "location": {
+        "state": "Plateau",
+        "lga": "Bassa",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/bandits-cut-off-my-sons-hand-before-killing-17-villagers-plateau-farmer/?utm_source=rss.punchng.com&utm_medium=web",
+          "title": "Bandits cut off my son’s hand before killing 17 villagers — Plateau farmer",
+          "publisher": "PUNCH"
+        }
+      ]
+    },
+    {
+      "_id": "6b27b82db984650d38fb5ba3",
+      "title": "Cyber attack hits Australia&#039;s Home Affairs department",
+      "date": "2026-12-20T00:00:00.000Z",
+      "location": {
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/cyber-attack-hits-australias-home-affairs-department/?utm_source=rss.punchng.com&utm_medium=web",
+          "title": "Cyber attack hits Australia&#039;s Home Affairs department",
+          "publisher": "PUNCH"
+        }
+      ]
+    },
+    {
+      "_id": "6b27b82db984650d38fb5ba6",
+      "title": "2027: 28 Killed, 175 Injured in 64 Political Violence Incidents, Says Report, Demands Prosecution of sponsors",
+      "date": "2026-12-19T00:00:00.000Z",
+      "location": {
+        "state": "FCT",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.thisdaylive.com/2026/12/20/2027-28-killed-175-injured-in-64-political-violence-incidents-says-report-demands-prosecution-of-sponsors/",
+          "title": "2027: 28 Killed, 175 Injured in 64 Political Violence Incidents, Says Report, Demands Prosecution of sponsors",
+          "publisher": "ThisDay"
+        }
+      ]
+    },
+    {
+      "_id": "6b27b82db984650d38fb5ba9",
+      "title": "Omege: Nwifuru&#8217;s Campaigns Have Become Platforms For Attacks Against Opposition,",
+      "date": "2026-12-13T00:00:00.000Z",
+      "location": {
+        "state": "Ebonyi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.arise.tv/omege-nwifurus-campaigns-have-become-platforms-for-attacks-against-opposition/",
+          "title": "Omege: Nwifuru&#8217;s Campaigns Have Become Platforms For Attacks Against Opposition,",
+          "publisher": "Arise News"
+        }
+      ]
+    },
+    {
+      "_id": "6b27bec5023d57705313994d",
+      "title": "Nigerian Troops Kill Four Terrorists, Thwart Ambush, Recover Motorcycles In Kaduna, Zamfara",
+      "date": "2026-12-19T00:00:00.000Z",
+      "location": {
+        "state": "Kaduna",
+        "lga": "Igabi",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/19/nigerian-troops-kill-four-terrorists-thwart-ambush-recover-motorcycles-kaduna-zamfara",
+          "title": "Nigerian Troops Kill Four Terrorists, Thwart Ambush, Recover Motorcycles In Kaduna, Zamfara",
+          "publisher": "Sahara Reporters"
+        }
+      ]
+    },
+    {
+      "_id": "6b28614bd3f092da2b023573",
+      "title": "2027: Atiku suspends campaign activities after Rivers attack, loss of 2 supporters &#8212; Daily Nigerian",
+      "date": "2026-12-14T00:00:00.000Z",
+      "location": {
+        "state": "Rivers",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://dailynigerian.com/atiku-suspends-campaign",
+          "title": "2027: Atiku suspends campaign activities after Rivers attack, loss of 2 supporters &#8212; Daily Nigerian",
+          "publisher": "Daily Nigerian"
+        }
+      ]
+    },
+    {
+      "_id": "6b29095532e11ac9537472a6",
+      "title": "Two UK teenagers jailed for life for killing boy over £40 phone repair dispute",
+      "date": "2026-12-20T00:00:00.000Z",
+      "location": {
+        "state": "Gombe",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/two-uk-teenagers-jailed-for-life-for-killing-boy-over-40-phone-repair-dispute/?utm_source=rss.punchng.com&utm_medium=web",
+          "title": "Two UK teenagers jailed for life for killing boy over £40 phone repair dispute",
+          "publisher": "PUNCH"
+        }
+      ]
+    },
+    {
+      "_id": "6b290ff05a8858a31e27f9ef",
+      "title": "Ebonyi PDP Campaign Official Hospitalised After Alleged Attack By Governor Nwifuru’s Loyalists",
+      "date": "2026-12-21T00:00:00.000Z",
+      "location": {
+        "state": "Ebonyi",
+        "lga": "Ebonyi",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://saharareporters.com/2026/12/16/ebonyi-pdp-campaign-official-hospitalised-after-alleged-attack-governor-nwifurus",
+          "title": "Ebonyi PDP Campaign Official Hospitalised After Alleged Attack By Governor Nwifuru’s Loyalists",
+          "publisher": "Sahara Reporters"
+        }
+      ]
+    },
+    {
+      "_id": "6b29b314809f1a263c4f5a66",
+      "title": "VIDEO: Abducted Borno Students, Teacher Beg Tinubu for Rescue After 175 Days in Captivity",
+      "date": "2026-12-19T00:00:00.000Z",
+      "location": {
+        "state": "Borno",
+        "lga": "Askira-Uba",
+        "town": "Captivity",
+        "precision": "exact",
+        "notes": ""
+      },
+      "sources": [
+        {
+          "url": "https://fij.ng/article/video-abducted-borno-students-teacher-beg-tinubu-for-rescue-after-175-days-in-captivity",
+          "title": "VIDEO: Abducted Borno Students, Teacher Beg Tinubu for Rescue After 175 Days in Captivity",
+          "publisher": "fij.ng"
+        }
+      ]
+    },
+    {
+      "_id": "6b29b315809f1a263c4f5a69",
+      "title": "Atiku Visits Benue, Meets Families Of Attack Victims",
+      "date": "2026-12-21T00:00:00.000Z",
+      "location": {
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.tvcnews.tv/atiku-visits-benue-meets-families-of-attack-victims",
+          "title": "Atiku Visits Benue, Meets Families Of Attack Victims",
+          "publisher": "TVC News"
+        }
+      ]
+    },
+    {
+      "_id": "6b29b31b809f1a263c4f5a6c",
+      "title": "Bandits kill six, abduct over 20 in night raids on Kaduna communities - Businessday NG",
+      "date": "2026-12-22T00:00:00.000Z",
+      "location": {
+        "state": "Kaduna",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://businessday.ng/news-2/article/bandits-kill-six-abduct-over-20-in-night-raids-on-kaduna-communities-2",
+          "title": "Bandits kill six, abduct over 20 in night raids on Kaduna communities - Businessday NG",
+          "publisher": "businessday.ng"
+        }
+      ]
+    },
+    {
+      "_id": "6b29b31c809f1a263c4f5a6e",
+      "title": "Six abducted Osun chiefs, students regain freedom",
+      "date": "2026-12-21T00:00:00.000Z",
+      "location": {
+        "state": "Osun",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.galaxytvonline.com/news/local-news/abducted-osun-chiefs-students-regain-freedom-after-ransom-payment",
+          "title": "Six abducted Osun chiefs, students regain freedom",
+          "publisher": "Galaxy Television"
+        }
+      ]
+    },
+    {
+      "_id": "6b29b328809f1a263c4f5a77",
+      "title": "Oyo 2027: Adekanmbi, Otegbeye clash over local government autonomy, security during governorship debate",
+      "date": "2026-12-20T00:00:00.000Z",
+      "location": {
+        "state": "Oyo",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.premiumtimesng.com/news/top-news/933936-oyo-2027-adekanmbi-otegbeye-clash-over-local-government-autonomy-security-during-governorship-debate.html",
+          "title": "Oyo 2027: Adekanmbi, Otegbeye clash over local government autonomy, security during governorship debate",
+          "publisher": "Premium Times"
+        }
+      ]
+    },
+    {
+      "_id": "6b29ba335ad88c150f1f43fb",
+      "title": "Nigerian Troops Kill Nine Terrorists in Borno",
+      "date": "2026-12-21T00:00:00.000Z",
+      "location": {
+        "state": "Borno",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://www.nigerianeye.com/2026/12/nigerian-troops-kill-nine-terrorists-in.html",
+          "title": "Nigerian Troops Kill Nine Terrorists in Borno",
+          "publisher": "Nigerian Eye"
+        }
+      ]
+    },
+    {
+      "_id": "6b2a5b74c908ca74743194aa",
+      "title": "Gunmen kill four, rustle cattle in Kogi community",
+      "date": "2026-12-21T00:00:00.000Z",
+      "location": {
+        "state": "Kogi",
+        "lga": "Lokoja",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source identifies the LGA but not the precise settlement."
+      },
+      "sources": [
+        {
+          "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community",
+          "title": "Gunmen kill four, rustle cattle in Kogi community",
+          "publisher": "Punch Newspapers"
+        }
+      ]
+    },
+    {
+      "_id": "6b2a626d16fd53cc9f235878",
+      "title": "2Baba: 22 bullet pellets still lodged in my leg since 2007 robbery attack &#8211; The Sun Nigeria",
+      "date": "2026-12-22T00:00:00.000Z",
+      "location": {
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "precision": "approximate_state",
+        "notes": "Source identifies the state but not the LGA or town."
+      },
+      "sources": [
+        {
+          "url": "https://thesun.ng/2baba-22-bullet-pellets-still-lodged-in-my-leg-since-2007-robbery-attack/",
+          "title": "2Baba: 22 bullet pellets still lodged in my leg since 2007 robbery attack &#8211; The Sun Nigeria",
+          "publisher": "Sun News"
+        }
+      ]
+    },
+    {
+      "_id": "6b2b03fd74bedc0bf78e5bba",
+      "title": "Nigeria: Niger Governor Admits 500 Worshippers Abducted After 119 Days",
+      "date": "2026-12-17T00:00:00.000Z",
+      "location": {
+        "state": "Niger",
+        "lga": "Borgu",
+        "town": "Unknown",
+        "precision": "approximate_lga",
+        "notes": "Source places the incident in Borgu LGA but names no settlement."
+      },
+      "sources": [
+        {
+          "url": "https://allafrica.com/stories/202612180140.html",
+          "title": "Nigeria: Niger Governor Admits 500 Worshippers Abducted After 119 Days",
+          "publisher": "allafrica.com"
+        },
+        {
+          "url": "https://parrotnigeria.com/2026/12/18/niger-gov-admits-500-worshippers-abducted-after-119-days",
+          "title": "Niger Gov Admits 500 Worshippers Abducted After 119 Days",
+          "publisher": ""
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "row": "6b29affcb4d156070c9fdeed",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://premiumtimesng.com/news/top-news/930898-ndc-urges-tinubu-to-visit-plateau-communities-after-deadly-attacks.html",
+      "publisher": "Premium Times",
+      "title": "NDC urges Tinubu to visit Plateau communities after deadly attacks",
+      "published": "2026-12-08",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b29afe6b4d156070c9fded4",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
+      "publisher": "Anadolu Ajansı",
+      "title": "Boko Haram attack kills 7, abducts 6 in northeastern Nigeria",
+      "published": "2026-12-08",
+      "existingId": "6b15ecf8b40e6ebd65e02364",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Adamawa",
+        "lga": "Hong",
+        "town": "Unknown",
+        "group": "Boko Haram",
+        "casualties": {
+          "killed": 7,
+          "injured": 0,
+          "kidnapped": 6,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b291008b4d156070c9ef069",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://parrotnigeria.com/2026/12/21/bandits-abduct-over-20-in-kaduna-attack",
+      "publisher": "parrotnigeria.com",
+      "title": "Bandits abduct over 20 in Kaduna attack",
+      "published": "2026-12-21",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b291008b4d156070c9ef068",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://parrotnigeria.com/2026/12/20/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community",
+      "publisher": "parrotnigeria.com",
+      "title": "Bandits Kill Cleric, In-Law, Abduct Nursing Mother In Kaduna Community",
+      "published": "2026-12-20",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b291008b4d156070c9ef067",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+      "publisher": "theeagleonline.com.ng",
+      "title": "Bandits kill Imam, abduct 20 in Kaduna community |",
+      "published": "2026-12-21",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b291008b4d156070c9ef066",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://naijanews.com/2026/12/21/bandits-kill-islamic-cleric-in-kaduna",
+      "publisher": "naijanews.com",
+      "title": "Bandits Kill Islamic Cleric In Kaduna, Abduct Over 20 Residents",
+      "published": "2026-12-21",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290e58b4d156070c9eee61",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://tvcnews.tv/army-reinforces-plateau-with-two-battalions-after-deadly-attacks",
+      "publisher": "TVC News",
+      "title": "Army Reinforces Plateau With Two Battalions After Deadly Attacks",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b290e55b4d156070c9eee57",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://channelstv.com/2026/12/07/plateau-attack-igp-deploys-four-police-units-to-affected-communities-pledges-arrests",
+      "publisher": "Channels TV",
+      "title": "Plateau Attacks: IGP Deploys Four Police Units To Affected Communities",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b290962b4d156070c9ee86e",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://thesun.ng/bandits-kill-kaduna-cleric-abduct-over-20-residents-in-fresh-attack",
+      "publisher": "Sun News",
+      "title": "Bandits kill Kaduna cleric, abduct over 20 residents in fresh attack",
+      "published": "2026-12-21",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290962b4d156070c9ee86c",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://tribuneonlineng.com/kogi-community-raises-alarm-over-bandit-attacks",
+      "publisher": "Tribune Online",
+      "title": "Kogi community raises alarm over bandit attacks",
+      "published": "2026-12-21",
+      "existingId": "6b28697ce46c764abfcda42c",
+      "lead": {
+        "date": "2026-12-19",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Lokoja",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 0,
+          "injured": null,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290962b4d156070c9ee86b",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://thesun.ng/rivers-attack-adc-suspends-campaign-for-2-days-mourns-slain-supporters",
+      "publisher": "The Sun Nigeria",
+      "title": "Rivers attack: ADC suspends campaign for 2 days, mourns",
+      "published": "2026-12-14",
+      "existingId": "6b1dd6b0243cf34199e5f1a2",
+      "lead": {
+        "date": "2026-12-15",
+        "datePrecision": "exact_day",
+        "state": "Rivers",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290961b4d156070c9ee86a",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://legit.ng/nigeria/1747761-tension-bandits-kill-islamic-cleric-law-abduct-nursing-mother-night-raid",
+      "publisher": "legit.ng",
+      "title": "Bandits kill 2, abduct over 20 residents in Kaduna fresh attack",
+      "published": "2026-12-20",
+      "existingId": "6b246e1e5f1a11f98dbe4d96",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 20,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290961b4d156070c9ee868",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi",
+      "publisher": "dailytrust.com",
+      "title": "Suspected bandits kill 4, abduct 4 others in Kogi",
+      "published": "2026-12-21",
+      "existingId": "6b28697ce46c764abfcda42c",
+      "lead": {
+        "date": "2026-12-19",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Lokoja",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 4,
+          "injured": null,
+          "kidnapped": 4,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290960b4d156070c9ee867",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://lindaikejisblog.com/2026/12/suspected-bandits-kill-four-abduct-4-women-from-church-in-kogi.html",
+      "publisher": "lindaikejisblog.com",
+      "title": "Suspected bandits kill four, abduct 4 women from church in Kogi",
+      "published": "2026-12-21",
+      "existingId": "6b28697ce46c764abfcda42c",
+      "lead": {
+        "date": "2026-12-19",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Lokoja",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 4,
+          "injured": null,
+          "kidnapped": 4,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290960b4d156070c9ee866",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://punchng.com/police-arrest-suspected-kidnapper-rescue-injured-victim-in-bauchi",
+      "publisher": "punchng.com",
+      "title": "Police arrest suspected kidnapper, rescue injured victim in Bauchi",
+      "published": "2026-12-18",
+      "existingId": "6b2517058080db3a4454aa63",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Bauchi",
+        "lga": "Kirfi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": null,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b290960b4d156070c9ee864",
+      "type": "held_lead",
+      "queued": "2026-12-21",
+      "lastLooked": null,
+      "url": "https://ng.headtopics.com/news/bauchi-police-arrest-suspected-kidnapper-rescue-abducted-90852338",
+      "publisher": "ng.headtopics.com",
+      "title": "Bauchi Police Arrest Suspected Kidnapper, Rescue Abducted Man",
+      "published": "2026-12-18",
+      "existingId": "6b2517058080db3a4454aa63",
+      "lead": {
+        "date": "2026-12-17",
+        "datePrecision": "exact_day",
+        "state": "Bauchi",
+        "lga": "Kirfi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": null,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2866ebb4d156070c9e070d",
+      "type": "held_lead",
+      "queued": "2026-12-20",
+      "lastLooked": null,
+      "url": "https://thesun.ng/plateau-attacks-how-elderly-woman-survived-while-trapped-among-corpses",
+      "publisher": "Sun News",
+      "title": "Plateau attacks: How elderly woman survived while trapped among corpses &#8211; The Sun Nigeria",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-06",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 300
+        }
+      }
+    },
+    {
+      "row": "6b2866e9b4d156070c9e070c",
+      "type": "held_lead",
+      "queued": "2026-12-20",
+      "lastLooked": null,
+      "url": "https://leadership.ng/plateau-killings-david-mark-calls-for-decisive-action-condemns-massacre",
+      "publisher": "Leadership",
+      "title": "Plateau Killings: David Mark Calls For Decisive Action, Condemns Massacre",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2866deb4d156070c9e06fb",
+      "type": "held_lead",
+      "queued": "2026-12-20",
+      "lastLooked": null,
+      "url": "https://dailypost.ng/2026/12/07/army-deploys-two-battalions-combat-equipment-to-plateau-after-deadly-attacks",
+      "publisher": "Daily Post",
+      "title": "BREAKING: Army deploys two battalions, combat equipment to Plateau after deadly attacks",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-07",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2866d5b4d156070c9e06f3",
+      "type": "held_lead",
+      "queued": "2026-12-20",
+      "lastLooked": null,
+      "url": "https://dailytrust.com/plateau-attack-tinubu-orders-probe-arrest-of-killers",
+      "publisher": "Daily Trust",
+      "title": "Plateau attack: Tinubu orders probe, arrest of Killers",
+      "published": "2026-12-07",
+      "existingId": "6b1696f4071c85699b7e185e",
+      "lead": {
+        "date": "2026-12-06",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2c530ed74e1ca3dd7fda4f",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://dailyasset.ng/gunmen-strike-kogi-adamawa-kill-15-abduct-20-students",
+      "publisher": "dailyasset.ng",
+      "title": "Gunmen Strike Kogi, Adamawa, kill 15, Abduct 20 Students",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 15,
+          "injured": 0,
+          "kidnapped": 19,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb449f3ba20149647a1b1",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://trtworld.com/article/68f5aba38de6",
+      "publisher": "TRT World",
+      "title": "TRT World - Dozens killed, abducted in fresh bandit attacks in Nigeria&#x27;s Zamfara: report",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-20",
+        "datePrecision": "date_range",
+        "state": "Zamfara",
+        "lga": "Tsafe",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 30,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb446f3ba20149647a1aa",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://kiosknews.app/article/222f7c0cc0d28cf9",
+      "publisher": "kiosknews.app",
+      "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks — Daily Nation",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-22",
+        "datePrecision": "exact_day",
+        "state": "Zamfara",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 24,
+          "injured": 11,
+          "kidnapped": 40,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb43df3ba20149647a19b",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://chronicle.ng/gunmen-abduct-two-children-after-killing-husband",
+      "publisher": "chronicle.ng",
+      "title": "Gunmen abduct Ondo widow, two children after killing husband",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-21",
+        "datePrecision": "exact_day",
+        "state": "Ondo",
+        "lga": "Akure North",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 3,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb438f3ba20149647a194",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://channelstv.com/2026/12/23/four-traditional-chiefs-three-others-abducted-in-osun-regain-freedom",
+      "publisher": "channelstv.com",
+      "title": "Four Traditional Chiefs, Three Others Abducted In Osun Regain Freedom • Channels Television",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-20",
+        "datePrecision": "exact_day",
+        "state": "Osun",
+        "lga": "Ife North",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 3,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb436f3ba20149647a191",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://regionalmedianews.com/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
+      "publisher": "regionalmedianews.com",
+      "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks - Regional Media News",
+      "published": "2026-12-22",
+      "lead": {
+        "date": "2026-12-22",
+        "datePrecision": "exact_day",
+        "state": "Zamfara",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 24,
+          "injured": 11,
+          "kidnapped": 40,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb27df3ba201496479e1a",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://blueprint.ng/mob-kills-2-burns-police-vehicle-district-head-s-palace-in-kaduna",
+      "publisher": "Blueprint",
+      "title": "Mob kills 2, burns Police vehicle, district head ’s palace in Kaduna - Blueprint Newspapers Limited",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb276f3ba201496479e0e",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://thenightly.com.au/world/gunmen-in-nigeria-kidnap-25-students-kill-teacher-c-23278025",
+      "publisher": "thenightly.com.au",
+      "title": "Gunmen in kidnap 25 students, kill teacher",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb271f3ba201496479e09",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://dailypost.ng/2026/12/09/25-students-confirmed-abducted-as-assailants-attack-school-gun-teacher-down-in-kogi",
+      "publisher": "dailypost.ng",
+      "title": "25 students confirmed abducted as assailants attack school, gun teacher down in Kogi - Daily Post Nigeria",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb25ef3ba201496479df0",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://yahoo.com/news/world/articles/25-students-kidnapped-teacher-killed-204013670.html",
+      "publisher": "yahoo.com",
+      "title": "25 students kidnapped, teacher killed in Nigeria",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb25bf3ba201496479de8",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://trtafrika.com/english/article/026ff90f23e6",
+      "publisher": "TRT Afrika",
+      "title": "TRT Afrika - Gunmen kidnap students and kill teacher in Nigeria&#x27;s Kogi state, lawmaker says",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 39,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bb24af3ba201496479dd2",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://theinsight.com.ng/2027-obis-ndc-suffers-more-attacks-and-126-peace-deals-are-violated",
+      "publisher": "The Insight",
+      "title": "2027: Obi&#039;s NDC suffers more attacks, and 126 peace deals are violated. - The Insight",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-11-23",
+        "datePrecision": "exact_day",
+        "state": "Delta",
+        "lga": "Ughelli North",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 6,
+          "injured": 1,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad07f3ba2014964797c3",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://thesun.ng/over-30-killed-as-bandits-ambush-villagers-in-zamfara",
+      "publisher": "The Sun Nigeria",
+      "title": "Over 30 killed as bandits ambush villagers in Zamfara &#8211; The Sun Nigeria",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-19",
+        "datePrecision": "exact_day",
+        "state": "Zamfara",
+        "lga": "Tsafe",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 30,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad07f3ba2014964797be",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://blueprint.ng/gunmen-abduct-4-sisters-in-kogi-demand-n150-million-ransom",
+      "publisher": "blueprint.ng",
+      "title": "Gunmen abduct 4 sisters in Kogi, demand N150 million ransom - Blueprint Newspapers Limited",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-20",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 4,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad07f3ba2014964797bd",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://blueprint.ng/niger-6-political-thugs-die-in-2027-governorship-campaign-rally-attack",
+      "publisher": "Blueprint",
+      "title": "Niger: 6 political thugs die in 2027 governorship campaign rally attack - Blueprint Newspapers Limited",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-22",
+        "datePrecision": "exact_day",
+        "state": "Niger",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 6,
+          "injured": null,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad06f3ba2014964797ba",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://tribuneonlineng.com/the-highway-terror-attacks-in-osun",
+      "publisher": "Tribune Online",
+      "title": "The highway terror attacks in Osun",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-13",
+        "datePrecision": "exact_day",
+        "state": "Osun",
+        "lga": "Ife North",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 7,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad06f3ba2014964797b9",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://newscentraltv.com/cult-clash-at-lagos-carnival-leaves-one-dead",
+      "publisher": "News Central",
+      "title": "Cult Clash at Lagos Carnival Leaves One Dead",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-21",
+        "datePrecision": "exact_day",
+        "state": "Lagos",
+        "lga": "Unknown",
+        "town": "Lagos Carnival Leaves",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 1,
+          "injured": null,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad06f3ba2014964797b6",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://saharareporters.com/2026/12/23/us-warns-possible-christmas-attacks-plateau-kogi-urges-tinubu-government-deploy-security",
+      "publisher": "Sahara Reporters",
+      "title": "US Warns Of Possible Christmas Attacks In Plateau, Kogi, Urges Tinubu Government To Deploy Security Forces",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-16",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 100,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad06f3ba2014964797b4",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://dailytrust.com/14-killed-after-deployment-of-battalions-police-to-plateau",
+      "publisher": "Daily Trust",
+      "title": "14 killed after deployment of battalions, police to Plateau",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-21",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 14,
+          "injured": null,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b2bad06f3ba2014964797b2",
+      "type": "model_unavailable",
+      "queued": "2026-12-23",
+      "lastLooked": null,
+      "url": "https://dailytrust.com/3-bandits-vigilante-feared-killed-as-sokoto-residents-repel-attack-2",
+      "publisher": "Daily Trust",
+      "title": "3 bandits, vigilante feared killed as Sokoto residents...",
+      "published": "2026-12-23",
+      "lead": {
+        "date": "2026-12-21",
+        "datePrecision": "exact_day",
+        "state": "Sokoto",
+        "lga": "Wurno",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    }
+  ],
+  "reviewRecords": [
+    {
+      "_id": "6b15ecf8b40e6ebd65e02364",
+      "title": "Boko Haram attack on three Hong LGA communities kills 8, abducts 10",
+      "date": "2026-12-05T00:00:00.000Z",
+      "location": {
+        "state": "Adamawa",
+        "lga": "Hong",
+        "town": "Gashala Kufom, Gashala Mamuda and Gashala Zugba"
+      },
+      "casualties": {
+        "killed": 8,
+        "injured": null,
+        "kidnapped": 10,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.legit.ng/nigeria/1745187-boko-haram-kills-8-burns-houses-worship-centres",
+          "title": "8 killed, 10 abducted as Boko Haram attacks 3 Adamawa communities",
+          "publisher": "Legit.ng"
+        },
+        {
+          "url": "https://allafrica.com/stories/202612070130.html",
+          "title": "Nigeria: Boko Haram Kills 8, Burns Down Houses, Worship Centres in Adamawa",
+          "publisher": "allAfrica.com"
+        },
+        {
+          "url": "https://thesun.ng/terrorists-kill-vigilante-leader-abduct-six-burn-adamawa-churches",
+          "title": "Suspected Boko Haram attack on three communities in Hoba Chiefdom, Hong LGA, killing vigilante leader and abducting six",
+          "publisher": ""
+        },
+        {
+          "url": "https://leadership.ng/boko-haram-kills-8-in-adamawa",
+          "title": "Boko Haram Kills 8 In Adamawa",
+          "publisher": "Leadership Newspapers"
+        }
+      ],
+      "_deleted": false
+    },
+    {
+      "_id": "6b1696f4071c85699b7e185e",
+      "title": "Gunmen raid villages in Barkin Ladi, Plateau state; death toll put at 106",
+      "date": "2026-12-03T00:00:00.000Z",
+      "location": {
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown"
+      },
+      "casualties": {
+        "killed": 106,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://www.daily-sun.com/bangladesh/913182/gunmen-kill-at-least-50-in-central-nigerian-villages",
+          "title": "Gunmen kill at least 50 in central Nigerian villages",
+          "publisher": "daily-sun.com"
+        },
+        {
+          "url": "http://www.daily-sun.com/bangladesh/913182/gunmen-kill-at-least-50-in-central-nigerian-villages",
+          "title": "Gunmen kill at least 50 in central Nigerian villages",
+          "publisher": "Daily Sun"
+        },
+        {
+          "url": "https://bordermail.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+          "title": "&#x27;Bandit&#x27; attacks leave 80 dead in central Nigeria",
+          "publisher": "bordermail.com.au"
+        },
+        {
+          "url": "https://centralwesterndaily.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+          "title": "&#x27;Bandit&#x27; attacks leave 80 dead in central Nigeria",
+          "publisher": "centralwesterndaily.com.au"
+        },
+        {
+          "url": "https://illawarramercury.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+          "title": "&#x27;Bandit&#x27; attacks leave 80 dead in central Nigeria",
+          "publisher": "illawarramercury.com.au"
+        },
+        {
+          "url": "https://northerndailyleader.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+          "title": "&#x27;Bandit&#x27; attacks leave 80 dead in central Nigeria",
+          "publisher": "northerndailyleader.com.au"
+        },
+        {
+          "url": "https://patrioticinsights.com/blog/2026/12/05/plateau-attacks-death-toll-rises-to-62-as-bym-releases-fresh-figures/amp",
+          "title": "Plateau Attacks: Death Toll Rises To 62 As BYM Releases Fresh Figures - Patriotic Insights News",
+          "publisher": "Patriotic Insights News"
+        },
+        {
+          "url": "https://channelstv.com/2026/12/06/plateau-attacks-obi-cancels-engagements-urges-nigerians-to-honour-victims",
+          "title": "Plateau Attacks: Obi Cancels Engagements, Urges Nigerians To Honour Victims",
+          "publisher": ""
+        },
+        {
+          "url": "https://koreatimes.co.kr/amp/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
+          "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - The Korea Times",
+          "publisher": "The Korea Times"
+        },
+        {
+          "url": "https://www.channelstv.com/2026/12/09/can-sultan-of-sokoto-condemn-plateau-killing-moves-to-take-decisive-action",
+          "title": "CAN, Sultan Of Sokoto Condemn Plateau Killing, Move To Take Decisive Action",
+          "publisher": "Channels Television"
+        },
+        {
+          "url": "https://tvcnews.tv/igp-tunji-disu-visits-plateau-communities-hit-by-deadly-attack",
+          "title": "Suspected bandits attack Rakok community, Plateau State",
+          "publisher": "TVC News"
+        },
+        {
+          "url": "https://punchng.com/plateau-bans-motorcycle-movement-after-5pm-over-fresh-attacks",
+          "title": "Plateau bans motorcycle movement after 5pm over fresh attacks",
+          "publisher": "PUNCH"
+        },
+        {
+          "url": "https://punchng.com/your-lives-matter-more-than-politics-mutfwang-tells-plateau-attack-victims",
+          "title": "Your lives matter more than politics, Mutfwang tells Plateau attack victims",
+          "publisher": ""
+        },
+        {
+          "url": "https://newscentraltv.com/plateau-attacks-death-toll-rises-to-80-youth-group",
+          "title": "Plateau Attacks: Death Toll Rises to 80 - Youth Group",
+          "publisher": ""
+        },
+        {
+          "url": "https://thesun.ng/plateau-attacks-death-toll-rises-to-80-many-more-missing-bym",
+          "title": "Plateau attacks: Death toll rises to 80, many more missing – BYM",
+          "publisher": ""
+        },
+        {
+          "url": "https://insightwirenews.com/31133-2",
+          "title": "Plateau attacks: Residents trapped in Gashish, go two days without food | InsightWireNG",
+          "publisher": "InsightWireNG"
+        },
+        {
+          "url": "https://tribuneonlineng.com/plateau-under-siege-many-flee-as-gunmen-kill-62-burn-over-1000-houses",
+          "title": "Plateau under siege: Many flee as gunmen kill 62, burn over 1,000 houses",
+          "publisher": "Tribune Online"
+        }
+      ],
+      "_deleted": false
+    }
+  ],
+  "reviewBacklog": {
+    "duplicate": 147,
+    "modelUnavailable": 193
+  }
+}
