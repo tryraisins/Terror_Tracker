@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:21:48Z",
+ "generatedAt": "2026-12-25T21:23:58Z",
  "statesSearched": [
   "Abia",
   "Adamawa",
@@ -39,156 +39,12 @@
   "Yobe",
   "Zamfara"
  ],
- "add": [
-  {
-   "candidate": {
-    "title": "Suspected Boko Haram attack Ghantsa, Madagali on Christmas Eve",
-    "description": "Suspected Boko Haram fighters attacked Ghantsa in Gulak ward late on 24 December and burnt houses. TVC reported two dead, a community leader and a vigilante; Daily Trust reported four dead.",
-    "date": "2026-12-24",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The attack, which occurred on Thursday, December 24, 2026",
-    "location": {
-     "state": "Adamawa",
-     "lga": "Madagali",
-     "town": "Ghantsa",
-     "precision": "exact"
-    },
-    "group": "Boko Haram",
-    "casualties": {
-     "killed": 2,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://tvcnews.tv/two-killed-34-houses-destroyed-as-boko-haram-attacks-adamawa-community-on-christmas-eve",
-      "title": "Two Killed, 34 Houses Destroyed As Boko Haram Attacks Adamawa Community On Christmas Eve",
-      "publisher": "TVC News",
-      "publishedAt": "2026-12-25"
-     },
-     {
-      "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
-      "title": "Six killed, houses burnt in fresh B/Haram attack on Adamawa communities",
-      "publisher": "Daily Trust",
-      "publishedAt": "2026-12-25"
-     }
-    ],
-    "status": "developing",
-    "tags": [],
-    "casualtyMeta": {
-     "killed": {
-      "precision": "range",
-      "min": 2,
-      "max": 4,
-      "note": "TVC News reports two killed, Daily Trust four."
-     }
-    }
-   },
-   "quotes": [
-    {
-     "url": "https://tvcnews.tv/two-killed-34-houses-destroyed-as-boko-haram-attacks-adamawa-community-on-christmas-eve",
-     "quote": "Two people have been killed and 34 houses destroyed following an attack by suspected Boko Haram insurgents on Ghantsa Community in Madagali Local Government Area of Adamawa State."
-    },
-    {
-     "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities",
-     "quote": "four people, including a local vigilante group commander, Buba Paul, were reportedly killed in another Thursday mid-night attack by suspected Boko Haram insurgents in Ghantsa community"
-    }
-   ],
-   "distinctFrom": [
-    "6b2edd72b354b439335df031"
-   ]
-  },
-  {
-   "candidate": {
-    "title": "Mob attacks vigilante squad headquarters in Ilorin, Kwara",
-    "description": "A large armed group said to be members of the 'California Boys' attacked the Jisoro vigilante squad headquarters in Oke-Oja on 22 December, damaging vehicles and property. A senior police officer and other security personnel were reportedly injured; police arrested six suspects.",
-    "date": "2026-12-22",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The attack, which reportedly occurred on Tuesday, December 22",
-    "location": {
-     "state": "Kwara",
-     "lga": "Unknown",
-     "town": "Oke-Oja, Ilorin",
-     "precision": "exact"
-    },
-    "group": "California Boys",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://channelstv.com/2026/12/24/police-arrest-six-after-attack-on-vigilante-squad-headquarters-in-kwara",
-      "title": "Police Arrest Six After Attack On Vigilante Squad Headquarters In Kwara",
-      "publisher": "Channels TV",
-      "publishedAt": "2026-12-24"
-     },
-     {
-      "url": "https://dailytrust.com/kwara-police-arrest-six-after-attack-on-vigilante-headquarters",
-      "title": "Kwara: Police arrest six after attack on vigilante headquarters",
-      "publisher": "Daily Trust",
-      "publishedAt": "2026-12-24"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://channelstv.com/2026/12/24/police-arrest-six-after-attack-on-vigilante-squad-headquarters-in-kwara",
-     "quote": "The attack, which reportedly occurred on Tuesday, December 22, was allegedly carried out by members of a group known as"
-    },
-    {
-     "url": "https://dailytrust.com/kwara-police-arrest-six-after-attack-on-vigilante-headquarters",
-     "quote": "Police have arrested six people following a violent attack on the headquarters of the Jisoro Special Squad of the Vigilante Group of Nigeria (VGN)."
-    }
-   ],
-   "distinctFrom": []
-  }
- ],
+ "add": [],
  "update": [],
  "merge": [],
  "delete": [],
- "reviews": [
-  {
-   "row": "6b2866b6b4d156070c9e06cb",
-   "case": "same_event",
-   "note": "Same early-December Barkin Ladi attacks already recorded with their toll.",
-   "quotes": [
-    {
-     "url": "https://channelstv.com/2026/12/07/over-3000-displaced-1000-houses-destroyed-in-fresh-attacks-on-plateau-communities",
-     "quote": "He also disclosed that the death toll following the attacks has risen to 98 persons killed from 80 earlier reported"
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b285f5cb4d156070c9df972",
-   "case": "same_event",
-   "note": "Follow-up on the same Barkin Ladi attacks already recorded.",
-   "quotes": [
-    {
-     "url": "https://channelstv.com/2026/12/07/plateau-attacks-communities-decry-inadequate-security-demand-urgent-govt-intervention",
-     "quote": "BYM described the security presence in the affected communities as inadequate and called for immediate intervention"
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b286157b4d156070c9dfcfc",
-   "case": "same_event",
-   "note": "Both Bokkos ambushes in the article are recorded: Horop road (this record) and Kaban road.",
-   "quotes": [
-    {
-     "url": "https://theeagleonline.com.ng/gunmen-kill-five-in-fresh-ambushes-on-plateau-communities",
-     "quote": "the gunmen ambushed travellers at two separate locations"
-    }
-   ],
-   "record": "6b25bebcf56e3ef6075f5d0c"
-  }
- ],
- "leave": []
+ "reviews": [],
+ "leave": [
+  "6b286157b4d156070c9dfcfc"
+ ]
 }
