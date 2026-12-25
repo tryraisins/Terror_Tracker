@@ -1,177 +1,24 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-25T21:05:52.824Z",
-  "activeBefore": 1256,
-  "activeAfter": 1259,
+  "finishedAt": "2026-12-25T21:07:33.907Z",
+  "activeBefore": 1259,
+  "activeAfter": 1260,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b1696f4071c85699b7e185e",
-      "6b0e9135958804257e9cd52b",
-      "6b231ca34c9f17d5c50ecfec",
-      "6b188f7acdf8d03dcc4a170b",
-      "6b1fd021851c7ec19f00f42f",
-      "6b19e26c4f9e58f327c54d2e",
-      "6b0e0430ca28639d63925193"
-    ],
+    "updated": [],
     "added": [
       {
-        "id": "6b2eda71fb384ba236a07151",
-        "title": "Bandits kill resident and abduct relatives in Kwarau, Kaduna"
-      },
-      {
-        "id": "6b2eda74fb384ba236a07157",
-        "title": "Gunmen shoot man dead at his home in Gawarza, Plateau"
-      },
-      {
-        "id": "6b2eda75fb384ba236a0715b",
-        "title": "Gunmen kill resident and abduct six in Seibore, Kaura Namoda"
+        "id": "6b2edb13fa73be63961df4b1",
+        "title": "Bandits abduct woman in Anchau Gari, Kubau, Kaduna"
       }
     ],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b27e278b4d156070c9d4c07",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b27168fb4d156070c9c1e69",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b2666e4b4d156070c9ad3e0",
-        "case": "same_event",
-        "record": "6b1fd021851c7ec19f00f42f"
-      },
-      {
-        "row": "6b27e9cbb4d156070c9d59bc",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b27168eb4d156070c9c1e64",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b286152b4d156070c9dfced",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b27e9cbb4d156070c9d59ba",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b27b833b4d156070c9d10fe",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b27b833b4d156070c9d10fa",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b2714c3b4d156070c9c1ad9",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b27bec8b4d156070c9d1d09",
-        "case": "same_event",
-        "record": "6b1dd6b3243cf34199e5f1a4"
-      },
-      {
-        "row": "6b27b834b4d156070c9d10ff",
-        "case": "same_event",
-        "record": "6b1dd6b3243cf34199e5f1a4"
-      },
-      {
-        "row": "6b27b82eb4d156070c9d10ea",
-        "case": "same_event",
-        "record": "6b1dd6b3243cf34199e5f1a4"
-      },
-      {
-        "row": "6b2666e5b4d156070c9ad3ea",
-        "case": "same_event",
-        "record": "6b23c54a660adf7425cc6791"
-      },
-      {
-        "row": "6b2666e5b4d156070c9ad3e9",
-        "case": "same_event",
-        "record": "6b23c54a660adf7425cc6791"
-      },
-      {
-        "row": "6b2666e3b4d156070c9ad3dc",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2666e1b4d156070c9ad3d5",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b270fb2b4d156070c9c1539",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b25bed1b4d156070c99b7da",
-        "case": "same_event",
-        "record": "6b2517188080db3a4454aa8d"
-      },
-      {
-        "row": "6b2666e9b4d156070c9ad406",
-        "case": "same_event",
-        "record": "6b25bebcf56e3ef6075f5d0c"
-      },
-      {
-        "row": "6b2666e8b4d156070c9ad403",
-        "case": "same_event",
-        "record": "6b25bebcf56e3ef6075f5d0c"
-      },
-      {
-        "row": "6b25bed1b4d156070c99b7dc",
-        "case": "same_event",
-        "record": "6b25bebdf56e3ef6075f5d0e"
-      }
-    ],
+    "closed": [],
     "left": [
-      "6b28699cb4d156070c9e0b40",
-      "6b286997b4d156070c9e0b36",
-      "6b28614eb4d156070c9dfce8",
-      "6b285ed6b4d156070c9df8e2",
-      "6b27e9d3b4d156070c9d59c5",
-      "6b27e27cb4d156070c9d4c19",
-      "6b27b834b4d156070c9d1101",
-      "6b27b82fb4d156070c9d10f2",
-      "6b27b82fb4d156070c9d10f0",
-      "6b271690b4d156070c9c1e70",
-      "6b271690b4d156070c9c1e6e",
-      "6b27168fb4d156070c9c1e6c",
-      "6b27168fb4d156070c9c1e6b",
-      "6b27168fb4d156070c9c1e6a",
-      "6b27168fb4d156070c9c1e68",
-      "6b27168eb4d156070c9c1e66",
-      "6b27168eb4d156070c9c1e65",
-      "6b27168db4d156070c9c1e62",
-      "6b27168db4d156070c9c1e5f",
-      "6b271546b4d156070c9c1b7f",
-      "6b270fb9b4d156070c9c1547",
-      "6b266e47b4d156070c9ae300",
-      "6b266e46b4d156070c9ae2fd",
-      "6b266e42b4d156070c9ae2f5",
-      "6b266e41b4d156070c9ae2f2",
-      "6b2666e7b4d156070c9ad3f4",
-      "6b2666e4b4d156070c9ad3e2",
-      "6b2666e4b4d156070c9ad3de",
-      "6b2666e2b4d156070c9ad3d8",
-      "6b25bed2b4d156070c99b7e0",
-      "6b25becfb4d156070c99b7cd"
+      "6b266e41b4d156070c9ae2f1"
     ]
   },
   "skipped": [
@@ -183,29 +30,12 @@
     {
       "op": "close",
       "row": "6b2666e8b4d156070c9ad3fd",
-      "reason": "the lead (Unknown, Lere) and the record (Kwarau, Igabi) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "add",
-      "title": "Bandits abduct woman in Anchau Gari, Kubau, Kaduna",
-      "row": "6b2666e8b4d156070c9ad3fd",
-      "existingId": "6b2eda71fb384ba236a07151",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    },
-    {
-      "op": "close",
-      "row": "6b2666e6b4d156070c9ad3f0",
       "reason": "row is already resolved"
-    },
-    {
-      "op": "close",
-      "row": "6b266e41b4d156070c9ae2f1",
-      "reason": "the row is in Unknown, the record in Zamfara"
     }
   ],
   "swept": {
-    "scanned": 1326,
-    "capturedSources": 11,
+    "scanned": 1315,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
