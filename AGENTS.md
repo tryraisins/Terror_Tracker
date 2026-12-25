@@ -4,7 +4,7 @@ Project-specific rules. Global working instructions still apply.
 
 ## What this app is
 
-Next.js 16 App Router + MongoDB (Mongoose). `attacks` is the incident collection; `incident_reviews` is the review queue; `scan_runs` records each discovery attempt. The scheduled collector is `scripts/search-led-scan.ts`, run by `.github/workflows/daily-scan.yml`. There is no ORM, no migrations directory and no test framework.
+Next.js 16 App Router + MongoDB (Mongoose). `attacks` is the incident collection; `incident_reviews` is the review queue; `scan_runs` records each discovery attempt. Collection runs as claude.ai cloud scheduled tasks that follow `scripts/cloud-scan/INSTRUCTIONS.md` (daily, weekly and queue runs) and write only through `scripts/cloud-scan/apply.ts`. The older collector, `scripts/search-led-scan.ts`, needs DeepSeek credit; its server timers are off since 2026-12-24, and `.github/workflows/daily-scan.yml` is a manual escape hatch. There is no ORM, no migrations directory and no test framework.
 
 ## Incident identity
 
@@ -51,11 +51,13 @@ npm run dismiss:duplicates -- --decisions <decisions.json> --apply
 
 ## Review queue rules
 
-`sweepIncidentReviews` runs after every scan and applies only deterministic dispositions: captured sources, stale references, exhausted retry budgets, and conclusive content rejections (no Nigerian state, no incident date, not an incident, scope rejection, fact-check). It never dismisses a non-retryable lead just because automation gave up, and it never closes an evidence-grounding failure; those stay pending as leads.
+`sweepIncidentReviews` runs at the end of every cloud queue run (and of a server scan, if one is run) and applies only deterministic dispositions: captured sources, stale references, exhausted retry budgets, and conclusive content rejections (no Nigerian state, no incident date, not an incident, scope rejection, fact-check). It never dismisses a non-retryable lead just because automation gave up, and it never closes an evidence-grounding failure; those stay pending as leads.
 
 Duplicate rows get a second, separate pass. `adjudicate-duplicate-reviews` runs after a clean scan and may only resolve or dismiss `kind: "duplicate"` rows, only after re-verifying the identity fields itself and only when the model returns a decidable classification. It never touches `extraction`, `fetch` or `late_report` rows, so no evidence-grounding failure is closed by it. A row it leaves pending is a row that needs a person.
 
 An article that yields more than one event is held to per-event evidence, because a quote from elsewhere in the same piece may belong to another attack. For those articles the date rescue and the toll rescue are off, the date and location quotes must each name that event's own settlement, a casualty quote that does not name it is dropped, and one sentence may not ground two events. Single-event articles keep both rescues. `scripts/audit-shared-source-records.ts` is the read-only audit for existing records that share a source URL; it lists records whose evidence does not name their own settlement and never edits anything.
+
+The cloud queue run is the one automation that may close evidence-grounding, fetch and late-report rows, because it reads the article first. Each close needs a quote found again in the row's own article; for an unreadable article, a quote from the record's source plus a matching state and publication date. `not_incident` exists only there and never closes a duplicate row.
 
 Late reports have a deterministic policy instead of a queue. A `late_report` row is an event the collector saw but would not ingest because it fell outside the scan window. If the event is inside `WIDEST_SCAN_WINDOW_HOURS` (336, the Sunday catch-up window), the sweep marks it retryable and due now so the next scan retries it through the same evidence and duplicate gates. If it is older, it is dismissed with a note saying it predates the widest window and belongs to historical backfill. A row with no parsed candidate has no event date and stays pending. Do not reintroduce manual handling for a late report: nothing about them needs judgement, only a window comparison.
 

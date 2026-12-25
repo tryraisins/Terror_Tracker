@@ -69,7 +69,7 @@ jobs:
         if: steps.task.outputs.name == 'export'
         env:
           MONGODB_URI: ${{ secrets.MONGODB_URI }}
-        run: npx tsx scripts/cloud-scan/apply.ts export --out data/cloud-changes/snapshot.json
+        run: npx tsx scripts/cloud-scan/apply.ts export --request data/cloud-changes/request.json --out data/cloud-changes/snapshot.json
       - name: Apply the changes
         if: steps.task.outputs.name == 'apply'
         env:

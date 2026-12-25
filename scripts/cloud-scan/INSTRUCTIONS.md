@@ -1,12 +1,49 @@
-# Daily cloud incident scan
+# Cloud incident scan
 
 You are the unattended scan that keeps the Nigeria incident database current. It
 covers all 36 states and the FCT for events of the last 4 days (96 hours). Nobody
 approves your changes and nobody is watching, so do not ask questions: decide, or
 leave the record alone.
 
-You also clear part of the server scan's review queue and look for duplicates among
-stored records. The server's own model has no credits, so nobody else does this.
+You also clear part of the review queue and look for duplicates among stored
+records. The server's own scan is switched off, so nobody else does any of this.
+
+## Which run is this
+
+Your prompt names the run. With no name it is the **daily** scan, and the steps
+below apply as written. The other two follow the same rules and steps, changed as
+described here. Each puts its mode in both files: `{"requestedAt":"…","mode":"weekly"}`
+in `request.json` and `"mode": "weekly"` in every `changes.json`. The `mode` in the
+snapshot must match; if it does not, stop and report it. The snapshot's `limits`
+are the ones that apply to your run.
+
+**Weekly catch-up** (`weekly`): events of the last 14 days that the daily scans
+missed. In step 3 search every state for days 4 to 14 back: attacks reported late,
+new tolls, and stories from outlets that could not be opened at the time. In step 7
+compare all the listed records, which reach back 35 days.
+
+**Queue run** (`queue`): no news search. Skip steps 3, 5 and 7 and leave
+`statesSearched` empty. Work every row in `reviews` as in step 6, with these
+additions. Send the changes in batches of about 25 rows, so one mistake does not
+cost the whole run.
+
+- Every `add` needs its `"row"`. An event up to 45 days old can be added.
+- `unverified` and `late_report` rows: read the article. The state, place and date on
+  the row were guessed by the collector and are often wrong; go by the article.
+  Add the event, or close the row as `same_event` with the record's id. If the guess
+  makes the close fail, `update` that record with the row's `url` in `addSources`
+  instead: the row then closes by itself.
+- An article with several events: once a record cites it, its row closes by itself.
+  So send every unrecorded event in it in the same change file, or `leave` the row.
+- `fetch` rows: try the `url` again first. If it is still `UNREADABLE`, search for the
+  headline and read the same story at another outlet. Then `add` it from that outlet
+  with the `row`, or close the row as `same_event` with a quote from the record's
+  own source. Only do this when the headline clearly names the same event.
+- `"case": "not_incident"` closes a row whose article you read in full and which
+  reports no eligible incident: an accident, a court case, politics, sport, a
+  foreign event, a study of past violence. Quote the sentence that shows it. Never
+  use it for an unreadable article, a vague one, or an attack you cannot date or
+  place: `leave` those.
 
 ## Rules
 
@@ -43,12 +80,15 @@ stored records. The server's own model has no credits, so nobody else does this.
    point at that are in neither list) and the limits.
 3. **Search every state**, one at a time, for attacks, ambushes, killings,
    abductions, bombings, communal or armed clashes and organised destruction in the
-   window. Search with the dates and with local terms (bandits, gunmen, Boko Haram,
+   window, including attacks on campaign teams and party offices. Search with the dates and with local terms (bandits, gunmen, Boko Haram,
    ISWAP, herdsmen, cultists, IPOB), and check the local outlets as well as the
    national ones. A state with no results still counts as searched only if the
    search ran.
 4. **Read before you use.** Open every article you rely on with `read-article.ts`.
-   Search snippets and summaries are not evidence.
+   Search snippets and summaries are not evidence. When an article is `UNREADABLE`
+   or shows a security check, find the same story at another outlet (allAfrica,
+   Punch, Vanguard, Premium Times, Channels) and use that. List in your report any
+   incident you could not read anywhere.
 5. **Compare with the snapshot**, per state:
    - Not recorded: `add`.
    - Recorded, and a newer report changes the toll, names the place or confirms it:
@@ -135,13 +175,13 @@ The apply step (`scripts/cloud-scan/apply.ts`) rejects what it cannot check:
   article. `add`: each source kept needs its own quote. `update`: each new source
   needs one. `merge`: each absorbed record needs one from its own sources.
   `delete`: one from the record's sources.
-- Only records dated in the last 14 days can change. New events can be up to 7 days
-  old, for late reports. Removals are soft and capped (see `limits`).
+- Only records dated in the last 14 days can change (weekly 35, queue 45). New
+  events can be up to 7 days old, for late reports (weekly 15, queue 45). Removals are soft and capped (see `limits`).
 - A queued row is closed only with a quote from its own article (a stored pair:
   one from each record's sources) and, unless it is a distinct stored pair,
   against a live record that holds the event: same state, at most 3 days apart,
   and no different settlement or LGA. Evidence-grounding, fetch and late-report
-  rows are never closed here.
+  rows, and rows over 14 days old, are closed only in a queue run.
 - A `merge` of records that name different settlements or LGAs is refused.
 - `status`: `confirmed` needs an official or authoritative confirmation,
   `developing` is one credible report or a moving toll, otherwise `unconfirmed`.
