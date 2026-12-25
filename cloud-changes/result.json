@@ -1,0 +1,167 @@
+{
+  "mode": "apply",
+  "scan": "queue",
+  "finishedAt": "2026-12-25T19:54:32.366Z",
+  "activeBefore": 1254,
+  "activeAfter": 1256,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b2b9b71f18f6aeacb318f7e",
+      "6b2a626b16fd53cc9f235874",
+      "6b2a79269844876906edf289",
+      "6b2a77661fd1e74b1f684fd6",
+      "6b2a77681fd1e74b1f684fd8",
+      "6b2666c5f442943694dfdd0f",
+      "6b1696f4071c85699b7e185e",
+      "6b25bebcf56e3ef6075f5d0c",
+      "6b25bebdf56e3ef6075f5d0e"
+    ],
+    "added": [
+      {
+        "id": "6b2ec9b3884aad8597e18818",
+        "title": "Gunmen kill two herders and abduct travellers at Oke-Ila, Osun"
+      },
+      {
+        "id": "6b2ec9b6884aad8597e1881f",
+        "title": "Young man abducted for ransom in Abakpa-Nike, Enugu"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b290956b4d156070c9ee833",
+        "case": "promoted",
+        "record": "6b2ec9b3884aad8597e18818"
+      },
+      {
+        "row": "6b29095cb4d156070c9ee848",
+        "case": "same_event",
+        "record": "6b1fd020851c7ec19f00f3ce"
+      },
+      {
+        "row": "6b29095bb4d156070c9ee843",
+        "case": "same_event",
+        "record": "6b20788bc82c12d6419c6b75"
+      },
+      {
+        "row": "6b29095bb4d156070c9ee841",
+        "case": "same_event",
+        "record": "6b20788bc82c12d6419c6b75"
+      },
+      {
+        "row": "6b2a5b83b4d156070ca0c8c0",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b290958b4d156070c9ee836",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b2c530bd74e1ca3dd7fda4a",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b29b32eb4d156070c9fe525",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b291000b4d156070c9ef055",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b28699eb4d156070c9e0b43",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b29ba4eb4d156070c9feee7",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b2a5b7fb4d156070ca0c8ae",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b290e9eb4d156070c9eeead",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b29095ab4d156070c9ee83b",
+        "case": "not_incident"
+      }
+    ],
+    "left": [
+      "6b2c5c88d74e1ca3dd7feb09",
+      "6b2c5aacd74e1ca3dd7fe770",
+      "6b2c532cd74e1ca3dd7fda72",
+      "6b2bb447f3ba20149647a1ab",
+      "6b2bad00f3ba20149647979f",
+      "6b2bad00f3ba20149647979e",
+      "6b2bacf3f3ba201496479781",
+      "6b2bacf3f3ba201496479780",
+      "6b2bacedf3ba201496479773",
+      "6b2bacedf3ba201496479771",
+      "6b2baa9ef3ba201496479366",
+      "6b2baa80f3ba201496479346",
+      "6b2baa2af3ba2014964792e6",
+      "6b2b0bbdb4d156070ca1cddc",
+      "6b2b0bb0b4d156070ca1cdc3",
+      "6b2b09fab4d156070ca1ca96",
+      "6b2b03b7b4d156070ca1c3b9",
+      "6b2b03b0b4d156070ca1c37e",
+      "6b2b03aeb4d156070ca1c370",
+      "6b2a6270b4d156070ca0d25d",
+      "6b2a5b85b4d156070ca0c8c4",
+      "6b2a5b83b4d156070ca0c8be",
+      "6b2a5b80b4d156070ca0c8b5",
+      "6b2a5b80b4d156070ca0c8b3",
+      "6b2a5b80b4d156070ca0c8b2",
+      "6b29ba50b4d156070c9feeec",
+      "6b29ba4db4d156070c9feee6",
+      "6b29ba4bb4d156070c9feee3",
+      "6b29b331b4d156070c9fe538",
+      "6b29b331b4d156070c9fe536",
+      "6b29b330b4d156070c9fe535",
+      "6b29b32fb4d156070c9fe532",
+      "6b29b32fb4d156070c9fe52e",
+      "6b29b32fb4d156070c9fe52d",
+      "6b29b32eb4d156070c9fe52a",
+      "6b29b32eb4d156070c9fe529",
+      "6b29b32eb4d156070c9fe528",
+      "6b29b32cb4d156070c9fe518",
+      "6b29b32bb4d156070c9fe514",
+      "6b29b32bb4d156070c9fe513",
+      "6b29b32bb4d156070c9fe512",
+      "6b29b32ab4d156070c9fe50f",
+      "6b29afeab4d156070c9fded9",
+      "6b291003b4d156070c9ef063",
+      "6b291003b4d156070c9ef062",
+      "6b291003b4d156070c9ef05f",
+      "6b291000b4d156070c9ef056",
+      "6b29095db4d156070c9ee84b"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b290ff85a8858a31e27f9f2",
+      "reason": "quotes could not be verified in the cited sources"
+    },
+    {
+      "op": "close",
+      "row": "6b29afc9b4d156070c9fdeb3",
+      "reason": "candidate is in unknown, record in Enugu; a different state is not a duplicate"
+    }
+  ],
+  "swept": {
+    "scanned": 1410,
+    "capturedSources": 35,
+    "staleReferences": 0,
+    "exhausted": 0,
+    "permanentRejections": 0,
+    "lateReportsRequeued": 0,
+    "lateReportsDismissed": 7
+  }
+}
