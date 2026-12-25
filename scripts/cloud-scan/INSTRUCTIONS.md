@@ -11,7 +11,7 @@ records. The server's own scan is switched off, so nobody else does any of this.
 ## Which run is this
 
 Your prompt names the run. With no name it is the **daily** scan, and the steps
-below apply as written. The other two follow the same rules and steps, changed as
+below apply as written. The others follow the same rules and steps, changed as
 described here. Each puts its mode in both files: `{"requestedAt":"…","mode":"weekly"}`
 in `request.json` and `"mode": "weekly"` in every `changes.json`. The `mode` in the
 snapshot must match; if it does not, stop and report it. The snapshot's `limits`
@@ -44,6 +44,39 @@ cost the whole run.
   foreign event, a study of past violence. Quote the sentence that shows it. Never
   use it for an unreadable article, a vague one, or an attack you cannot date or
   place: `leave` those.
+
+**Confirmation run** (`confirm`): no general news search, and no `add` or `delete`.
+Skip steps 3 to 7 and leave `statesSearched` empty. Later reports often settle what
+the first one left open, and this run finds them for stored records. Its snapshot
+is different: `confirm` holds up to 40 records that are not confirmed, each with
+`gaps` (what is missing); `reviews` holds up to 15 `stored_pair` rows, with both
+records in `reviewRecords`; `index` has one line for every stored record.
+
+- **Each record in `confirm`:** search for its place, date and victims, at the
+  national and local outlets and for police, army or state government statements.
+  Read what you find with `read-article.ts`. It must be the same attack: same
+  settlement, a matching date, victims that fit. A town attacked twice has two sets
+  of reports. If they fit, send one `update` with `addSources` (each with its
+  `publishedAt`) and what they settle: the toll, the settlement or LGA, the date,
+  the status. If you find nothing new, change nothing.
+- **Status:** `confirmed` needs a quote in which an official or a security agency
+  states it happened. A second outlet, a resident or an unnamed source is not enough;
+  use `developing` for one credible report. Police saying they are still checking is
+  not a confirmation.
+- **Figures:** quote a sentence that states each figure you set, victims only.
+- **Each pair in `reviews`:** read the sources of both records. One attack: `merge`
+  into the older or fuller record, with a quote from each. Two attacks: `reviews`,
+  `distinct_events`, with a quote from each. Unsure or unreadable: `leave`. The
+  finder only knows that places, tolls or sources match, and most pairs are two
+  attacks. Never merge to clear the list.
+- Put the id of every record you looked at in `checked`, whether it changed or not,
+  so that the next run takes others. Leave out only those you did not get to.
+- The apply step refuses what this run should not decide alone: a different place,
+  a date more than 7 days off, a merge that is not in `reviews`. If the index shows
+  that a record is a duplicate, or an article shows that a date is badly wrong or
+  the event was no attack, list it in your report with the links.
+- Send batches of about 15 records. Report how many records were confirmed, updated,
+  merged and left, the refusals, and the `reviewBacklog` counts.
 
 ## Rules
 
@@ -173,7 +206,8 @@ cost the whole run.
   "merge": [{ "keep": "…", "absorb": ["…"], "reason": "Same ambush, two spellings of the village", "quotes": [] }],
   "delete": [{ "id": "…", "reason": "Road accident, not an attack", "quotes": [] }],
   "reviews": [{ "row": "…", "case": "same_event", "record": "…", "note": "Same settlement, date and three victims as the record.", "quotes": [] }],
-  "leave": ["…row id"]
+  "leave": ["…row id"],
+  "checked": ["…record id, confirmation run only"]
 }
 ```
 
@@ -183,13 +217,15 @@ The apply step (`scripts/cloud-scan/apply.ts`) rejects what it cannot check:
   article. `add`: each source kept needs its own quote. `update`: each new source
   needs one. `merge`: each absorbed record needs one from its own sources.
   `delete`: one from the record's sources.
-- Only records dated in the last 14 days can change (weekly 35, queue 45). New
+- Only records dated in the last 14 days can change (weekly 35, queue 45, confirm 400). New
   events can be up to 7 days old, for late reports (weekly 15, queue 45). Removals are soft and capped (see `limits`).
 - A queued row is closed only with a quote from its own article (a stored pair:
   one from each record's sources) and, unless it is a distinct stored pair,
   against a live record that holds the event: same state, at most 3 days apart,
   and no different settlement or LGA. Evidence-grounding, fetch and late-report
   rows, and rows over 14 days old, are closed only in a queue run.
+- Every run ends by comparing the stored records and queueing new suspect pairs
+  (`pairsQueued` in the result) for the confirmation run.
 - A `merge` of records that name different settlements or LGAs is refused.
 - `status`: `confirmed` needs an official or authoritative confirmation,
   `developing` is one credible report or a moving toll, otherwise `unconfirmed`.

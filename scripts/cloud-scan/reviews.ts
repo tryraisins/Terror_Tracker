@@ -18,12 +18,14 @@ import { MODEL_UNAVAILABLE_REASON } from "../../src/lib/search-led-discovery";
 /**
  * What one run may reach. `daily` is the default and the narrowest. `weekly`
  * looks back over the 14 days the server's Sunday scan covered. `queue` searches
- * for nothing: it only answers rows that are already queued.
+ * for nothing: it only answers rows that are already queued. `confirm` looks for
+ * later reports on stored records that are not confirmed, and settles stored pairs.
  */
 export const MODES = {
   daily: { lookbackHours: 96, addAgeDays: 7, editAgeDays: 14, rows: 40, rowAgeDays: 14 },
   weekly: { lookbackHours: 336, addAgeDays: 15, editAgeDays: 35, rows: 40, rowAgeDays: 14 },
   queue: { lookbackHours: 0, addAgeDays: 45, editAgeDays: 45, rows: 80, rowAgeDays: 60 },
+  confirm: { lookbackHours: 0, addAgeDays: 0, editAgeDays: 400, rows: 15, rowAgeDays: 365 },
 } as const;
 export type Mode = keyof typeof MODES;
 
@@ -36,6 +38,10 @@ export type RecordDoc = Record<string, any>;
 
 const since = (mode: Mode) => new Date(Date.now() - MODES[mode].rowAgeDays * 86_400_000);
 const DUPLICATE_ROWS = { kind: "duplicate" };
+/** Marks a pair the finder queued. Its records can be too old for any other run to merge. */
+export const PAIR_FINDER = "pair_finder";
+const NOT_FINDER = { "sourceEvidence.classification": { $ne: PAIR_FINDER } };
+const STORED_PAIRS = { kind: "duplicate", "sourceEvidence.candidateId": { $gt: "" } };
 const MODEL_ROWS = { kind: "extraction", reason: MODEL_UNAVAILABLE_REASON };
 const oid = (value: string) => new mongoose.Types.ObjectId(value);
 const isId = (value: unknown): value is string => typeof value === "string" && /^[a-f0-9]{24}$/.test(value);
@@ -59,6 +65,7 @@ export const isStoredPair = (row: Row) => Boolean(row.sourceEvidence?.candidateI
 export function rowProblem(row: Row | null, mode: Mode): string | null {
   if (!row) return "row not found";
   if (row.status !== "pending") return `row is already ${row.status}`;
+  if (mode === "confirm" && !isStoredPair(row)) return "a confirmation run only settles stored pairs";
   if (mode !== "queue" && row.kind !== "duplicate" && !(row.kind === "extraction" && row.reason === MODEL_UNAVAILABLE_REASON)) {
     return `not a row the cloud scan may close (${row.kind}); it is left for a queue run`;
   }
@@ -95,6 +102,14 @@ export function unreadCoverProblem(row: Row, record: RecordDoc | null): string |
 }
 
 export const loadRow = (id: string) => IncidentReview.collection.findOne({ _id: oid(id) }) as Promise<Row | null>;
+
+/** Whether these two records are waiting in the queue as a pair to compare. */
+export async function isQueuedPair(a: string, b: string): Promise<boolean> {
+  return Boolean(await IncidentReview.collection.findOne({ status: "pending", ...DUPLICATE_ROWS, $or: [
+    { "sourceEvidence.existingId": a, "sourceEvidence.candidateId": b },
+    { "sourceEvidence.existingId": b, "sourceEvidence.candidateId": a },
+  ] }));
+}
 
 /** Compare-and-set: a row someone decided meanwhile is left as it is. */
 export async function closeRow(id: string, how: { status: "resolved" | "dismissed"; case: CloudCase; note: string; record?: string; by: string }): Promise<boolean> {
@@ -184,10 +199,14 @@ export async function queuedRows(mode: Mode) {
   });
   if (mode === "queue") {
     // Everything the daily and weekly runs cannot take.
-    const [rows, total] = await pick({ $nor: [DUPLICATE_ROWS, MODEL_ROWS].map((kind) => ({ ...kind, createdAt: { $gte: since("daily") } })) });
+    const [rows, total] = await pick({ ...NOT_FINDER, $nor: [DUPLICATE_ROWS, MODEL_ROWS].map((kind) => ({ ...kind, createdAt: { $gte: since("daily") } })) });
     return answer(rows.map(publicRow), { queue: total });
   }
-  const [[duplicates, duplicateTotal], [unread, unreadTotal]] = await Promise.all([pick(DUPLICATE_ROWS), pick(MODEL_ROWS)]);
+  if (mode === "confirm") {
+    const [rows, total] = await pick(STORED_PAIRS);
+    return answer(rows.map(publicRow), { storedPairs: total });
+  }
+  const [[duplicates, duplicateTotal], [unread, unreadTotal]] = await Promise.all([pick({ ...DUPLICATE_ROWS, ...NOT_FINDER }), pick(MODEL_ROWS)]);
   const half = cap / 2;
   const takeDuplicates = Math.min(duplicates.length, Math.max(half, cap - unread.length));
   const rows = [...duplicates.slice(0, takeDuplicates), ...unread.slice(0, cap - takeDuplicates)].map(publicRow);
