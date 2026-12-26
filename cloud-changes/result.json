@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-26T12:23:40.433Z",
+  "finishedAt": "2026-12-26T12:24:51.396Z",
   "activeBefore": 1269,
   "activeAfter": 1269,
   "errors": 0,
@@ -11,16 +11,8 @@
     "updated": [],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b25bec2b4d156070c99b79b",
-        "case": "same_event",
-        "record": "6b25bebcf56e3ef6075f5d0c"
-      }
-    ],
-    "left": [
-      "6b2512aeb4d156070c984cfa"
-    ]
+    "closed": [],
+    "left": []
   },
   "skipped": [
     {
