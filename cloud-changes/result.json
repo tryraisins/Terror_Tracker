@@ -1,0 +1,104 @@
+{
+  "mode": "apply",
+  "scan": "confirm",
+  "finishedAt": "2026-12-26T16:18:07.325Z",
+  "activeBefore": 1269,
+  "activeAfter": 1267,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [
+      {
+        "keep": "6b11f87cca70a03ba1e37794",
+        "absorbed": [
+          "6b29071032e11ac95374729c"
+        ]
+      },
+      {
+        "keep": "6b134994b3b9daf258112c99",
+        "absorbed": [
+          "6b13f375543e09032720b927"
+        ]
+      }
+    ],
+    "updated": [
+      "6b2b9b7af18f6aeacb318f91",
+      "6b2a626b16fd53cc9f235874",
+      "6b2edea1cd48d35ef1417de1",
+      "6b2a77661fd1e74b1f684fd6",
+      "6b29b329809f1a263c4f5a79",
+      "6b2f410ad3d014d1c4b2e4f3",
+      "6b2d8c20e955b9a397584466",
+      "6b2517058080db3a4454aa63",
+      "6b270fb156648ad7a48290a2",
+      "6b270fb156648ad7a48290a0",
+      "6b25bebdf56e3ef6075f5d0e",
+      "6b25bebcf56e3ef6075f5d0c",
+      "6b290ff85a8858a31e27f9f2",
+      "6b29b313809f1a263c4f5a64",
+      "6b29b311809f1a263c4f5a60",
+      "6b2a77b058d5b2f4750d0e34"
+    ],
+    "added": [],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2f4167d74e1ca3dd83e5fe",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4167d74e1ca3dd83e5fd",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5fa",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f7",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f6",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f4",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f3",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f2",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4166d74e1ca3dd83e5f0",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4165d74e1ca3dd83e5ee",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4165d74e1ca3dd83e5ed",
+        "case": "distinct_events"
+      }
+    ],
+    "left": [
+      "6b2f4166d74e1ca3dd83e5f1",
+      "6b2f4166d74e1ca3dd83e5ef"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b2ba26307f99c7b4ca59b06",
+      "reason": "the article at www.usnews.com does not name the record's settlement or LGA"
+    }
+  ],
+  "checked": 40,
+  "pairsQueued": 1
+}
