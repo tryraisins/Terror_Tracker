@@ -1,0 +1,384 @@
+{
+ "generatedAt": "2026-12-26T21:20:36Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Man killed in attack on APC office in Gulma, Argungu, Kebbi",
+    "description": "Suspected political thugs attacked an All Progressives Congress office in Gulma during African Democratic Congress campaign activity and a 32-year-old man was killed inside it. Police arrested the ADC senatorial candidate for Kebbi North and three others; these are allegations.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident occurred on December 24, when suspected political thugs allegedly attacked an APC office in Gulma",
+    "location": {
+     "state": "Kebbi",
+     "lga": "Argungu",
+     "town": "Gulma",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.premiumtimesng.com/news/headlines/934932-police-arrest-adc-senatorial-candidate-three-others-over-killing-at-apc-office-in-kebbi.html",
+      "title": "Police arrest ADC senatorial candidate, three others over killing at APC office in Kebbi",
+      "publisher": "Premium Times",
+      "publishedAt": "2026-12-26T13:00:00Z"
+     },
+     {
+      "url": "https://blueprint.ng/2027-elections-kebbi-raises-alarm-as-political-violence-leaves-apc-supporter-dead/",
+      "title": "2027 elections: Kebbi raises alarm as political violence leaves APC supporter dead",
+      "publisher": "Blueprint",
+      "publishedAt": "2026-12-26T16:18:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": [
+     "political violence"
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://www.premiumtimesng.com/news/headlines/934932-police-arrest-adc-senatorial-candidate-three-others-over-killing-at-apc-office-in-kebbi.html",
+     "quote": "The victim, Nasuru Saluhu, was killed on Thursday during an attack on the APC office in Gulma town, Argungu Local Government Area"
+    },
+    {
+     "url": "https://blueprint.ng/2027-elections-kebbi-raises-alarm-as-political-violence-leaves-apc-supporter-dead/",
+     "quote": "The incident occurred on December 24, when suspected political thugs allegedly attacked an APC office in Gulma"
+    }
+   ],
+   "distinctFrom": []
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2a77661fd1e74b1f684fd6",
+   "reason": "The four abducted girls were reported rescued on 26 December",
+   "set": {
+    "description": "Gunmen invaded a family residence in Crusher community, Kogi State, on Sunday 20 December, abducted four girls and demanded N150 million. TVC News reported on 26 December that soldiers, police and the DSS had rescued the four."
+   },
+   "addSources": [
+    {
+     "url": "https://www.tvcnews.tv/breaking-security-operatives-rescue-four-kidnapped-girls-in-kogi/",
+     "title": "Security Operatives Rescue Four Kidnapped Girls In Kogi",
+     "publisher": "TVC News",
+     "publishedAt": "2026-12-26T18:42:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://www.tvcnews.tv/breaking-security-operatives-rescue-four-kidnapped-girls-in-kogi/",
+     "quote": "has led to the rescue of four girls abducted by suspected bandits in Crusher community, Lokoja Local Government Area of Kogi State."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b27e280b4d156070c9d4c27",
+   "case": "same_event",
+   "record": "6b1a8a4b5dfed1796cfd5340",
+   "note": "Same attack on the PDP candidate convoy in Kafin Madaki.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/bauchi-six-injured-vehicles-vandalised-as-hoodlums-attack-pdp-campaign-convoy",
+     "quote": "Six people were injured, and several vehicles vandalised following an attack involving the campaign convoy of the Peoples Democratic Party (PDP) governorship candidate in Bauchi State, Malam Usman Adamu Ahmed Suphi, in Kafin Madaki, Ganjuwa Local Government Area, on Wednesday."
+    }
+   ]
+  },
+  {
+   "row": "6b27e27fb4d156070c9d4c26",
+   "case": "same_event",
+   "record": "6b17e7a7b0e819c281419015",
+   "note": "Same 7 December IED on the Damboa-Maiduguri road.",
+   "quotes": [
+    {
+     "url": "https://nigeriainfo.fm/news/national/six-women-killed-four-injured-in-borno-ied-explosion",
+     "quote": "At least six women have been killed and four others injured after their vehicle ran over an improvised explosive device (IED) planted by suspected terrorists along the Damboa-Maiduguri highway in Borno State."
+    }
+   ]
+  },
+  {
+   "row": "6b27e27fb4d156070c9d4c25",
+   "case": "same_event",
+   "record": "6b1fd021851c7ec19f00f42f",
+   "note": "Same stabbing of journalist Amadin Uyi.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
+     "quote": "on Friday night, December 11, 2026, along Power House Road, Asokoro"
+    }
+   ]
+  },
+  {
+   "row": "6b27df9cb4d156070c9d4726",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Same early-December Barkin Ladi attacks; updated toll from the youth association.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/plateau-attacks-nine-members-of-one-family-killed-as-death-toll-hits-98",
+     "quote": "The death toll from three days of coordinated attacks on communities in Barkin Ladi Local Government Area of Plateau State has risen to 98"
+    }
+   ]
+  },
+  {
+   "row": "6b27df96b4d156070c9d471f",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reaction to the same Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/plateau-attacks-peter-obi-suspends-political-engagements",
+     "quote": "He said more than 80 people, including security personnel, had lost their lives in recent attacks on communities in Barkin Ladi Local Government Area of Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b27df94b4d156070c9d4718",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reaction to the same Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/politics/article/obi-halts-campaign-engagements-to-mourn-80-killed-in-plateau-attacks",
+     "quote": "where over 80 people, including members of our security agency, have lost their lives"
+    }
+   ]
+  },
+  {
+   "row": "6b27df91b4d156070c9d4715",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Government reaction to the same Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/06/plateau-attacks-tinubu-has-ordered-investigation-arrest-of-sponsors-says-shettima",
+     "quote": "in the Gashish community of Barkin Ladi Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b27bed0b4d156070c9d1d1f",
+   "case": "same_event",
+   "record": "6b231ca34c9f17d5c50ecfec",
+   "note": "Same Mount Zion Hospital attack in Aukpa Adoka.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/gunmen-storm-benue-hospital-kill-founder-injure-patients",
+     "quote": "Gunmen have invaded Mount Zion Hospital in Aukpa Adoka, Otukpo Local Government Area of Benue State"
+    }
+   ]
+  },
+  {
+   "row": "6b27b837b4d156070c9d1110",
+   "case": "same_event",
+   "record": "6b231ca34c9f17d5c50ecfec",
+   "note": "Same doctor killed at Mount Zion Hospital.",
+   "quotes": [
+    {
+     "url": "https://dailyasset.ng/unknown-gunmen-kill-chief-medical-director-in-benue",
+     "quote": "assassinated Dr Edache Ochola, the Medical Director and Chief Executive Officer of Mount Zion Hospital"
+    }
+   ]
+  },
+  {
+   "row": "6b27b837b4d156070c9d110e",
+   "case": "same_event",
+   "record": "6b231ca34c9f17d5c50ecfec",
+   "note": "Same Mount Zion Hospital attack.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/just-in-gunmen-storm-benue-hospital-kill-doctor-injure-4-90798524",
+     "quote": "Gunmen have killed a medical doctor, Dr Edache Ochola, and injured four other persons"
+    }
+   ]
+  },
+  {
+   "row": "6b271695b4d156070c9c1e7c",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Same 13 December Sekona-Moro bus ambush; the record already cites this report.",
+   "quotes": [
+    {
+     "url": "https://beloud.com/news/152282570",
+     "quote": "Several people have been kidnapped after an 18-seater commercial bus was ambushed in Osun on Sunday."
+    }
+   ]
+  },
+  {
+   "row": "6b271694b4d156070c9c1e7b",
+   "case": "same_event",
+   "record": "6b231cb24c9f17d5c50ed002",
+   "note": "Kiyawa Quarters rescue is this record; the Seibore attack in the same statement is recorded separately.",
+   "quotes": [
+    {
+     "url": "https://saharareporters.com/2026/12/16/one-killed-nigerian-troops-rescue-18-kidnap-victims-zamfara",
+     "quote": "also led to the rescue of six abducted residents from Seibore Village and 12 others from Kiyawa Quarters"
+    }
+   ]
+  },
+  {
+   "row": "6b271694b4d156070c9c1e78",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Same 13 December Sekona-Moro bus attack; the record already cites this report.",
+   "quotes": [
+    {
+     "url": "https://chronicle.ng/gunmen-abduct-kill-osun-bus-attack",
+     "quote": "Gunmen have attacked an 18-seater bus travelling between Sekona and Moro in Osun State"
+    }
+   ]
+  },
+  {
+   "row": "6b271519b4d156070c9c1b38",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Curfew announced over the same Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news/article/plateau-restricts-motorcycle-movement-after-5pm-over-fresh-attacks",
+     "quote": "following fresh attacks on communities in Barkin-Ladi Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c1b4d156070ca1c40c",
+   "case": "same_event",
+   "record": "6b2a77b058d5b2f4750d0e34",
+   "note": "Same 19 December Amuwo-Odofin rally shooting.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/ndc-alleges-attacks-on-members-in-lagos-demands-probe",
+     "quote": "Salako alleged that six persons sustained serious gunshot injuries when suspected political thugs attacked participants at 41 Road, near the local council secretariat, during a procession organised by the party."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c1b4d156070ca1c409",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo firewood ambush.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/bandits-kill-over-30-villagers-in-zamfara",
+     "quote": "Over 30 people have been reportedly killed by bandits in Kuncin Kalgo village"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c1b4d156070ca1c408",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same Ilu-Abo abduction.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/widow-two-family-members-kidnapped-in-ondo",
+     "quote": "A widow and two young members of her family have been kidnapped by suspected gunmen in Ilu-Abo, Akure North Local Government Area of Ondo State."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c0b4d156070ca1c401",
+   "case": "same_event",
+   "record": "6b2666c5f442943694dfdd0d",
+   "note": "Same 15 December Emu-Ebendo/Obodougwa violence.",
+   "quotes": [
+    {
+     "url": "https://tvcnews.tv/two-killed-houses-and-vehicles-burnt-in-renewed-delta-community-clashes",
+     "quote": "The violence occurred on Tuesday, December 15, 2026"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c0b4d156070ca1c400",
+   "case": "same_event",
+   "record": "6b2666c5f442943694dfdd0d",
+   "note": "Same 15 December Emu-Ebendo/Obodougwa clash.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/two-killed-houses-and-vehicles-burnt-as-emu-ebendo-obodougwa-clash-resumes-in-delta",
+     "quote": "The clash, which broke out on Tuesday, 15 December 2026"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03bfb4d156070ca1c3f9",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Tsafe ambush; the Niger abduction in the report is also recorded.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/22/gunmen-kill-24-abduct-more-than-40-in-fresh-attacks-across-northern-nigeria",
+     "quote": "armed men killed 24 villagers and injured 11 others while they were gathering firewood"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b27df99b4d156070c9d4723",
+  "6b27bd8cb4d156070c9d1a57",
+  "6b27bd84b4d156070c9d1a4c",
+  "6b27bd6cb4d156070c9d1a1e",
+  "6b27b837b4d156070c9d110f",
+  "6b2714c6b4d156070c9c1ade",
+  "6b2bacecf3ba20149647976e",
+  "6b2b03c2b4d156070ca1c411",
+  "6b2b03c2b4d156070ca1c40f",
+  "6b2b03c1b4d156070ca1c40d",
+  "6b2b03c1b4d156070ca1c40a",
+  "6b2b03c1b4d156070ca1c407",
+  "6b2b03bfb4d156070ca1c3fd",
+  "6b2b03bfb4d156070ca1c3fc",
+  "6b2b03bfb4d156070ca1c3fb",
+  "6b2b03beb4d156070ca1c3f6",
+  "6b2b03beb4d156070ca1c3f5",
+  "6b2b03bdb4d156070ca1c3f3",
+  "6b2b03bdb4d156070ca1c3ee",
+  "6b2b03bcb4d156070ca1c3ec"
+ ]
+}
