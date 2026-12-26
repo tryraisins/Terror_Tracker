@@ -1,0 +1,148 @@
+{
+  "mode": "apply",
+  "scan": "daily",
+  "finishedAt": "2026-12-26T21:22:53.557Z",
+  "activeBefore": 1267,
+  "activeAfter": 1268,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b2a77661fd1e74b1f684fd6"
+    ],
+    "added": [
+      {
+        "id": "6b302feb2ed0d5f4cee2ccfb",
+        "title": "Man killed in attack on APC office in Gulma, Argungu, Kebbi"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b27e280b4d156070c9d4c27",
+        "case": "same_event",
+        "record": "6b1a8a4b5dfed1796cfd5340"
+      },
+      {
+        "row": "6b27e27fb4d156070c9d4c26",
+        "case": "same_event",
+        "record": "6b17e7a7b0e819c281419015"
+      },
+      {
+        "row": "6b27e27fb4d156070c9d4c25",
+        "case": "same_event",
+        "record": "6b1fd021851c7ec19f00f42f"
+      },
+      {
+        "row": "6b27df9cb4d156070c9d4726",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b27df96b4d156070c9d471f",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b27df94b4d156070c9d4718",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b27df91b4d156070c9d4715",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b27bed0b4d156070c9d1d1f",
+        "case": "same_event",
+        "record": "6b231ca34c9f17d5c50ecfec"
+      },
+      {
+        "row": "6b27b837b4d156070c9d1110",
+        "case": "same_event",
+        "record": "6b231ca34c9f17d5c50ecfec"
+      },
+      {
+        "row": "6b27b837b4d156070c9d110e",
+        "case": "same_event",
+        "record": "6b231ca34c9f17d5c50ecfec"
+      },
+      {
+        "row": "6b271695b4d156070c9c1e7c",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b271694b4d156070c9c1e7b",
+        "case": "same_event",
+        "record": "6b231cb24c9f17d5c50ed002"
+      },
+      {
+        "row": "6b271694b4d156070c9c1e78",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b271519b4d156070c9c1b38",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b2b03c1b4d156070ca1c40c",
+        "case": "same_event",
+        "record": "6b2a77b058d5b2f4750d0e34"
+      },
+      {
+        "row": "6b2b03c1b4d156070ca1c409",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2b03c1b4d156070ca1c408",
+        "case": "same_event",
+        "record": "6b2a626b16fd53cc9f235874"
+      },
+      {
+        "row": "6b2b03c0b4d156070ca1c401",
+        "case": "same_event",
+        "record": "6b2666c5f442943694dfdd0d"
+      },
+      {
+        "row": "6b2b03c0b4d156070ca1c400",
+        "case": "same_event",
+        "record": "6b2666c5f442943694dfdd0d"
+      },
+      {
+        "row": "6b2b03bfb4d156070ca1c3f9",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      }
+    ],
+    "left": [
+      "6b27df99b4d156070c9d4723",
+      "6b27bd8cb4d156070c9d1a57",
+      "6b27bd84b4d156070c9d1a4c",
+      "6b27bd6cb4d156070c9d1a1e",
+      "6b27b837b4d156070c9d110f",
+      "6b2714c6b4d156070c9c1ade",
+      "6b2bacecf3ba20149647976e",
+      "6b2b03c2b4d156070ca1c411",
+      "6b2b03c2b4d156070ca1c40f",
+      "6b2b03c1b4d156070ca1c40d",
+      "6b2b03c1b4d156070ca1c40a",
+      "6b2b03c1b4d156070ca1c407",
+      "6b2b03bfb4d156070ca1c3fd",
+      "6b2b03bfb4d156070ca1c3fc",
+      "6b2b03bfb4d156070ca1c3fb",
+      "6b2b03beb4d156070ca1c3f6",
+      "6b2b03beb4d156070ca1c3f5",
+      "6b2b03bdb4d156070ca1c3f3",
+      "6b2b03bdb4d156070ca1c3ee",
+      "6b2b03bcb4d156070ca1c3ec"
+    ]
+  },
+  "skipped": [],
+  "pairsQueued": 0
+}
