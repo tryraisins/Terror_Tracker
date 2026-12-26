@@ -1,0 +1,547 @@
+{
+ "generatedAt": "2026-12-26T04:21:30Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "One killed, six girls abducted and rescued in Crusher community, Lokoja",
+    "description": "Suspected kidnappers attacked Crusher community in Lokoja Local Government Area and seized six girls aged 10 to 18. Forest security operatives pursued them and rescued the girls; one victim, Sunday Godwin, died.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The rescue operation took place in the early hours of Thursday after residents raised the alarm over an attack by suspected kidnappers in the community.",
+    "location": {
+     "state": "Kogi",
+     "lga": "Lokoja",
+     "town": "Crusher",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": 6,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/one-dead-as-hunters-rescue-six-abducted-girls-in-lokoja/",
+      "title": "One dead as hunters rescue six abducted girls in Lokoja",
+      "publisher": "Nigerian Tribune",
+      "publishedAt": "2026-12-25T08:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/one-dead-as-hunters-rescue-six-abducted-girls-in-lokoja/",
+     "quote": "The rescue operation took place in the early hours of Thursday after residents raised the alarm over an attack by suspected kidnappers in the community."
+    },
+    {
+     "url": "https://tribuneonlineng.com/one-dead-as-hunters-rescue-six-abducted-girls-in-lokoja/",
+     "quote": "However, one victim, identified as Sunday Godwin, died in the incident."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Armed men seize 25 commuters at Tungan Baure, Rijau; troops free them",
+    "description": "Armed men attacked commuters travelling from Bena in Kebbi State at Tungan Baure in Rijau Local Government Area. The army says troops intervened, rescued 25 kidnapped victims and recovered their cattle.",
+    "date": "2026-12-20",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The operations, conducted on December 20 and 23, 2026",
+    "location": {
+     "state": "Niger",
+     "lga": "Rijau",
+     "town": "Tungan Baure",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 25,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/insecurity-troops-kill-four-terrorists-rescue-25-kidnap-victims-in-niger/",
+      "title": "Insecurity: Troops kill four terrorists, rescue 25 kidnap victims in Niger",
+      "publisher": "Nigerian Tribune",
+      "publishedAt": "2026-12-25T17:00:00Z"
+     },
+     {
+      "url": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
+      "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger",
+      "publisher": "Premium Times",
+      "publishedAt": "2026-12-25T15:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/insecurity-troops-kill-four-terrorists-rescue-25-kidnap-victims-in-niger/",
+     "quote": "similarly, on December 20, troops, acting on credible intelligence about the movement of terrorists from Makuku town in Sakaba Local Government Area of Kebbi State towards Kawo village"
+    },
+    {
+     "url": "https://www.premiumtimesng.com/news/top-news/934770-troops-kill-four-terrorists-rescue-25-kidnapped-victims-in-niger.html",
+     "quote": "The army said the troops were ambushed while advancing but repelled the attack before confronting another terrorist assault on commuters travelling from Bena in Kebbi State to Oyo at Tungan Baure in Rijau."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen abduct 12 passengers of Gboko-bound bus before Otukpo, Benue",
+    "description": "Armed men intercepted a bus carrying oil palm company workers from Edo State to Gboko before Otukpo. Women with children and frail-looking men were released; the captors demanded ransom for 12 others.",
+    "date": "2026-12-19",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident happened Saturday night",
+    "location": {
+     "state": "Benue",
+     "lga": "Unknown",
+     "town": "Unknown",
+     "precision": "approximate_state",
+     "notes": "Bus intercepted before Otukpo; the exact spot and LGA are not reported."
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 12,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://nationalaccordnewspaper.com/kidnappers-of-12-passengers-in-benue-demand-%E2%82%A620m-ransom-to-flex-christmas/",
+      "title": "Kidnappers of 12 passengers in Benue demand N20m ransom to 'flex' Christmas",
+      "publisher": "National Accord",
+      "publishedAt": "2026-12-24T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://nationalaccordnewspaper.com/kidnappers-of-12-passengers-in-benue-demand-%E2%82%A620m-ransom-to-flex-christmas/",
+     "quote": "Kidnappers who abducted 12 passengers travelling from Okomu, Edo State to Gboko, Benue State, have demanded"
+    },
+    {
+     "url": "https://nationalaccordnewspaper.com/kidnappers-of-12-passengers-in-benue-demand-%E2%82%A620m-ransom-to-flex-christmas/",
+     "quote": "The kidnappers reportedly began ransom negotiations on Tuesday, about four days after the abduction"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Security forces foil attack along Gindiri axis of Mangu, Plateau",
+    "description": "Governor Mutfwang said security operatives foiled an attempted attack along the Gindiri axis of Mangu Local Government Area on the night of 24 December. One of the attackers was killed.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "a bandit was killed when security operatives foiled an attempted attack along the Gindiri axis of Mangu Local Government Area on Thursday night.",
+    "location": {
+     "state": "Plateau",
+     "lga": "Mangu",
+     "town": "Gindiri",
+     "precision": "surrounding_area",
+     "notes": "Reported as along the Gindiri axis."
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.vanguardngr.com/2026/12/one-bandit-killed-as-troops-foil-fresh-attack-in-plateau-mutfwang/",
+      "title": "One bandit killed as troops foil fresh attack in Plateau - Mutfwang",
+      "publisher": "Vanguard",
+      "publishedAt": "2026-12-25T20:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.vanguardngr.com/2026/12/one-bandit-killed-as-troops-foil-fresh-attack-in-plateau-mutfwang/",
+     "quote": "a bandit was killed when security operatives foiled an attempted attack along the Gindiri axis of Mangu Local Government Area on Thursday night."
+    }
+   ]
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2a77651fd1e74b1f684fd4",
+   "reason": "Add a second report of the Fann District night attack",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://thesun.ng/plateau-despite-heavy-security-presence-gunmen-kill-six-in-fresh-attack-in-barkin-ladi",
+     "title": "Plateau: Despite heavy security presence, gunmen kill six in fresh attack in Barkin Ladi",
+     "publisher": "The Sun",
+     "publishedAt": "2026-12-22T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://thesun.ng/plateau-despite-heavy-security-presence-gunmen-kill-six-in-fresh-attack-in-barkin-ladi",
+     "quote": "gunmen have killed another six persons in a fresh late-night attack on Fann District of the same local council"
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b27e283b4d156070c9d4c3f",
+   "case": "same_event",
+   "record": "6b23c54a660adf7425cc6791",
+   "note": "Same Mama community attack of 11 December that killed the Anglican priest and five residents.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/regional/north-central/932890-anglican-priest-five-people-die-in-nasarawa-attack-governor-suspends-campaign.html",
+     "quote": "were killed when gunmen attacked the community on Friday, 11 December."
+    }
+   ]
+  },
+  {
+   "row": "6b27e283b4d156070c9d4c3e",
+   "case": "same_event",
+   "record": "6b23c54a660adf7425cc6791",
+   "note": "Same Mama community attack of 11 December that killed the Anglican priest and five residents.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747072-gunmen-kill-anglican-priest-nasarawa-community",
+     "quote": "were reportedly killed when gunmen attacked the community on Friday, December 11, 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b27e283b4d156070c9d4c3c",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://thenightly.com.au/world/gunmen-in-nigeria-kidnap-25-students-kill-teacher-c-23278025",
+     "quote": "Kogi police command on Wednesday said the students were kidnapped on Tuesday from Ogga community in Yagba West district"
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c32",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://penagencynews.com/gunmen-kill-teacher-abduct-students-at-kogi-school-in-yagba-west",
+     "quote": "The attack happened at about 1pm on Tuesday, 8 December 2026, while classes were in session"
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c31",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://timeslive.co.za/news/africa/2026-12-09-tragic-and-unacceptable-nigeria-gunmen-abduct-more-students-and-kill-teacher",
+     "quote": "Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school in Nigeria’s central Kogi state"
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c30",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/police-confirm-19-students-abducted-from-kogi-school-attack",
+     "quote": "has confirmed the abduction of 19 students following an attack on Agunbelewo Secondary School, Ogga, in Yagba West Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c2f",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612100170.html",
+     "quote": "The Kogi State Police Command has confirmed that 25 students were abducted during Tuesday's attack on Agunbelewo Secondary School in Ogga"
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c2e",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://trtafrika.com/english/article/026ff90f23e6",
+     "quote": "Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school in Nigeria's central Kogi state"
+    }
+   ]
+  },
+  {
+   "row": "6b2baa48f3ba20149647930a",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://malaysia.news.yahoo.com/gunmen-kidnap-students-kill-teacher-130714098.html",
+     "quote": "Gunmen abducted at least 25 students and ‌killed a teacher in an attack on two ‌schools"
+    }
+   ]
+  },
+  {
+   "row": "6b2baa46f3ba201496479309",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December attack on the school in Ogga, Yagba West, with a teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+     "quote": "Several other teachers were wounded in Tuesday’s raid on Ogga-Ogbom Grammar School in the town of Ogga"
+    }
+   ]
+  },
+  {
+   "row": "6b27e282b4d156070c9d4c39",
+   "case": "same_event",
+   "record": "6b188f83cdf8d03dcc4a1742",
+   "note": "Same 8 December attack on the NDC senatorial candidate's campaign at Ndiagu Amagu, Ikwo.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/news/top-news/931046-2027-gunmen-attack-ndc-senatorial-candidate-in-ebonyi.html",
+     "quote": "The incident occurred on Tuesday afternoon at Ndiagu Amagu in Ikwo Local Government Area of Ebonyi State."
+    }
+   ]
+  },
+  {
+   "row": "6b27e282b4d156070c9d4c37",
+   "case": "same_event",
+   "record": "6b1c840ad6b3b61e1502b61c",
+   "note": "Same Garin-Alkali attack of 10 December that killed four Customs officers.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/11/suspected-boko-haram-insurgents-attack-police-customs-facilities-in-yobe-kill-four-officers",
+     "quote": "Suspected Boko Haram insurgents have attacked a divisional police headquarters and a Nigeria Customs Service base in Garin-Alkali, Bursari"
+    }
+   ]
+  },
+  {
+   "row": "6b27e282b4d156070c9d4c35",
+   "case": "same_event",
+   "record": "6b1c840ad6b3b61e1502b61c",
+   "note": "Same Garin-Alkali attack of 10 December that killed four Customs officers.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1746275-yobe-attack-customs-officers-killed-suspected-boko-haram-fighters-burn-police-vehicles",
+     "quote": "Suspected Boko Haram insurgents killed four Nigeria Customs Service (NCS) personnel and burnt three police patrol vehicles"
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c34",
+   "case": "same_event",
+   "record": "6b1c840ad6b3b61e1502b61c",
+   "note": "Same Garin-Alkali attack of 10 December that killed four Customs officers.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/yobe-cp-visits-police-station-attacked-by-boko-haram",
+     "quote": "The attack occurred at about 9:30 pm on December 10, when armed men suspected to be members of Boko Haram stormed Garin-Alkali town"
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c33",
+   "case": "same_event",
+   "record": "6b1c8408d6b3b61e1502b612",
+   "note": "Same 10 December killing of five APC supporters travelling in Birnin Magaji.",
+   "quotes": [
+    {
+     "url": "https://arise.tv/bandits-kill-five-apc-supporters-in-zamfara-after-they-lose-their-way-to-political-gathering",
+     "quote": "The incident occurred on December 10, 2026, when the victims were travelling from Gusau, the state capital, towards Birnin Magaji"
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c2b",
+   "case": "same_event",
+   "record": "6b15ecf6b40e6ebd65e0235f",
+   "note": "Same Anguwan Alkali, Chikun night raid: six abducted and one shot.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/breaking-bandits-abduct-6-injure-1-in-fresh-kaduna-attack",
+     "quote": "Bandits have abducted six people and injured another in an attack on Anguwan Alkali"
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c2a",
+   "case": "same_event",
+   "record": "6b15ecf6b40e6ebd65e0235f",
+   "note": "Same Anguwan Alkali, Chikun night raid: six abducted and one shot.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/six-abducted-and-one-injured-in-nigeria-s-kaduna-state",
+     "quote": "Six people were abducted and one resident was shot and injured during a night-time attack in Anguwan Alkali, Kaduna State."
+    }
+   ]
+  },
+  {
+   "row": "6b2bacecf3ba20149647976e",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Same Jama'ar Iya, Lere raid: two killed including the cleric, more than 20 abducted.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community"
+    }
+   ]
+  },
+  {
+   "row": "6b2b0bc4b4d156070ca1cdee",
+   "case": "same_event",
+   "record": "6b2ba26507f99c7b4ca59b0b",
+   "note": "Same 22 December attack on the Zangula-Kilba Junction base in Gombi.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/insecurity-troops-kill-14-terrorists-in-adamawa",
+     "quote": "The terrorists were neutralised on Tuesday, December 22, 2026, after attacking troops of Sector 4"
+    }
+   ]
+  },
+  {
+   "row": "6b2b0bbeb4d156070ca1cdde",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo firewood ambush in Tsafe.",
+   "quotes": [
+    {
+     "url": "https://globeverge.com/world/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria-p305rg",
+     "quote": "Gunmen killed at least 24 people in an ambush in Nigeria's northwestern Zamfara state"
+    }
+   ]
+  },
+  {
+   "row": "6b2b0bb6b4d156070ca1cdd4",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same 21 December abduction of a woman, her son and another resident at Ilu-Abo.",
+   "quotes": [
+    {
+     "url": "https://freedomonline.com.ng/months-after-husbands-killing-woman-son-abducted",
+     "quote": "Gunmen have kidnapped a mother, her son and one other in Ilu-Abo, Akure North Local Government Area of Ondo State"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c3b4d156070ca1c412",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same 21 December abduction of a woman, her son and another resident at Ilu-Abo.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/gunmen-kidnap-woman-son-one-other-in-ondo-community",
+     "quote": "Gunmen have abducted a woman, her son and another resident during an attack on their residence at Ilu-Abo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b0bb0b4d156070ca1cdc4",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Reports the Kuncin Kalgo ambush (this record) and the Dogo Danga abductions, both already recorded.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/24-killed-40-abducted-as-gunmen-sack-zamfara-niger-communities",
+     "quote": "In Zamfara State, gunmen riding motorcycles reportedly killed 24 villagers and injured 11 others while they were gathering firewood"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03c4b4d156070ca1c418",
+   "case": "same_event",
+   "record": "6b2b9b77f18f6aeacb318f8a",
+   "note": "Same 22 December clash between political thugs and vigilantes in Kagara, Rafi.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/four-dead-as-political-thugs-vigilantes-clash-in-niger",
+     "quote": "On 22/12/2026, at about 1pm, during a political rally in Kagara"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b27e282b4d156070c9d4c3b",
+  "6b27e282b4d156070c9d4c38",
+  "6b27e280b4d156070c9d4c2d",
+  "6b27e280b4d156070c9d4c2c",
+  "6b27e280b4d156070c9d4c28",
+  "6b2baa5ff3ba201496479320",
+  "6b2baa36f3ba2014964792f8",
+  "6b2b0bc3b4d156070ca1cdeb",
+  "6b2b0bc3b4d156070ca1cdea",
+  "6b2b0bc3b4d156070ca1cde9",
+  "6b2b0bbbb4d156070ca1cdd8",
+  "6b2b0bb7b4d156070ca1cdd5",
+  "6b2b0bb3b4d156070ca1cdcb",
+  "6b2b090cb4d156070ca1c99f",
+  "6b2b0909b4d156070ca1c999",
+  "6b2b03c4b4d156070ca1c416"
+ ]
+}
