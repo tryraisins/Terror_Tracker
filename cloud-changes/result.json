@@ -1,215 +1,25 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-26T12:22:18.862Z",
-  "activeBefore": 1268,
+  "finishedAt": "2026-12-26T12:23:40.433Z",
+  "activeBefore": 1269,
   "activeAfter": 1269,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b1f28af0082fb45967688d7",
-      "6b1dd6b0243cf34199e5f1a2",
-      "6b188f7acdf8d03dcc4a170b",
-      "6b15ed02b40e6ebd65e02370",
-      "6b15ecf8b40e6ebd65e02364",
-      "6b1696f4071c85699b7e185e",
-      "6b1c8408d6b3b61e1502b612"
-    ],
-    "added": [
-      {
-        "id": "6b2fb10213148171ffbff7db",
-        "title": "Attack on PDP supporters in Ilemona, Kwara, leaves several injured and two abducted"
-      }
-    ],
+    "updated": [],
+    "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b25becbb4d156070c99b7bf",
-        "case": "promoted",
-        "record": "6b2fb10213148171ffbff7db"
-      },
-      {
-        "row": "6b25beccb4d156070c99b7c6",
-        "case": "same_event",
-        "record": "6b246e1e5f1a11f98dbe4d88"
-      },
-      {
-        "row": "6b246e2cb4d156070c970150",
-        "case": "same_event",
-        "record": "6b246e1e5f1a11f98dbe4d88"
-      },
-      {
-        "row": "6b25beccb4d156070c99b7c5",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b25beccb4d156070c99b7c3",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b25bec7b4d156070c99b7ab",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b251723b4d156070c9857fe",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b25bec7b4d156070c99b7aa",
-        "case": "same_event",
-        "record": "6b231c974c9f17d5c50ecfb0"
-      },
-      {
-        "row": "6b25bec6b4d156070c99b7a8",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b25171fb4d156070c9857e7",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b25171eb4d156070c9857e3",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b246e26b4d156070c970131",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b25bec2b4d156070c99b79d",
+        "row": "6b25bec2b4d156070c99b79b",
         "case": "same_event",
         "record": "6b25bebcf56e3ef6075f5d0c"
-      },
-      {
-        "row": "6b25bec2b4d156070c99b798",
-        "case": "same_event",
-        "record": "6b23c54a660adf7425cc6791"
-      },
-      {
-        "row": "6b251729b4d156070c985825",
-        "case": "same_event",
-        "record": "6b2517058080db3a4454aa63"
-      },
-      {
-        "row": "6b251729b4d156070c985821",
-        "case": "same_event",
-        "record": "6b2517188080db3a4454aa8d"
-      },
-      {
-        "row": "6b25171ab4d156070c9857d3",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b251297b4d156070c984ccc",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b251271b4d156070c984c3c",
-        "case": "same_event",
-        "record": "6b15449c107cc9ca83322952"
-      },
-      {
-        "row": "6b25171bb4d156070c9857d5",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b246e2cb4d156070c97014e",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b246e2eb4d156070c97015e",
-        "case": "same_event",
-        "record": "6b231c974c9f17d5c50ecfb0"
-      },
-      {
-        "row": "6b25becbb4d156070c99b7c0",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b251729b4d156070c98582c",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b251719b4d156070c9857cc",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b246e2cb4d156070c970155",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b246e2cb4d156070c970151",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b25171eb4d156070c9857e2",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b25171eb4d156070c9857e1",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b25171eb4d156070c9857e0",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b25171db4d156070c9857de",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b246e26b4d156070c970135",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b246e26b4d156070c970134",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b246e26b4d156070c970133",
-        "case": "not_incident"
       }
     ],
     "left": [
-      "6b25becbb4d156070c99b7be",
-      "6b251726b4d156070c985809",
-      "6b25bec5b4d156070c99b7a5",
-      "6b246e2db4d156070c97015b",
-      "6b246e2fb4d156070c970164",
-      "6b246e2db4d156070c970159",
-      "6b246e2db4d156070c970157",
-      "6b25bec2b4d156070c99b79a",
-      "6b251722b4d156070c9857fc",
-      "6b251722b4d156070c9857f7",
-      "6b251729b4d156070c985823",
-      "6b251721b4d156070c9857f3",
-      "6b251728b4d156070c98581e",
-      "6b251728b4d156070c98581d",
-      "6b251728b4d156070c985818",
-      "6b251727b4d156070c985812",
-      "6b251719b4d156070c9857cd",
-      "6b2512dcb4d156070c984d42",
-      "6b2512acb4d156070c984cf8",
-      "6b25129eb4d156070c984ce4",
-      "6b25129cb4d156070c984ce3",
-      "6b246e2db4d156070c970156",
-      "6b246e2bb4d156070c97014a",
-      "6b246e28b4d156070c97013c",
-      "6b246e28b4d156070c97013a"
+      "6b2512aeb4d156070c984cfa"
     ]
   },
   "skipped": [
@@ -219,30 +29,19 @@
       "reason": "quotes could not be verified in the cited sources: the quote is not in the text of theeagleonline.com.ng"
     },
     {
-      "op": "add",
-      "title": "Boy and motorcyclist shot dead as violence breaks out at APC rally in Hotoro Maradun, Kano",
-      "row": "6b2512aeb4d156070c984cfa",
-      "reason": "outside scope: no organized armed/security-incident context"
-    },
-    {
-      "op": "close",
-      "row": "6b25bec2b4d156070c99b79b",
-      "reason": "no quote could be verified in the row's own article: the quote is not in the text of theeagleonline.com.ng"
-    },
-    {
       "op": "close",
       "row": "6b246e2bb4d156070c97014c",
       "reason": "no quote could be verified in the row's own article: the quote is not in the text of crispng.com"
     }
   ],
   "swept": {
-    "scanned": 1283,
-    "capturedSources": 50,
+    "scanned": 1228,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
     "lateReportsRequeued": 0,
-    "lateReportsDismissed": 4
+    "lateReportsDismissed": 0
   },
   "pairsQueued": 0
 }
