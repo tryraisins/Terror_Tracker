@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:22:51.443Z",
+ "generatedAt": "2026-12-26T12:24:08.504Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
@@ -18,7 +18,7 @@
    "quotes": [
     {
      "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "quote": "killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law"
+     "quote": "The two victims were buried in the community on Friday, a day after the attack."
     }
    ]
   }
@@ -27,30 +27,16 @@
  "delete": [],
  "reviews": [
   {
-   "row": "6b25bec2b4d156070c99b79b",
-   "case": "same_event",
-   "record": "6b25bebcf56e3ef6075f5d0c",
-   "note": "Same Bokkos road ambushes of 18 December, recorded as Horop and Kaban.",
-   "quotes": [
-    {
-     "url": "https://theeagleonline.com.ng/gunmen-kill-five-in-fresh-ambushes-on-plateau-communities",
-     "quote": "along the Horop and Kaban roads. It happened barely two weeks after more than 100 persons were killed"
-    }
-   ]
-  },
-  {
    "row": "6b246e2bb4d156070c97014c",
    "case": "not_incident",
    "note": "Retrospective list of past 2026 attacks, not a new report.",
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "The Policy and Legal Advocacy Centre documented 1,666 incidents, 3,747 deaths and 3,380 abductions"
+     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
     }
    ]
   }
  ],
- "leave": [
-  "6b2512aeb4d156070c984cfa"
- ]
+ "leave": []
 }
