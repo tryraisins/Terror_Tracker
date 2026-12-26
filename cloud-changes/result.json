@@ -1,177 +1,28 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-26T04:24:07.546Z",
-  "activeBefore": 1264,
+  "finishedAt": "2026-12-26T04:25:31.002Z",
+  "activeBefore": 1268,
   "activeAfter": 1268,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b2a77651fd1e74b1f684fd4"
-    ],
-    "added": [
-      {
-        "id": "6b2f4108d3d014d1c4b2e4ee",
-        "title": "One killed, six girls abducted and rescued in Crusher community, Lokoja"
-      },
-      {
-        "id": "6b2f410ad3d014d1c4b2e4f3",
-        "title": "Armed men seize 25 commuters at Tungan Baure, Rijau; troops free them"
-      },
-      {
-        "id": "6b2f410bd3d014d1c4b2e4f8",
-        "title": "Gunmen abduct 12 passengers of Gboko-bound bus before Otukpo, Benue"
-      },
-      {
-        "id": "6b2f410bd3d014d1c4b2e4fc",
-        "title": "Security forces foil attack along Gindiri axis of Mangu, Plateau"
-      }
-    ],
+    "updated": [],
+    "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b27e283b4d156070c9d4c3f",
-        "case": "same_event",
-        "record": "6b23c54a660adf7425cc6791"
-      },
-      {
-        "row": "6b27e283b4d156070c9d4c3e",
-        "case": "same_event",
-        "record": "6b23c54a660adf7425cc6791"
-      },
-      {
-        "row": "6b27e283b4d156070c9d4c3c",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b27e281b4d156070c9d4c31",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b27e281b4d156070c9d4c30",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b27e280b4d156070c9d4c2f",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b27e280b4d156070c9d4c2e",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b2baa48f3ba20149647930a",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b27e282b4d156070c9d4c39",
-        "case": "same_event",
-        "record": "6b188f83cdf8d03dcc4a1742"
-      },
-      {
-        "row": "6b27e282b4d156070c9d4c37",
-        "case": "same_event",
-        "record": "6b1c840ad6b3b61e1502b61c"
-      },
-      {
-        "row": "6b27e282b4d156070c9d4c35",
-        "case": "same_event",
-        "record": "6b1c840ad6b3b61e1502b61c"
-      },
-      {
-        "row": "6b27e281b4d156070c9d4c34",
-        "case": "same_event",
-        "record": "6b1c840ad6b3b61e1502b61c"
-      },
-      {
-        "row": "6b27e281b4d156070c9d4c33",
-        "case": "same_event",
-        "record": "6b1c8408d6b3b61e1502b612"
-      },
-      {
-        "row": "6b27e280b4d156070c9d4c2b",
-        "case": "same_event",
-        "record": "6b15ecf6b40e6ebd65e0235f"
-      },
-      {
-        "row": "6b27e280b4d156070c9d4c2a",
-        "case": "same_event",
-        "record": "6b15ecf6b40e6ebd65e0235f"
-      },
-      {
-        "row": "6b2b0bc4b4d156070ca1cdee",
-        "case": "same_event",
-        "record": "6b2ba26507f99c7b4ca59b0b"
-      },
-      {
-        "row": "6b2b0bbeb4d156070ca1cdde",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b0bb6b4d156070ca1cdd4",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03c3b4d156070ca1c412",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b0bb0b4d156070ca1cdc4",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03c4b4d156070ca1c418",
-        "case": "same_event",
-        "record": "6b2b9b77f18f6aeacb318f8a"
-      }
-    ],
+    "closed": [],
     "left": [
-      "6b27e282b4d156070c9d4c3b",
-      "6b27e282b4d156070c9d4c38",
-      "6b27e280b4d156070c9d4c2d",
-      "6b27e280b4d156070c9d4c2c",
-      "6b27e280b4d156070c9d4c28",
-      "6b2baa5ff3ba201496479320",
-      "6b2baa36f3ba2014964792f8",
-      "6b2b0bc3b4d156070ca1cdeb",
-      "6b2b0bc3b4d156070ca1cdea",
-      "6b2b0bc3b4d156070ca1cde9",
-      "6b2b0bbbb4d156070ca1cdd8",
-      "6b2b0bb7b4d156070ca1cdd5",
-      "6b2b0bb3b4d156070ca1cdcb",
-      "6b2b090cb4d156070ca1c99f",
-      "6b2b0909b4d156070ca1c999",
-      "6b2b03c4b4d156070ca1c416"
+      "6b27e281b4d156070c9d4c32",
+      "6b2baa46f3ba201496479309"
     ]
   },
   "skipped": [
-    {
-      "op": "close",
-      "row": "6b27e281b4d156070c9d4c32",
-      "reason": "the lead (Kogi School, Yagba West) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b2baa46f3ba201496479309",
-      "reason": "the lead (Nigeria’s Kogi, Unknown) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
-    },
     {
       "op": "close",
       "row": "6b2bacecf3ba20149647976e",
       "reason": "no quote could be verified in the row's own article: the quote is not in the text of theeagleonline.com.ng"
     }
   ],
-  "pairsQueued": 44
+  "pairsQueued": 0
 }
