@@ -1,42 +1,14 @@
 {
- "generatedAt": "2026-12-26T12:24:08.504Z",
+ "generatedAt": "2026-12-26T12:25:21.809Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
- "update": [
-  {
-   "id": "6b290ff85a8858a31e27f9f2",
-   "reason": "Another report of the Jama'ar Iya raid",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "title": "Bandits kill Imam, abduct 20 in Kaduna community |",
-     "publisher": "theeagleonline.com.ng"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "quote": "The two victims were buried in the community on Friday, a day after the attack."
-    }
-   ]
-  }
- ],
+ "update": [],
  "merge": [],
  "delete": [],
- "reviews": [
-  {
-   "row": "6b246e2bb4d156070c97014c",
-   "case": "not_incident",
-   "note": "Retrospective list of past 2026 attacks, not a new report.",
-   "quotes": [
-    {
-     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
-    }
-   ]
-  }
- ],
- "leave": []
+ "reviews": [],
+ "leave": [
+  "6b2bb439f3ba20149647a197",
+  "6b246e2bb4d156070c97014c"
+ ]
 }
