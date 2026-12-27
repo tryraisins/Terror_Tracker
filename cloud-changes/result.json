@@ -1,164 +1,29 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-27T04:17:37.751Z",
+  "finishedAt": "2026-12-27T04:18:52.606Z",
   "activeBefore": 1268,
-  "activeAfter": 1268,
+  "activeAfter": 1269,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b2d8c19e955b9a39758445e",
-      "6b2edda4b354b439335df03d"
-    ],
-    "added": [],
-    "matched": [],
-    "closed": [
+    "updated": [],
+    "added": [
       {
-        "row": "6b270fbfb4d156070c9c155b",
-        "case": "same_event",
-        "record": "6b270fb156648ad7a48290a0"
-      },
-      {
-        "row": "6b270fbdb4d156070c9c1557",
-        "case": "same_event",
-        "record": "6b231cb24c9f17d5c50ed002"
-      },
-      {
-        "row": "6b270fbdb4d156070c9c1556",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b2666ecb4d156070c9ad42d",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b266e4bb4d156070c9ae304",
-        "case": "same_event",
-        "record": "6b2666c5f442943694dfdd0d"
-      },
-      {
-        "row": "6b2666eeb4d156070c9ad439",
-        "case": "same_event",
-        "record": "6b2517058080db3a4454aa63"
-      },
-      {
-        "row": "6b2666edb4d156070c9ad430",
-        "case": "same_event",
-        "record": "6b2517058080db3a4454aa63"
-      },
-      {
-        "row": "6b2666edb4d156070c9ad436",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2666edb4d156070c9ad434",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2666edb4d156070c9ad433",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2666ecb4d156070c9ad42c",
-        "case": "same_event",
-        "record": "6b246e1e5f1a11f98dbe4d88"
-      },
-      {
-        "row": "6b2b03bcb4d156070ca1c3e7",
-        "case": "same_event",
-        "record": "6b25bebdf56e3ef6075f5d0e"
-      },
-      {
-        "row": "6b2b03bbb4d156070ca1c3dd",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03bbb4d156070ca1c3dc",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03bab4d156070ca1c3da",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03bab4d156070ca1c3d9",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03bab4d156070ca1c3d5",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03b9b4d156070ca1c3cb",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03b9b4d156070ca1c3ca",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2b03b9b4d156070ca1c3c8",
-        "case": "same_event",
-        "record": "6b2a626b16fd53cc9f235874"
-      },
-      {
-        "row": "6b2666f2b4d156070c9ad444",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2666f2b4d156070c9ad443",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2666f2b4d156070c9ad441",
-        "case": "distinct_events"
+        "id": "6b3091aa72ed66d77ffeeb8f",
+        "title": "Gunmen abduct travellers between Achokpa and Ojubokoli on Idah-Nsukka road, Kogi"
       }
     ],
-    "left": [
-      "6b270fbbb4d156070c9c154f",
-      "6b2666edb4d156070c9ad435",
-      "6b2666edb4d156070c9ad431",
-      "6b2666edb4d156070c9ad42e",
-      "6b2666ecb4d156070c9ad42b",
-      "6b2666ecb4d156070c9ad429",
-      "6b2b03bbb4d156070ca1c3e4",
-      "6b2b03bbb4d156070ca1c3e2",
-      "6b2b03bbb4d156070ca1c3df",
-      "6b2b03bbb4d156070ca1c3de",
-      "6b2b03bbb4d156070ca1c3db",
-      "6b2b03bab4d156070ca1c3d2",
-      "6b2b03b9b4d156070ca1c3c6",
-      "6b2b03b9b4d156070ca1c3c5",
-      "6b2b03b8b4d156070ca1c3c4",
-      "6b2b03b8b4d156070ca1c3c3",
-      "6b2b03b8b4d156070ca1c3c2"
-    ]
+    "matched": [],
+    "closed": [],
+    "left": []
   },
   "skipped": [
     {
       "op": "add",
-      "title": "Gunmen abduct travellers between Achokpa and Ojubokoli on Idah-Nsukka road, Kogi",
-      "existingId": "6b2edda4b354b439335df03d",
-      "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
-    },
-    {
-      "op": "add",
       "title": "Bandits abduct residents in attack on Magami, Kaura Namoda, Zamfara",
-      "existingId": "6b2d8c19e955b9a39758445e",
+      "existingId": "6b3091aa72ed66d77ffeeb8f",
       "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
     }
   ],
