@@ -1,0 +1,5 @@
+{
+  "finishedAt": "2026-12-27T12:08:40.602Z",
+  "errors": 1,
+  "error": "✖ Too small: expected string to have >=30 characters\n  → at reviews[10].quotes[0].quote\n✖ Too small: expected string to have >=30 characters\n  → at reviews[19].quotes[0].quote"
+}
