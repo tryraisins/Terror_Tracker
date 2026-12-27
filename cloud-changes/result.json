@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2026-12-27T16:19:16.154Z",
+  "finishedAt": "2026-12-27T16:20:20.181Z",
   "activeBefore": 1270,
   "activeAfter": 1270,
   "errors": 0,
@@ -9,21 +9,14 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b231cb24c9f17d5c50ed002",
-      "6b2c9d4e97dc03ea4ec0d0ff"
+      "6b1dd6b8243cf34199e5f1ae"
     ],
     "added": [],
     "matched": [],
     "closed": [],
     "left": []
   },
-  "skipped": [
-    {
-      "op": "update",
-      "id": "6b1dd6b8243cf34199e5f1ae",
-      "reason": "no quote states 1 injured"
-    }
-  ],
-  "checked": 2,
+  "skipped": [],
+  "checked": 1,
   "pairsQueued": 0
 }
