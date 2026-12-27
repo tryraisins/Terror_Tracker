@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T04:18:05Z",
+ "generatedAt": "2026-12-27T04:19:17Z",
  "statesSearched": [
   "Abia",
   "Adamawa",
@@ -42,56 +42,6 @@
  "add": [
   {
    "candidate": {
-    "title": "Gunmen abduct travellers between Achokpa and Ojubokoli on Idah-Nsukka road, Kogi",
-    "description": "Gunmen intercepted a vehicle between the Achokpa and Ojubokoli communities on 22 December and abducted its occupants. The local council later said all were rescued; a police summary reported three rescued and efforts continuing for the rest.",
-    "date": "2026-12-22",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The rescue mission was launched following an incident at approximately 5:47 p.m. on Tuesday, December 22, 2026",
-    "location": {
-     "state": "Kogi",
-     "lga": "Igalamela-Odolu",
-     "town": "Achokpa-Ojubokoli, Idah-Nsukka road",
-     "precision": "exact"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://kogireports.com/joint-security-forces-storm-kogi-forest-rescue-travelers-abducted-on-idah-oforachi-nsukka-road/",
-      "title": "Joint Security Forces storm Kogi forest, rescue travellers abducted on Idah-Oforachi-Nsukka road",
-      "publisher": "Kogi Reports"
-     },
-     {
-      "url": "https://blueprint.ng/nigeria-police-rescue-26-kidnapped-victims-arrest-suspects-recover-arms-in-72-hour-operations/",
-      "title": "Nigeria Police rescue 26 kidnapped victims, arrest suspects, recover arms in 72-hour operations",
-      "publisher": "Blueprint"
-     }
-    ],
-    "status": "confirmed",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://kogireports.com/joint-security-forces-storm-kogi-forest-rescue-travelers-abducted-on-idah-oforachi-nsukka-road/",
-     "quote": "at approximately 5:47 p.m. on Tuesday, December 22, 2026, when unidentified gunmen intercepted a vehicle between the Achokpa and Ojubokoli communities and abducted all its occupants."
-    },
-    {
-     "url": "https://blueprint.ng/nigeria-police-rescue-26-kidnapped-victims-arrest-suspects-recover-arms-in-72-hour-operations/",
-     "quote": "three abducted travellers were rescued in Kogi State following their abduction in Achokpa Forest while travelling from Nsukka to Idah."
-    }
-   ],
-   "distinctFrom": [
-    "6b2edda4b354b439335df03d",
-    "6b2d8c19e955b9a39758445e"
-   ]
-  },
-  {
-   "candidate": {
     "title": "Bandits abduct residents in attack on Magami, Kaura Namoda, Zamfara",
     "description": "Police reported a confrontation with bandits at Magami village in which two suspected bandits died. Efforts were continuing to rescue people abducted during the attack; no number was given.",
     "date": "2026-12-24",
@@ -132,7 +82,8 @@
    ],
    "distinctFrom": [
     "6b2edda4b354b439335df03d",
-    "6b2d8c19e955b9a39758445e"
+    "6b2d8c19e955b9a39758445e",
+    "6b3091aa72ed66d77ffeeb8f"
    ]
   }
  ]
