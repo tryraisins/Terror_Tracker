@@ -1,9 +1,9 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-27T21:16:25.395Z",
-  "activeBefore": 1270,
-  "activeAfter": 1272,
+  "finishedAt": "2026-12-27T21:17:35.951Z",
+  "activeBefore": 1272,
+  "activeAfter": 1273,
   "errors": 0,
   "applied": {
     "deleted": [],
@@ -11,149 +11,21 @@
     "updated": [],
     "added": [
       {
-        "id": "6b317fffb54e8ecd24361292",
-        "title": "Gunmen attack Ipom village in Otukpo, Benue, killing residents on Boxing Day night"
-      },
-      {
-        "id": "6b318000b54e8ecd24361297",
-        "title": "Gunmen kill Customs officer in attack on Dutsinma, Katsina"
+        "id": "6b31806d91bd1dc8ac618368",
+        "title": "Youths attack residents in Amikanle, Lagos, after suspected drug dealer is killed"
       }
     ],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b2666e9b4d156070c9ad40c",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b2666e9b4d156070c9ad409",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2666e9b4d156070c9ad408",
-        "case": "same_event",
-        "record": "6b20788bc82c12d6419c6b75"
-      },
-      {
-        "row": "6b26644bb4d156070c9acf35",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b266443b4d156070c9acf2f",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1fd0405093b46ec8e7e1c9",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b2a5b8ab4d156070ca0c8db",
-        "case": "same_event",
-        "record": "6b29b321809f1a263c4f5a72"
-      },
-      {
-        "row": "6b2b03b3b4d156070ca1c39a",
-        "case": "same_event",
-        "record": "6b2ba26507f99c7b4ca59b0b"
-      },
-      {
-        "row": "6b2b03b2b4d156070ca1c393",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03aeb4d156070ca1c36c",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03b0b4d156070ca1c37f",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03b0b4d156070ca1c381",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03b2b4d156070ca1c38e",
-        "case": "same_event",
-        "record": "6b246e1e5f1a11f98dbe4d88"
-      },
-      {
-        "row": "6b231ccfb4d156070c938f36",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b21219b2d619e8280a3609c",
-        "case": "distinct_events"
-      }
-    ],
+    "closed": [],
     "left": [
-      "6b2666e9b4d156070c9ad40b",
-      "6b2666e9b4d156070c9ad40a",
-      "6b2a5b8cb4d156070ca0c8e2",
-      "6b2a5b8bb4d156070ca0c8df",
-      "6b2a5b8bb4d156070ca0c8de",
-      "6b2a5b8ab4d156070ca0c8dd",
-      "6b2a5b8ab4d156070ca0c8da",
-      "6b2a5b89b4d156070ca0c8d7",
-      "6b2b03b3b4d156070ca1c399",
-      "6b2b03b3b4d156070ca1c396",
-      "6b2b03b2b4d156070ca1c38f",
-      "6b2b03b1b4d156070ca1c38a",
-      "6b2b03b1b4d156070ca1c388",
-      "6b2b03b0b4d156070ca1c383",
-      "6b2b03b0b4d156070ca1c380",
-      "6b2b03b0b4d156070ca1c37c",
-      "6b2b03afb4d156070ca1c378",
-      "6b2b03afb4d156070ca1c375",
-      "6b2b03afb4d156070ca1c374"
+      "6b2666ebb4d156070c9ad421",
+      "6b1f28c85093b46ec8e6de3e",
+      "6b2a5b8bb4d156070ca0c8e0",
+      "6b2b03b1b4d156070ca1c386",
+      "6b2b03b0b4d156070ca1c382",
+      "6b2b03aeb4d156070ca1c36b"
     ]
   },
-  "skipped": [
-    {
-      "op": "add",
-      "title": "Youths attack residents in Amikanle, Lagos, after suspected drug dealer is killed",
-      "existingId": "6b2b9b8ff18f6aeacb318fa5",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    },
-    {
-      "op": "close",
-      "row": "6b2666ebb4d156070c9ad421",
-      "reason": "the lead (Nigeria’s Plateau State, Unknown) and the record (Horop, Bokkos) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b1f28c85093b46ec8e6de3e",
-      "reason": "the lead (Gashua, Unknown) and the record (Garin-Alkali, Bursari) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b2a5b8bb4d156070ca0c8e0",
-      "reason": "candidate date is 9.0 days from the record"
-    },
-    {
-      "op": "close",
-      "row": "6b2b03b1b4d156070ca1c386",
-      "reason": "candidate is in fct, record in Zamfara; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
-      "row": "6b2b03b0b4d156070ca1c382",
-      "reason": "candidate is in fct, record in Zamfara; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
-      "row": "6b2b03aeb4d156070ca1c36b",
-      "reason": "the lead (Least, Unknown) and the record (Kuncin Kalgo, Tsafe) name a different settlement or LGA; leave both"
-    }
-  ],
+  "skipped": [],
   "pairsQueued": 0
 }
