@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2026-12-27T16:17:38.753Z",
+  "finishedAt": "2026-12-27T16:19:16.154Z",
   "activeBefore": 1270,
   "activeAfter": 1270,
   "errors": 0,
@@ -9,86 +9,21 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b2eda75fb384ba236a0715b",
-      "6b27b819b984650d38fb5b9a",
-      "6b20788bc82c12d6419c6b75",
-      "6b1fd021851c7ec19f00f42f",
-      "6b1b32cd99d3f1acef8c16b4",
-      "6b1a8a4b5dfed1796cfd5340",
-      "6b19e26c4f9e58f327c54d2e",
-      "6b2666c5f442943694dfdd0f",
-      "6b25bec1f56e3ef6075f5d10",
-      "6b1c8408d6b3b61e1502b612"
+      "6b231cb24c9f17d5c50ed002",
+      "6b2c9d4e97dc03ea4ec0d0ff"
     ],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b2fe8be29491a15b6453195",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5ec",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5ea",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e9",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e8",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e7",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e4",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e3",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4164d74e1ca3dd83e5e2",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4164d74e1ca3dd83e5e0",
-        "case": "distinct_events"
-      }
-    ],
-    "left": [
-      "6b2f4165d74e1ca3dd83e5eb",
-      "6b2f4165d74e1ca3dd83e5e6",
-      "6b2f4165d74e1ca3dd83e5e5",
-      "6b2f4164d74e1ca3dd83e5e1",
-      "6b2f4164d74e1ca3dd83e5df"
-    ]
+    "closed": [],
+    "left": []
   },
   "skipped": [
     {
       "op": "update",
-      "id": "6b231cb24c9f17d5c50ed002",
-      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
-    },
-    {
-      "op": "update",
       "id": "6b1dd6b8243cf34199e5f1ae",
-      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
-    },
-    {
-      "op": "update",
-      "id": "6b2c9d4e97dc03ea4ec0d0ff",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of guardian.ng"
+      "reason": "no quote states 1 injured"
     }
   ],
-  "checked": 40,
+  "checked": 2,
   "pairsQueued": 0
 }
