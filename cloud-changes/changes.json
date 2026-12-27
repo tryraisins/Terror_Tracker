@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:15:15.114Z",
+ "generatedAt": "2026-12-27T16:18:19.563Z",
  "mode": "confirm",
  "statesSearched": [],
  "update": [
@@ -11,93 +11,16 @@
    },
    "addSources": [
     {
-     "url": "https://allafrica.com/stories/202612170088.html",
-     "title": "Troops Foil Terrorists' Attacks, Rescue 18 Victims in Zamfara",
+     "url": "https://allafrica.com/stories/202612170053.html",
+     "title": "One Killed As Troops Rescue 18 Kidnap Victims in Zamfara",
      "publisher": "AllAfrica",
-     "publishedAt": "2026-12-17T05:20:30Z"
+     "publishedAt": "2026-12-17T05:00:00Z"
     }
    ],
    "quotes": [
     {
-     "url": "https://allafrica.com/stories/202612170088.html",
-     "quote": "Follow us on WhatsApp | LinkedIn for the latest headlines Regrettably, one resident was discovered to have been killed by the terrorists before the arrival of troops. In the early hours of Wednesday, December 16, 2026, troops responded to another distress call following an attack by terrorists on Kiyawa Quarters in Kaura Namoda town."
-    }
-   ]
-  },
-  {
-   "id": "6b2eda75fb384ba236a0715b",
-   "reason": "Military statement confirms the Seibore killing and abduction",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://allafrica.com/stories/202612170088.html",
-     "title": "Troops Foil Terrorists' Attacks, Rescue 18 Victims in Zamfara",
-     "publisher": "AllAfrica",
-     "publishedAt": "2026-12-17T05:20:30Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612170088.html",
-     "quote": "A statement, signed by Captain Tamuno Sinivie, Acting Media Information Officer, Joint Task Force (North West), Operation Fansan Yamma, said that on Wednesday, December 15, 2026, troops of Sector 1, acting on a distress call about an attack on Seibore Village, swiftly responded and engaged the terrorists."
-    }
-   ]
-  },
-  {
-   "id": "6b27b819b984650d38fb5b9a",
-   "reason": "Lagos police statement confirms the abduction and rescue",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://allafrica.com/stories/202612150116.html",
-     "title": "Police Rescue Abducted Five-Year-Old Twins, Arrest Two Women in Lagos",
-     "publisher": "AllAfrica",
-     "publishedAt": "2026-12-15T05:28:51Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612150116.html",
-     "quote": "The police said the children have been reunited with their family and taken for medical examination, while the two suspects remain in police custody as investigations continue. The Lagos State Police Command has rescued two five-year-old twin girls allegedly abducted by their mother's newly employed domestic worker and arrested two women in connection with the incident."
-    }
-   ]
-  },
-  {
-   "id": "6b20788bc82c12d6419c6b75",
-   "reason": "Sokoto police spokesperson confirmed the killings",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://www.legit.ng/nigeria/1746721-bandits-attack-sokoto-community-kill-residents",
-     "quote": "A survivor named Najeeb Yartsakuwa said his biological sister and four sisters-in-law were among those abducted during the raid. Sokoto State Police Command confirmed the killings, abductions and livestock rustling through its spokesperson, Ahmed Rufai."
-    }
-   ]
-  },
-  {
-   "id": "6b1fd021851c7ec19f00f42f",
-   "reason": "FCT police statement confirms the stabbing",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://www.arise.tv/police-order-targeted-raids-probe-after-robbers-brutally-stab-news-central-reporter-in-abuja/",
-     "title": "Police order targeted raids, probe after robbers brutally stab News Central reporter in Abuja",
-     "publisher": "Arise News",
-     "publishedAt": "2026-12-14T08:48:18Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://www.arise.tv/police-order-targeted-raids-probe-after-robbers-brutally-stab-news-central-reporter-in-abuja/",
-     "quote": "A statement by the Police Public Relations Officer of the FCT Police Command, CSP Josephine Adeh, disclosed that: &#8220;On 11 December 2026, at about 10.15 pm, the FCT Police Command received a complaint from one Mr Idong Joseph that, on the same day, at about 9.50 pm, one Mr Amadin Uyi, a News Central Television reporter, was attacked by suspected armed robbers along Power House Road, Asokoro, Abuja."
+     "url": "https://allafrica.com/stories/202612170053.html",
+     "quote": "He said the troops' intervention forced the attackers to flee, leading to the rescue of 12 kidnapped victims, including women and children."
     }
    ]
   },
@@ -121,70 +44,11 @@
    "quotes": [
     {
      "url": "https://gazettengr.com/police-nab-armed-robbery-suspects-in-bauchi/",
+     "quote": "The police command in Bauchi has rescued a farm guard and arrested two suspects following a violent attack on a farm in Gwasame village, near Azare, in the state. In a statement on Thursday, Nafiu Habib, the command’s spokesperson, said a 43-year-old resident of Gwasame village reported the incident on Wednesday at about 8:00 a.m., alongside his 30-year-old farm guard, who was found unconscious."
+    },
+    {
+     "url": "https://gazettengr.com/police-nab-armed-robbery-suspects-in-bauchi/",
      "quote": "He added that following the report, police officers swiftly rushed the injured farm guard to the Federal University of Health Sciences Teaching Hospital in Azare for medical attention."
-    }
-   ]
-  },
-  {
-   "id": "6b1b32cd99d3f1acef8c16b4",
-   "reason": "Kaduna police statement confirms two killed",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://www.riotimesonline.com/kaduna-tsurutawa-crowd-attacks-police-two-dead",
-     "quote": "Police say the arrest of a suspected weapons supplier ended with a traditional ruler’s palace in flames. Two people were killed in Tsurutawa, a community in the Lere local government area of Nigeria’s Kaduna State, after a crowd attacked police officers on Wednesday 9 December 2026, police said."
-    }
-   ]
-  },
-  {
-   "id": "6b1a8a4b5dfed1796cfd5340",
-   "reason": "Bauchi police confirm a clash involving the convoy",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://www.riotimesonline.com/bauchi-pdp-convoy-attack-rival-accounts/",
-     "title": "Bauchi PDP convoy attack: rival accounts",
-     "publisher": "The Rio Times",
-     "publishedAt": "2026-12-11T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://www.riotimesonline.com/bauchi-pdp-convoy-attack-rival-accounts/",
-     "quote": "The campaign convoy of Usman Ahmed Suphi, governorship candidate of the Peoples Democratic Party (PDP) in Bauchi State, northern Nigeria, was attacked on Wednesday 9 December 2026, the PDP says, and police confirm a clash involving the convoy."
-    }
-   ]
-  },
-  {
-   "id": "6b19e26c4f9e58f327c54d2e",
-   "reason": "Hong council chairman confirmed the attack",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/boko-haram-kills-14-in-adamawa/",
-     "quote": "Another corpse, he added, had been deposited at a morgue. The council chairman said many displaced residents had taken refuge at Government Secondary School, Hong, which was being used as a temporary camp."
-    }
-   ]
-  },
-  {
-   "id": "6b2666c5f442943694dfdd0f",
-   "reason": "Joint Task Force statement confirms the Kwandasha attack",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://leadership.ng/troops-arrest-9-suspects-recover-motorcycles-livestock-in-katsina-kebbi",
-     "quote": "He said in a separate operation the same day, troops, in conjunction with personnel of the Nigeria Police Force and local vigilantes, responded to a distress call following an attack by armed terrorists on Kwandasha village."
     }
    ]
   },
@@ -205,258 +69,13 @@
    "quotes": [
     {
      "url": "https://guardian.ng/news/nigeria/metro/police-restore-calm-after-political-party-supporters-clash-in-abia/",
-     "quote": "The Abia State Police Command has restored calm in Bende Local Council following a political dispute between supporters of the Deputy Speaker of the House of Representatives, Benjamin Okezie Kalu, and Labour Party sympathisers, which reportedly led to a protest and damage to public property."
-    }
-   ]
-  },
-  {
-   "id": "6b25bec1f56e3ef6075f5d10",
-   "reason": "Second report places the motor park in Isokan LGA",
-   "set": {
-    "location": {
-     "state": "Osun",
-     "lga": "Isokan",
-     "town": "Apomu",
-     "precision": "exact"
-    }
-   },
-   "addSources": [
-    {
-     "url": "https://gazettengr.com/gunmen-kill-nurtw-chairman-injure-another-in-osun/",
-     "title": "Gunmen kill NURTW chairman, injure another in Osun",
-     "publisher": "Peoples Gazette",
-     "publishedAt": "2026-12-18T13:59:32Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://gazettengr.com/gunmen-kill-nurtw-chairman-injure-another-in-osun/",
-     "quote": "The attack took place on Thursday at the union&#8217;s motor park in Apomu, Isokan Local Government Area, leaving another victim, identified as Azeez, injured and hospitalised."
-    }
-   ]
-  },
-  {
-   "id": "6b1c8408d6b3b61e1502b612",
-   "reason": "Second report; ward party chairman confirms five deaths",
-   "set": {
-    "status": "developing"
-   },
-   "addSources": [
-    {
-     "url": "https://www.arise.tv/bandits-kill-five-apc-supporters-in-zamfara-after-they-lose-their-way-to-political-gathering/",
-     "title": "Bandits kill five APC supporters in Zamfara after they lose their way to political gathering",
-     "publisher": "Arise News",
-     "publishedAt": "2026-12-18T13:15:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://www.arise.tv/bandits-kill-five-apc-supporters-in-zamfara-after-they-lose-their-way-to-political-gathering/",
-     "quote": "In a separate report published by Agence France-Presse on December 17, residents said the attackers opened fire on the victims before beheading them. Suleiman Mustapha, the APC chairman of the ward to which the victims belonged, confirmed their deaths, saying he had received information that five party members had been killed by bandits while travelling in connection with a campaign rally."
+     "quote": "The police said the intervention had restored calm, while discreet investigations had commenced to establish the circumstances surrounding the altercation and protest."
     }
    ]
   }
  ],
  "merge": [],
- "reviews": [
-  {
-   "row": "6b2fe8be29491a15b6453195",
-   "case": "distinct_events",
-   "note": "Roadside IED on the Gamboru Ngala road and a separate raid on Debiro in Biu later that day.",
-   "quotes": [
-    {
-     "url": "https://www.channelstv.com/2026/12/03/suspected-eid-kills-nine-passengers-in-borno-as-terrorists-set-three-trucks-ablaze",
-     "quote": "The police said the victims were travelling from Gamboru Ngala to Maiduguri."
-    },
-    {
-     "url": "https://parrotnigeria.com/2026/12/03/ied-explosion-kills-nine-as-terrorists-kill-two-in-borno-attacks/",
-     "quote": "In another development, suspected Boko Haram insurgents killed 2 persons and destroyed about 40 houses and foodstuffs during an attack on the Debiro, Dakwaima, Tarfa and Dalwa communities in the Biu and Hawul local government areas of Borno state."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5ec",
-   "case": "distinct_events",
-   "note": "An assault on the military base repelled by troops and an ambush on road workers at Gubba are separate attacks.",
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/troops-repel-terrorists-attack-on-kebbi-military-base",
-     "quote": "Troops of Sector 2, Joint Task Force, North West Operation FANSAN YAMMA, have repelled an attack by suspected members of the Lakurawa terrorist group on the Forward Operating Base in Maiyama, Kebbi State."
-    },
-    {
-     "url": "https://fij.ng/article/terrorists-kill-2-military-men-chinese-national-in-reoccurring-attacks-on-federal-highway-construction-site",
-     "quote": "According to a resident of the state who spoke with FIJ on Thursday, the foreigner and other workers were killed after the terrorists ambushed them on their work site at Gubba Village, Andarai District."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5ea",
-   "case": "distinct_events",
-   "note": "Owo-Eba killings on 2 October and the later shooting of Ojo Iku are different victims on different days.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/gunmen-kill-2-in-osun",
-     "quote": "It was further gathered that while one was shot dead at a lounge at Owo Eba area of the town, the other was killed at Oke Baale area of the town."
-    },
-    {
-     "url": "https://pmnewsnigeria.com/2026/10/05/another-person-killed-in-osogbo-as-cult-violence-continues",
-     "quote": "The latest incident occurred on Sunday morning at Ita-Olokan area of Osogbo, where a man identified as Taoheed Ojoiku was reportedly killed during a clash between rival cult groups."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e9",
-   "case": "distinct_events",
-   "note": "Henry Elisha killed at Rakwok on Monday night; three mourners killed at Rakok the next day.",
-   "quotes": [
-    {
-     "url": "https://www.thisdaylive.com/2026/09/23/curfew-fails-to-stop-fresh-attacks-in-plateau-as-assailants-kill-police-officer-civilians/",
-     "quote": "The group expressed deep grief over the killing of 22‑year‑old Henry Elisha of Rakwok, a young father of two, whose death occurred while residents were expected to be safely indoors under the curfew.&nbsp; BYM said mourners at his burial on Tuesday, including its national president, were trapped when attackers reportedly engaged security personnel in a gun battle around the community."
-    },
-    {
-     "url": "https://www.channelstv.com/2026/09/23/plateau-attacks-police-officer-five-others-killed-despite-curfew/",
-     "quote": "According to him, one of the security personnel was killed along Gagshi Road, between Barkin Ladi and Bokkos Local Government Areas. Three civilians were also killed in a separate attack at Rakok, also known as Kafi Abu, in Barkin Ladi."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e8",
-   "case": "distinct_events",
-   "note": "Henry Elisha killed at Rakwok on Monday night; an operative killed on Gagshi Road on Tuesday.",
-   "quotes": [
-    {
-     "url": "https://www.thisdaylive.com/2026/09/23/curfew-fails-to-stop-fresh-attacks-in-plateau-as-assailants-kill-police-officer-civilians/",
-     "quote": "The group expressed deep grief over the killing of 22‑year‑old Henry Elisha of Rakwok, a young father of two, whose death occurred while residents were expected to be safely indoors under the curfew.&nbsp; BYM said mourners at his burial on Tuesday, including its national president, were trapped when attackers reportedly engaged security personnel in a gun battle around the community."
-    },
-    {
-     "url": "https://www.channelstv.com/2026/09/23/plateau-attacks-police-officer-five-others-killed-despite-curfew/",
-     "quote": "According to him, one of the security personnel was killed along Gagshi Road, between Barkin Ladi and Bokkos Local Government Areas."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e7",
-   "case": "distinct_events",
-   "note": "Sunday killing of two churchgoers at Dorowa Babuje and Monday night killing at Rakwok.",
-   "quotes": [
-    {
-     "url": "https://www.premiumtimesng.com/news/top-news/911184-nine-killed-in-plateau-communities-troops-arrest-11-suspects.html",
-     "quote": "Two other people, including a pastor, were also killed at Dorowa Babuje in Barkin Ladi on Sunday morning while on their way to church, residents said."
-    },
-    {
-     "url": "https://www.thisdaylive.com/2026/09/23/curfew-fails-to-stop-fresh-attacks-in-plateau-as-assailants-kill-police-officer-civilians/",
-     "quote": "The group expressed deep grief over the killing of 22‑year‑old Henry Elisha of Rakwok, a young father of two, whose death occurred while residents were expected to be safely indoors under the curfew.&nbsp; BYM said mourners at his burial on Tuesday, including its national president, were trapped when attackers reportedly engaged security personnel in a gun battle around the community."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e4",
-   "case": "distinct_events",
-   "note": "The same syndicate, but the Kuchiyako family abduction on 23 August and John Ali's abduction on 24 September are separate.",
-   "quotes": [
-    {
-     "url": "https://thepremiernews.com/police-arrest-seven-over-oluwadamilolas-kidnap-murder-in-abuja/",
-     "quote": "He said the investigation was pursued in line with the directives of the Inspector-General of Police, IGP Olatunji Rilwan Disu, to intensify the fight against kidnapping and other violent crimes. The case dates back to August 23, 2026, when armed men allegedly invaded a residence at Plot B184, Adedayo Adeosun Street, Kuchiyako, Kuje, at about 12:23 p.m."
-    },
-    {
-     "url": "https://nannews.ng/police-nab-7-suspects-over-kidnapping-murder-of-victim",
-     "quote": "The commander said further investigation revealed that on Sept. 24, the same syndicate abducted Mr John Ali, a businessman at Kuje and collected N3 million alongside recharge cards valued N100,000 before releasing him."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e3",
-   "case": "distinct_events",
-   "note": "Killings at Efeyi on 28 July and a seminarian's abduction at the bishop's residence in Otukpo town on 30 July.",
-   "quotes": [
-    {
-     "url": "https://www.premiumtimesng.com/news/top-news/898836-suspected-herders-kill-14-in-another-benue-attack.html",
-     "quote": "No fewer than 14 people have been killed in a fresh attack by suspected armed herders on Efeyi in Ugboju District of the Otukpo Local Government Area of Benue State ."
-    },
-    {
-     "url": "https://www.premiumtimesng.com/news/top-news/899960-gunmen-attack-catholic-bishops-residence-abduct-seminarian.html",
-     "quote": "Gunmen have abducted a seminarian, Kelvin Ochai, after attacking the residence of the Catholic Bishop of Otukpo in Otukpo Local Government Area of Benue State . The attack occurred on Thursday at the bishop&#8217;s residence in the Asa III area of Otukpo."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4164d74e1ca3dd83e5e2",
-   "case": "distinct_events",
-   "note": "The Ogboju attack is reported as coming two days after the Otukpo-Nobi attack.",
-   "quotes": [
-    {
-     "url": "https://www.premiumtimesng.com/news/top-news/894905-police-confirm-eight-killed-in-suspected-terrorist-attack-on-benue-community.html",
-     "quote": "PREMIUM TIMES earlier reported that suspected armed herders attacked Akpachi village in Ugboju and Otukpo-Nobi communities between Saturday and Sunday, killing several residents and injuring many others."
-    },
-    {
-     "url": "https://discovererngr.com/suspected-herders-kill-resident-in-fresh-attack-in-benue",
-     "quote": "The Benue State Police Command has yet to issue an official statement on the incident, as efforts to reach the command’s spokesperson, DSP Udeme Edet, were unsuccessful. The latest attack comes two days after another deadly assault in Otukpo Nobi, also in Otukpo Local Government Area, where residents reported multiple casualties."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4164d74e1ca3dd83e5e0",
-   "case": "distinct_events",
-   "note": "Rescue of five farmers at Chohi on 18 June and an IED strike on soldiers near Bargaja on 20 June.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/troops-foil-kidnap-attempts-rescue-22-victims-in-sokoto/",
-     "quote": "According to it, following a distress call, troops rapidly deployed to the area and pursued the fleeing terrorists along their withdrawal route, adding that the aggressive pursuit led to the successful rescue of five kidnapped farmers, who were thereafter reunited with their families."
-    },
-    {
-     "url": "https://dailytrust.com/photos-soldiers-killed-in-sokoto-ambush-laid-to-rest",
-     "quote": "The three Nigerian soldiers, who were killed in an improvised explosive device (IED) explosion during a security operation in Isa Local Government Area of Sokoto State, have been laid to rest. The soldiers lost their lives on Saturday after an IED, suspected to have been planted by bandits, exploded beneath their vehicle in Bargaja community of Isa LGA."
-    }
-   ]
-  }
- ],
- "leave": [
-  "6b2f4165d74e1ca3dd83e5eb",
-  "6b2f4165d74e1ca3dd83e5e6",
-  "6b2f4165d74e1ca3dd83e5e5",
-  "6b2f4164d74e1ca3dd83e5e1",
-  "6b2f4164d74e1ca3dd83e5df"
- ],
- "checked": [
-  "6b2d8c1be955b9a397584462",
-  "6b2c9d4e97dc03ea4ec0d0ff",
-  "6b2c3cf89a29cb0e120e5f9c",
-  "6b25bec1f56e3ef6075f5d10",
-  "6b246e1e5f1a11f98dbe4d88",
-  "6b2666d9f442943694dfdd17",
-  "6b231cb24c9f17d5c50ed002",
-  "6b2666c5f442943694dfdd0f",
-  "6b231c974c9f17d5c50ecfb0",
-  "6b2eda75fb384ba236a0715b",
-  "6b2fb10213148171ffbff7db",
-  "6b23c54d660adf7425cc6794",
-  "6b21cb240b94daae32fe2b45",
-  "6b27b819b984650d38fb5b9a",
-  "6b311de21154132c1a434c67",
-  "6b207897c82c12d6419c6bd8",
-  "6b311de11154132c1a434c63",
-  "6b1f28b10082fb45967688dd",
-  "6b1f28af0082fb45967688d7",
-  "6b207881c82c12d6419c6b34",
-  "6b1fd020851c7ec19f00f3ce",
-  "6b20788bc82c12d6419c6b75",
-  "6b1dd6b0243cf34199e5f1a2",
-  "6b21215ef293a6a32e656eae",
-  "6b1f28b10082fb45967688db",
-  "6b23c54a660adf7425cc6791",
-  "6b1fd021851c7ec19f00f42f",
-  "6b21217bf293a6a32e656efa",
-  "6b2eda74fb384ba236a07157",
-  "6b1bdbe610e501d693116ab5",
-  "6b1c8408d6b3b61e1502b612",
-  "6b1b32d099d3f1acef8c16bb",
-  "6b1b32d999d3f1acef8c1763",
-  "6b1b32c799d3f1acef8c1696",
-  "6b2078d802e8b844903274ec",
-  "6b1dd6b8243cf34199e5f1ae",
-  "6b1bdbe110e501d6931169c5",
-  "6b1b32cd99d3f1acef8c16b4",
-  "6b1a8a4b5dfed1796cfd5340",
-  "6b19e26c4f9e58f327c54d2e"
- ]
+ "reviews": [],
+ "leave": [],
+ "checked": []
 }
