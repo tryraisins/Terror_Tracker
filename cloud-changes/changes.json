@@ -1,116 +1,12 @@
 {
- "generatedAt": "2026-12-27T12:14:44Z",
+ "generatedAt": "2026-12-27T12:16:29Z",
  "mode": "queue",
  "statesSearched": [],
- "add": [
-  {
-   "candidate": {
-    "title": "Abducted Abuja Baptist pastor killed by kidnappers after being seized in Kaduna",
-    "description": "Gunmen abducted Rev. Ishaku Bugai Bawa, pastor of a church in Pmape, Abuja, from a guest apartment in Kaduna State where they were staying for an ordination on 21 November. Family and church sources say the abductors killed them after collecting a ransom; police had not commented.",
-    "date": "2026-11-21",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The sequence of events began on Saturday, November 21, 2026",
-    "location": {
-     "state": "Kaduna",
-     "lga": "Unknown",
-     "town": "Unknown",
-     "precision": "approximate_state"
-    },
-    "group": "Bandits",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": 1,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://validviewnetwork.com/bandits-kill-re-abducted-abuja-pastor-after-collecting-ransom",
-      "title": "Bandits Kill Re-Abducted Abuja Pastor After Collecting Ransom | ValidView Network",
-      "publisher": "ValidView Network",
-      "publishedAt": "2026-12-16T12:00:00Z"
-     }
-    ],
-    "status": "unconfirmed",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://validviewnetwork.com/bandits-kill-re-abducted-abuja-pastor-after-collecting-ransom",
-     "quote": "According to family and church sources, the tragic sequence of events began on Saturday, November 21, 2026"
-    }
-   ],
-   "distinctFrom": [
-    "6b06c38a5d36be6208644cd1"
-   ],
-   "row": "6b231cc2b4d156070c938f0f"
-  }
- ],
- "update": [
-  {
-   "id": "6b1f28b10082fb45967688dd",
-   "reason": "Governor's condolence for the passenger killed",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thepress.com.ng/adeleke-mourns-man-killed-in-sekona-attack-vows-to-hunt-down-killers",
-     "title": "Adeleke mourns man killed in Sekona attack, vows to hunt down killers - ThePress News",
-     "publisher": "ThePress News",
-     "publishedAt": "2026-12-16T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thepress.com.ng/adeleke-mourns-man-killed-in-sekona-attack-vows-to-hunt-down-killers",
-     "quote": "condoled with the family of Olopade Taiwo, who was killed during a gunmen attack in Sekona"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Another report of the recorded school attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://taylortailored.co.uk/news-current-affairs/kogi-school-attack-25-students-abducted-nigeria",
-     "title": "Gunmen Abduct 25 Students in Nigeria's Kogi State | Taylor Tailored",
-     "publisher": "Taylor Tailored",
-     "publishedAt": "2026-12-10T12:00:00Z"
-    },
-    {
-     "url": "https://sabcnews.com/sabcnews/gunmen-kidnap-at-least-25-students-kill-teacher-in-nigerias-kogi",
-     "title": "Gunmen kidnap at least 25 students, kill teacher in Nigeria’s Kogi",
-     "publisher": "SABC News",
-     "publishedAt": "2026-12-10T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://taylortailored.co.uk/news-current-affairs/kogi-school-attack-25-students-abducted-nigeria",
-     "quote": "Gunmen abducted 25 students and killed a teacher when they attacked a secondary school in Kogi State"
-    },
-    {
-     "url": "https://sabcnews.com/sabcnews/gunmen-kidnap-at-least-25-students-kill-teacher-in-nigerias-kogi",
-     "quote": "Kogi police command said the students"
-    }
-   ]
-  }
- ],
+ "add": [],
+ "update": [],
  "merge": [],
  "delete": [],
  "reviews": [
-  {
-   "row": "6b23c13eb4d156070c94e01b",
-   "case": "same_event",
-   "note": "Early toll for the recorded 3-4 December Barkin Ladi village raids.",
-   "quotes": [
-    {
-     "url": "https://osundefender.com/gunmen-kill-30-burn-1000-houses-in-plateau-attacks",
-     "quote": "Gunmen have reportedly killed more than 30 people and razed over 1,000 houses"
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
   {
    "row": "6b23c568b4d156070c94e7a1",
    "case": "not_incident",
@@ -118,7 +14,7 @@
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12. The Policy and Legal Advocacy Centre"
+     "quote": "Gunmen attacked three churches during Sunday services in Kurmin Wali"
     }
    ]
   },
@@ -129,7 +25,7 @@
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12. The Policy and Legal Advocacy Centre"
+     "quote": "Gunmen attacked three churches during Sunday services in Kurmin Wali"
     }
    ]
   }
