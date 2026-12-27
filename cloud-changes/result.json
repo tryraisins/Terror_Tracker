@@ -1,213 +1,38 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-27T12:13:55.096Z",
+  "finishedAt": "2026-12-27T12:16:06.335Z",
   "activeBefore": 1270,
-  "activeAfter": 1270,
+  "activeAfter": 1271,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b23c54a660adf7425cc6791",
-      "6b1dd6b3243cf34199e5f1a4",
-      "6b15ed02b40e6ebd65e02370",
-      "6b1dd6b0243cf34199e5f1a2",
-      "6b1696f4071c85699b7e185e",
       "6b1f28b10082fb45967688dd",
-      "6b188f7acdf8d03dcc4a170b",
-      "6b231ca34c9f17d5c50ecfec",
-      "6b2666c5f442943694dfdd0d",
-      "6b1c840ad6b3b61e1502b61c",
-      "6b2078d802e8b844903274ec"
+      "6b188f7acdf8d03dcc4a170b"
     ],
-    "added": [],
+    "added": [
+      {
+        "id": "6b31017fc7036f26b4cc2b63",
+        "title": "Abducted Abuja Baptist pastor killed by kidnappers after being seized in Kaduna"
+      }
+    ],
     "matched": [],
     "closed": [
       {
-        "row": "6b23c56db4d156070c94e7ca",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b23c569b4d156070c94e7ad",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b231cc4b4d156070c938f17",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b23c569b4d156070c94e7ac",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b231cc4b4d156070c938f16",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b23c564b4d156070c94e78a",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b23c563b4d156070c94e782",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b246e1fb4d156070c9700fb",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b23c56eb4d156070c94e7d1",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b23c0f5b4d156070c94df90",
+        "row": "6b23c13eb4d156070c94e01b",
         "case": "same_event",
         "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b23c0f3b4d156070c94df8e",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b23c0f1b4d156070c94df88",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b23c0eeb4d156070c94df83",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b23c0ecb4d156070c94df81",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b246e22b4d156070c97010e",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b23c564b4d156070c94e788",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b231cc2b4d156070c938f11",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b23c56fb4d156070c94e7d8",
-        "case": "same_event",
-        "record": "6b231c974c9f17d5c50ecfb0"
-      },
-      {
-        "row": "6b23c56bb4d156070c94e7bb",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b23c564b4d156070c94e78d",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cc0b4d156070c938f05",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cbfb4d156070c938efe",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cbdb4d156070c938ef2",
-        "case": "not_incident"
       }
     ],
-    "left": [
-      "6b246e26b4d156070c97012f",
-      "6b246e26b4d156070c97012e",
-      "6b246e25b4d156070c97012a",
-      "6b246e25b4d156070c970127",
-      "6b246e25b4d156070c970126",
-      "6b246e25b4d156070c970125",
-      "6b246e24b4d156070c97011c",
-      "6b246e23b4d156070c970115",
-      "6b246e23b4d156070c970114",
-      "6b246e23b4d156070c970113",
-      "6b246e22b4d156070c970112",
-      "6b246e21b4d156070c970106",
-      "6b246e1fb4d156070c9700fd",
-      "6b23c570b4d156070c94e7df",
-      "6b23c570b4d156070c94e7dc",
-      "6b23c56fb4d156070c94e7d7",
-      "6b23c56fb4d156070c94e7d5",
-      "6b23c56db4d156070c94e7c9",
-      "6b23c56db4d156070c94e7c7",
-      "6b23c56cb4d156070c94e7c6",
-      "6b23c56cb4d156070c94e7c5",
-      "6b23c56bb4d156070c94e7b8",
-      "6b23c56ab4d156070c94e7b3",
-      "6b23c56ab4d156070c94e7b0",
-      "6b23c567b4d156070c94e79e",
-      "6b23c567b4d156070c94e79d",
-      "6b23c563b4d156070c94e784",
-      "6b23c563b4d156070c94e783",
-      "6b23c562b4d156070c94e780",
-      "6b231cc6b4d156070c938f24",
-      "6b231cc1b4d156070c938f09",
-      "6b231cbfb4d156070c938f02",
-      "6b231cbeb4d156070c938ef5"
-    ]
+    "left": []
   },
   "skipped": [
     {
-      "op": "add",
-      "title": "Abducted Abuja Baptist pastor killed by kidnappers after being seized in Kaduna",
+      "op": "close",
       "row": "6b231cc2b4d156070c938f0f",
-      "existingId": "6b06c38a5d36be6208644cd1",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    },
-    {
-      "op": "close",
-      "row": "6b246e24b4d156070c97011a",
-      "reason": "the lead (Sekona, Ede South) and the record (Agbungbu, Unknown) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b23c568b4d156070c94e7a5",
-      "reason": "the lead (Sekona, Ede South) and the record (Agbungbu, Unknown) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b231cbfb4d156070c938f01",
-      "reason": "the lead (Sekona, Ede South) and the record (Agbungbu, Unknown) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b231cc1b4d156070c938f0d",
-      "reason": "the lead (Nigeria's Kogi State, Unknown) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b231cc0b4d156070c938f06",
-      "reason": "the lead (Nigeria’s Kogi, Unknown) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b23c13eb4d156070c94e01b",
-      "reason": "no quote could be verified in the row's own article: could not open osundefender.com (publisher: no article text found on the page; reader: reader returned too little content (200))"
+      "reason": "candidate is in fct, record in Kaduna; a different state is not a duplicate"
     },
     {
       "op": "close",
@@ -221,13 +46,13 @@
     }
   ],
   "swept": {
-    "scanned": 1150,
-    "capturedSources": 56,
+    "scanned": 1092,
+    "capturedSources": 7,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
     "lateReportsRequeued": 0,
-    "lateReportsDismissed": 1
+    "lateReportsDismissed": 0
   },
   "pairsQueued": 0
 }
