@@ -1,9 +1,9 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-27T04:18:52.606Z",
-  "activeBefore": 1268,
-  "activeAfter": 1269,
+  "finishedAt": "2026-12-27T04:20:02.464Z",
+  "activeBefore": 1269,
+  "activeAfter": 1270,
   "errors": 0,
   "applied": {
     "deleted": [],
@@ -11,21 +11,14 @@
     "updated": [],
     "added": [
       {
-        "id": "6b3091aa72ed66d77ffeeb8f",
-        "title": "Gunmen abduct travellers between Achokpa and Ojubokoli on Idah-Nsukka road, Kogi"
+        "id": "6b3091f07e9e7bc9d9d2a829",
+        "title": "Bandits abduct residents in attack on Magami, Kaura Namoda, Zamfara"
       }
     ],
     "matched": [],
     "closed": [],
     "left": []
   },
-  "skipped": [
-    {
-      "op": "add",
-      "title": "Bandits abduct residents in attack on Magami, Kaura Namoda, Zamfara",
-      "existingId": "6b3091aa72ed66d77ffeeb8f",
-      "reason": "held: A date-compatible incident in another state cites the same source; the separate events must be compared before insertion."
-    }
-  ],
+  "skipped": [],
   "pairsQueued": 0
 }
