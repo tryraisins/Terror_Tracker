@@ -1,37 +1,13 @@
 {
- "generatedAt": "2026-12-27T16:18:19.563Z",
+ "generatedAt": "2026-12-27T16:19:30.408Z",
  "mode": "confirm",
  "statesSearched": [],
  "update": [
   {
-   "id": "6b231cb24c9f17d5c50ed002",
-   "reason": "Military statement confirms the Kiyawa Quarters abduction and rescue",
+   "id": "6b1dd6b8243cf34199e5f1ae",
+   "reason": "Bauchi police statement confirms the attack",
    "set": {
     "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://allafrica.com/stories/202612170053.html",
-     "title": "One Killed As Troops Rescue 18 Kidnap Victims in Zamfara",
-     "publisher": "AllAfrica",
-     "publishedAt": "2026-12-17T05:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612170053.html",
-     "quote": "He said the troops' intervention forced the attackers to flee, leading to the rescue of 12 kidnapped victims, including women and children."
-    }
-   ]
-  },
-  {
-   "id": "6b1dd6b8243cf34199e5f1ae",
-   "reason": "Bauchi police statement confirms the attack; one guard injured",
-   "set": {
-    "status": "confirmed",
-    "casualties": {
-     "injured": 1
-    }
    },
    "addSources": [
     {
@@ -49,27 +25,6 @@
     {
      "url": "https://gazettengr.com/police-nab-armed-robbery-suspects-in-bauchi/",
      "quote": "He added that following the report, police officers swiftly rushed the injured farm guard to the Federal University of Health Sciences Teaching Hospital in Azare for medical attention."
-    }
-   ]
-  },
-  {
-   "id": "6b2c9d4e97dc03ea4ec0d0ff",
-   "reason": "Second report with the police account of the Bende clash",
-   "set": {
-    "status": "developing"
-   },
-   "addSources": [
-    {
-     "url": "https://guardian.ng/news/nigeria/metro/police-restore-calm-after-political-party-supporters-clash-in-abia/",
-     "title": "Police restore calm after political party supporters clash in Abia",
-     "publisher": "The Guardian Nigeria",
-     "publishedAt": "2026-12-25T00:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://guardian.ng/news/nigeria/metro/police-restore-calm-after-political-party-supporters-clash-in-abia/",
-     "quote": "The police said the intervention had restored calm, while discreet investigations had commenced to establish the circumstances surrounding the altercation and protest."
     }
    ]
   }
