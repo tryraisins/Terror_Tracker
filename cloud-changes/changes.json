@@ -1,0 +1,509 @@
+{
+ "generatedAt": "2026-12-27T14:15:52.362Z",
+ "mode": "weekly",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "One killed, six injured as APC and ADC supporters clash in Gwoza, Borno",
+    "description": "Supporters of the APC and ADC clashed in Gwoza, with sporadic gunfire, as the Borno deputy governor arrived. One man later died of his injuries at a Maiduguri hospital and six others were injured.",
+    "date": "2026-12-13",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The tensed situation escalated on Sunday, December 13",
+    "location": {
+     "state": "Borno",
+     "lga": "Gwoza",
+     "town": "Gwoza",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": 1,
+     "injured": 6,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://guardian.ng/news/nigeria/metro/one-dies-as-apc-adc-supporters-clash-in-borno/",
+      "title": "One dies as APC, ADC supporters clash in Borno",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-12-16T00:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/one-dies-as-apc-adc-supporters-clash-in-borno/",
+     "quote": "A political clash between supporters of the ruling All Progressives Congress (APC) and the African Democratic Congress (ADC) in Gwoza Local Government Area (LGA) of Borno State has left one person dead, while six others injured."
+    },
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/one-dies-as-apc-adc-supporters-clash-in-borno/",
+     "quote": "The tensed situation escalated on Sunday, December 13, when Borno State Deputy Governor"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "title": "Gunmen abduct five from Ramin Kura, Kachia, Kaduna",
+    "description": "Bandits invaded Ramin Kura community in Kwaturu ward and abducted five people, including two children, their grandparents and another woman, according to a relative.",
+    "date": "2026-12-14",
+    "datePrecision": "exact_day",
+    "dateEvidence": "bandits invaded the community on Monday, December 14, 2026",
+    "location": {
+     "state": "Kaduna",
+     "lga": "Kachia",
+     "town": "Ramin Kura",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 5,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.lindaikejisblog.com/2026/12/bandits-abduct-two-children-and-their-grandparents-in-kaduna.html",
+      "title": "Bandits abduct two children and their grandparents in Kaduna",
+      "publisher": "Linda Ikeji's Blog",
+      "publishedAt": "2026-12-16T00:00:00Z"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.lindaikejisblog.com/2026/12/bandits-abduct-two-children-and-their-grandparents-in-kaduna.html",
+     "quote": "Bandits have abducted four family members and a woman in Ramin Kura community, Kwaturu ward, Kachia Local Government Area of Kaduna State."
+    },
+    {
+     "url": "https://www.lindaikejisblog.com/2026/12/bandits-abduct-two-children-and-their-grandparents-in-kaduna.html",
+     "quote": "It was gathered that bandits invaded the community on Monday, December 14, 2026, whisking away a couple and their two grandchildren."
+    }
+   ],
+   "distinctFrom": []
+  }
+ ],
+ "update": [
+  {
+   "id": "6b19389da9c567e121d9bd6a",
+   "reason": "Police dated the blast to Monday 7 December; six died on the spot and a seventh later, four injured",
+   "set": {
+    "date": "2026-12-07",
+    "casualties": {
+     "killed": 7,
+     "injured": 4
+    }
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://thehumanitariantimes.com/2026/12/08/roadside-bomb-kills-seven-women-maiduguri-damboa-highway",
+     "quote": "According to the police, six women died on the spot while four other passengers sustained injuries."
+    },
+    {
+     "url": "https://www.channelstv.com/2026/12/08/six-killed-four-injured-as-another-suspected-ied-explodes-in-borno",
+     "quote": "On Monday, December 7, 2026, around 11 am, we received a distress call"
+    }
+   ]
+  }
+ ],
+ "merge": [
+  {
+   "keep": "6b2b9bfbf2642845b275bfde",
+   "absorb": [
+    "6b0d5af88e3dc6e6db97b7d8"
+   ],
+   "reason": "Same killing of Bariture Beka at Nyowii-Lueku on 28 November",
+   "quotes": [
+    {
+     "url": "https://www.revelationagents.com/gunmen-kill-youth-in-ogoni-community-as-council-chairman-condemns-killing",
+     "quote": "Unknown gunmen have shot dead a young man, identified as Mr Bariture Beka, in Nyowii-Lueku Community, Khana Local Government Area of Rivers State."
+    }
+   ]
+  },
+  {
+   "keep": "6b2b9b8ef18f6aeacb318f9f",
+   "absorb": [
+    "6b0d5af78e3dc6e6db97b7c7"
+   ],
+   "reason": "Same killing of Zik Nwaikiri in Omoku on 29 November",
+   "quotes": [
+    {
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/929070-2027-political-campaign-director-shot-dead-in-rivers.html",
+     "quote": "A political campaign director in Rivers State, Zik Nwaikiri, has been shot dead by gunmen in Omoku"
+    }
+   ]
+  },
+  {
+   "keep": "6b0eac84fcd78f002bb9eabe",
+   "absorb": [
+    "6b0ffe4c7cb8b8105c78ac6a"
+   ],
+   "reason": "Same abduction of Hon. Kalat Ali's wife and two children at Anguwan Waziri, Millennium City",
+   "quotes": [
+    {
+     "url": "https://newtelegraphng.com/bandits-abduct-kaduna-assembly-minority-leaders-wife-2-children",
+     "quote": "Armed men Monday night reportedly invaded the residence of the lawmaker on Yakowa way at Angwam Waziri, Kaduna"
+    }
+   ]
+  },
+  {
+   "keep": "6b19389da9c567e121d9bd6a",
+   "absorb": [
+    "6b17e7a7b0e819c281419015"
+   ],
+   "reason": "Same 7 December 11am IED strike on a bus on the Damboa-Maiduguri road, confirmed by the same police spokesman",
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/08/six-killed-four-injured-as-another-suspected-ied-explodes-in-borno",
+     "quote": "On Monday, December 7, 2026, around 11 am, we received a distress call that a Sharon bus conveying passengers from Maiduguri to the Damboa axis stepped on a suspected Improvised Explosive Device"
+    }
+   ]
+  },
+  {
+   "keep": "6b19389da9c567e121d9bd6a",
+   "absorb": [
+    "6b17e7f4a6b546d08f1628e9"
+   ],
+   "reason": "Same 7 December IED strike on the Damboa-Maiduguri highway",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612080129.html",
+     "quote": "No fewer that nine people including women and motorists have been killed on Monday afternoon along the troubled Damboa-Maiduguri federal highway"
+    }
+   ]
+  }
+ ],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2666ecb4d156070c9ad428",
+   "case": "same_event",
+   "record": "6b231ca34c9f17d5c50ecfec",
+   "note": "Same hospital, Aukpa Adoka, 16 December and the same doctor killed.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/benue-doctor-killed-in-hospital-residence",
+     "quote": "A medical doctor, Edache Ochola, of Mount Zion Hospital, Aukpa Adoka, in Otukpo Local Government, Benue State, has been murdered"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ecb4d156070c9ad425",
+   "case": "same_event",
+   "record": "6b1dd6b0243cf34199e5f1a2",
+   "note": "Same attack on the Atiku entourage in Rivers on 12 December with two dead.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/14/alleged-attack-on-atiku-nothing-will-stop-adc-from-rescuing-nigeria-party-spokesperson",
+     "quote": "the alleged attack on the party&#8217;s campaign in Port Harcourt, Rivers State, on Saturday"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ecb4d156070c9ad424",
+   "case": "same_event",
+   "record": "6b1dd6b0243cf34199e5f1a2",
+   "note": "Same attack on the Atiku entourage in Rivers on 12 December with two dead.",
+   "quotes": [
+    {
+     "url": "https://premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
+     "quote": "Armed persons on Saturday attacked the entourage of former Vice-President Atiku Abubakar in Rivers State, killing two people"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad421",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Both Bokkos ambushes in this article are recorded, on the Horop road and the Kaban road.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
+     "quote": "The attacks took place along the Horop and Kaban roads, at around 9.30am and 11.30am"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad41c",
+   "case": "same_event",
+   "record": "6b231c974c9f17d5c50ecfb0",
+   "note": "Same attack on Chigozie Omege at Amike-Aba on 15 December.",
+   "quotes": [
+    {
+     "url": "https://thenigerianvoice.com/news/378108/ebonyi-pdp-condemns-alleged-attack-on-her-stakeholder-by-arm.html",
+     "quote": "Omege was attacked in his residence by armed men who he described as members of the state vigilante"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad41b",
+   "case": "same_event",
+   "record": "6b21cb240b94daae32fe2b45",
+   "note": "Same raid on One Man Village, Bwari, with the businessman's wife abducted.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/9-suspected-kidnappers-invade-abuja-community-abduct-woman",
+     "quote": "About nine suspected kidnappers have invaded One Man Village, near Bmuko-Dutse in Bwari Area Council"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad419",
+   "case": "same_event",
+   "record": "6b21cb240b94daae32fe2b45",
+   "note": "Same raid on One Man Village, Bwari, with the businessman's wife abducted.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/9-suspected-kidnappers-invade-abuja-community-abduct-woman-90761364",
+     "quote": "About nine suspected kidnappers have invaded One Man Village, near Bmuko-Dutse in Bwari Area Council"
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad418",
+   "case": "same_event",
+   "record": "6b2666c5f442943694dfdd0d",
+   "note": "Same Emu-Ebendo and Obodougwa clash on 15 December with two dead.",
+   "quotes": [
+    {
+     "url": "https://tvcnews.tv/two-killed-houses-and-vehicles-burnt-in-renewed-delta-community-clashes",
+     "quote": "The violence occurred on Tuesday, December 15, 2026, prompting the police to deploy officers to the affected communities"
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad416",
+   "case": "same_event",
+   "record": "6b20788bc82c12d6419c6b75",
+   "note": "Same raid on Gigani village, Rabah, on 13 December with five dead.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/14/suspected-bandits-kill-five-in-sokoto-community-rustle-camels-sheep",
+     "quote": "Suspected bandits have killed five people during an attack on Gigani village in Rabah Local Government Area of Sokoto State."
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad414",
+   "case": "same_event",
+   "record": "6b20788bc82c12d6419c6b75",
+   "note": "Same raid on Gigani village on 13 December with five dead.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/bandits-kill-five-people-in-nigeria-s-sokoto-state",
+     "quote": "Suspected bandits have killed five people in an attack on the village of Gigani, also known as Arakba"
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad413",
+   "case": "same_event",
+   "record": "6b20788bc82c12d6419c6b75",
+   "note": "Same raid on Gigani village, Rabah, on 13 December with five dead.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/bandits-kill-five-loot-livestock-in-gigani-village-attack-90738910",
+     "quote": "Suspected bandits killed five people and stole a large number of livestock including camels and sheep during a midnight raid on Gigani village"
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad411",
+   "case": "same_event",
+   "record": "6b1fd020851c7ec19f00f3ce",
+   "note": "Same attack on the NDC ward meeting in Ikpoba-Okha on 13 December.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/gunmen-attack-ndc-meeting-in-edo-injure-2",
+     "quote": "members of the National Democratic Congress (NDC) with guns at their meeting venue in Ward 1, Ikpoba-Okha Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b2666eab4d156070c9ad410",
+   "case": "same_event",
+   "record": "6b1fd020851c7ec19f00f3ce",
+   "note": "Same attack on the NDC ward meeting in Ikpoba-Okha on 13 December.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/gunmen-attack-ndc-meeting-injure-3-in-edo",
+     "quote": "members of the National Democratic Congress (NDC) during a meeting in Ward 1, Ikpoba-Okha Local Government Area of Edo State"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b8b4d156070ca1c3bf",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack of 21 December with one resident killed.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/22/five-bandits-killed-as-residents-repel-attack-in-sokoto",
+     "quote": "residents of Kwarare community in Tureta Local Government Area of Sokoto State repelled an attack by armed men"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b7b4d156070ca1c3bb",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack of 21 December with one resident killed.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/residents-kill-5-suspected-bandits-recover-6-motorcycles-in-sokoto-community-attack",
+     "quote": "Residents of Kwarare community in Tureta Local Government Area of Sokoto State have reportedly killed five suspected bandits"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b7b4d156070ca1c3b7",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack of 21 December with one resident killed.",
+   "quotes": [
+    {
+     "url": "https://nigerianeye.com/2026/12/five-suspected-bandits-killed-as-sokoto.html",
+     "quote": "Residents of Kwarare community in Tureta Local Government Area of Sokoto State have reportedly killed five suspected bandits while resisting an attack"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b7b4d156070ca1c3b6",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Kwarare, Tureta attack of 21 December with one resident killed.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747925-sokoto-attack-residents-kill-suspected-bandits-recover-motorcycles",
+     "quote": "Five suspected bandits were killed after residents of Kwarare, a community in Tureta Local Government Area of Sokoto State"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b7b4d156070ca1c3ba",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Both attacks in the article are recorded: Kuncin Kalgo and the Dogo Danga abduction in Niger.",
+   "quotes": [
+    {
+     "url": "https://political.org/2026/12/22/gunmen-kill-24-in-zamfara-abduct-more-than-40-in-niger-state-as-nigeria-heads-toward-january-elections",
+     "quote": "Gunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b4b4d156070ca1c3a4",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo ambush of 21 December on people gathering firewood.",
+   "quotes": [
+    {
+     "url": "https://sitkasentinel.com/stories/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria,195010",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b4b4d156070ca1c3a3",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Both attacks in the article are recorded: Kuncin Kalgo and the Dogo Danga abduction in Niger.",
+   "quotes": [
+    {
+     "url": "https://arabnews.pk/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks-3010779",
+     "quote": "Gunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b6b4d156070ca1c3ae",
+   "case": "same_event",
+   "record": "6b25bec1f56e3ef6075f5d10",
+   "note": "Same shooting of the Apomu NURTW chairman Kazeem Ahmed on 17 December.",
+   "quotes": [
+    {
+     "url": "https://gazettengr.com/gunmen-kill-nurtw-chairman-injure-another-in-osun",
+     "quote": "Gunmen have killed the chairman of the Apomu branch of the National Union of Road Transport Workers (NURTW) in Osun State, Kazeem Ahmed"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b5b4d156070ca1c3ab",
+   "case": "same_event",
+   "record": "6b25bec1f56e3ef6075f5d10",
+   "note": "Same shooting of the Apomu NURTW chairman Kazeem Ahmed on 17 December.",
+   "quotes": [
+    {
+     "url": "https://pmnewsnigeria.com/2026/12/18/nurtw-branch-chairman-killed-in-osun-park-attack",
+     "quote": "Apomu branch in Isokan Local Government Area of Osun State, Kazeem Ahmed, popularly known as Omo Kekere, was on Thursday killed"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2666ecb4d156070c9ad426",
+  "6b2666ebb4d156070c9ad423",
+  "6b2666ebb4d156070c9ad422",
+  "6b2666ebb4d156070c9ad41e",
+  "6b2666eab4d156070c9ad415",
+  "6b2666eab4d156070c9ad412",
+  "6b2666e9b4d156070c9ad40f",
+  "6b2b03b7b4d156070ca1c3b8",
+  "6b2b03b6b4d156070ca1c3b5",
+  "6b2b03b6b4d156070ca1c3b4",
+  "6b2b03b5b4d156070ca1c3ad",
+  "6b2b03b5b4d156070ca1c3aa",
+  "6b2b03b5b4d156070ca1c3a9",
+  "6b2b03b4b4d156070ca1c3a2",
+  "6b2b03b4b4d156070ca1c3a1",
+  "6b2b03b4b4d156070ca1c39d",
+  "6b2b03b3b4d156070ca1c39c",
+  "6b2b03b3b4d156070ca1c39b"
+ ]
+}
