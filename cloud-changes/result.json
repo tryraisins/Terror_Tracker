@@ -1,0 +1,196 @@
+{
+  "mode": "apply",
+  "scan": "weekly",
+  "finishedAt": "2026-12-27T14:17:57.699Z",
+  "activeBefore": 1271,
+  "activeAfter": 1270,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [
+      {
+        "keep": "6b2b9bfbf2642845b275bfde",
+        "absorbed": [
+          "6b0d5af88e3dc6e6db97b7d8"
+        ]
+      },
+      {
+        "keep": "6b2b9b8ef18f6aeacb318f9f",
+        "absorbed": [
+          "6b0d5af78e3dc6e6db97b7c7"
+        ]
+      },
+      {
+        "keep": "6b19389da9c567e121d9bd6a",
+        "absorbed": [
+          "6b17e7a7b0e819c281419015"
+        ]
+      }
+    ],
+    "updated": [
+      "6b19389da9c567e121d9bd6a"
+    ],
+    "added": [
+      {
+        "id": "6b311de11154132c1a434c63",
+        "title": "One killed, six injured as APC and ADC supporters clash in Gwoza, Borno"
+      },
+      {
+        "id": "6b311de21154132c1a434c67",
+        "title": "Gunmen abduct five from Ramin Kura, Kachia, Kaduna"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2666ecb4d156070c9ad428",
+        "case": "same_event",
+        "record": "6b231ca34c9f17d5c50ecfec"
+      },
+      {
+        "row": "6b2666ecb4d156070c9ad425",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b2666ecb4d156070c9ad424",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b2666ebb4d156070c9ad41c",
+        "case": "same_event",
+        "record": "6b231c974c9f17d5c50ecfb0"
+      },
+      {
+        "row": "6b2666ebb4d156070c9ad41b",
+        "case": "same_event",
+        "record": "6b21cb240b94daae32fe2b45"
+      },
+      {
+        "row": "6b2666ebb4d156070c9ad419",
+        "case": "same_event",
+        "record": "6b21cb240b94daae32fe2b45"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad418",
+        "case": "same_event",
+        "record": "6b2666c5f442943694dfdd0d"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad416",
+        "case": "same_event",
+        "record": "6b20788bc82c12d6419c6b75"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad414",
+        "case": "same_event",
+        "record": "6b20788bc82c12d6419c6b75"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad413",
+        "case": "same_event",
+        "record": "6b20788bc82c12d6419c6b75"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad411",
+        "case": "same_event",
+        "record": "6b1fd020851c7ec19f00f3ce"
+      },
+      {
+        "row": "6b2666eab4d156070c9ad410",
+        "case": "same_event",
+        "record": "6b1fd020851c7ec19f00f3ce"
+      },
+      {
+        "row": "6b2b03b8b4d156070ca1c3bf",
+        "case": "same_event",
+        "record": "6b29b321809f1a263c4f5a72"
+      },
+      {
+        "row": "6b2b03b7b4d156070ca1c3bb",
+        "case": "same_event",
+        "record": "6b29b321809f1a263c4f5a72"
+      },
+      {
+        "row": "6b2b03b7b4d156070ca1c3b7",
+        "case": "same_event",
+        "record": "6b29b321809f1a263c4f5a72"
+      },
+      {
+        "row": "6b2b03b7b4d156070ca1c3b6",
+        "case": "same_event",
+        "record": "6b29b321809f1a263c4f5a72"
+      },
+      {
+        "row": "6b2b03b7b4d156070ca1c3ba",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2b03b4b4d156070ca1c3a4",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2b03b4b4d156070ca1c3a3",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      },
+      {
+        "row": "6b2b03b6b4d156070ca1c3ae",
+        "case": "same_event",
+        "record": "6b25bec1f56e3ef6075f5d10"
+      },
+      {
+        "row": "6b2b03b5b4d156070ca1c3ab",
+        "case": "same_event",
+        "record": "6b25bec1f56e3ef6075f5d10"
+      }
+    ],
+    "left": [
+      "6b2666ecb4d156070c9ad426",
+      "6b2666ebb4d156070c9ad423",
+      "6b2666ebb4d156070c9ad422",
+      "6b2666ebb4d156070c9ad41e",
+      "6b2666eab4d156070c9ad415",
+      "6b2666eab4d156070c9ad412",
+      "6b2666e9b4d156070c9ad40f",
+      "6b2b03b7b4d156070ca1c3b8",
+      "6b2b03b6b4d156070ca1c3b5",
+      "6b2b03b6b4d156070ca1c3b4",
+      "6b2b03b5b4d156070ca1c3ad",
+      "6b2b03b5b4d156070ca1c3aa",
+      "6b2b03b5b4d156070ca1c3a9",
+      "6b2b03b4b4d156070ca1c3a2",
+      "6b2b03b4b4d156070ca1c3a1",
+      "6b2b03b4b4d156070ca1c39d",
+      "6b2b03b3b4d156070ca1c39c",
+      "6b2b03b3b4d156070ca1c39b"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "merge",
+      "keep": "6b0eac84fcd78f002bb9eabe",
+      "absorb": [
+        "6b0ffe4c7cb8b8105c78ac6a"
+      ],
+      "reason": "the records name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "merge",
+      "keep": "6b19389da9c567e121d9bd6a",
+      "absorb": [
+        "6b17e7f4a6b546d08f1628e9"
+      ],
+      "reason": "the records name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b2666ebb4d156070c9ad421",
+      "reason": "the lead (Nigeria’s Plateau State, Unknown) and the record (Horop, Bokkos) name a different settlement or LGA; leave both"
+    }
+  ],
+  "pairsQueued": 0
+}
