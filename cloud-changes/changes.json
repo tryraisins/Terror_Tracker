@@ -1,0 +1,460 @@
+{
+ "generatedAt": "2026-12-27T21:14:55Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Gunmen attack Ipom village in Otukpo, Benue, killing residents on Boxing Day night",
+    "description": "Armed men suspected to be herders attacked Ipom village in Ugboju District late on Saturday 26 December. Police confirmed four dead and two injured; the Otukpo local government chairman put the toll at eight.",
+    "date": "2026-12-26",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The attack, allegedly carried out by bandits suspected to be herdsmen, occurred late on Saturday night, December 26, 2026",
+    "location": {
+     "state": "Benue",
+     "lga": "Otukpo",
+     "town": "Ipom",
+     "precision": "exact"
+    },
+    "group": "Suspected militia",
+    "casualties": {
+     "killed": 8,
+     "injured": 2,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "casualtyMeta": {
+     "killed": {
+      "precision": "range",
+      "min": 4,
+      "max": 8,
+      "note": "Police confirmed 4; the local government chairman said 8."
+     }
+    },
+    "sources": [
+     {
+      "url": "https://blueprint.ng/4-confirmed-dead-as-bandits-launch-fresh-attack-on-benue-community/",
+      "title": "4 confirmed dead as bandits launch fresh attack on Benue community",
+      "publisher": "Blueprint",
+      "publishedAt": "2026-12-27T12:00:00Z"
+     },
+     {
+      "url": "https://leadership.ng/breaking-8-killed-in-fresh-benue-attack",
+      "title": "8 Killed In Fresh Benue Attack",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-27T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/4-confirmed-dead-as-bandits-launch-fresh-attack-on-benue-community/",
+     "quote": "confirmed the death of four persons following an attack on Ipom community in Ugboju District of Otukpo Local Government Area"
+    },
+    {
+     "url": "https://leadership.ng/breaking-8-killed-in-fresh-benue-attack",
+     "quote": "The chairman of Otukpo Local Government Area, Maxwell Ogiri, confirmed the incident to LEADERSHIP, putting the death toll at eight."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen kill Customs officer in attack on Dutsinma, Katsina",
+    "description": "Gunmen attacked Dutsinma town on Saturday night, killing senior Customs officer Sadiq Agaji Bukar and rustling many cattle.",
+    "date": "2026-12-26",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The attack reportedly occurred on Saturday night",
+    "location": {
+     "state": "Katsina",
+     "lga": "Dutsin-Ma",
+     "town": "Dutsinma",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://thenews-chronicle.com/bandits-kill-customs-officer-in-katsina-attack-rustle-cattle/",
+      "title": "Bandits Kill Customs Officer in Katsina Attack, Rustle Cattle",
+      "publisher": "The News Chronicle",
+      "publishedAt": "2026-12-27T14:21:51Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://thenews-chronicle.com/bandits-kill-customs-officer-in-katsina-attack-rustle-cattle/",
+     "quote": "Gunmen have killed a senior officer of the Nigeria Customs Service, identified as Sadiq Agaji Bukar, during an attack on Dutsinma town in Katsina State."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Youths attack residents in Amikanle, Lagos, after suspected drug dealer is killed",
+    "description": "A man described as a suspected drug dealer was allegedly killed by members of the Oodua People's Congress on Monday 21 December. Youths close to him attacked residents and traders in Amikanle on Wednesday; one resident was reported shot and wounded.",
+    "date": "2026-12-21",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the death on Monday evening of a suspected drug trafficker, Pelumi",
+    "location": {
+     "state": "Lagos",
+     "lga": "Alimosho",
+     "town": "Amikanle, Meiran",
+     "precision": "exact"
+    },
+    "group": "Cultists",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://afreeque.com/en/news/suspected-drug-dealer-s-death-triggers-violence-in-lagos",
+      "title": "Violence erupts in Lagos after the death of a suspected drug dealer",
+      "publisher": "Afreeque",
+      "publishedAt": "2026-12-25T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/suspected-drug-dealer-s-death-triggers-violence-in-lagos",
+     "quote": "Young people attacked residents and traders on Wednesday in Amikanle, in the Alimosho area of Lagos, following the death on Monday evening of a suspected drug trafficker, Pelumi"
+    }
+   ]
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2666ebb4d156070c9ad421",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Both ambushes in the article are recorded: Horop road (this record) and Kaban road (6b25bebdf56e3ef6075f5d0e).",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
+     "quote": "The attacks took place on Friday morning along the Horop and Kaban roads, near the border with Nasarawa"
+    }
+   ]
+  },
+  {
+   "row": "6b2666e9b4d156070c9ad40c",
+   "case": "same_event",
+   "record": "6b1dd6b0243cf34199e5f1a2",
+   "note": "Same attack on Atiku's convoy in Rivers on 12 December, two supporters killed.",
+   "quotes": [
+    {
+     "url": "https://aa.com.tr/en/africa/gunmen-attack-nigerian-opposition-presidential-candidate-atikus-convoy-kill-2-supporters/4157477",
+     "quote": "Gunmen attacked the convoy of former Nigerian Vice President Atiku Abubakar in the southern state of Rivers on Saturday, killing two opposition supporters"
+    }
+   ]
+  },
+  {
+   "row": "6b2666e9b4d156070c9ad409",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Same ambush on the Sekona-Ife road on 13 December with a passenger shot dead and travellers taken.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612140169.html",
+     "quote": "One person was reportedly killed following suspected armed robbers attack on travellers along Sekona-Ife road in Osun State on Sunday evening."
+    }
+   ]
+  },
+  {
+   "row": "6b2666e9b4d156070c9ad408",
+   "case": "same_event",
+   "record": "6b20788bc82c12d6419c6b75",
+   "note": "Same attack on Gigani, Rabah LGA, on 13 December with five killed.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1746721-bandits-attack-sokoto-community-kill-residents",
+     "quote": "Suspected bandits attacked Gigani village in the Rabah Local Government Area of Sokoto State on Sunday, December 13, 2026, killing five people"
+    }
+   ]
+  },
+  {
+   "row": "6b26644bb4d156070c9acf35",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Running death toll for the 3-5 December Barkin Ladi attacks already recorded with a higher toll.",
+   "quotes": [
+    {
+     "url": "https://therealmediang.com/news/plateau-attacks-death-toll-hits-80-many-residents-still-missing-youth-group",
+     "quote": "The death toll from coordinated attacks on communities in Barkin Ladi Local Government Area of Plateau State has climbed to 80"
+    }
+   ]
+  },
+  {
+   "row": "6b266443b4d156070c9acf2f",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Running death toll for the 3-5 December Barkin Ladi attacks already recorded with a higher toll.",
+   "quotes": [
+    {
+     "url": "https://newsquestng.com/plateau-attacks-death-toll-rises-to-80-many-more-missing-bym",
+     "quote": "The death toll from three days of coordinated attacks on communities in Barkin Ladi Local Government Area of Plateau State has risen to 80"
+    }
+   ]
+  },
+  {
+   "row": "6b1fd0405093b46ec8e7e1c9",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Same ambush on a commercial bus on the Sekona-Moro road on Sunday 13 December.",
+   "quotes": [
+    {
+     "url": "https://thenigerianvoice.com/amp/news/377967/bandits-attack-gov-adeleke-orders-immediate-rescue-operati.html",
+     "quote": "Videos circulating on social media showed that the attack took place on Sunday evening, December 13, 2026, when armed men intercepted the commercial vehicle"
+    }
+   ]
+  },
+  {
+   "row": "6b1f28c85093b46ec8e6de3e",
+   "case": "same_event",
+   "record": "6b1c840ad6b3b61e1502b61c",
+   "note": "Same 10 December attack on Garin Alkali that killed four customs officers.",
+   "quotes": [
+    {
+     "url": "https://ewn.co.za/suspected-jihadists-kill-five-nigerian-customs-police-officers-militias",
+     "quote": "stormed Garin Alkali village outside the town of Gashua late Thursday, killing five officers, including a policeman"
+    }
+   ]
+  },
+  {
+   "row": "6b2a5b8bb4d156070ca0c8e0",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Later report of the release of people abducted in the recorded 13 December Agbungbu attack on the Ife-Ede road.",
+   "quotes": [
+    {
+     "url": "https://beloud.com/news/153610629",
+     "quote": "PUNCH Metro had earlier reported that family members of the six abducted persons near Agbungbu, a village along the Ife-Ede Road"
+    }
+   ]
+  },
+  {
+   "row": "6b2a5b8ab4d156070ca0c8db",
+   "case": "same_event",
+   "record": "6b29b321809f1a263c4f5a72",
+   "note": "Same Monday 21 December attack on Kwarare, Tureta LGA, repelled by residents with one resident dead.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/residents-kill-5-suspected-bandits-recover-6-motorcycles-in-sokoto-community-attack",
+     "quote": "Residents of Kwarare community in Tureta Local Government Area of Sokoto State have reportedly killed five suspected bandits"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b3b4d156070ca1c39a",
+   "case": "same_event",
+   "record": "6b2ba26507f99c7b4ca59b0b",
+   "note": "Same 22 December attack on the Zangula-Kilba Junction base in Gombi.",
+   "quotes": [
+    {
+     "url": "https://pmnewsnigeria.com/2026/12/22/14-terrorists-killed-as-troops-unleash-ground-air-firepower-in-adamawa",
+     "quote": "neutralised 14 terrorists during coordinated ground and air operations at Zangula-Kilba Junction in Gombi Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b2b4d156070ca1c393",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe.",
+   "quotes": [
+    {
+     "url": "https://anews.com.tr/world/2026/12/22/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b1b4d156070ca1c386",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe.",
+   "quotes": [
+    {
+     "url": "https://wral.com/news/ap/68cc3-gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b0b4d156070ca1c382",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe.",
+   "quotes": [
+    {
+     "url": "https://yahoo.com/news/world/articles/gunmen-kill-least-24-abduct-193218620.html",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03aeb4d156070ca1c36c",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe.",
+   "quotes": [
+    {
+     "url": "https://cp24.com/news/world/2026/12/22/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b0b4d156070ca1c37f",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe.",
+   "quotes": [
+    {
+     "url": "https://taylortailored.co.uk/news-current-affairs/nigeria-zamfara-tsafe-firewood-attack",
+     "quote": "The attack took place on Monday 21 December near Kunchin-Kalgo, in the Tsafe area."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b0b4d156070ca1c381",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe. The Niger wedding raid in the article is also recorded (6b2ba26307f99c7b4ca59b06).",
+   "quotes": [
+    {
+     "url": "https://3news.com/news/world/nigeria-zamfara-24-killed-niger-state-abductions",
+     "quote": "Gunmen on motorcycles attacked villagers gathering firewood along the Kunchin-Kalgo route in Tsafe district"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03aeb4d156070ca1c36b",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same 21 December firewood ambush near Kunchin-Kalgo, Tsafe. The Niger wedding raid in the article is also recorded (6b2ba26307f99c7b4ca59b06).",
+   "quotes": [
+    {
+     "url": "https://usnews.com/news/world/articles/2026-12-22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
+     "quote": "24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b2b4d156070ca1c38e",
+   "case": "same_event",
+   "record": "6b246e1e5f1a11f98dbe4d88",
+   "note": "Same 17 December attack on Obidient Movement campaigners on Wetheral Road, Owerri.",
+   "quotes": [
+    {
+     "url": "https://nigerianeye.com/2026/12/2027-tension-in-imo-as-suspected-thugs.html",
+     "quote": "The incident occurred on Thursday, 17 December 2026, along Wetheral Road, near the Government House Roundabout"
+    }
+   ]
+  },
+  {
+   "row": "6b231ccfb4d156070c938f36",
+   "case": "distinct_events",
+   "note": "One is a 13 December attack on a herders' vehicle on the Kassa axis; the other a 10 December attack on Bala Idris in Bet Zat.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/plateau-herders-attacked-while-returning-from-cattle-market/",
+     "quote": "attacked a vehicle conveying Fulani herders who were returning from Bukuru Cattle Market along the Kassa axis"
+    },
+    {
+     "url": "https://leadership.ng/plateau-macban-condemns-attack-on-member-in-barkin-ladi/",
+     "quote": "has condemned the attack on Bala Idris, in Bet Zat, Ropp District of Barkin Ladi Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b21219b2d619e8280a3609c",
+   "case": "distinct_events",
+   "note": "One is the 3-5 December mass attacks in Barkin Ladi; the other a 10 December attack on one man in Bet Zat.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/death-toll-in-plateau-multiple-attacks-rises-to-98-11-still-missing",
+     "quote": "The death toll following attacks on some communities in Plateau State has risen to 98 persons killed, while 11 others remain missing"
+    },
+    {
+     "url": "https://leadership.ng/plateau-macban-condemns-attack-on-member-in-barkin-ladi/",
+     "quote": "has condemned the attack on Bala Idris, in Bet Zat, Ropp District of Barkin Ladi Local Government Area"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2666e9b4d156070c9ad40b",
+  "6b2666e9b4d156070c9ad40a",
+  "6b2a5b8cb4d156070ca0c8e2",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2a5b8ab4d156070ca0c8dd",
+  "6b2a5b8ab4d156070ca0c8da",
+  "6b2a5b89b4d156070ca0c8d7",
+  "6b2b03b3b4d156070ca1c399",
+  "6b2b03b3b4d156070ca1c396",
+  "6b2b03b2b4d156070ca1c38f",
+  "6b2b03b1b4d156070ca1c38a",
+  "6b2b03b1b4d156070ca1c388",
+  "6b2b03b0b4d156070ca1c383",
+  "6b2b03b0b4d156070ca1c380",
+  "6b2b03b0b4d156070ca1c37c",
+  "6b2b03afb4d156070ca1c378",
+  "6b2b03afb4d156070ca1c375",
+  "6b2b03afb4d156070ca1c374"
+ ]
+}
