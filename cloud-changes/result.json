@@ -1,0 +1,68 @@
+{
+  "mode": "apply",
+  "scan": "confirm",
+  "finishedAt": "2026-12-28T16:16:20.191Z",
+  "activeBefore": 1279,
+  "activeAfter": 1279,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b2f410bd3d014d1c4b2e4fc",
+      "6b2f4108d3d014d1c4b2e4ee",
+      "6b3253748bdf3a20a304e5f1",
+      "6b1b32d699d3f1acef8c175b",
+      "6b19389da9c567e121d9bd6a",
+      "6b1bdbd310e501d6931169b1",
+      "6b15449c107cc9ca83322952",
+      "6b134991b3b9daf258112c97",
+      "6b11f87cca70a03ba1e37794",
+      "6b10a6dcde8b390e237f267e",
+      "6b32515af42d21015b0156a0"
+    ],
+    "added": [],
+    "matched": [],
+    "closed": [],
+    "left": []
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b3253708bdf3a20a304e5ec",
+      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
+    },
+    {
+      "op": "update",
+      "id": "6b188f7dcdf8d03dcc4a1714",
+      "reason": "no quote states 22 kidnapped"
+    },
+    {
+      "op": "update",
+      "id": "6b15ecf8b40e6ebd65e02364",
+      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
+    },
+    {
+      "op": "update",
+      "id": "6b149b704497778648d6789d",
+      "reason": "no quote states 1 injured"
+    },
+    {
+      "op": "update",
+      "id": "6b149b6e4497778648d67893",
+      "reason": "no quote states 1 killed"
+    },
+    {
+      "op": "update",
+      "id": "6b13f374543e09032720b925",
+      "reason": "no quote states 1 killed"
+    },
+    {
+      "op": "update",
+      "id": "6b134994b3b9daf258112c99",
+      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
+    }
+  ],
+  "checked": 11,
+  "pairsQueued": 0
+}
