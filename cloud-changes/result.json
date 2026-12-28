@@ -1,77 +1,105 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-28T12:15:17.256Z",
+  "finishedAt": "2026-12-28T12:20:59.172Z",
   "activeBefore": 1274,
-  "activeAfter": 1274,
+  "activeAfter": 1278,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [],
-    "added": [],
+    "updated": [
+      "6b1696f4071c85699b7e185e",
+      "6b1dd6b0243cf34199e5f1a2",
+      "6b19e26c4f9e58f327c54d2e",
+      "6b1f28b10082fb45967688dd",
+      "6b27b819b984650d38fb5b9a",
+      "6b1f28b10082fb45967688db"
+    ],
+    "added": [
+      {
+        "id": "6b3253708bdf3a20a304e5ec",
+        "title": "Suspected gunmen kill 67-year-old farmer on his farm at Aponmu, Ondo"
+      },
+      {
+        "id": "6b3253748bdf3a20a304e5f1",
+        "title": "Police inspector killed by gunmen on his way home in Oyo"
+      },
+      {
+        "id": "6b3253768bdf3a20a304e5f5",
+        "title": "Three soldiers wounded in bandit ambush at Tsado, Zamfara"
+      },
+      {
+        "id": "6b32537a8bdf3a20a304e5fb",
+        "title": "Woman abducted from Kisayib village, Bassa, Plateau"
+      }
+    ],
     "matched": [],
     "closed": [
       {
-        "row": "6b231cbab4d156070c938ee0",
-        "case": "not_incident"
+        "row": "6b22737b2d619e8280a6187f",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
       },
       {
-        "row": "6b231cbab4d156070c938ede",
-        "case": "not_incident"
+        "row": "6b22737d2d619e8280a61886",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
       },
       {
-        "row": "6b231cb9b4d156070c938eda",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cb9b4d156070c938ed9",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cb7b4d156070c938ed1",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cb4b4d156070c938ec3",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cb4b4d156070c938ec2",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b231cb3b4d156070c938ebf",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b21cb2a2d619e8280a50294",
-        "case": "not_incident"
+        "row": "6b226f7c2d619e8280a60e9f",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
       }
     ],
     "left": [
-      "6b231cb8b4d156070c938ed7",
-      "6b231cb6b4d156070c938ecf",
-      "6b231cb5b4d156070c938ec7",
-      "6b22738b2d619e8280a618e6",
-      "6b22738b2d619e8280a618e4",
-      "6b2273872d619e8280a618cd",
-      "6b2273852d619e8280a618bd",
-      "6b2273832d619e8280a618ac",
-      "6b2273822d619e8280a618aa",
-      "6b22737f2d619e8280a61898",
-      "6b22737f2d619e8280a61896",
-      "6b22737f2d619e8280a61895",
-      "6b21cb362d619e8280a502cc",
-      "6b21cb2a2d619e8280a50292",
-      "6b21cb292d619e8280a5028c"
+      "6b2273872d619e8280a618cb",
+      "6b22737a2d619e8280a61874",
+      "6b21cb372d619e8280a502d2",
+      "6b21cb372d619e8280a502d0",
+      "6b21cb362d619e8280a502cf",
+      "6b21c7452d619e8280a4f920",
+      "6b231cb6b4d156070c938ecc",
+      "6b2318a0b4d156070c938715"
     ]
   },
   "skipped": [
     {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com"
+    },
+    {
       "op": "close",
-      "row": "6b2273842d619e8280a618bc",
-      "reason": "candidate is in unknown, record in Lagos; a different state is not a duplicate"
+      "row": "6b2273822d619e8280a618a8",
+      "reason": "the row is in Unknown, the record in Ondo"
+    },
+    {
+      "op": "close",
+      "row": "6b21cb2d2d619e8280a502a1",
+      "reason": "candidate date is 5.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b231cbab4d156070c938edf",
+      "reason": "candidate is in sokoto, record in Zamfara; a different state is not a duplicate"
+    },
+    {
+      "op": "add",
+      "title": "Two herders killed near Dorowan Dan Mallam, Jos South",
+      "row": "6b22737a2d619e8280a6187b",
+      "existingId": "6b2eda74fb384ba236a07157",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "close",
+      "row": "6b22737a2d619e8280a6187b",
+      "reason": "candidate is in yobe, record in Plateau; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b231896b4d156070c93870d",
+      "reason": "no quote could be verified in the row's own article: could not open premierchristian.news (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
@@ -85,13 +113,8 @@
     },
     {
       "op": "close",
-      "row": "6b22737e2d619e8280a61891",
-      "reason": "candidate is in unknown, record in Kaduna; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
       "row": "6b22737e2d619e8280a6188d",
-      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
+      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: The operation was aborted due to timeout; reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
@@ -105,8 +128,8 @@
     }
   ],
   "swept": {
-    "scanned": 991,
-    "capturedSources": 0,
+    "scanned": 988,
+    "capturedSources": 36,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
