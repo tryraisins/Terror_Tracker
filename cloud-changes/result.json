@@ -1,166 +1,155 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-28T12:09:26.054Z",
-  "activeBefore": 1273,
+  "finishedAt": "2026-12-28T12:12:05.566Z",
+  "activeBefore": 1274,
   "activeAfter": 1274,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [],
-    "added": [
-      {
-        "id": "6b32515af42d21015b0156a0",
-        "title": "Gunmen burn homes in Sandare, Bokkos, wounding several"
-      }
-    ],
+    "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b226f832d619e8280a60ea8",
-        "case": "promoted",
-        "record": "6b32515af42d21015b0156a0"
-      },
-      {
-        "row": "6b2273852d619e8280a618c3",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b21cb2d2d619e8280a502a0",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b22737c2d619e8280a61885",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b231cbcb4d156070c938eef",
+        "row": "6b21cb322d619e8280a502b3",
         "case": "same_event",
         "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b2273872d619e8280a618ca",
+        "row": "6b231cb9b4d156070c938edc",
         "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
+        "record": "6b1dd6b0243cf34199e5f1a2"
       },
       {
-        "row": "6b2318a3b4d156070c938719",
+        "row": "6b22738a2d619e8280a618dd",
         "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
+        "record": "6b1dd6b0243cf34199e5f1a2"
       },
       {
-        "row": "6b231878b4d156070c9386e4",
+        "row": "6b231cb9b4d156070c938edb",
         "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b22738a2d619e8280a618db",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b22738a2d619e8280a618dc",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b21cb362d619e8280a502cd",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b2273872d619e8280a618cc",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b2273822d619e8280a618a9",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b21cb312d619e8280a502b2",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b21cb382d619e8280a502d9",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b21cb312d619e8280a502b1",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b21cb282d619e8280a5028b",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b22738b2d619e8280a618e3",
+        "case": "same_event",
+        "record": "6b1fd020851c7ec19f00f3ce"
+      },
+      {
+        "row": "6b2273842d619e8280a618b7",
+        "case": "same_event",
+        "record": "6b1a8a4b5dfed1796cfd5340"
       }
     ],
     "left": []
   },
   "skipped": [
     {
-      "op": "add",
-      "title": "APM campaign offices attacked overnight in Ibadan",
-      "row": "6b2318a0b4d156070c938715",
-      "reason": "outside scope: no organized armed/security-incident context"
-    },
-    {
-      "op": "add",
-      "title": "67-year-old farmer killed on his farm at Aponmu, Ondo",
-      "row": "6b2273822d619e8280a618a8",
-      "reason": "outside scope: no organized armed/security-incident context"
-    },
-    {
-      "op": "add",
-      "title": "Police inspector killed by gunmen on his way home in Oyo",
-      "row": "6b21cb2d2d619e8280a502a1",
-      "reason": "no quote could be verified in the candidate's sources: could not open tribuneonlineng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
-    },
-    {
-      "op": "add",
-      "title": "Three soldiers wounded in bandit ambush at Tsado, Zamfara",
-      "row": "6b231cbab4d156070c938edf",
-      "reason": "no quote could be verified in the candidate's sources: could not open zagazola.org (publisher: fetch failed; reader: HTTP 401)"
-    },
-    {
-      "op": "add",
-      "title": "Two herders killed near Dorowan Dan Mallam, Jos South",
-      "row": "6b22737a2d619e8280a6187b",
-      "reason": "no quote could be verified in the candidate's sources: could not open newsscrollngr.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
-    },
-    {
-      "op": "add",
-      "title": "Woman abducted from Kisayib village, Bassa, Plateau",
-      "row": "6b22737a2d619e8280a6187b",
-      "reason": "no quote could be verified in the candidate's sources: could not open newsscrollngr.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "op": "close",
+      "row": "6b21cb332d619e8280a502c2",
+      "reason": "candidate date is 5.0 days from the record"
     },
     {
       "op": "close",
-      "row": "6b231cbab4d156070c938ee2",
-      "reason": "the row is in Unknown, the record in Kogi"
+      "row": "6b21cb322d619e8280a502bf",
+      "reason": "candidate date is 5.0 days from the record"
     },
     {
       "op": "close",
-      "row": "6b22737b2d619e8280a6187f",
-      "reason": "no quote could be verified in the row's own article: could not open sabcnews.com (publisher: fetch failed; reader: HTTP 401)"
+      "row": "6b2273872d619e8280a618cb",
+      "reason": "the lead (Unknown, Bokkos) and the record (Unknown, Barkin Ladi) name a different settlement or LGA; leave both"
     },
     {
       "op": "close",
-      "row": "6b21cb302d619e8280a502aa",
-      "reason": "candidate is in unknown, record in Kogi; a different state is not a duplicate"
+      "row": "6b21c7452d619e8280a4f920",
+      "reason": "the lead (Unknown, Bokkos) and the record (Unknown, Barkin Ladi) name a different settlement or LGA; leave both"
     },
     {
       "op": "close",
-      "row": "6b2273892d619e8280a618d3",
-      "reason": "candidate is in fct, record in Kogi; a different state is not a duplicate"
+      "row": "6b21cb332d619e8280a502c3",
+      "reason": "candidate is in fct, record in Rivers; a different state is not a duplicate"
     },
     {
       "op": "close",
-      "row": "6b21cb332d619e8280a502c5",
-      "reason": "candidate is in fct, record in Kogi; a different state is not a duplicate"
+      "row": "6b21cb362d619e8280a502cf",
+      "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b22737d2d619e8280a61886",
-      "reason": "no quote could be verified in the row's own article: could not open metroradio.com.hk (publisher: no article text found on the page; reader: HTTP 401)"
+      "row": "6b231cb6b4d156070c938ecd",
+      "reason": "candidate is in unknown, record in Adamawa; a different state is not a duplicate"
     },
     {
       "op": "close",
-      "row": "6b231cb6b4d156070c938ecc",
-      "reason": "candidate is in lagos, record in Kogi; a different state is not a duplicate"
+      "row": "6b22737a2d619e8280a61874",
+      "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b21cb372d619e8280a502d2",
-      "reason": "candidate is in fct, record in Kogi; a different state is not a duplicate"
+      "row": "6b22738c2d619e8280a618e9",
+      "reason": "candidate date is 120.0 days from the record"
     },
     {
       "op": "close",
-      "row": "6b231896b4d156070c93870d",
-      "reason": "no quote could be verified in the row's own article: could not open premierchristian.news (publisher: bot check (HTTP 403); reader: HTTP 401)"
-    },
-    {
-      "op": "close",
-      "row": "6b2273832d619e8280a618b1",
-      "reason": "candidate date is 7.0 days from the record"
-    },
-    {
-      "op": "close",
-      "row": "6b226f7c2d619e8280a60e9f",
-      "reason": "no quote could be verified in the row's own article: could not open tribuneonlineng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "row": "6b21cb372d619e8280a502d0",
+      "reason": "the row is in Unknown, the record in FCT"
     }
   ],
   "swept": {
-    "scanned": 1020,
-    "capturedSources": 4,
+    "scanned": 1000,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
     "lateReportsRequeued": 0,
-    "lateReportsDismissed": 1
+    "lateReportsDismissed": 0
   },
   "pairsQueued": 0
 }
