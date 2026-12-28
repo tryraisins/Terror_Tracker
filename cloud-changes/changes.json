@@ -1,146 +1,8 @@
 {
- "generatedAt": "2026-12-28T12:15:57Z",
+ "generatedAt": "2026-12-28T12:21:33Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
-  {
-   "candidate": {
-    "title": "Suspected gunmen kill 67-year-old farmer on his farm at Aponmu, Ondo",
-    "description": "Suspected gunmen allegedly killed farmer Samson Olayiwola, found dead with injuries on his farm at Aponmu Farm Settlement along Ondo Road on 11 December. Police began a manhunt.",
-    "date": "2026-12-11",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
-    "location": {
-     "state": "Ondo",
-     "lga": "Unknown",
-     "town": "Aponmu",
-     "precision": "exact"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://www.ghanamma.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
-      "title": "67-Year-Old Farmer Matcheted To Death On Ondo Farm",
-      "publisher": "Ghanamma",
-      "publishedAt": "2026-12-12T09:00:00Z"
-     },
-     {
-      "url": "https://gazettengr.com/gunmen-murder-67-year-old-farmer-in-ondo/",
-      "title": "Gunmen murder 67-year-old farmer in Ondo",
-      "publisher": "Peoples Gazette",
-      "publishedAt": "2026-12-12T09:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://www.ghanamma.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
-     "quote": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam."
-    },
-    {
-     "url": "https://gazettengr.com/gunmen-murder-67-year-old-farmer-in-ondo/",
-     "quote": "The police command in Ondo State says it has launched a full-scale investigation and commenced a manhunt for the suspected gunmen who allegedly killed a 67-year-old farmer, Samson Olayiwola."
-    }
-   ],
-   "distinctFrom": [],
-   "row": "6b2273822d619e8280a618a8"
-  },
-  {
-   "candidate": {
-    "title": "Police inspector killed by gunmen on his way home in Oyo",
-    "description": "Inspector Haruna Saliu of the Eleyele police division was shot by unidentified assailants while returning home from duty, according to a police statement.",
-    "date": "2026-12-09",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Saliu was reportedly killed by yet-to-be-identified assailants on Wednesday while returning home after finishing duty.",
-    "location": {
-     "state": "Oyo",
-     "lga": "Unknown",
-     "town": "Unknown",
-     "precision": "approximate_state"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
-      "title": "Oyo CP vows arrest as suspected gunmen kill Police officer",
-      "publisher": "Tribune Online",
-      "publishedAt": "2026-12-15T09:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
-     "quote": "Saliu was reportedly killed by yet-to-be-identified assailants on Wednesday while returning home after finishing duty."
-    },
-    {
-     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
-     "quote": "The Commissioner of Police, Oyo State Command, Akin Fakorede, has vowed to ensure the arrest and prosecution of those responsible for the killing of Inspector Haruna Saliu, an officer attached to Eleyele Divisional Police Headquarters."
-    }
-   ],
-   "distinctFrom": [],
-   "row": "6b21cb2d2d619e8280a502a1"
-  },
-  {
-   "candidate": {
-    "title": "Three soldiers wounded in bandit ambush at Tsado, Zamfara",
-    "description": "Troops returning to Sokoto were ambushed by bandits at Tsado on the Gusau-Sokoto highway on 10 December. Three soldiers were shot and wounded.",
-    "date": "2026-12-10",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The firefight occurred at about 6:45 p.m. on Dec. 10 at Tsado, in Maradun Local Government Area, while the soldiers of 8 Division, Nigerian Army, were returning to Sokoto after completing an escort duty to the Depot Nigerian Army (NA), Zaria.",
-    "location": {
-     "state": "Zamfara",
-     "lga": "Maradun",
-     "town": "Tsado",
-     "precision": "exact"
-    },
-    "group": "Bandits",
-    "casualties": {
-     "killed": null,
-     "injured": 3,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
-      "title": "Several bandits killed as troops repelled terrorists ambush on Gusau-Sokoto Road, three soldiers injured",
-      "publisher": "Zagazola",
-      "publishedAt": "2026-12-11T09:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
-     "quote": "The firefight occurred at about 6:45 p.m. on Dec. 10 at Tsado, in Maradun Local Government Area, while the soldiers of 8 Division, Nigerian Army, were returning to Sokoto after completing an escort duty to the Depot Nigerian Army (NA), Zaria."
-    },
-    {
-     "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
-     "quote": "However, three soldiers sustained gunshot wounds during the encounter and were immediately evacuated to Talata Mafara General Hospital for medical attention."
-    }
-   ],
-   "distinctFrom": [],
-   "row": "6b231cbab4d156070c938edf"
-  },
   {
    "candidate": {
     "title": "Two herders killed near Dorowan Dan Mallam, Jos South",
@@ -178,47 +40,9 @@
      "quote": "In Plateau State, gunmen killed Yusuf Abdullahi and Adamu Abubakar, both Fulani herders, early Friday, December 11, near Dorowan Dan Mallam, also known as Showel, in Jos South Local Government Area."
     }
    ],
-   "distinctFrom": [],
-   "row": "6b22737a2d619e8280a6187b"
-  },
-  {
-   "candidate": {
-    "title": "Woman abducted from Kisayib village, Bassa, Plateau",
-    "description": "Kidnappers took Faith Ezekiel from Kisayib village on 8 December. She was released on 11 December.",
-    "date": "2026-12-08",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Elsewhere in Plateau, Operation Enduring Peace reported that kidnappers released Faith Ezekiel on Friday after taking her from Kisayib village, Bassa Local Government Area, on Tuesday, December 8.",
-    "location": {
-     "state": "Plateau",
-     "lga": "Bassa",
-     "town": "Kisayib",
-     "precision": "exact"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": 1,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
-      "title": "Nigeria’s insecurity watch (Day 346): Gunmen kill Customs officers in Yobe as Kaduna begins reuniting hostages with families",
-      "publisher": "NewsScroll",
-      "publishedAt": "2026-12-12T09:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
-     "quote": "Elsewhere in Plateau, Operation Enduring Peace reported that kidnappers released Faith Ezekiel on Friday after taking her from Kisayib village, Bassa Local Government Area, on Tuesday, December 8."
-    }
+   "distinctFrom": [
+    "6b2eda74fb384ba236a07157"
    ],
-   "distinctFrom": [],
    "row": "6b22737a2d619e8280a6187b"
   }
  ],
@@ -250,7 +74,7 @@
    "quotes": [
     {
      "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys"
     },
     {
      "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
@@ -263,136 +87,21 @@
    ]
   },
   {
-   "id": "6b1696f4071c85699b7e185e",
-   "reason": "Later reports on the Barkin Ladi attacks: arrests and the 106 toll",
+   "id": "6b15ed02b40e6ebd65e02370",
+   "reason": "Further report on the Karim-Lamido attacks",
    "set": {},
    "addSources": [
     {
-     "url": "https://tmynews.com/dss-police-arrest-seven-suspected-masterminds-of-barkin-ladi-attacks",
-     "title": "DSS, Police Arrest Seven Suspected Masterminds Of Barkin Ladi Attacks - Tmy Newspaper",
-     "publisher": "TMY News",
-     "publishedAt": "2026-12-14T09:00:00Z"
-    },
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "title": "Plateau attacks: Death toll rises to 106, 10,000 displaced, three missing —BYM",
-     "publisher": "Tribune Online",
-     "publishedAt": "2026-12-09T09:00:00Z"
-    },
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym/amp",
-     "title": "Plateau attacks: Death toll rises to 106, 10,000 displaced, three missing —BYM",
-     "publisher": "Tribune Online",
-     "publishedAt": "2026-12-09T09:00:00Z"
+     "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
+     "title": "Bandits Kill Police Corporal, Abduct 45 In Fresh Taraba And Zamfara Attacks - Naija Times",
+     "publisher": "Naija Times",
+     "publishedAt": "2026-12-11T09:00:00Z"
     }
    ],
    "quotes": [
     {
-     "url": "https://tmynews.com/dss-police-arrest-seven-suspected-masterminds-of-barkin-ladi-attacks",
-     "quote": "The attacks occurred between December 2 and 5, 2026, affecting several communities in Barkin Ladi LGA."
-    },
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
-    },
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym/amp",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
-    }
-   ]
-  },
-  {
-   "id": "6b1dd6b0243cf34199e5f1a2",
-   "reason": "Further report on the Rivers convoy attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://peoplesdaily.ng/adc-governorship-candidates-condemn-assassination-attempt-on-atiku-killing-of-two-members",
-     "title": "ADC Governorship candidates condemn assassination attempt on Atiku, killing of two members",
-     "publisher": "Peoples Daily",
-     "publishedAt": "2026-12-13T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://peoplesdaily.ng/adc-governorship-candidates-condemn-assassination-attempt-on-atiku-killing-of-two-members",
-     "quote": "The African Democratic Congress, ADC, Governorship candidates&#8217; Forum has condemned, in strong terms, the assassination attempt on the life of the party&#8217;s presidential candidate and former Vice President, Alhaji Atiku Abubakar as well as the killing of two ADC supporters in Rivers at the weekend."
-    }
-   ]
-  },
-  {
-   "id": "6b19e26c4f9e58f327c54d2e",
-   "reason": "Further report on the Mbalwaha attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thenigeriastandard.news/2026/12/09/14-killed-as-gunmen-attack-adamawa-community",
-     "title": "14 killed as gunmen attack Adamawa community",
-     "publisher": "The Nigeria Standard",
-     "publishedAt": "2026-12-09T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thenigeriastandard.news/2026/12/09/14-killed-as-gunmen-attack-adamawa-community",
-     "quote": "Fourteen people have been killed and several others injured after gunmen attacked Mbwalwaha community in Hong Local Government Area of Adamawa State on Tuesday night, setting more than 50 houses and a church ablaze."
-    }
-   ]
-  },
-  {
-   "id": "6b1f28b10082fb45967688dd",
-   "reason": "Names a victim of the Osun road attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thesun.ng/osun-kidnapping-oyebamiji-awards-scholarships-to-children-of-slain-apc-chieftain",
-     "title": "Osun kidnapping: Oyebamiji awards scholarships to children of slain APC chieftain",
-     "publisher": "The Sun",
-     "publishedAt": "2026-12-16T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thesun.ng/osun-kidnapping-oyebamiji-awards-scholarships-to-children-of-slain-apc-chieftain",
-     "quote": "By Steve Agbota The Governorship Candidate of the All Progressives Congress, APC in the August 15th 2026 gubernatorial election in Osun State, Asiwaju Munirudeen Bola Oyebamiji (AMBO) has awarded educational scholarships to the three children of the slain APC loyalist, Mr Taiwo Olapade who was gruesomely murdered by unknown kidnappers two days ago."
-    }
-   ]
-  },
-  {
-   "id": "6b27b819b984650d38fb5b9a",
-   "reason": "Police rescue of the abducted twins",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://insideojodu.com/police-rescue-abducted-five-year-old-twins-arrest-two-women-in-ogun",
-     "title": "Police rescue abducted five-year-old twins, arrest two women in Ogun",
-     "publisher": "Inside Ojodu",
-     "publishedAt": "2026-12-15T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://insideojodu.com/police-rescue-abducted-five-year-old-twins-arrest-two-women-in-ogun",
-     "quote": "The Lagos State Police Command has rescued five-year-old twin girls allegedly abducted by their mother’s newly employed domestic worker and arrested two women suspected of involvement in the incident."
-    }
-   ]
-  },
-  {
-   "id": "6b1f28b10082fb45967688db",
-   "reason": "Further report on the Zaria CJTF ambush",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thenigeriannews.com/2026/12/13/bandits-kill-cjtf-commander-and-four-others-in-kaduna-attack",
-     "title": "Bandits Kill CJTF Commander and Four Others in Kaduna Attack – TheNigerian",
-     "publisher": "The Nigerian News",
-     "publishedAt": "2026-12-13T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thenigeriannews.com/2026/12/13/bandits-kill-cjtf-commander-and-four-others-in-kaduna-attack",
-     "quote": "Five members of the Civilian Joint Task Force, CJTF, including their commander, have been killed after bandits ambushed them in Maɗachi community, Zaria Local Government Area of Kaduna State."
+     "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
+     "quote": "In Taraba, the attacks occurred between December 3 and December 9 in Andami Ward, affecting communities including Ndela, Ligiri, Pah and others near the borders with Bauchi and Plateau."
     }
    ]
   }
@@ -400,30 +109,6 @@
  "merge": [],
  "delete": [],
  "reviews": [
-  {
-   "row": "6b22737b2d619e8280a6187f",
-   "case": "same_event",
-   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
-   "quotes": [
-    {
-     "url": "https://sabcnews.com/sabcnews/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools",
-     "quote": "The students were abducted on Tuesday from ⁠Ogga in Yagba West and Ogbom ​in Yagba East, where attackers also killed ​a teacher."
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
-  },
-  {
-   "row": "6b22737d2d619e8280a61886",
-   "case": "same_event",
-   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
-   "quotes": [
-    {
-     "url": "https://metroradio.com.hk/News/details.aspx?CategoryName=english&NewsId=20261210072741",
-     "quote": "Kogi police command said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district"
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
-  },
   {
    "row": "6b231896b4d156070c93870d",
    "case": "same_event",
@@ -437,31 +122,7 @@
    "record": "6b1696f4071c85699b7e185e"
   },
   {
-   "row": "6b226f7c2d619e8280a60e9f",
-   "case": "same_event",
-   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/gunmen-kill-over-30-in-plateau-communities-set-several-houses-on-fire",
-     "quote": "No fewer than 30 people were killed and several houses burnt on Friday in a coordinated attack on communities in Barakin-Ladi local government area of Plateau by gunmen."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
    "row": "6b2273802d619e8280a6189f",
-   "case": "same_event",
-   "note": "Same Karim-Lamido attacks around Ndela from 3 December; the Rini raid in the article is also recorded.",
-   "quotes": [
-    {
-     "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
-     "quote": "In Taraba, the attacks occurred between December 3 and December 9 in Andami Ward, affecting communities including Ndela, Ligiri, Pah and others near the borders with Bauchi and Plateau."
-    }
-   ],
-   "record": "6b15ed02b40e6ebd65e02370"
-  },
-  {
-   "row": "6b21cb2b2d619e8280a50299",
    "case": "same_event",
    "note": "Same Karim-Lamido attacks around Ndela from 3 December; the Rini raid in the article is also recorded.",
    "quotes": [
@@ -483,38 +144,7 @@
     }
    ],
    "record": "6b1dd6b3243cf34199e5f1a4"
-  },
-  {
-   "row": "6b23c568b4d156070c94e7a1",
-   "case": "not_incident",
-   "note": "A year-in-review timeline of past attacks; no new incident.",
-   "quotes": [
-    {
-     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12."
-    }
-   ]
-  },
-  {
-   "row": "6b231cc1b4d156070c938f08",
-   "case": "not_incident",
-   "note": "A year-in-review timeline of past attacks; no new incident.",
-   "quotes": [
-    {
-     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12."
-    }
-   ]
   }
  ],
- "leave": [
-  "6b2273872d619e8280a618cb",
-  "6b22737a2d619e8280a61874",
-  "6b21cb372d619e8280a502d2",
-  "6b21cb372d619e8280a502d0",
-  "6b21cb362d619e8280a502cf",
-  "6b21c7452d619e8280a4f920",
-  "6b231cb6b4d156070c938ecc",
-  "6b2318a0b4d156070c938715"
- ]
+ "leave": []
 }
