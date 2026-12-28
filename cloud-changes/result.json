@@ -1,15 +1,20 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-28T12:22:40.911Z",
+  "finishedAt": "2026-12-28T12:27:17.530Z",
   "activeBefore": 1278,
-  "activeAfter": 1278,
+  "activeAfter": 1279,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [],
-    "added": [],
+    "added": [
+      {
+        "id": "6b325550afaeae56e3b36011",
+        "title": "Two herders killed near Dorowan Dan Mallam, Jos South"
+      }
+    ],
     "matched": [],
     "closed": [],
     "left": []
@@ -18,33 +23,32 @@
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: could not open wdtn.com (publisher: HTTP 403; reader: HTTP 401); could not open africa.dailynewsegypt.com (publisher: HTTP 403; reader: HTTP 401); could not open local10.com (publisher: no article text found on the page; reader: HTTP 401)"
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com"
     },
     {
       "op": "update",
       "id": "6b15ed02b40e6ebd65e02370",
-      "reason": "quotes could not be verified in the cited sources: could not open ntm.ng (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "quotes could not be verified in the cited sources: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
-      "op": "add",
-      "title": "Two herders killed near Dorowan Dan Mallam, Jos South",
+      "op": "close",
       "row": "6b22737a2d619e8280a6187b",
-      "reason": "no quote could be verified in the candidate's sources: could not open newsscrollngr.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "row is already resolved"
     },
     {
       "op": "close",
       "row": "6b231896b4d156070c93870d",
-      "reason": "no quote could be verified in the row's own article: could not open premierchristian.news (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "no quote could be verified in the row's own article: could not open premierchristian.news (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
       "row": "6b2273802d619e8280a6189f",
-      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
       "row": "6b22737e2d619e8280a6188d",
-      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     }
   ],
   "swept": {
