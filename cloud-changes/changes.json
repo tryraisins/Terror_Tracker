@@ -1,0 +1,535 @@
+{
+ "generatedAt": "2026-12-28T12:07:53Z",
+ "mode": "queue",
+ "statesSearched": [],
+ "add": [
+  {
+   "candidate": {
+    "title": "APM campaign offices attacked overnight in Ibadan",
+    "description": "The APM governorship candidate said the party's campaign offices in Oke-Ado, Gbagi and Yemetu in Ibadan were attacked in the early hours of 3 December, damaging equipment and facilities.",
+    "date": "2026-12-03",
+    "datePrecision": "exact_day",
+    "dateEvidence": "In a statement posted on his X account on Thursday, Mr Adekanmbi said the attacks occurred in the early hours of Thursday at the party’s campaign offices in Oke-Ado, Gbagi and Yemetu, including its campaign call centre.",
+    "location": {
+     "state": "Oyo",
+     "lga": "Unknown",
+     "town": "Ibadan",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://gazettengr.com/oyo-apm-candidate-urges-police-to-probe-attack-on-campaign-offices-in-ibadan",
+      "title": "Oyo APM candidate urges police to probe attack on campaign offices in Ibadan",
+      "publisher": "Peoples Gazette",
+      "publishedAt": "2026-12-03T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://gazettengr.com/oyo-apm-candidate-urges-police-to-probe-attack-on-campaign-offices-in-ibadan",
+     "quote": "The Oyo State governorship candidate of the Allied Peoples Movement (APM), Bimbo Adekanmbi, has called on security agencies to investigate an overnight attack on the party’s campaign offices in Ibadan, which left equipment and facilities damaged."
+    },
+    {
+     "url": "https://gazettengr.com/oyo-apm-candidate-urges-police-to-probe-attack-on-campaign-offices-in-ibadan",
+     "quote": "In a statement posted on his X account on Thursday, Mr Adekanmbi said the attacks occurred in the early hours of Thursday at the party’s campaign offices in Oke-Ado, Gbagi and Yemetu, including its campaign call centre."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b2318a0b4d156070c938715"
+  },
+  {
+   "candidate": {
+    "title": "67-year-old farmer killed on his farm at Aponmu, Ondo",
+    "description": "Farmer Samson Olayiwola was found dead on his farm at Aponmu Farm Settlement along Ondo Road on 11 December. Police began a manhunt for the killers.",
+    "date": "2026-12-11",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam.",
+    "location": {
+     "state": "Ondo",
+     "lga": "Unknown",
+     "town": "Aponmu",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.ghanamma.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
+      "title": "67-Year-Old Farmer Matcheted To Death On Ondo Farm",
+      "publisher": "Ghanamma",
+      "publishedAt": "2026-12-12T09:00:00Z"
+     },
+     {
+      "url": "https://gazettengr.com/gunmen-murder-67-year-old-farmer-in-ondo/",
+      "title": "Gunmen murder 67-year-old farmer in Ondo",
+      "publisher": "Peoples Gazette",
+      "publishedAt": "2026-12-12T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.ghanamma.com/2026/12/12/67-year-old-farmer-matcheted-to-death-on-ondo-farm/",
+     "quote": "Olayiwola was found dead on Friday, December 11, 2026, at Aponmu Farm Settlement, along Ondo Road, where he had reportedly gone to plant yam."
+    },
+    {
+     "url": "https://gazettengr.com/gunmen-murder-67-year-old-farmer-in-ondo/",
+     "quote": "The police command in Ondo State says it has launched a full-scale investigation and commenced a manhunt for the suspected gunmen who allegedly killed a 67-year-old farmer, Samson Olayiwola."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b2273822d619e8280a618a8"
+  },
+  {
+   "candidate": {
+    "title": "Police inspector killed by gunmen on his way home in Oyo",
+    "description": "Inspector Haruna Saliu of the Eleyele police division was shot by unidentified assailants while returning home from duty, according to a police statement.",
+    "date": "2026-12-09",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Saliu was reportedly killed by yet-to-be-identified assailants on Wednesday while returning home after finishing duty.",
+    "location": {
+     "state": "Oyo",
+     "lga": "Unknown",
+     "town": "Unknown",
+     "precision": "approximate_state"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
+      "title": "Oyo CP vows arrest as suspected gunmen kill Police officer",
+      "publisher": "Tribune Online",
+      "publishedAt": "2026-12-15T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
+     "quote": "Saliu was reportedly killed by yet-to-be-identified assailants on Wednesday while returning home after finishing duty."
+    },
+    {
+     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
+     "quote": "The Commissioner of Police, Oyo State Command, Akin Fakorede, has vowed to ensure the arrest and prosecution of those responsible for the killing of Inspector Haruna Saliu, an officer attached to Eleyele Divisional Police Headquarters."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b21cb2d2d619e8280a502a1"
+  },
+  {
+   "candidate": {
+    "title": "Three soldiers wounded in bandit ambush at Tsado, Zamfara",
+    "description": "Troops returning to Sokoto were ambushed by bandits at Tsado on the Gusau-Sokoto highway on 10 December. Three soldiers were shot and wounded.",
+    "date": "2026-12-10",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The firefight occurred at about 6:45 p.m. on Dec. 10 at Tsado, in Maradun Local Government Area, while the soldiers of 8 Division, Nigerian Army, were returning to Sokoto after completing an escort duty to the Depot Nigerian Army (NA), Zaria.",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Maradun",
+     "town": "Tsado",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": null,
+     "injured": 3,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
+      "title": "Several bandits killed as troops repelled terrorists ambush on Gusau-Sokoto Road, three soldiers injured",
+      "publisher": "Zagazola",
+      "publishedAt": "2026-12-11T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
+     "quote": "The firefight occurred at about 6:45 p.m. on Dec. 10 at Tsado, in Maradun Local Government Area, while the soldiers of 8 Division, Nigerian Army, were returning to Sokoto after completing an escort duty to the Depot Nigerian Army (NA), Zaria."
+    },
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/several-bandits-killed-as-troops-repelled-terrorists-ambush-on-gusau-sokoto-road-three-soldiers-injured",
+     "quote": "However, three soldiers sustained gunshot wounds during the encounter and were immediately evacuated to Talata Mafara General Hospital for medical attention."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b231cbab4d156070c938edf"
+  },
+  {
+   "candidate": {
+    "title": "Two herders killed near Dorowan Dan Mallam, Jos South",
+    "description": "Gunmen killed herders Yusuf Abdullahi and Adamu Abubakar near Dorowan Dan Mallam (Showel) early on 11 December and reportedly stole about 120 cattle.",
+    "date": "2026-12-11",
+    "datePrecision": "exact_day",
+    "dateEvidence": "In Plateau State, gunmen killed Yusuf Abdullahi and Adamu Abubakar, both Fulani herders, early Friday, December 11, near Dorowan Dan Mallam, also known as Showel, in Jos South Local Government Area.",
+    "location": {
+     "state": "Plateau",
+     "lga": "Jos South",
+     "town": "Dorowan Dan Mallam",
+     "precision": "surrounding_area"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
+      "title": "Nigeria’s insecurity watch (Day 346): Gunmen kill Customs officers in Yobe as Kaduna begins reuniting hostages with families",
+      "publisher": "NewsScroll",
+      "publishedAt": "2026-12-12T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
+     "quote": "In Plateau State, gunmen killed Yusuf Abdullahi and Adamu Abubakar, both Fulani herders, early Friday, December 11, near Dorowan Dan Mallam, also known as Showel, in Jos South Local Government Area."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b22737a2d619e8280a6187b"
+  },
+  {
+   "candidate": {
+    "title": "Woman abducted from Kisayib village, Bassa, Plateau",
+    "description": "Kidnappers took Faith Ezekiel from Kisayib village on 8 December. She was released on 11 December.",
+    "date": "2026-12-08",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Elsewhere in Plateau, Operation Enduring Peace reported that kidnappers released Faith Ezekiel on Friday after taking her from Kisayib village, Bassa Local Government Area, on Tuesday, December 8.",
+    "location": {
+     "state": "Plateau",
+     "lga": "Bassa",
+     "town": "Kisayib",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 1,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
+      "title": "Nigeria’s insecurity watch (Day 346): Gunmen kill Customs officers in Yobe as Kaduna begins reuniting hostages with families",
+      "publisher": "NewsScroll",
+      "publishedAt": "2026-12-12T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://newsscrollngr.com/index.php/ns-news/item/44076-nigeria-s-insecurity-watch-day-346-gunmen-kill-customs-officers-in-yobe-as-kaduna-begins-reuniting-hostages-with-families",
+     "quote": "Elsewhere in Plateau, Operation Enduring Peace reported that kidnappers released Faith Ezekiel on Friday after taking her from Kisayib village, Bassa Local Government Area, on Tuesday, December 8."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b22737a2d619e8280a6187b"
+  },
+  {
+   "candidate": {
+    "title": "Gunmen burn homes in Sandare, Bokkos, wounding several",
+    "description": "Armed men stormed the Sandare community in Bokkos on the afternoon of 4 December, burning houses and wounding several residents, according to witnesses.",
+    "date": "2026-12-04",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Gunmen attacked communities in Barkin Ladi and Bokkos Local Government Areas of Plateau State on Friday, killing dozens of people, injuring many others, and burning down homes.",
+    "location": {
+     "state": "Plateau",
+     "lga": "Bokkos",
+     "town": "Sandare",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://newscentraltv.com/gunmen-attack-plateau-communities-many-feared-dead",
+      "title": "Gunmen Attack Plateau Communities, Many Feared Dead",
+      "publisher": "News Central",
+      "publishedAt": "2026-12-04T09:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/gunmen-attack-plateau-communities-many-feared-dead",
+     "quote": "In Bokkos, eyewitnesses said the attackers stormed Sandare around 4:00 p.m., torching houses and wounding several locals."
+    },
+    {
+     "url": "https://newscentraltv.com/gunmen-attack-plateau-communities-many-feared-dead",
+     "quote": "Gunmen attacked communities in Barkin Ladi and Bokkos Local Government Areas of Plateau State on Friday, killing dozens of people, injuring many others, and burning down homes."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b226f832d619e8280a60ea8"
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b231cbab4d156070c938ee2",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b2273852d619e8280a618c3",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://rsoe-edis.org/eventList/details/1164309/0",
+     "quote": "Social incident - Local security conflict Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi State, local police said on Wednesday.The Kogi State Police Command said the students were kidnapped on Tuesday from the Ogga community in Yagba West district and Ogbom in Yagba East district."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21cb2d2d619e8280a502a0",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://rsoe-edis.org/eventList/details/1164309/0",
+     "quote": "Social incident - Local security conflict Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi State, local police said on Wednesday.The Kogi State Police Command said the students were kidnapped on Tuesday from the Ogga community in Yagba West district and Ogbom in Yagba East district."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b22737c2d619e8280a61885",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://bordermail.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
+     "quote": "Kogi police command on Wednesday said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue ‌operations were ongoing."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b22737b2d619e8280a6187f",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://sabcnews.com/sabcnews/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools",
+     "quote": "The students were abducted on Tuesday from ⁠Ogga in Yagba West and Ogbom ​in Yagba East, where attackers also killed ​a teacher."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21cb302d619e8280a502aa",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
+     "quote": "Police in Nigeria’s Kogi State said gunmen abducted 25 students and killed a teacher in the Kogi school attack on Agunbelewo Secondary School in Ogga, Yagba West, on 8 December."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b2273892d619e8280a618d3",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21cb332d619e8280a502c5",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b22737d2d619e8280a61886",
+   "case": "same_event",
+   "note": "Same 8 December school abduction at Ogga, Yagba West, already recorded.",
+   "quotes": [
+    {
+     "url": "https://metroradio.com.hk/News/details.aspx?CategoryName=english&NewsId=20261210072741",
+     "quote": "Kogi police command said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district"
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b231cb6b4d156070c938ecc",
+   "case": "same_event",
+   "note": "Headline reports the same Kogi school attack; page body unreadable, quoted from the record's source.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/gunmen-attack-kogi-school-kill-teacher-abduct-students",
+     "quote": "Hoodlums suspected to be bandits, on Tuesday, reportedly attacked Ogga/Ogbom Grammar School, Ogga, in Yagba West Local Government Area of Kogi State."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21cb372d619e8280a502d2",
+   "case": "same_event",
+   "note": "Headline reports the same Kogi school attack; page unreadable, quoted from the record's source.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/gunmen-attack-kogi-school-kill-teacher-abduct-students",
+     "quote": "Hoodlums suspected to be bandits, on Tuesday, reportedly attacked Ogga/Ogbom Grammar School, Ogga, in Yagba West Local Government Area of Kogi State."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b231cbcb4d156070c938eef",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://opendoors.org.za/commit-us-to-god-nigerian-believer-attacks",
+     "quote": "This latest wave of attacks took place in North Central Nigeria between 2 December and 6 December and has left thousands of homes and churches burned, Christians on the run, and people abducted."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b2273872d619e8280a618ca",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://opendoors.org.za/commit-us-to-god-nigerian-believer-attacks",
+     "quote": "This latest wave of attacks took place in North Central Nigeria between 2 December and 6 December and has left thousands of homes and churches burned, Christians on the run, and people abducted."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b2318a3b4d156070c938719",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://sharjah24.ae/en/Articles/2026/12/05/More-than-50-killed-in-coordinated-village-attacks-in-Nigeria",
+     "quote": "Mark Joshua, founder of the newly established community organisation Rescue the Souls, documented 54 fatalities across five communities in Plateau State&rsquo;s Barkin Ladi local government area."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b231896b4d156070c93870d",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://premierchristian.news/us/news/article/at-least-30-killed-in-attacks-in-nigeria-s-plateau-state-youth-group-says",
+     "quote": "At least 30 people are reported to have been killed and some churches burned in Nigeria after armed men attacked several villages in the central Plateau State."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b231878b4d156070c9386e4",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/plateau-attacks-barkin-ladi",
+     "quote": "Plateau attacks on villages in central Nigeria’s Barkin Ladi area on Thursday and Friday killed at least 30 people, a local youth group said, as police sent reinforcements."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b2273832d619e8280a618b1",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://tmynews.com/dss-police-arrest-seven-suspected-masterminds-of-barkin-ladi-attacks",
+     "quote": "The attacks occurred between December 2 and 5, 2026, affecting several communities in Barkin Ladi LGA."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  },
+  {
+   "row": "6b226f7c2d619e8280a60e9f",
+   "case": "same_event",
+   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/gunmen-kill-over-30-in-plateau-communities-set-several-houses-on-fire",
+     "quote": "No fewer than 30 people were killed and several houses burnt on Friday in a coordinated attack on communities in Barakin-Ladi local government area of Plateau by gunmen."
+    }
+   ],
+   "record": "6b1696f4071c85699b7e185e"
+  }
+ ],
+ "leave": []
+}
