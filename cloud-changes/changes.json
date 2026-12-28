@@ -1,0 +1,337 @@
+{
+ "generatedAt": "2026-12-28T16:13:35Z",
+ "mode": "confirm",
+ "statesSearched": [],
+ "update": [
+  {
+   "id": "6b2f410bd3d014d1c4b2e4fc",
+   "reason": "Governor states the attempted attack happened",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/politics/article/security-operatives-repel-christmas-eve-attack-in-plateau-mutfwang-says/",
+     "quote": "The governor disclosed this on Friday while celebrating Christmas with internally displaced persons and worshippers at the COCIN Church in Wazan community, Barkin Ladi Local Government Area,"
+    },
+    {
+     "url": "https://businessday.ng/politics/article/security-operatives-repel-christmas-eve-attack-in-plateau-mutfwang-says/",
+     "quote": "“Even last night, they made an attempt along the Gindiri axis, but God showed us mercy and it was one of the bandits that was killed. God will continue to defend His people,” the governor said."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://businessday.ng/politics/article/security-operatives-repel-christmas-eve-attack-in-plateau-mutfwang-says/",
+     "title": "Security operatives repel Christmas Eve attack in Plateau, Mutfwang says",
+     "publisher": "BusinessDay",
+     "publishedAt": "2026-12-25T17:56:14Z"
+    }
+   ]
+  },
+  {
+   "id": "6b2f4108d3d014d1c4b2e4ee",
+   "reason": "Local government chairman's office states the attack and rescue",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/one-dead-as-hunters-rescue-six-abducted-girls-in-lokoja/",
+     "quote": "A statement issued by the Chief Press Secretary to the Lokoja Local Government Chairman, Muhammad Kabir Zaif, said security operatives responded promptly to the distress call and pursued the suspected abductors, leading to the rescue of the six girls."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b3253708bdf3a20a304e5ec",
+   "reason": "Police spokesperson's statement on the killing",
+   "quotes": [
+    {
+     "url": "https://gazettengr.com/gunmen-murder-67-year-old-farmer-in-ondo/",
+     "quote": "DSP Abayomi Jimoh, the command’s spokesperson, who made this known in a statement on Saturday, said Mr Olayiwola’s lifeless body was discovered on his farm at Aponmu Farm Settlement, along Ondo Road, Akure, on Friday."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b3253748bdf3a20a304e5f1",
+   "reason": "Police statement on the officer's killing",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer/amp",
+     "quote": "The police spokesperson, DSP Ayanlade Olayinka, disclosed this in a statement issued on Monday. Saliu was reportedly killed by yet-to-be-identified assailants on Wednesday while returning home after finishing duty."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b1b32d699d3f1acef8c175b",
+   "reason": "Police spokesperson confirmed the attack",
+   "quotes": [
+    {
+     "url": "https://www.premiumtimesng.com/regional/north-central/931686-gunmen-kill-mother-two-sons-in-benue-attack.html",
+     "quote": "The spokesperson for the Benue State Police Command, Peter Aondongu, confirmed the attack to PUNCH in a text message on Thursday. “Yes, I can confirm the attack,” he said."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b19389da9c567e121d9bd6a",
+   "reason": "Police spokesperson confirmed the blast",
+   "quotes": [
+    {
+     "url": "https://thehumanitariantimes.com/2026/12/08/roadside-bomb-kills-seven-women-maiduguri-damboa-highway",
+     "quote": "The spokesperson for the Borno State Police Command, Kenneth Dasso, confirmed the incident in a statement. Mr Dasso, a deputy superintendent of police, said a Toyota Sharon minivan stepped on an Improvised Explosive Device (IED) around 11:00 a.m. at Komala village."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b188f7dcdf8d03dcc4a1714",
+   "reason": "Police confirmed two killed and two injured; vigilante source gives 22 abducted at Gidan Bango",
+   "quotes": [
+    {
+     "url": "https://www.legit.ng/nigeria/1745620-bandits-kill-2-abduct-villagers-sokotos-wurno-lga-night-attack/",
+     "quote": "The Sokoto State Police Command spokesman, DSP Ahmad Rufa&#039;i, confirmed the attack and its casualties."
+    },
+    {
+     "url": "https://www.legit.ng/nigeria/1745620-bandits-kill-2-abduct-villagers-sokotos-wurno-lga-night-attack/",
+     "quote": "\"It is two villages that were attacked, Yantabau and Gidan Bango. They killed two persons and injured another two."
+    },
+    {
+     "url": "https://www.legit.ng/nigeria/1745620-bandits-kill-2-abduct-villagers-sokotos-wurno-lga-night-attack/",
+     "quote": "At Gidan Bango specifically, the attackers killed two residents and took 22 others captive."
+    }
+   ],
+   "set": {
+    "status": "confirmed",
+    "casualties": {
+     "killed": 2,
+     "injured": 2,
+     "kidnapped": 22
+    }
+   }
+  },
+  {
+   "id": "6b1bdbd310e501d6931169b1",
+   "reason": "Military Joint Task Force stated it repelled the attack",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/borno-highway-blast-kills-6-passengers-injures-4",
+     "quote": "The Joint Task Force, North-East, Operation Hadin Kai (OPHK), said troops repelled the attack, killing two of the terrorists."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b15ecf8b40e6ebd65e02364",
+   "reason": "Governor's statement and council chairman confirm the attack",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612070130.html",
+     "quote": "Reacting to the attack, Governor Ahmadu Umaru Fintiri strongly condemned the incident, describing it as a brutal."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b149b704497778648d6789d",
+   "reason": "Police statement confirms the abduction; one victim shot in the leg",
+   "quotes": [
+    {
+     "url": "https://newtelegraphng.com/gunmen-abduct-three-in-bauchi-community-police-rescue-one",
+     "quote": "The Bauchi State Police Command confirmed the incident in a press statement issued on Saturday by its Public Relations Officer, SP Nafiu Habib."
+    },
+    {
+     "url": "https://newtelegraphng.com/gunmen-abduct-three-in-bauchi-community-police-rescue-one",
+     "quote": "The attack, which occurred in the early hours of Friday, December 4, 2026, also left one of the victims with a gunshot injury to his left leg."
+    }
+   ],
+   "set": {
+    "status": "confirmed",
+    "casualties": {
+     "injured": 1
+    }
+   }
+  },
+  {
+   "id": "6b149b6e4497778648d67893",
+   "reason": "Police confirmed the killing of the ward coordinator",
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/05/gunmen-kill-apga-ward-coordinator-in-ebonyi-police-launch-manhunt",
+     "quote": "Confirming the incident on Saturday, the Ebonyi State Police Public Relations Officer, SP Joshua Ukandu, stated that the police received a distress call regarding the attack at approximately 9:30 p.m. on Friday."
+    },
+    {
+     "url": "https://www.channelstv.com/2026/12/05/gunmen-kill-apga-ward-coordinator-in-ebonyi-police-launch-manhunt",
+     "quote": "Unidentified gunmen have shot and killed a ward coordinator for the All Progressives Grand Alliance (APGA) in Ette Inyimegu community of Izzi Local Government Area, Ebonyi State."
+    }
+   ],
+   "set": {
+    "status": "confirmed",
+    "casualties": {
+     "killed": 1
+    }
+   }
+  },
+  {
+   "id": "6b15449c107cc9ca83322952",
+   "reason": "State commissioner's statement on the assault",
+   "quotes": [
+    {
+     "url": "https://thenigerialawyer.com/teacher-assaulted-hair-shaved-over-students-punishment-anambra-govt-condemns-attack-arrests-suspect-hunts-fleeing-mother-daughter/",
+     "quote": "In a statement issued on Wednesday, December 2, 2026, the commissioner described the incident as “barbaric, unacceptable and a direct assault on the dignity of our teachers and the sanctity of our schools.”"
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://thenigerialawyer.com/teacher-assaulted-hair-shaved-over-students-punishment-anambra-govt-condemns-attack-arrests-suspect-hunts-fleeing-mother-daughter/",
+     "title": "Teacher assaulted, hair shaved over student's punishment: Anambra govt condemns attack",
+     "publisher": "TheNigeriaLawyer",
+     "publishedAt": "2026-12-03T17:46:15Z"
+    }
+   ]
+  },
+  {
+   "id": "6b134991b3b9daf258112c97",
+   "reason": "Police commissioner confirmed the abduction and rescue",
+   "quotes": [
+    {
+     "url": "https://www.premiumtimesng.com/news/more-news/930292-security-agencies-rescue-kidnapped-college-provost.html",
+     "quote": "The Commissioner of Police in the state, Fidelis Ogarabe, confirmed the rescue to reporters on Saturday in Enugu. Mr Ogarabe noted that the provost was rescued unhurt on Friday evening, less than 24 hours after his abduction on Thursday evening."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://www.premiumtimesng.com/news/more-news/930292-security-agencies-rescue-kidnapped-college-provost.html",
+     "title": "Security agencies rescue kidnapped college provost",
+     "publisher": "Premium Times",
+     "publishedAt": "2026-12-05T11:25:56Z"
+    }
+   ]
+  },
+  {
+   "id": "6b13f374543e09032720b925",
+   "reason": "The source report states one man was shot dead",
+   "quotes": [
+    {
+     "url": "https://thenationalpilot.com.ng/2026/12/04/suspected-cultists-kill-ex-aye-member-in-ilorin",
+     "quote": "A man simply identified as Shafihi, also known by the street name Safo, has been shot dead in a suspected cult-related attack around Popo Giwa, Ilorin, Kwara State."
+    }
+   ],
+   "set": {
+    "status": "developing",
+    "casualties": {
+     "killed": 1
+    }
+   }
+  },
+  {
+   "id": "6b11f87cca70a03ba1e37794",
+   "reason": "Police confirmed nine dead; blast was near Musune in Ngala",
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/03/suspected-eid-kills-nine-passengers-in-borno-as-terrorists-set-three-trucks-ablaze",
+     "quote": "The police spokesman in the state, ASP Nahum Daso, confirmed the incident in a telephone interview with Channels Television, saying the incident happened on Wednesday, December 2, 2026."
+    },
+    {
+     "url": "https://www.arise.tv/suspected-boko-haram-attack-kills-nine-travellers-on-borno-highway/",
+     "quote": "The explosion occurred around 0800 GMT near Musune town on the Gamboru Ngala-Maiduguri road,"
+    },
+    {
+     "url": "https://www.arise.tv/suspected-boko-haram-attack-kills-nine-travellers-on-borno-highway/",
+     "quote": "Borno police spokesperson Nahum Daso said a passenger vehicle travelling from Gamboru Ngala to Maiduguri struck the IED in Ngala district."
+    }
+   ],
+   "set": {
+    "status": "confirmed",
+    "location": {
+     "state": "Borno",
+     "lga": "Ngala",
+     "town": "Musune",
+     "precision": "surrounding_area",
+     "notes": "Near Musune on the Gamboru Ngala-Maiduguri road, Ngala."
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://www.arise.tv/suspected-boko-haram-attack-kills-nine-travellers-on-borno-highway/",
+     "title": "Suspected Boko Haram attack kills nine travellers on Borno highway",
+     "publisher": "Arise News",
+     "publishedAt": "2026-12-04T07:44:52Z"
+    }
+   ]
+  },
+  {
+   "id": "6b10a6dcde8b390e237f267e",
+   "reason": "Police statement on the attack on the APM secretariat",
+   "quotes": [
+    {
+     "url": "https://nigeriainfo.fm/news/homepageabuja/oyo-police-probe-attack-on-apm-secretariat-in-ibadan",
+     "quote": "In a statement issued Thursday, police spokesperson Ayanlade Olayinka said the attackers arrived in 15 unmarked vehicles, masked and armed with firearms and other dangerous weapons."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   }
+  },
+  {
+   "id": "6b134994b3b9daf258112c99",
+   "reason": "Police statement on the abduction and rescue",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/police-rescue-abducted-herder-in-kogi",
+     "quote": "The Kogi State Police Command has rescued a 25-year-old kidnapped victim, identified as Sanni Gomina, held in captivity in a house at Otu-Egungbe in Kabba, headquarters of Kabba/Bunu Local Government Area of the state."
+    }
+   ],
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://dailytrust.com/police-rescue-abducted-herder-in-kogi",
+     "title": "Police rescue abducted herder in Kogi",
+     "publisher": "Daily Trust",
+     "publishedAt": "2026-12-04T11:21:35Z"
+    }
+   ]
+  },
+  {
+   "id": "6b32515af42d21015b0156a0",
+   "reason": "Second report of the Sandare attack",
+   "quotes": [
+    {
+     "url": "https://www.legit.ng/nigeria/1745069-30-killed-1000-houses-burnt-fresh-plateau-state-attack/",
+     "quote": "In Bokkos, eyewitnesses said gunmen entered Sandare community in Mangor District at around 4pm, burning houses and injuring a number of residents."
+    }
+   ],
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://www.legit.ng/nigeria/1745069-30-killed-1000-houses-burnt-fresh-plateau-state-attack/",
+     "title": "30 killed, over 1,000 houses burnt in fresh Plateau State attack",
+     "publisher": "Legit.ng",
+     "publishedAt": "2026-12-05T17:59:35Z"
+    }
+   ]
+  }
+ ],
+ "checked": []
+}
