@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-28T12:12:05.566Z",
+  "finishedAt": "2026-12-28T12:15:17.256Z",
   "activeBefore": 1274,
   "activeAfter": 1274,
   "errors": 0,
@@ -13,137 +13,99 @@
     "matched": [],
     "closed": [
       {
-        "row": "6b21cb322d619e8280a502b3",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
+        "row": "6b231cbab4d156070c938ee0",
+        "case": "not_incident"
       },
       {
-        "row": "6b231cb9b4d156070c938edc",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cbab4d156070c938ede",
+        "case": "not_incident"
       },
       {
-        "row": "6b22738a2d619e8280a618dd",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cb9b4d156070c938eda",
+        "case": "not_incident"
       },
       {
-        "row": "6b231cb9b4d156070c938edb",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cb9b4d156070c938ed9",
+        "case": "not_incident"
       },
       {
-        "row": "6b22738a2d619e8280a618db",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cb7b4d156070c938ed1",
+        "case": "not_incident"
       },
       {
-        "row": "6b22738a2d619e8280a618dc",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cb4b4d156070c938ec3",
+        "case": "not_incident"
       },
       {
-        "row": "6b21cb362d619e8280a502cd",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "row": "6b231cb4b4d156070c938ec2",
+        "case": "not_incident"
       },
       {
-        "row": "6b2273872d619e8280a618cc",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
+        "row": "6b231cb3b4d156070c938ebf",
+        "case": "not_incident"
       },
       {
-        "row": "6b2273822d619e8280a618a9",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b21cb312d619e8280a502b2",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b21cb382d619e8280a502d9",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b21cb312d619e8280a502b1",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b21cb282d619e8280a5028b",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      },
-      {
-        "row": "6b22738b2d619e8280a618e3",
-        "case": "same_event",
-        "record": "6b1fd020851c7ec19f00f3ce"
-      },
-      {
-        "row": "6b2273842d619e8280a618b7",
-        "case": "same_event",
-        "record": "6b1a8a4b5dfed1796cfd5340"
+        "row": "6b21cb2a2d619e8280a50294",
+        "case": "not_incident"
       }
     ],
-    "left": []
+    "left": [
+      "6b231cb8b4d156070c938ed7",
+      "6b231cb6b4d156070c938ecf",
+      "6b231cb5b4d156070c938ec7",
+      "6b22738b2d619e8280a618e6",
+      "6b22738b2d619e8280a618e4",
+      "6b2273872d619e8280a618cd",
+      "6b2273852d619e8280a618bd",
+      "6b2273832d619e8280a618ac",
+      "6b2273822d619e8280a618aa",
+      "6b22737f2d619e8280a61898",
+      "6b22737f2d619e8280a61896",
+      "6b22737f2d619e8280a61895",
+      "6b21cb362d619e8280a502cc",
+      "6b21cb2a2d619e8280a50292",
+      "6b21cb292d619e8280a5028c"
+    ]
   },
   "skipped": [
     {
       "op": "close",
-      "row": "6b21cb332d619e8280a502c2",
-      "reason": "candidate date is 5.0 days from the record"
+      "row": "6b2273842d619e8280a618bc",
+      "reason": "candidate is in unknown, record in Lagos; a different state is not a duplicate"
     },
     {
       "op": "close",
-      "row": "6b21cb322d619e8280a502bf",
-      "reason": "candidate date is 5.0 days from the record"
+      "row": "6b2273802d619e8280a6189f",
+      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
-      "row": "6b2273872d619e8280a618cb",
-      "reason": "the lead (Unknown, Bokkos) and the record (Unknown, Barkin Ladi) name a different settlement or LGA; leave both"
+      "row": "6b21cb2b2d619e8280a50299",
+      "reason": "the row is in Unknown, the record in Taraba"
     },
     {
       "op": "close",
-      "row": "6b21c7452d619e8280a4f920",
-      "reason": "the lead (Unknown, Bokkos) and the record (Unknown, Barkin Ladi) name a different settlement or LGA; leave both"
+      "row": "6b22737e2d619e8280a61891",
+      "reason": "candidate is in unknown, record in Kaduna; a different state is not a duplicate"
     },
     {
       "op": "close",
-      "row": "6b21cb332d619e8280a502c3",
-      "reason": "candidate is in fct, record in Rivers; a different state is not a duplicate"
+      "row": "6b22737e2d619e8280a6188d",
+      "reason": "no quote could be verified in the row's own article: could not open ntm.ng (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
-      "row": "6b21cb362d619e8280a502cf",
-      "reason": "no quote could be verified in the row's own article"
+      "row": "6b23c568b4d156070c94e7a1",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of crispng.com"
     },
     {
       "op": "close",
-      "row": "6b231cb6b4d156070c938ecd",
-      "reason": "candidate is in unknown, record in Adamawa; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
-      "row": "6b22737a2d619e8280a61874",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b22738c2d619e8280a618e9",
-      "reason": "candidate date is 120.0 days from the record"
-    },
-    {
-      "op": "close",
-      "row": "6b21cb372d619e8280a502d0",
-      "reason": "the row is in Unknown, the record in FCT"
+      "row": "6b231cc1b4d156070c938f08",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of crispng.com"
     }
   ],
   "swept": {
-    "scanned": 1000,
+    "scanned": 991,
     "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
