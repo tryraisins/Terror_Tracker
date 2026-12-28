@@ -1,102 +1,22 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-28T04:18:33.266Z",
+  "finishedAt": "2026-12-28T04:20:12.199Z",
   "activeBefore": 1273,
   "activeAfter": 1273,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b317fffb54e8ecd24361292"
-    ],
+    "updated": [],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b290960b4d156070c9ee867",
-        "case": "same_event",
-        "record": "6b28697ce46c764abfcda42c"
-      },
-      {
-        "row": "6b286157b4d156070c9dfcfc",
-        "case": "same_event",
-        "record": "6b25bebcf56e3ef6075f5d0c"
-      },
-      {
-        "row": "6b2b03aeb4d156070ca1c36a",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03adb4d156070ca1c369",
-        "case": "same_event",
-        "record": "6b2b9b71f18f6aeacb318f7e"
-      },
-      {
-        "row": "6b2b03adb4d156070ca1c365",
-        "case": "same_event",
-        "record": "6b2517058080db3a4454aa63"
-      },
-      {
-        "row": "6b2b03adb4d156070ca1c363",
-        "case": "same_event",
-        "record": "6b290ff85a8858a31e27f9f2"
-      },
-      {
-        "row": "6b2b03acb4d156070ca1c35e",
-        "case": "same_event",
-        "record": "6b290ff85a8858a31e27f9f2"
-      },
-      {
-        "row": "6b2b03acb4d156070ca1c359",
-        "case": "same_event",
-        "record": "6b290ff85a8858a31e27f9f2"
-      },
-      {
-        "row": "6b2b03acb4d156070ca1c360",
-        "case": "same_event",
-        "record": "6b2b9b7af18f6aeacb318f91"
-      }
-    ],
+    "closed": [],
     "left": [
-      "6b2a5906b4d156070ca0c439",
-      "6b29b336b4d156070c9fe54f",
-      "6b29afffb4d156070c9fdef0",
-      "6b29affcb4d156070c9fdeed",
-      "6b290e58b4d156070c9eee61",
-      "6b290e55b4d156070c9eee57",
-      "6b290960b4d156070c9ee866",
-      "6b2866e9b4d156070c9e070c",
-      "6b2866deb4d156070c9e06fb",
-      "6b2866d3b4d156070c9e06ef",
-      "6b286157b4d156070c9dfcfd",
-      "6b286156b4d156070c9dfcfb",
-      "6b286154b4d156070c9dfcf9",
-      "6b27e7eab4d156070c9d5642",
-      "6b27e283b4d156070c9d4c40",
-      "6b27e282b4d156070c9d4c3b",
-      "6b2b03adb4d156070ca1c368",
-      "6b2b03adb4d156070ca1c367",
-      "6b2b03acb4d156070ca1c361",
-      "6b2b03acb4d156070ca1c35d",
-      "6b2b03abb4d156070ca1c356",
-      "6b2b03abb4d156070ca1c355",
-      "6b2b03abb4d156070ca1c353",
-      "6b2b01a1b4d156070ca1bfc9",
-      "6b2b015db4d156070ca1bf84",
-      "6b2c5c7dd74e1ca3dd7feafc",
-      "6b2c5a64d74e1ca3dd7fe713",
-      "6b2c5a52d74e1ca3dd7fe6ff"
+      "6b29b335b4d156070c9fe54a"
     ]
   },
   "skipped": [
-    {
-      "op": "close",
-      "row": "6b29b335b4d156070c9fe54a",
-      "reason": "the lead (Kogi Community, Lokoja) and the record (Tsanawa, Lokoja) name a different settlement or LGA; leave both"
-    },
     {
       "op": "close",
       "row": "6b291008b4d156070c9ef067",
