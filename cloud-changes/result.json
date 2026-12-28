@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2026-12-28T16:16:20.191Z",
+  "finishedAt": "2026-12-28T16:18:44.948Z",
   "activeBefore": 1279,
   "activeAfter": 1279,
   "errors": 0,
@@ -9,60 +9,64 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b2f410bd3d014d1c4b2e4fc",
-      "6b2f4108d3d014d1c4b2e4ee",
-      "6b3253748bdf3a20a304e5f1",
-      "6b1b32d699d3f1acef8c175b",
-      "6b19389da9c567e121d9bd6a",
-      "6b1bdbd310e501d6931169b1",
-      "6b15449c107cc9ca83322952",
-      "6b134991b3b9daf258112c97",
-      "6b11f87cca70a03ba1e37794",
-      "6b10a6dcde8b390e237f267e",
-      "6b32515af42d21015b0156a0"
+      "6b3253708bdf3a20a304e5ec",
+      "6b188f7dcdf8d03dcc4a1714",
+      "6b15ecf8b40e6ebd65e02364",
+      "6b149b704497778648d6789d",
+      "6b149b6e4497778648d67893",
+      "6b13f374543e09032720b925",
+      "6b134994b3b9daf258112c99"
     ],
     "added": [],
     "matched": [],
-    "closed": [],
-    "left": []
+    "closed": [
+      {
+        "row": "6b2f4164d74e1ca3dd83e5de",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4164d74e1ca3dd83e5dd",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4164d74e1ca3dd83e5dc",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d6",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d4",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d3",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d5",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d1",
+        "case": "distinct_events"
+      },
+      {
+        "row": "6b2f4163d74e1ca3dd83e5d0",
+        "case": "distinct_events"
+      }
+    ],
+    "left": [
+      "6b2f4164d74e1ca3dd83e5db",
+      "6b2f4164d74e1ca3dd83e5da",
+      "6b2f4164d74e1ca3dd83e5d9",
+      "6b2f4164d74e1ca3dd83e5d8",
+      "6b2f4163d74e1ca3dd83e5d7",
+      "6b2f4163d74e1ca3dd83e5d2"
+    ]
   },
-  "skipped": [
-    {
-      "op": "update",
-      "id": "6b3253708bdf3a20a304e5ec",
-      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
-    },
-    {
-      "op": "update",
-      "id": "6b188f7dcdf8d03dcc4a1714",
-      "reason": "no quote states 22 kidnapped"
-    },
-    {
-      "op": "update",
-      "id": "6b15ecf8b40e6ebd65e02364",
-      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
-    },
-    {
-      "op": "update",
-      "id": "6b149b704497778648d6789d",
-      "reason": "no quote states 1 injured"
-    },
-    {
-      "op": "update",
-      "id": "6b149b6e4497778648d67893",
-      "reason": "no quote states 1 killed"
-    },
-    {
-      "op": "update",
-      "id": "6b13f374543e09032720b925",
-      "reason": "no quote states 1 killed"
-    },
-    {
-      "op": "update",
-      "id": "6b134994b3b9daf258112c99",
-      "reason": "\"confirmed\" needs a quote in which an official or a security agency states it"
-    }
-  ],
-  "checked": 11,
+  "skipped": [],
+  "checked": 40,
   "pairsQueued": 0
 }
