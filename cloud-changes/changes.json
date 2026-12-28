@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:10:12Z",
+ "generatedAt": "2026-12-28T12:12:28Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
@@ -8,305 +8,202 @@
  "delete": [],
  "reviews": [
   {
-   "row": "6b21cb332d619e8280a502c2",
+   "row": "6b2273842d619e8280a618bc",
    "case": "same_event",
-   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "note": "Same abduction and rescue of the five-year-old twins.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
+     "url": "https://insideojodu.com/police-rescue-abducted-five-year-old-twins-arrest-two-women-in-ogun",
+     "quote": "The Lagos State Police Command has rescued five-year-old twin girls allegedly abducted by their mother’s newly employed domestic worker and arrested two women suspected of involvement in the incident."
     }
    ],
-   "record": "6b1696f4071c85699b7e185e"
+   "record": "6b27b819b984650d38fb5b9a"
   },
   {
-   "row": "6b21cb322d619e8280a502bf",
+   "row": "6b2273802d619e8280a6189f",
    "case": "same_event",
-   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "note": "Same Karim-Lamido attacks around Ndela from 3 December; the Rini raid in the article is also recorded.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym/amp",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
+     "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
+     "quote": "In Taraba, the attacks occurred between December 3 and December 9 in Andami Ward, affecting communities including Ndela, Ligiri, Pah and others near the borders with Bauchi and Plateau."
     }
    ],
-   "record": "6b1696f4071c85699b7e185e"
+   "record": "6b15ed02b40e6ebd65e02370"
   },
   {
-   "row": "6b21cb322d619e8280a502b3",
+   "row": "6b21cb2b2d619e8280a50299",
    "case": "same_event",
-   "note": "Part of the 3-4 December Barkin Ladi attacks already recorded.",
+   "note": "Same Karim-Lamido attacks around Ndela from 3 December; the Rini raid in the article is also recorded.",
    "quotes": [
     {
-     "url": "https://france24.com/en/video/20261209-gunmen-kill-dozens-in-nigeria-s-plateau-state",
-     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in north-central Nigeria, Amnesty International Nigeria and a local organization said Saturday evening."
+     "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
+     "quote": "In Taraba, the attacks occurred between December 3 and December 9 in Andami Ward, affecting communities including Ndela, Ligiri, Pah and others near the borders with Bauchi and Plateau."
     }
    ],
-   "record": "6b1696f4071c85699b7e185e"
+   "record": "6b15ed02b40e6ebd65e02370"
   },
   {
-   "row": "6b2273872d619e8280a618cb",
+   "row": "6b22737e2d619e8280a61891",
    "case": "same_event",
-   "note": "Headline reports the same Plateau attacks; page unreadable, quoted from the record's source.",
+   "note": "Same CJTF ambush at Madachi, Zaria.",
    "quotes": [
     {
-     "url": "https://koreatimes.co.kr/amp/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
-     "quote": "At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organization said on Saturday evening."
+     "url": "https://thenigeriannews.com/2026/12/13/bandits-kill-cjtf-commander-and-four-others-in-kaduna-attack",
+     "quote": "Five members of the Civilian Joint Task Force, CJTF, including their commander, have been killed after bandits ambushed them in Maɗachi community, Zaria Local Government Area of Kaduna State."
     }
    ],
-   "record": "6b1696f4071c85699b7e185e"
+   "record": "6b1f28b10082fb45967688db"
   },
   {
-   "row": "6b21c7452d619e8280a4f920",
+   "row": "6b22737e2d619e8280a6188d",
    "case": "same_event",
-   "note": "Headline reports the same Plateau attacks; page unreadable, quoted from the record's source.",
+   "note": "Same Kungurki attack in Kaura Namoda.",
    "quotes": [
     {
-     "url": "https://koreatimes.co.kr/amp/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
-     "quote": "At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organization said on Saturday evening."
+     "url": "https://ntm.ng/2026/12/14/zamfara-six-killed-women-children-abducted-in-bandit-attack",
+     "quote": "AT least six people have been killed, while several residents, including women and children, were abducted after bandits attacked Kungurki community in Kaura Namoda Local Government Area of Zamfara State."
     }
    ],
-   "record": "6b1696f4071c85699b7e185e"
+   "record": "6b1dd6b3243cf34199e5f1a4"
   },
   {
-   "row": "6b231cb9b4d156070c938edc",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cbab4d156070c938ee0",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://leadership.ng/deploy-independent-team-to-investigate-rivers-shooting-adc-tells-igp",
-     "quote": "The council made the demand following reports that gunmen allegedly opened fire on vehicles conveying Atiku and members of his convoy along Obiri-Ikwere Airport Road, while two ADC supporters were reportedly shot dead and several others injured."
+     "url": "https://von.gov.ng/nigeria-secures-350m-for-cross-river-fish-terminal",
+     "quote": "The Nigerian Government has secured a $350m investment from a Turkish firm, CRD Impex, for the development of a fish terminal at Adiabo in Odukpani Local Government Area of Cross River State, south-south Nigeria."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b22738a2d619e8280a618dd",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cbab4d156070c938ede",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://leadership.ng/deploy-independent-team-to-investigate-rivers-shooting-adc-tells-igp",
-     "quote": "The council made the demand following reports that gunmen allegedly opened fire on vehicles conveying Atiku and members of his convoy along Obiri-Ikwere Airport Road, while two ADC supporters were reportedly shot dead and several others injured."
+     "url": "https://von.gov.ng/sokoto-governor-offers-jobs-to-8-first-class-graduates",
+     "quote": "The Sokoto State Governor, Dr Ahmed Aliyu, has pledged automatic employment to eight first-class graduates of Northwest University, Sokoto, as part of efforts to reward academic excellence and promote human capital development."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b231cb9b4d156070c938edb",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cb9b4d156070c938eda",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://allafrica.com/stories/202612140216.html",
-     "quote": "In a statement on Sunday, Atiku's public communications adviser and the council's director of strategic communication, Phrank Shaibu, alleged that gunmen fired at vehicles in the former vice president's convoy in Rivers State."
+     "url": "https://von.gov.ng/anambra-first-lady-advocates-equal-opportunities-human-rights-protection",
+     "quote": "The wife of Anambra State Governor, Dr Nonye Soludo, has called for stronger protection of human rights, equal opportunities and respect for human dignity, urging Nigerians to build a society where everyone can live freely and without discrimination."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b22738a2d619e8280a618db",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cb9b4d156070c938ed9",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://allafrica.com/stories/202612140216.html",
-     "quote": "In a statement on Sunday, Atiku's public communications adviser and the council's director of strategic communication, Phrank Shaibu, alleged that gunmen fired at vehicles in the former vice president's convoy in Rivers State."
+     "url": "https://von.gov.ng/anambra-clears-%E2%82%A622bn-pension-arrears",
+     "quote": "The Anambra State Government says it has cleared about ₦22 billion in verified pension and gratuity arrears inherited from previous administrations, while pledging to settle outstanding liabilities established through ongoing verification exercises."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b22738a2d619e8280a618dc",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cb7b4d156070c938ed1",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death/amp",
-     "quote": "According to the Council, live bullets were fired at the vehicle conveying Atiku and other vehicles in his convoy on Obiri-Ikwere Airport Road."
+     "url": "https://von.gov.ng/kebbi-records-major-infrastructure-gains-under-president-tinubu",
+     "quote": "The Kebbi State Government says the administration of President Bola Ahmed Tinubu has recorded significant progress in infrastructure development across the state, with major interventions spanning road construction, renewable energy, transportation and agricultural development."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b21cb362d619e8280a502cd",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cb4b4d156070c938ec3",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death/amp",
-     "quote": "According to the Council, live bullets were fired at the vehicle conveying Atiku and other vehicles in his convoy on Obiri-Ikwere Airport Road."
+     "url": "https://von.gov.ng/jigawa-unveils-%E2%82%A66bn-plan-for-almajiri-education",
+     "quote": "The Jigawa State Government in North West Nigeria has unveiled plans to invest ₦6 billion to develop and transform Almajiri and Tsangaya Qur’anic education as part of its 2027 budget proposals."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b21cb332d619e8280a502c3",
-   "case": "same_event",
-   "note": "Same 12 December attack on the Atiku convoy in Rivers, already recorded.",
+   "row": "6b231cb4b4d156070c938ec2",
+   "case": "not_incident",
+   "note": "Not an incident report.",
    "quotes": [
     {
-     "url": "https://peoplesdaily.ng/adc-governorship-candidates-condemn-assassination-attempt-on-atiku-killing-of-two-members",
-     "quote": "The African Democratic Congress, ADC, Governorship candidates&#8217; Forum has condemned, in strong terms, the assassination attempt on the life of the party&#8217;s presidential candidate and former Vice President, Alhaji Atiku Abubakar as well as the killing of two ADC supporters in Rivers at the weekend."
+     "url": "https://von.gov.ng/nasarawa-apc-chair-urges-members-to-be-vigilant",
+     "quote": "Aliyu Bello, has urged party members to remain vigilant and resolute, saying they will not sleep until victory is secured in the forthcoming elections."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b21cb362d619e8280a502cf",
-   "case": "same_event",
-   "note": "Headline reports the same Rivers attack; page unreadable, quoted from the record's source.",
+   "row": "6b231cb3b4d156070c938ebf",
+   "case": "not_incident",
+   "note": "A bridge collapse, not an attack.",
    "quotes": [
     {
-     "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
-     "quote": "Armed persons on Saturday attacked the entourage of former Vice-President Atiku Abubakar in Rivers State, killing two people, his party has said."
+     "url": "https://von.gov.ng/nigeria-begins-emergency-response-to-ebonyi-bridge-collapse",
+     "quote": "The Nigerian Government has commenced an emergency response to the collapsed Iyiuru Bridge in Onicha Local Government Area of Ebonyi State."
     }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
+   ]
   },
   {
-   "row": "6b231cb6b4d156070c938ecd",
-   "case": "same_event",
-   "note": "Same Mbalwaha attack, same date and toll.",
+   "row": "6b21cb2a2d619e8280a50294",
+   "case": "not_incident",
+   "note": "A civil-society tally of past violence, not a new incident.",
    "quotes": [
     {
-     "url": "https://thenigeriastandard.news/2026/12/09/14-killed-as-gunmen-attack-adamawa-community",
-     "quote": "Fourteen people have been killed and several others injured after gunmen attacked Mbwalwaha community in Hong Local Government Area of Adamawa State on Tuesday night, setting more than 50 houses and a church ablaze."
+     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
+     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
     }
-   ],
-   "record": "6b19e26c4f9e58f327c54d2e"
+   ]
   },
   {
-   "row": "6b22737a2d619e8280a61874",
-   "case": "same_event",
-   "note": "Headline reports the same Mbalwaha raid; page unreadable, quoted from the record's source.",
+   "row": "6b23c568b4d156070c94e7a1",
+   "case": "not_incident",
+   "note": "A year-in-review timeline of past attacks; no new incident.",
    "quotes": [
     {
-     "url": "https://leadership.ng/boko-haram-kill-14-abduct-9-year-old-girl-in-adamawa",
-     "quote": "Fourteen people have been killed and a nine-year-old girl abducted following a Boko Haram attack on Mbalwaha community in Hong Local Government Area of Adamawa State."
+     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
+     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
     }
-   ],
-   "record": "6b19e26c4f9e58f327c54d2e"
+   ]
   },
   {
-   "row": "6b22738c2d619e8280a618e9",
-   "case": "same_event",
-   "note": "Olapade, killed on the Ile-Ife to Osogbo road on Sunday 13 December, is the passenger killed in this attack.",
+   "row": "6b231cc1b4d156070c938f08",
+   "case": "not_incident",
+   "note": "A year-in-review timeline of past attacks; no new incident.",
    "quotes": [
     {
-     "url": "https://thesun.ng/osun-kidnapping-oyebamiji-awards-scholarships-to-children-of-slain-apc-chieftain",
-     "quote": "By Steve Agbota The Governorship Candidate of the All Progressives Congress, APC in the August 15th 2026 gubernatorial election in Osun State, Asiwaju Munirudeen Bola Oyebamiji (AMBO) has awarded educational scholarships to the three children of the slain APC loyalist, Mr Taiwo Olapade who was gruesomely murdered by unknown kidnappers two days ago."
+     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
+     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
     }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2273872d619e8280a618cc",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://thepointng.com/kidnappers-on-rampage-in-osun-kill-three-abduct-many-within-hours",
-     "quote": "The police said four of the passengers abducted at Sekona had been rescued through a joint operation involving security agencies and local security operatives, and that one passenger was reportedly shot dead during the attack."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2273822d619e8280a618a9",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
-     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b21cb312d619e8280a502b2",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
-     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b21cb382d619e8280a502d9",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://newscentraltv.com/adeleke-orders-security-clampdown-after-osun-abductions",
-     "quote": "The governor also welcomed the rescue of four people abducted along the Sekona–Moro Road, commending security operatives for their response."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b21cb312d619e8280a502b1",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun",
-     "quote": "The operation followed Sunday&#8217;s attack on a commercial bus around the Moro Foreign Links area, where gunmen reportedly ambushed the vehicle, shot one passenger dead and abducted others."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b21cb282d619e8280a5028b",
-   "case": "same_event",
-   "note": "Same 13 December Sekona-Moro road attack already recorded.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun/amp",
-     "quote": "The operation followed Sunday’s attack on a commercial bus around the Moro Foreign Links area, where gunmen reportedly ambushed the vehicle, shot one passenger dead and abducted others."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b21cb372d619e8280a502d0",
-   "case": "same_event",
-   "note": "Headline reports the attack on the Abuja journalist already recorded; page unreadable, quoted from the record's source.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/fct-police-order-raids-after-attack-on-news-central-reporter",
-     "quote": "The Federal Capital Territory (FCT) Police Command has ordered targeted raids and a comprehensive investigation following the attack on a News Central Television reporter, Amadin Uyi"
-    }
-   ],
-   "record": "6b1fd021851c7ec19f00f42f"
-  },
-  {
-   "row": "6b22738b2d619e8280a618e3",
-   "case": "same_event",
-   "note": "Same 13 December NDC ward meeting attack in Ikpoba-Okha.",
-   "quotes": [
-    {
-     "url": "https://politicsnigeria.com/2026/12/14/gunmen-attack-ndc-members-during-ward-meeting-in-edo-video",
-     "quote": "Gunmen have reportedly attacked members of the National Democratic Congress (NDC) during a ward meeting in Ikpoba-Okha Local Government Area of Edo State, leaving several party members injured and properties damaged."
-    }
-   ],
-   "record": "6b1fd020851c7ec19f00f3ce"
-  },
-  {
-   "row": "6b2273842d619e8280a618b7",
-   "case": "same_event",
-   "note": "Same Kafin Madaki attack on the PDP candidate's convoy.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/six-injured-in-suspected-attack-on-pdp-convoy-in-bauchi",
-     "quote": "By the AFREEQUE newsroom , based on Leadership , Punch , Tribune Online , Daily Post and Daily Trust reports Six members of the campaign team of Usman Adamu Ahmed Suphi, the PDP candidate for Bauchi governor, were injured and several vehicles damaged during violence on Wednesday in Kafin Madaki, according to Punch."
-    }
-   ],
-   "record": "6b1a8a4b5dfed1796cfd5340"
+   ]
   }
  ],
- "leave": []
+ "leave": [
+  "6b231cb8b4d156070c938ed7",
+  "6b231cb6b4d156070c938ecf",
+  "6b231cb5b4d156070c938ec7",
+  "6b22738b2d619e8280a618e6",
+  "6b22738b2d619e8280a618e4",
+  "6b2273872d619e8280a618cd",
+  "6b2273852d619e8280a618bd",
+  "6b2273832d619e8280a618ac",
+  "6b2273822d619e8280a618aa",
+  "6b22737f2d619e8280a61898",
+  "6b22737f2d619e8280a61896",
+  "6b22737f2d619e8280a61895",
+  "6b21cb362d619e8280a502cc",
+  "6b21cb2a2d619e8280a50292",
+  "6b21cb292d619e8280a5028c"
+ ]
 }
