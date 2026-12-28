@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-28T04:20:12.199Z",
+  "finishedAt": "2026-12-28T04:21:34.573Z",
   "activeBefore": 1273,
   "activeAfter": 1273,
   "errors": 0,
@@ -12,20 +12,18 @@
     "added": [],
     "matched": [],
     "closed": [],
-    "left": [
-      "6b29b335b4d156070c9fe54a"
-    ]
+    "left": []
   },
   "skipped": [
     {
       "op": "close",
       "row": "6b291008b4d156070c9ef067",
-      "reason": "no quote could be verified in the row's own article: the quote is not in the text of theeagleonline.com.ng"
+      "reason": "no quote could be verified in the row's own article: could not open theeagleonline.com.ng (publisher: bot check (HTTP 403); reader: HTTP 401)"
     },
     {
       "op": "close",
       "row": "6b2b03acb4d156070ca1c358",
-      "reason": "no quote could be verified in the row's own article: could not open ripplesnigeria.com (publisher: bot check (HTTP 403); reader: publisher returned HTTP 502)"
+      "reason": "no quote could be verified in the row's own article: could not open ripplesnigeria.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
     }
   ],
   "pairsQueued": 0
