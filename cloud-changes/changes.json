@@ -1,0 +1,250 @@
+{
+ "generatedAt": "2026-12-28T04:16:44Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [],
+ "update": [
+  {
+   "id": "6b317fffb54e8ecd24361292",
+   "reason": "The Guardian reports six injured in the Ipom attack",
+   "set": {
+    "casualties": {
+     "injured": 6
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://guardian.ng/news/police-council-chief-confirm-eight-killed-in-fresh-benue-attack",
+     "title": "Police, council chief confirm eight killed in fresh Benue attack",
+     "publisher": "The Guardian Nigeria",
+     "publishedAt": "2026-12-28T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://guardian.ng/news/police-council-chief-confirm-eight-killed-in-fresh-benue-attack",
+     "quote": "No fewer than eight people were reported killed by suspected armed herders on Saturday night during an invasion of the Ipom community in Ugboju district of Otukpo Local Council Area of Benue State."
+    },
+    {
+     "url": "https://guardian.ng/news/police-council-chief-confirm-eight-killed-in-fresh-benue-attack",
+     "quote": "Six others reportedly sustained varying degrees of injury."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b29b335b4d156070c9fe54a",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa, Kupa District attack on 19 December with four dead; already recorded.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612210198.html",
+     "quote": "...KUDA urges Ododo to prioritise construction of Jamata-Kakanda-Kupa -Eggan Road Bandits have reportedly killed four people in an attack on Tsanawa community in Kupa District, Lokoja Local Government Area of Kogi State, prompting calls for sustained security operations and improved road access to the area."
+    }
+   ]
+  },
+  {
+   "row": "6b290960b4d156070c9ee867",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa attack on 19 December with four dead; already recorded.",
+   "quotes": [
+    {
+     "url": "https://lindaikejisblog.com/2026/12/suspected-bandits-kill-four-abduct-4-women-from-church-in-kogi.html",
+     "quote": "Suspected bandits have attacked Tsanawa community in Kupa District in Lokoja Local Government Area of Kogi State, killing four people and injuring several residents."
+    }
+   ]
+  },
+  {
+   "row": "6b291008b4d156070c9ef067",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Jama'ar Iya raid of 17 December; recorded as its own incident, not the ADC rally it was held against.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama\u2019ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State."
+    }
+   ]
+  },
+  {
+   "row": "6b286157b4d156070c9dfcfc",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Bokkos ambushes of 18 December; both the Horop and Kaban road attacks are recorded.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/gunmen-kill-five-in-fresh-ambushes-on-plateau-communities",
+     "quote": "Also confirming the incident, Iliya Ronbuk, a resident of Bokkos, said the gunmen ambushed travellers at two separate locations, with the first attack occurring at about 9:30am along the Bokkos-Horop road, where two people were killed."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03aeb4d156070ca1c36a",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Kuncin Kalgo attack of 21 December; already recorded.",
+   "quotes": [
+    {
+     "url": "https://yahoo.com/news/world/articles/least-24-killed-dozens-kidnapped-214444070.html",
+     "quote": "Gunmen attacked the community of Kunchin-Kalgo in the state of Zamfara, in northwestern Nigeria on Monday, Dec."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03adb4d156070ca1c369",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Kuncin Kalgo attack of 21 December; the Niger abduction it mentions is also recorded.",
+   "quotes": [
+    {
+     "url": "https://web.matrixnews.in/news/4tv667tszc5zg/attacks-in-northern-nigeria-kill-24-and-abduct-more-than-40",
+     "quote": "The victims were returning from gathering firewood near Kunchin-Kalgo, in the Tsafe district."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03adb4d156070ca1c365",
+   "case": "same_event",
+   "record": "6b2517058080db3a4454aa63",
+   "note": "Same Tunfure abduction and rescue in Kirfi; already recorded.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/bauchi-police-rescue-kidnap-victim-arrest-suspect",
+     "quote": "The incident occurred on December 17, 2026, at about 4:00 a.m., when four unidentified gunmen invaded the residence of a 50-year-old man at Tunfure, via Lariski Village, Kirfi LGA, and abducted him to an unknown destination."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03adb4d156070ca1c363",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Same Jama'ar Iya raid of 17 December; already recorded.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/breaking-bandits-kill-2-abduct-over-20-in-kaduna-community-attack",
+     "quote": "Bandits have killed two people and abducted more than 20 residents during an attack on Jama\u2019ar Iya community in Garu Ward, Lere Local Government Area of [Kaduna](https://leadership.ng/breaking-bandits-abduct-6-injure-1-in-fresh-kaduna-attack/) State."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03acb4d156070ca1c35e",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Same Jama'ar Iya raid of 17 December; already recorded.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/21/bandits-abduct-over-20-in-kaduna-attack",
+     "quote": "Two people have been killed while more than 20 others were kidnapped after armed bandits raided Jama\u2019ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03acb4d156070ca1c359",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Same Jama'ar Iya raid; already recorded.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/six-killed-and-20-abducted-in-nigeria-s-kaduna-state",
+     "quote": "By the AFREEQUE newsroom , based on Aminiya , Leadership , Daily Trust and Vanguard reports Two people were killed and more than 20 residents kidnapped during a night-time attack in Jama\u2019ar Iya, Kaduna State, Nigeria, according to Daily Trust."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03acb4d156070ca1c360",
+   "case": "same_event",
+   "record": "6b2b9b7af18f6aeacb318f91",
+   "note": "Same Kafarma raid in Kagarko; already recorded.",
+   "quotes": [
+    {
+     "url": "https://knowefritin.ng/2026/12/22/bandits-kill-one-injure-another-abduct-10-in-night-attack-on-kafarma-community-kaduna",
+     "quote": "Armed bandits stormed Kafarma community in Kagarko Local Government Area of Kaduna State on Monday night, killing one resident, injuring another and abducting ten people in an attack that has left the community in shock."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03acb4d156070ca1c358",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same Ilu-Abo abduction of three; already recorded.",
+   "quotes": [
+    {
+     "url": "https://ripplesnigeria.com/months-after-kidnappers-killed-man-widow-son-relative-abducted-in-ondo",
+     "quote": "Months after a man, John Offordum was killed in front of his house by kidnappers, his widowed wife, son and another relative have been reportedly kidnapped by armed gunmen, in Ilu-Abo community in Akure North Local Government Area of Ondo."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2a5906b4d156070ca0c439",
+  "6b29b336b4d156070c9fe54f",
+  "6b29afffb4d156070c9fdef0",
+  "6b29affcb4d156070c9fdeed",
+  "6b290e58b4d156070c9eee61",
+  "6b290e55b4d156070c9eee57",
+  "6b290960b4d156070c9ee866",
+  "6b2866e9b4d156070c9e070c",
+  "6b2866deb4d156070c9e06fb",
+  "6b2866d3b4d156070c9e06ef",
+  "6b286157b4d156070c9dfcfd",
+  "6b286156b4d156070c9dfcfb",
+  "6b286154b4d156070c9dfcf9",
+  "6b27e7eab4d156070c9d5642",
+  "6b27e283b4d156070c9d4c40",
+  "6b27e282b4d156070c9d4c3b",
+  "6b2b03adb4d156070ca1c368",
+  "6b2b03adb4d156070ca1c367",
+  "6b2b03acb4d156070ca1c361",
+  "6b2b03acb4d156070ca1c35d",
+  "6b2b03abb4d156070ca1c356",
+  "6b2b03abb4d156070ca1c355",
+  "6b2b03abb4d156070ca1c353",
+  "6b2b01a1b4d156070ca1bfc9",
+  "6b2b015db4d156070ca1bf84",
+  "6b2c5c7dd74e1ca3dd7feafc",
+  "6b2c5a64d74e1ca3dd7fe713",
+  "6b2c5a52d74e1ca3dd7fe6ff"
+ ]
+}
