@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:16:19Z",
+ "generatedAt": "2026-12-28T21:18:43Z",
  "statesSearched": [
   "Abia",
   "Adamawa",
@@ -42,69 +42,6 @@
  "add": [
   {
    "candidate": {
-    "title": "Gunmen kill at least 18 in Tungar Sakke, Bukkuyum, Zamfara",
-    "description": "Gunmen on motorcycles attacked Tungar Sakke village on Sunday evening, shot villagers as they fled and burned houses and shops. Residents said 30 women were abducted and later released in the bush after military reinforcements arrived.",
-    "date": "2026-12-27",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The armed attackers stormed Tungar Sakke village on Sunday evening, December 27, 2026.",
-    "location": {
-     "state": "Zamfara",
-     "lga": "Bukkuyum",
-     "town": "Tungar Sakke",
-     "precision": "exact"
-    },
-    "group": "Bandits",
-    "casualties": {
-     "killed": 18,
-     "injured": null,
-     "kidnapped": 30,
-     "displaced": null
-    },
-    "casualtyMeta": {
-     "killed": {
-      "precision": "range",
-      "min": 18,
-      "max": null
-     }
-    },
-    "sources": [
-     {
-      "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
-      "title": "Gunmen kill at least 18 in Nigeria village, legislator and residents say",
-      "publisher": "TimesLIVE",
-      "publishedAt": "2026-12-28T12:00:00Z"
-     },
-     {
-      "url": "https://political.org/2026/12/28/gunmen-on-motorcycles-kill-at-least-18-in-nigerias-zamfara-state/",
-      "title": "Gunmen on Motorcycles Kill at Least 18 in Nigeria’s Zamfara State",
-      "publisher": "Political.org",
-      "publishedAt": "2026-12-28T12:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
-     "quote": "Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria’s northwestern Zamfara state, a legislator and residents said on Monday"
-    },
-    {
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
-     "quote": "The armed attackers stormed Tungar Sakke village in Bukkuyum district on Sunday evening, shooting indiscriminately and killing villagers as they fled, Hamisu Faru, the legislator for the area, said."
-    },
-    {
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-28-gunmen-kill-at-least-18-in-nigeria-village-legislator-and-residents-say/",
-     "quote": "the gunmen also abducted 30 women but later released them in the bush after military reinforcements arrived."
-    },
-    {
-     "url": "https://political.org/2026/12/28/gunmen-on-motorcycles-kill-at-least-18-in-nigerias-zamfara-state/",
-     "quote": "The armed attackers stormed Tungar Sakke village on Sunday evening, December 27, 2026."
-    }
-   ]
-  },
-  {
-   "candidate": {
     "title": "Bandits kill two, abduct 23 in Tsohuwar Tasha, Kaura Namoda",
     "description": "Suspected bandits raided the Tsohuwar Tasha area of Kaura Namoda town on Saturday night, killing two residents and abducting 23 others, according to residents. Police had not confirmed the attack.",
     "date": "2026-12-26",
@@ -139,44 +76,9 @@
      "url": "https://leadership.ng/zamfara-bandits-break-peace-deal-kill-2-abduct-23/",
      "quote": "Suspected bandits have killed two residents and abducted 23 others in a fresh attack on Tsohuwar Tasha area of Kaura Namoda town, Zamfara State"
     }
-   ]
-  },
-  {
-   "candidate": {
-    "title": "Bandits abduct man and daughter near Odo Ape, Kabba/Bunu",
-    "description": "Armed bandits abducted a man and his daughter from their Ruga community behind Odo Ape on 26 December. The army said a joint air and ground operation forced the captors to abandon both on 28 December.",
-    "date": "2026-12-26",
-    "datePrecision": "exact_day",
-    "dateEvidence": "they disclosed that they were abducted on December 26, 2026, from their Ruga community",
-    "location": {
-     "state": "Kogi",
-     "lga": "Kabba/Bunu",
-     "town": "Odo Ape",
-     "precision": "surrounding_area"
-    },
-    "group": "Bandits",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": 2,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://kogireports.com/joint-air-ground-offensive-forces-bandits-to-abandon-two-captives-in-kogi/",
-      "title": "Joint Air-Ground Offensive Forces Bandits to Abandon Two Captives in Kogi",
-      "publisher": "Kogi Reports",
-      "publishedAt": "2026-12-28T12:00:00Z"
-     }
-    ],
-    "status": "confirmed",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://kogireports.com/joint-air-ground-offensive-forces-bandits-to-abandon-two-captives-in-kogi/",
-     "quote": "they were abducted on December 26, 2026, from their Ruga community, located behind Odo Ape in Kabba/Bunu Local Government Area."
-    }
+   ],
+   "distinctFrom": [
+    "6b3091f07e9e7bc9d9d2a829"
    ]
   }
  ],
@@ -192,171 +94,10 @@
    "quotes": [
     {
      "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "quote": "The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa"
-    }
-   ]
-  },
-  {
-   "row": "6b27e281b4d156070c9d4c32",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Same school attack at Ogga on 8 December.",
-   "quotes": [
-    {
-     "url": "https://penagencynews.com/gunmen-kill-teacher-abduct-students-at-kogi-school-in-yagba-west",
-     "quote": "Gunmen have attacked Ogga-Ogbom Grammar School in Yagba West Local Government Area of Kogi State, killing a teacher"
-    }
-   ]
-  },
-  {
-   "row": "6b27df99b4d156070c9d4723",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Statement reacting to the same Barkin Ladi village attacks.",
-   "quotes": [
-    {
-     "url": "https://tvcnews.tv/kalu-condemns-plateau-massacre-calls-for-thorough-investigation",
-     "quote": "Deputy Speaker of the House of Representatives, Benjamin Kalu, has condemned the attacks on communities in Barkin Ladi and Bokkos Local Government Areas of Plateau State"
-    }
-   ]
-  },
-  {
-   "row": "6b27bd6cb4d156070c9d1a1e",
-   "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same raid on the three Gashala communities in Hong.",
-   "quotes": [
-    {
-     "url": "https://sahelreporters.com/sen-abbas-condemns-deadly-attack-on-hong-communities-mourns-victims",
-     "quote": "Reports indicate that the armed assailants stormed the villages in the early hours of Sunday, leaving a trail of destruction"
-    }
-   ]
-  },
-  {
-   "row": "6b2666ecb4d156070c9ad426",
-   "case": "distinct_events",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Arrests for the 2-5 December Barkin Ladi attacks, not the herders' vehicle attack.",
-   "quotes": [
-    {
-     "url": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks",
-     "quote": "Nigerian security agencies have arrested seven suspects accused of masterminding and participating in attacks on communities in Barkin Ladi Local Government Area"
-    }
-   ]
-  },
-  {
-   "row": "6b2b03acb4d156070ca1c358",
-   "case": "same_event",
-   "record": "6b2a626b16fd53cc9f235874",
-   "note": "Same Ilu-Abo family abduction, same three named victims.",
-   "quotes": [
-    {
-     "url": "https://ripplesnigeria.com/months-after-kidnappers-killed-man-widow-son-relative-abducted-in-ondo",
-     "quote": "were confronted and whisked away by the armed men suspected to be kidnappers."
-    }
-   ]
-  },
-  {
-   "row": "6b2c5a44d74e1ca3dd7fe6ed",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Same Kogi school abduction of 25 students.",
-   "quotes": [
-    {
-     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
-    }
-   ]
-  },
-  {
-   "row": "6b2c5a42d74e1ca3dd7fe6e9",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Same Ogga and Ogbom school abductions.",
-   "quotes": [
-    {
-     "url": "https://thesourceng.com/kogi-schools-abduction-teacher-killed-25-students-four-farmers-missing",
-     "quote": "18 students were abducted from Ogga-Ogbom Grammar School in Ogga, while seven others were kidnapped during a separate operation"
-    }
-   ]
-  },
-  {
-   "row": "6b2c5a40d74e1ca3dd7fe6e8",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Police confirmation of the same school attack.",
-   "quotes": [
-    {
-     "url": "https://premiumtimesng.com/news/headlines/931383-kogi-school-attack-police-confirm-25-students-abducted.html",
-     "quote": "The Kogi State Police Command has confirmed that 25 students were abducted during Tuesday"
-    }
-   ]
-  },
-  {
-   "row": "6b2c5531d74e1ca3dd7fde5c",
-   "case": "same_event",
-   "record": "6b2c3cf89a29cb0e120e5f9c",
-   "note": "Same 23 December gunfire against Amaechi's campaign in Rivers.",
-   "quotes": [
-    {
-     "url": "https://newscentraltv.com/amaechi-escapes-alleged-attack-at-rivers-rally",
-     "quote": "The incident triggered panic among supporters, who fled the venue as gunshots rang out."
-    }
-   ]
-  },
-  {
-   "row": "6b2c552fd74e1ca3dd7fde4e",
-   "case": "same_event",
-   "record": "6b2ba26507f99c7b4ca59b0b",
-   "note": "Same FOB Zangula attack on 22 December; this outlet places it in Borno.",
-   "quotes": [
-    {
-     "url": "https://prnigeria.com/2026/12/23/troops-eliminate-bandits-7",
-     "quote": "Security sources told Zagazola Makama that the attack occurred in the early hours of Tuesday, December 22, 2026"
-    }
-   ]
-  },
-  {
-   "row": "6b2c551bd74e1ca3dd7fde1f",
-   "case": "same_event",
-   "record": "6b29b329809f1a263c4f5a7b",
-   "note": "Same police custody case of the 16-year-old girl.",
-   "quotes": [
-    {
-     "url": "https://thesun.ng/viral-video-police-probe-alleged-abduction-of-16-yr-old-plateau-girl-held-by-bauchi-sharia-commission",
-     "quote": "the said Favour Jude Onyinachi is now safely in Police custody and in good health."
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State."
     }
    ]
   }
  ],
- "leave": [
-  "6b27e282b4d156070c9d4c38",
-  "6b27e280b4d156070c9d4c2d",
-  "6b27e280b4d156070c9d4c2c",
-  "6b27e280b4d156070c9d4c28",
-  "6b27bd8cb4d156070c9d1a57",
-  "6b27bd84b4d156070c9d1a4c",
-  "6b27b837b4d156070c9d110f",
-  "6b2714c6b4d156070c9c1ade",
-  "6b270fbbb4d156070c9c154f",
-  "6b2666edb4d156070c9ad435",
-  "6b2666edb4d156070c9ad431",
-  "6b2666edb4d156070c9ad42e",
-  "6b2666ecb4d156070c9ad42b",
-  "6b2666ecb4d156070c9ad429",
-  "6b2666ebb4d156070c9ad423",
-  "6b2c5a51d74e1ca3dd7fe6fe",
-  "6b2c5a2dd74e1ca3dd7fe6c3",
-  "6b2c5532d74e1ca3dd7fde62",
-  "6b2c5531d74e1ca3dd7fde5d",
-  "6b2c552fd74e1ca3dd7fde4f",
-  "6b2c552ad74e1ca3dd7fde49",
-  "6b2c5523d74e1ca3dd7fde34",
-  "6b2c5523d74e1ca3dd7fde33",
-  "6b2c5523d74e1ca3dd7fde32",
-  "6b2c5522d74e1ca3dd7fde30",
-  "6b2c551ed74e1ca3dd7fde28",
-  "6b2c551ed74e1ca3dd7fde27",
-  "6b2c551bd74e1ca3dd7fde1c"
- ]
+ "leave": []
 }
