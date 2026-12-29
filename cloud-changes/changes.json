@@ -1,92 +1,9 @@
 {
- "generatedAt": "2026-12-29T12:23:59Z",
+ "generatedAt": "2026-12-29T12:27:19Z",
  "mode": "queue",
  "statesSearched": [],
- "add": [
-  {
-   "candidate": {
-    "title": "Armed men attack APM campaign offices in Ibadan, injuring at least three",
-    "description": "Armed men attacked the Allied Peoples Movement's Oyo State secretariat in Oke-Ado and its South-West zonal office on Old Ife Road, Ibadan, in the early hours of 3 December. At least three people were injured, and the party's campaign organisation says four security operatives were shot.",
-    "date": "2026-12-03",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Tribune Online reports that the APM’s South-West Zonal Office in Ibadan was attacked in the early hours of Thursday, 3 December 2026, according to media reports.",
-    "location": {
-     "state": "Oyo",
-     "lga": "Unknown",
-     "town": "Ibadan",
-     "precision": "exact"
-    },
-    "group": "Suspected political thugs",
-    "casualties": {
-     "killed": null,
-     "injured": 3,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "casualtyMeta": {
-     "injured": {
-      "precision": "range",
-      "min": 3,
-      "max": null
-     }
-    },
-    "sources": [
-     {
-      "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
-      "title": "Makinde&#039;s campaign asks Police, DSS to probe attacks on APM offices",
-      "publisher": "Tribune Online",
-      "publishedAt": "2026-12-04"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
-     "quote": "Tribune Online reports that the APM’s South-West Zonal Office in Ibadan was attacked in the early hours of Thursday, 3 December 2026, according to media reports."
-    },
-    {
-     "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
-     "quote": "The zonal office was said to have borne the brunt of the attack, with at least three people injured and hospitalised."
-    }
-   ],
-   "distinctFrom": [
-    "6b10a6dcde8b390e237f267e"
-   ],
-   "row": "6b211e0a2d619e8280a353cf"
-  }
- ],
+ "add": [],
  "update": [
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Later reports of the school abduction; rows had the wrong state or date",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://ksat.com/news/world/2026/12/09/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-     "publisher": "ksat.com",
-     "publishedAt": "2026-12-09"
-    },
-    {
-     "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
-     "title": "Police Deploy AIG To Kogi As 13 Abducted Students Remain In Captivity",
-     "publisher": "Arise News",
-     "publishedAt": "2026-12-14"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://ksat.com/news/world/2026/12/09/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "ABUJA – Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
-    },
-    {
-     "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
-     "quote": "The Inspector-General of Police, Olatunji Disu, has deployed Assistant Inspector-General of Police Wilfred Afolabi to Kogi State following the abduction of 25 students from Agunbelewo Secondary School, Ogga, with 13 still held captive."
-    }
-   ]
-  },
   {
    "id": "6b188f7acdf8d03dcc4a170b",
    "reason": "Reuters report of the same school abduction",
@@ -125,7 +42,20 @@
      "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say – WDTN.com",
      "publisher": "wdtn.com"
-    },
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "AP report of the same school abduction",
+   "set": {},
+   "addSources": [
     {
      "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WJTV",
@@ -134,59 +64,8 @@
    ],
    "quotes": [
     {
-     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "abducted at least 25 students in north-central Nigeria, police said Wednesday"
-    },
-    {
      "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "abducted at least 25 students in north-central Nigeria, police said Wednesday"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further reports of the same school abduction",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
-     "title": "Nigeria police confirm 25 students abducted in Kogi school attack",
-     "publisher": "DNE Africa"
-    },
-    {
-     "url": "https://wkzo.com/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigerias-kogi-state-lawmaker-says",
-     "title": "Gunmen kidnap students and kill teacher in Nigeria’s Kogi state, lawmaker says | WKZO | Everything Kalamazoo | 590 AM · 106.9 FM · 930 AM · 102.7 FM",
-     "publisher": "wkzo.com",
-     "publishedAt": "2026-12-09"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
-     "quote": "Police in Nigeria’s Kogi State said gunmen abducted 25 students and killed a teacher in the Kogi school attack on Agunbelewo Secondary School in Ogga, Yagba West, on 8 December."
-    },
-    {
-     "url": "https://wkzo.com/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigerias-kogi-state-lawmaker-says",
-     "quote": "MAIDUGURI, Nigeria, Dec 9 (Reuters) – Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school ​in Nigeria’s central Kogi state, a federal ‌lawmaker said on Wednesday."
-    }
-   ]
-  },
-  {
-   "id": "6b1696f4071c85699b7e185e",
-   "reason": "Army and youth group accounts of the Barkin Ladi attacks",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
-     "title": "Why attacks in Barkin Ladi escalated - Army",
-     "publisher": "Daily Trust",
-     "publishedAt": "2026-12-14"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
-     "quote": "The attack, which occurred between December 3 and 5, claimed over 100 lives, including those of security personnel, and displaced residents."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys"
     }
    ]
   },
@@ -205,7 +84,25 @@
    "quotes": [
     {
      "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "quote": "Do you read Evangelical Focus often? Join those who make it possible! &nbsp; Give here &rarr; The most serious attacks took place on 4 December, when, according to CSW, coordinated attacks were launched against Christian communities in Barkin Ladi."
+     "quote": "The hardest-hit village was Gindin Akwati (also known as Ex-land), in the Gashish district, where 45 people were killed."
+    }
+   ]
+  },
+  {
+   "id": "6b3253708bdf3a20a304e5ec",
+   "reason": "Police manhunt report on the same farmer killing",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://leadership.ng/police-launch-manhunt-over-killing-of-67-year-old-farmer-in-ondo",
+     "title": "Police Launch Manhunt Over Killing Of 67-Year-Old Farmer In Ondo",
+     "publisher": "Leadership Newspapers"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/police-launch-manhunt-over-killing-of-67-year-old-farmer-in-ondo",
+     "quote": "The deceased was reportedly on his farm to plant yam when he was allegedly attacked by suspected assailants."
     }
    ]
   }
@@ -220,7 +117,7 @@
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12."
+     "quote": "Attackers took children from school and seized worshippers during services. Families fled communities after gunmen destroyed their homes."
     }
    ]
   },
@@ -231,7 +128,7 @@
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "This timeline draws on reports available by December 12."
+     "quote": "Attackers took children from school and seized worshippers during services. Families fled communities after gunmen destroyed their homes."
     }
    ]
   },
@@ -248,90 +145,6 @@
    "record": "6b1696f4071c85699b7e185e"
   },
   {
-   "row": "6b20789f2d619e8280a20f22",
-   "case": "same_event",
-   "note": "Covers the 13 December Sekona-Moro bus attack and the Oke-Ila herder killings, both already recorded.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun",
-     "quote": "One of the victims of Sunday&#8217;s kidnapping attack along the Sekona-Moro road in Ife North Local Government Area of the state, Taiwo, who was shot dead by the assailants, has been buried, even as security operatives intensified efforts to track down the perpetrators and rescue those abducted."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2121842d619e8280a36018",
-   "case": "same_event",
-   "note": "Same 13 December Agungu bus attack.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
-     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2078a12d619e8280a20f2b",
-   "case": "same_event",
-   "note": "Same 13 December Agungu bus attack.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
-     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2078a62d619e8280a20f50",
-   "case": "same_event",
-   "note": "Same evening and road as the recorded bus attack. Its toll of five rests on unnamed local sources and was not adopted.",
-   "quotes": [
-    {
-     "url": "https://truthnigeria.com/2026/12/five-reported-killed-in-attack-on-travellers-along-osun-road",
-     "quote": "Local sources told TruthNigeria that the attack occurred at approximately 6:00 p.m. on December 13."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2121862d619e8280a36025",
-   "case": "same_event",
-   "note": "Headline matches the Oke-Ila attack (two herders killed, travellers abducted); the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://afreeque.com/en/news/two-herders-killed-and-eight-people-abducted-in-osun",
-     "quote": "By the AFREEQUE newsroom , based on Punch , Vanguard and Tribune Online reports Two Fulani herders, Mohammed and Suleiman, were killed by armed men who also abducted several travellers in Nigeria’s Osun State during two separate attacks on Sunday evening."
-    }
-   ],
-   "record": "6b2ec9b3884aad8597e18818"
-  },
-  {
-   "row": "6b20789f2d619e8280a20f1f",
-   "case": "same_event",
-   "note": "Same Sunday attack on the NDC ward meeting.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/gunmen-attack-ndc-meeting-in-edo-injure-2",
-     "quote": "Two people have been reportedly injured as suspected political thugs on Sunday evening attacked members of the National Democratic Congress (NDC) with guns at their meeting venue in Ward 1, Ikpoba-Okha Local Government Area of Edo State."
-    }
-   ],
-   "record": "6b1fd020851c7ec19f00f3ce"
-  },
-  {
-   "row": "6b20789a2d619e8280a20f07",
-   "case": "same_event",
-   "note": "Same attack on the three Hong communities.",
-   "quotes": [
-    {
-     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
-     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom, Hong Local Government Area, setting churches and shops ablaze, Governor Ahmadu Umaru Fintiri said in a statement issued Monday evening."
-    }
-   ],
-   "record": "6b15ecf8b40e6ebd65e02364"
-  },
-  {
    "row": "6b20789a2d619e8280a20f05",
    "case": "same_event",
    "note": "Same rescue of 26 captives in Kaduna.",
@@ -342,38 +155,10 @@
     }
    ],
    "record": "6b1bdbe610e501d693116ab5"
-  },
-  {
-   "row": "6b1fd03e5093b46ec8e7e1bc",
-   "case": "same_event",
-   "note": "Same Kungurki attack; the article's political clash is also already recorded.",
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/zamfara-6-killed-women-children-abducted",
-     "quote": "Bandits have killed at least six people and abducted several residents in an attack on Kungurki community, Kaura Namoda Local Government Area of Zamfara State."
-    }
-   ],
-   "record": "6b1dd6b3243cf34199e5f1a4"
-  },
-  {
-   "row": "6b1fd03b5093b46ec8e7e1a9",
-   "case": "same_event",
-   "note": "Same killing of the 67-year-old farmer at Aponmu.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/police-launch-manhunt-over-killing-of-67-year-old-farmer-in-ondo",
-     "quote": "The Ondo State Police Command has launched a manhunt for suspected killers of a 67-year-old farmer, Olayiwola Samson, whose lifeless body was discovered on his farm at Aponmu Farm Settlement."
-    }
-   ],
-   "record": "6b3253708bdf3a20a304e5ec"
   }
  ],
  "leave": [
-  "6b2121912d619e8280a36070",
-  "6b20789e2d619e8280a20f18",
-  "6b21217f2d619e8280a36001",
-  "6b2078a22d619e8280a20f36",
-  "6b2078a22d619e8280a20f39"
+  "6b2121862d619e8280a36025"
  ],
  "checked": []
 }
