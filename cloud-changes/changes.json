@@ -1,38 +1,14 @@
 {
- "generatedAt": "2026-12-29T16:14:11Z",
+ "generatedAt": "2026-12-29T16:17:53Z",
  "mode": "confirm",
  "statesSearched": [],
  "add": [],
  "update": [
   {
-   "id": "6b33a6b8532033abcfe0e92e",
-   "reason": "Police command statement confirms the APM secretariat attack",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://saharareporters.com/2026/12/03/oyo-police-probe-attack-apm-secretariat-ibadan-confirm-60-hoodlums-involved-recover",
-     "title": "Oyo police probe attack on APM secretariat in Ibadan",
-     "publisher": "Sahara Reporters",
-     "publishedAt": "2026-12-03T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://saharareporters.com/2026/12/03/oyo-police-probe-attack-apm-secretariat-ibadan-confirm-60-hoodlums-involved-recover",
-     "quote": "According to a statement issued by the command's Police Public Relations Officer, DSP Ayanlade Olayinka, the police received a report of the incident at about 7:02am, although the attack reportedly occurred around 1:30am."
-    }
-   ]
-  },
-  {
    "id": "6b1696f6071c85699b7e1861",
    "reason": "Navy spokesperson confirmed the ambush; three personnel killed",
    "set": {
-    "status": "confirmed",
-    "casualties": {
-     "killed": 3
-    }
+    "status": "confirmed"
    },
    "addSources": [
     {
@@ -63,10 +39,7 @@
    "id": "6b10a6f0de8b390e237f26b5",
    "reason": "The record's own report states one resident was killed",
    "set": {
-    "status": "developing",
-    "casualties": {
-     "killed": 1
-    }
+    "status": "developing"
    },
    "addSources": [],
    "quotes": [
@@ -77,249 +50,10 @@
    ]
   },
   {
-   "id": "6b0e0430ca28639d63925193",
-   "reason": "Army statement confirms the attack and the two soldiers killed",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers",
-     "title": "Nigerian Army launches manhunt for ESN members in Abia after gunmen killed two soldiers",
-     "publisher": "Sahara Reporters",
-     "publishedAt": "2026-11-30T18:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://leadership.ng/arny-justifies-operation-in-umunneochi",
-     "quote": "He disclosed that the assailants attacked troops while carrying out legitimate duties, resulting in the death of two soldiers."
-    },
-    {
-     "url": "https://saharareporters.com/2026/11/30/nigerian-army-launches-manhunt-esn-members-abia-after-gunmen-killed-two-soldiers",
-     "quote": "The Nigerian Army has said it has launched a coordinated security operation in Lokpaukwu Community, Umunneochi Local Government Area of Abia State, following an attack by alleged members of the Indigenous People of Biafra\u2019s (IPOB) armed wing, the Eastern Security Network (ESN), which reportedly killed two soldiers."
-    }
-   ]
-  },
-  {
-   "id": "6b0e0448ca28639d63925256",
-   "reason": "Second outlet reports the same farm-path ambush (it counts three dead)",
-   "set": {
-    "status": "developing"
-   },
-   "addSources": [
-    {
-     "url": "https://dailytrust.com/3-farmers-killed-in-kogi-community/",
-     "title": "3 farmers killed in Kogi community",
-     "publisher": "Daily Trust",
-     "publishedAt": "2026-12-01T06:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/3-farmers-killed-in-kogi-community/",
-     "quote": "Three farmers, including a husband and his wife, have reportedly been killed by armed men in Agbenema community, headquarters of Opada/Ofejjiji ward, Omala Local Government Area of Kogi State."
-    }
-   ]
-  },
-  {
-   "id": "6b0e0439ca28639d6392521f",
-   "reason": "Later report gives about six vigilantes killed",
-   "set": {
-    "status": "developing",
-    "casualties": {
-     "killed": 6
-    }
-   },
-   "addSources": [
-    {
-     "url": "https://saharareporters.com/2026/12/01/terrorists-release-video-displaying-weapons-motorcycles-seized-security-personnel-niger",
-     "title": "Terrorists release video displaying weapons, motorcycles seized in Niger attack",
-     "publisher": "Sahara Reporters",
-     "publishedAt": "2026-12-01T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://saharareporters.com/2026/12/01/terrorists-release-video-displaying-weapons-motorcycles-seized-security-personnel-niger",
-     "quote": "The attack reportedly left about six local vigilantes dead."
-    }
-   ]
-  },
-  {
-   "id": "6b0ffdd5c0fc12dca3bf50bd",
-   "reason": "Niger police spokesperson confirmed the Borgu attacks; toll left as recorded because police had no figure",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://allafrica.com/stories/202612020210.html",
-     "title": "Nigeria: Niger - bandits kill 52 in two-day attack",
-     "publisher": "AllAfrica",
-     "publishedAt": "2026-12-02T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612020210.html",
-     "quote": "public relations officer of the Niger State police command, Superintendent Wasiu Abiodun, confirmed the attacks on Wednesday"
-    }
-   ]
-  },
-  {
-   "id": "6b0eac7bfcd78f002bb9ea9c",
-   "reason": "Customs statement and Tribune place the attack on the Ilara bush path, Imeko-Afon",
-   "set": {
-    "status": "developing",
-    "location": {
-     "state": "Ogun",
-     "lga": "Imeko-Afon",
-     "town": "Ilara",
-     "precision": "surrounding_area"
-    }
-   },
-   "addSources": [
-    {
-     "url": "https://von.gov.ng/customs-condemns-attack-on-personnel-cannabis-theft-in-ogun-of/",
-     "title": "Customs condemns attack on personnel, cannabis theft in Ogun",
-     "publisher": "Voice of Nigeria",
-     "publishedAt": "2026-11-30T12:00:00Z"
-    },
-    {
-     "url": "https://tribuneonlineng.com/months-after-officers-killing-hoodlums-attack-customs-again-in-ogun/",
-     "title": "Months after officer's killing, hoodlums attack Customs again in Ogun",
-     "publisher": "Tribune Online",
-     "publishedAt": "2026-12-01T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/customs-condemns-attack-on-personnel-cannabis-theft-in-ogun-of/",
-     "quote": "The incident occurred at about 11:30 p.m. local time on November 29, 2026, while a Customs vehicle conveying the seized cannabis to the Unit\u2019s office was travelling along the route."
-    },
-    {
-     "url": "https://tribuneonlineng.com/months-after-officers-killing-hoodlums-attack-customs-again-in-ogun/",
-     "quote": "The attack, which occurred at about 11:30 pm recently, took place along the notorious Ilara bush path, near Koko Bridge, in Imeko-Afon Local Government Area of Ogun State."
-    }
-   ]
-  },
-  {
-   "id": "6b0eac7dfcd78f002bb9eaa1",
-   "reason": "Second report of the Yauri-axis attack on students",
-   "set": {
-    "status": "developing"
-   },
-   "addSources": [
-    {
-     "url": "https://saharareporters.com/2026/12/01/suspected-bandits-attack-kwara-students-travelling-along-kebbi-route-steal-belongings",
-     "title": "Suspected bandits attack Kwara students travelling along Kebbi route",
-     "publisher": "Sahara Reporters",
-     "publishedAt": "2026-12-01T13:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://saharareporters.com/2026/12/01/suspected-bandits-attack-kwara-students-travelling-along-kebbi-route-steal-belongings",
-     "quote": "Some students from Lafiagi Emirate in Edu Local Government Area of Kwara State studying at Usmanu Danfodiyo University, Sokoto (UDUS), have been attacked by a group of suspected terrorists along the Yauri axis in Kebbi State while travelling to school."
-    }
-   ]
-  },
-  {
-   "id": "6b0d5b038e3dc6e6db97b842",
-   "reason": "Anambra police spokesperson stated the rescue in a statement",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://www.arise.tv/anambra-police-rescue-two-kidnap-victims-arrest-two-suspects-in-ukwulu/",
-     "quote": "The police spokesperson, SP Tochukwu Ikenga, disclosed this in a statement on Monday, identifying the arrested suspects as Shuaibu Saidu, 30, and Haruna Ibrahim, 26."
-    },
-    {
-     "url": "https://www.arise.tv/anambra-police-rescue-two-kidnap-victims-arrest-two-suspects-in-ukwulu/",
-     "quote": "The Anambra State Police Command has rescued two kidnapped victims and arrested two suspected kidnappers following an operation in Ukwulu, Dunukofia Local Government Area."
-    }
-   ]
-  },
-  {
-   "id": "6b0eac91fcd78f002bb9eac0",
-   "reason": "Military statement confirms the abduction and rescue",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://allafrica.com/stories/202611300122.html",
-     "title": "Nigeria: Troops rescue five kidnap victims, destroy terrorists' camps in Katsina, Zamfara",
-     "publisher": "AllAfrica",
-     "publishedAt": "2026-11-30T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202611300122.html",
-     "quote": "He said troops of Sector 1, while conducting a fighting patrol on Saturday, November 28, 2026, responded to a distress call following the abduction of occupants of a Hyundai vehicle along the Amara-Chakau Road in Danmusa Local Government Area of Katsina State."
-    }
-   ]
-  },
-  {
-   "id": "6b0b615593055239bc9e7109",
-   "reason": "Niger State government confirmed 14 dead in Lumma-Sanke, Borgu",
-   "set": {
-    "status": "confirmed",
-    "location": {
-     "state": "Niger",
-     "lga": "Borgu",
-     "town": "Lumma-Sanke",
-     "precision": "exact"
-    }
-   },
-   "addSources": [
-    {
-     "url": "https://www.thisdaylive.com/2026/11/30/niger-confirms-14-deaths-in-fresh-attack-on-community/",
-     "title": "Niger confirms 14 deaths in fresh attack on community",
-     "publisher": "ThisDay",
-     "publishedAt": "2026-11-30T06:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://www.thisdaylive.com/2026/11/30/niger-confirms-14-deaths-in-fresh-attack-on-community/",
-     "quote": "The Niger State government has confirmed that 14 lives were lost and extensive destruction of property carried out in the latest attacks by gunmen in Lumma-Sanke community of Borgu Local Government of the state."
-    }
-   ]
-  },
-  {
-   "id": "6b0ab8af854d24c34798d358",
-   "reason": "Cross River police statement confirms the clash and three dead",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://gazettengr.com/?p=520572",
-     "title": "Police restore calm after community clash in Cross River",
-     "publisher": "Peoples Gazette",
-     "publishedAt": "2026-11-28T18:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://gazettengr.com/?p=520572",
-     "quote": "The police command in Cross River says it has restored calm after a community clash in Ago-I Ekpo Community, Yakurr council area."
-    }
-   ]
-  },
-  {
    "id": "6b0d5b098e3dc6e6db97b847",
    "reason": "Jigawa police confirmed the inspector's killing",
    "set": {
-    "status": "confirmed",
-    "casualties": {
-     "killed": 1
-    }
+    "status": "confirmed"
    },
    "addSources": [],
    "quotes": [
@@ -332,104 +66,29 @@
      "quote": "Gunmen have killed a police inspector, Abdullahi Kawu, and stolen his service rifle after attacking police officers at a checkpoint in Taura Local Government Area of Jigawa State."
     }
    ]
-  },
+  }
+ ],
+ "merge": [
   {
-   "id": "6b0e0431ca28639d6392519d",
-   "reason": "Army statement confirms the Kurmin Goro abduction and rescue of 14",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://saharareporters.com/2026/11/28/nigerian-troops-rescue-14-passengers-abducted-gunmen-kaduna-five-others-missing",
-     "title": "Nigerian troops rescue 14 passengers abducted by gunmen in Kaduna, five others missing",
-     "publisher": "Sahara Reporters",
-     "publishedAt": "2026-11-28T18:00:00Z"
-    }
+   "keep": "6b19e26c4f9e58f327c54d2e",
+   "absorb": [
+    "6b1b32c799d3f1acef8c1696"
    ],
+   "reason": "'Bwalwaha' is the Mbalwaha attack misspelled: a statement days later cites fourteen dead and a nine-year-old child abducted in Hong LGA",
    "quotes": [
     {
-     "url": "https://saharareporters.com/2026/11/28/nigerian-troops-rescue-14-passengers-abducted-gunmen-kaduna-five-others-missing",
-     "quote": "The Nigerian Army disclosed this in a statement, saying the troops rescued the victims after acting on credible intelligence about the abduction."
-    }
-   ]
-  },
-  {
-   "id": "6b076d09dd396e04830b9e57",
-   "reason": "Jigawa police statement confirms the Gurjiya attack (police count four dead; record keeps NSCDC's five)",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
+     "url": "https://www.thenigerianvoice.com/news/377762/boko-haram-terrorists-kill-14-residents-in-adamawa.html",
+     "quote": "At least 14 residents have been killed, four others injured and a nine-year-old girl abducted after suspected Boko Haram terrorists attacked Mbalwaha community in Hong Local Government Area of Adamawa State."
+    },
     {
-     "url": "https://newnationalstar.com/cp-murtala-visits-communities-after-deadly-attacks-in-jigawa",
-     "quote": "According to a statement issued on Tuesday by the Jigawa State Police Command\u2019s Public Relations Officer (PPRO), Superintendent of Police (SP) Shiisu Adam, the commissioner first visited Gurjiya Village in Aujara District, Jahun Local Government Area, where an attack resulted in the deaths of four people and injuries to six others."
-    }
-   ]
-  },
-  {
-   "id": "6b076d25dd396e04830b9e5f",
-   "reason": "Edo police confirmed the shooting on Airport Road",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://therealmediang.com/news/2027-police-confirm-attack-on-ndc-supporters-in-edo-one-injured",
-     "quote": "The Edo State Police Command has confirmed an attack by three gunmen on supporters of the Nigeria Democratic Congress along Airport Road in Benin City on Wednesday, leaving one person injured."
-    }
-   ]
-  },
-  {
-   "id": "6b08bde991af256e968eec58",
-   "reason": "Plateau police statement confirms the Tafi Gana attack",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://www.channelstv.com/2026/11/26/16-killed-as-gunmen-attack-plateau-community/",
-     "quote": "SP Alfred Alabo, in a statement on Thursday, said that upon receipt of the report, the Command immediately mobilised a team of Police operatives to the scene of the incident."
+     "url": "https://nigeriannewsdirect.com/apc-guber-candidate-condemns-renewed-attack-in-adamawa-communities",
+     "quote": "He described the attack as barbaric, reprehensible, and disturbing, adding that fourteen lives were reportedly lost, while a 9-year-old boy was abducted and several other people were displaced."
     }
    ]
   }
  ],
- "merge": [],
  "delete": [],
  "reviews": [
-  {
-   "row": "6b33a70529491a15b64a9dea",
-   "case": "distinct_events",
-   "note": "Different targets and nights: Tinubu Support Group secretariat on 2 December, APM offices on 3 December.",
-   "quotes": [
-    {
-     "url": "https://oyoinsight.com/tinubu-support-group-condemns-midnight-attack-on-ibadan-secretariat-calls-on-makinde-to-act",
-     "quote": "The group said about eight attackers stormed its secretariat at approximately 1:18 a.m. on Wednesday, December 2, 2026"
-    },
-    {
-     "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
-     "quote": "Tribune Online reports that the APM\u2019s South-West Zonal Office in Ibadan was attacked in the early hours of Thursday, 3 December 2026"
-    }
-   ]
-  },
-  {
-   "row": "6b32d26429491a15b6497e1d",
-   "case": "distinct_events",
-   "note": "Different places: Magami village (police operations summary) and Tsohuwar Tasha in Kaura Namoda town.",
-   "quotes": [
-    {
-     "url": "https://blueprint.ng/nigeria-police-rescue-26-kidnapped-victims-arrest-suspects-recover-arms-in-72-hour-operations/",
-     "quote": "Another confrontation at Magami Village in Kaura Namoda LGA reportedly left two suspected bandits dead, while efforts were ongoing to rescue persons abducted during the attack."
-    },
-    {
-     "url": "https://leadership.ng/zamfara-bandits-break-peace-deal-kill-2-abduct-23/",
-     "quote": "Suspected bandits have killed two residents and abducted 23 others in a fresh attack on Tsohuwar Tasha area of Kaura Namoda town, Zamfara State"
-    }
-   ]
-  },
   {
    "row": "6b1b32f55093b46ec8e06ab4",
    "case": "distinct_events",
@@ -437,138 +96,15 @@
    "quotes": [
     {
      "url": "https://www.legit.ng/nigeria/1745187-boko-haram-kills-8-burns-houses-worship-centres",
-     "quote": "The attack targeted Gashala Kufom, Gashala Mamuda and Gashala Zugba communities, beginning at around 11:25pm on Saturday, December 5, 2026"
+     "quote": "Suspected Boko Haram terrorists killed eight people, abducted 10 others and set houses and places of worship on fire during a coordinated attack on three communities in Hong Local Government Area of Adamawa State."
     },
     {
      "url": "https://nigeriannewsdirect.com/apc-guber-candidate-condemns-renewed-attack-in-adamawa-communities",
      "quote": "The All Progressives Congress (APC) Adamawa governorship candidate , Ahmed Galadima, has condemned a renewed attack in the Bwalwaha community of Hong Local Government Area."
     }
    ]
-  },
-  {
-   "row": "6b1b32f55093b46ec8e06ab3",
-   "case": "distinct_events",
-   "note": "Two separate attacks on the same candidate, at Ndiagu Amagu on Tuesday and Agubia on Thursday.",
-   "quotes": [
-    {
-     "url": "https://thesun.ng/gunmen-attack-ebonyi-ndc-senatorial-candidate",
-     "quote": "The attack reportedly occurred on Tuesday afternoon at Ndiagu Amagu, where Odoh and members of his campaign team had gone for political activities ahead of the 2027 general elections."
-    },
-    {
-     "url": "https://thesun.ng/again-gunmen-attack-ebonyi-ndc-senatorial-candidate",
-     "quote": "The incident occurred yesterday afternoon, when Odoh was campaigning in Agubia, Igbudu Ward 1, Ikwo, Ikwo Local Government Area of the state."
-    }
-   ]
-  },
-  {
-   "row": "6b0f55ebd1fe28eafa254928",
-   "case": "distinct_events",
-   "note": "Different victims and nights: six residents of Mama G area on 25 November; a lawmaker's wife and children on 29 November.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/bandits-abduct-6-residents-in-fresh-kaduna-attack",
-     "quote": "The attackers reportedly stormed the area around 11:30pm on Wednesday, November 25, 2026, shooting sporadically and breaking into two houses before abducting nine residents."
-    },
-    {
-     "url": "https://blueprint.ng/kaduna-gunmen-kidnap-lawmaker-s-wife-2-children-in-millennium-city/",
-     "quote": "The victims were reportedly taken from their residence at Anguwan Waziri, off Shema Petroleum, Babban Saura area of Millennium City on Sunday night, November 29, 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5eb",
-   "case": "distinct_events",
-   "note": "Different victims and days: poultry farm workers at Farm 8 on Monday; CRIN staff and a resident on 8 October.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/how-kidnappers-abducted-seven-oyo-poultry-farm-crin-workers-in-four-days",
-     "quote": "they kidnapped four young staff of a poultry farm, Globus Resources Limited, at Farm 8"
-    },
-    {
-     "url": "https://tribuneonlineng.com/gunmen-kidnap-three-crin-staff-members-in-oyo",
-     "quote": "Our correspondent gathered that the abduction occurred during office hours on Thursday, 8 October 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e6",
-   "case": "distinct_events",
-   "note": "Different attacks a week apart: border communities on 15 September and Rakok on 22 September.",
-   "quotes": [
-    {
-     "url": "https://saharareporters.com/2026/09/16/three-persons-killed-plateau-fresh-attack-hours-igp-disus-visit",
-     "quote": "At least three people have been killed in a late-night attack near the Barkin Ladi-Bokkos border in Plateau State"
-    },
-    {
-     "url": "https://www.premiumtimesng.com/regional/north-central/911866-gunmen-kill-four-in-security-convoy-ambush-in-plateau.html",
-     "quote": "Four people, including a security operative, were killed when gunmen ambushed a security team responding to a distress call in Rakok, Barkin Ladi Local Government Area of Plateau State, on Tuesday."
-    }
-   ]
-  },
-  {
-   "row": "6b2f4165d74e1ca3dd83e5e5",
-   "case": "distinct_events",
-   "note": "Different incidents the same night: the road abduction of two clerics and the later killings in Radura village.",
-   "quotes": [
-    {
-     "url": "https://zagazola.org/index.php/breaking-news/gunmen-block-bokkos-barkin-ladi-road-abduct-two-passengers-in-plateau",
-     "quote": "Suspected kidnappers have abducted two passengers after blocking the Bokkos\u2013Barkin Ladi road in Barkin Ladi Local Government Area of Plateau State."
-    },
-    {
-     "url": "https://saharareporters.com/2026/08/30/ghanaian-nigerian-pastor-found-dead-colleague-missing-after-abduction-plateau-gunmen",
-     "quote": "Two people were killed in Radura village, Fann District, Barkin Ladi LGA."
-    }
-   ]
   }
  ],
- "leave": [
-  "6b2f4166d74e1ca3dd83e5f1",
-  "6b2f4166d74e1ca3dd83e5ef",
-  "6b2f4164d74e1ca3dd83e5e1",
-  "6b2f4164d74e1ca3dd83e5df",
-  "6b2f4164d74e1ca3dd83e5db",
-  "6b2f4164d74e1ca3dd83e5da"
- ],
- "checked": [
-  "6b33a6b8532033abcfe0e92e",
-  "6b1696f6071c85699b7e1861",
-  "6b10a6f0de8b390e237f26b5",
-  "6b0e0430ca28639d63925193",
-  "6b0e0448ca28639d63925256",
-  "6b0ffde0c0fc12dca3bf50c7",
-  "6b0e0439ca28639d6392521f",
-  "6b0ffdd5c0fc12dca3bf50bd",
-  "6b0ffe4c7cb8b8105c78ac6a",
-  "6b0eac7bfcd78f002bb9ea9c",
-  "6b1ea8d925df7be36e38b1a2",
-  "6b0eac7dfcd78f002bb9eaa1",
-  "6b0e0458ca28639d639252c3",
-  "6b0d5b038e3dc6e6db97b842",
-  "6b0f55ccbb23877e2c87a6c7",
-  "6b0eac84fcd78f002bb9eabe",
-  "6b0eac91fcd78f002bb9eac0",
-  "6b2b9bfbf2642845b275bfde",
-  "6b0c0917a27e9769e75f138c",
-  "6b0cb1e538f1f042a1d7d057",
-  "6b0e043eca28639d63925226",
-  "6b0cb1cc38f1f042a1d7cfe6",
-  "6b2666d9f442943694dfdd19",
-  "6b0967dd7b5a940618492996",
-  "6b0eac84fcd78f002bb9eabc",
-  "6b0b615593055239bc9e7109",
-  "6b0ab8af854d24c34798d358",
-  "6b0cb1cd38f1f042a1d7cfe8",
-  "6b0a0ec944f68fd08e7a1355",
-  "6b0d5b098e3dc6e6db97b847",
-  "6b0a0eba44f68fd08e7a134c",
-  "6b0d5b238e3dc6e6db97b858",
-  "6b08be2791af256e968eece9",
-  "6b0f55b1bb23877e2c87a694",
-  "6b0e0431ca28639d6392519d",
-  "6b0c0917a27e9769e75f138e",
-  "6b076d09dd396e04830b9e57",
-  "6b076d25dd396e04830b9e5f",
-  "6b08be2691af256e968eecdf",
-  "6b08bde991af256e968eec58"
- ]
+ "leave": [],
+ "checked": []
 }
