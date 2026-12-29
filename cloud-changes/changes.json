@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:20:26Z",
+ "generatedAt": "2026-12-29T04:21:36Z",
  "mode": "daily",
  "statesSearched": [
   "Abia",
@@ -40,74 +40,8 @@
   "Yobe",
   "Zamfara"
  ],
- "add": [
-  {
-   "candidate": {
-    "title": "Rival groups clash and burn houses in Agoi-Ibami, Yakurr, Cross River",
-    "description": "A fight over the leadership of a cultural dance association in Agoi-Ibami turned violent in the early hours of 28 December. Several people were injured and some houses were set ablaze; no death was recorded and police restored calm.",
-    "date": "2026-12-28",
-    "datePrecision": "exact_day",
-    "dateEvidence": "erupted during the community's traditional night dancing activities in the early hours of December 28, 2026",
-    "location": {
-     "state": "Cross River",
-     "lga": "Yakurr",
-     "town": "Agoi-Ibami",
-     "precision": "exact"
-    },
-    "group": "Unknown thugs",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://guardian.ng/news/nigeria/metro/leadership-tussle-leaves-several-injured-houses-burnt-in-cross-river-community/",
-      "title": "Leadership tussle leaves several injured, houses burnt in Cross River community",
-      "publisher": "The Guardian"
-     }
-    ],
-    "status": "confirmed",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://guardian.ng/news/nigeria/metro/leadership-tussle-leaves-several-injured-houses-burnt-in-cross-river-community/",
-     "quote": "Although some houses were set ablaze during the confrontation, no death was recorded."
-    }
-   ]
-  }
- ],
- "reviews": [
-  {
-   "row": "6b291008b4d156070c9ef067",
-   "case": "distinct_events",
-   "record": "6b290ff85a8858a31e27f9f2",
-   "note": "The article reports the Jama'ar Iya raid in Lere, recorded on its own, not the ADC rally attack.",
-   "quotes": [
-    {
-     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
-     "quote": "The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas"
-    }
-   ]
-  },
-  {
-   "row": "6b2a5906b4d156070ca0c439",
-   "case": "same_event",
-   "record": "6b19389da9c567e121d9bd6a",
-   "note": "Same roadside blast that killed women travellers on the Maiduguri-Damboa road.",
-   "quotes": [
-    {
-     "url": "https://arabnews.com/world/landmine-kills-six-women-in-northeast-nigeria-militia-3015680",
-     "quote": "Landmine kills six women in northeast Nigeria: militia"
-    }
-   ]
-  }
- ],
  "leave": [
-  "6b27e281b4d156070c9d4c32",
-  "6b2666ebb4d156070c9ad421",
-  "6b2c5531d74e1ca3dd7fde5c"
+  "6b291008b4d156070c9ef067",
+  "6b2a5906b4d156070ca0c439"
  ]
 }
