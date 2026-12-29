@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:20:34Z",
+ "generatedAt": "2026-12-29T12:23:59Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -51,14 +51,16 @@
      "quote": "The zonal office was said to have borne the brunt of the attack, with at least three people injured and hospitalised."
     }
    ],
-   "distinctFrom": [],
+   "distinctFrom": [
+    "6b10a6dcde8b390e237f267e"
+   ],
    "row": "6b211e0a2d619e8280a353cf"
   }
  ],
  "update": [
   {
    "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Later reports of the Agunbelewo school abduction; rows had wrong state or date",
+   "reason": "Later reports of the school abduction; rows had the wrong state or date",
    "set": {},
    "addSources": [
     {
@@ -68,22 +70,10 @@
      "publishedAt": "2026-12-09"
     },
     {
-     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
-     "title": "25 students kidnapped, teacher killed in Nigeria",
-     "publisher": "NewsNation",
-     "publishedAt": "2026-12-09"
-    },
-    {
      "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
      "title": "Police Deploy AIG To Kogi As 13 Abducted Students Remain In Captivity",
      "publisher": "Arise News",
      "publishedAt": "2026-12-14"
-    },
-    {
-     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
-     "title": "25 students kidnapped, teacher killed in Nigeria",
-     "publisher": "NewsNation",
-     "publishedAt": "2026-12-09"
     }
    ],
    "quotes": [
@@ -92,108 +82,43 @@
      "quote": "ABUJA – Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
     },
     {
-     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
-     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
-    },
-    {
      "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
      "quote": "The Inspector-General of Police, Olatunji Disu, has deployed Assistant Inspector-General of Police Wilfred Afolabi to Kogi State following the abduction of 25 students from Agunbelewo Secondary School, Ogga, with 13 still held captive."
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Reuters report of the same school abduction",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
+     "title": "25 students kidnapped, teacher killed in Nigeria",
+     "publisher": "NewsNation",
+     "publishedAt": "2026-12-09"
     },
     {
      "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
-     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
-    }
-   ]
-  },
-  {
-   "id": "6b3253748bdf3a20a304e5f1",
-   "reason": "Police statement on the killing of Inspector Saliu",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer",
-     "title": "Oyo CP vows arrest as suspected gunmen kill Police officer",
-     "publisher": "Tribune Online",
-     "publishedAt": "2026-12-15"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer",
-     "quote": "The Commissioner of Police, Oyo State Command, Akin Fakorede, has vowed to ensure the arrest and prosecution of those responsible for the killing of Inspector Haruna Saliu, an officer attached to Eleyele Divisional Police Headquarters."
-    }
-   ]
-  },
-  {
-   "id": "6b1696f4071c85699b7e185e",
-   "reason": "Later coverage of the Barkin Ladi attacks",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
-     "title": "Why attacks in Barkin Ladi escalated - Army",
-     "publisher": "Daily Trust",
-     "publishedAt": "2026-12-14"
-    },
-    {
-     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "title": "Over 130 killed in attacks on Christian communities in Nigeria, including a pastor burnt alive",
-     "publisher": "Evangelical Focus",
-     "publishedAt": "2026-12-14"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
-     "quote": "The attack, which occurred between December 3 and 5, claimed over 100 lives, including those of security personnel, and displaced residents."
-    },
-    {
-     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "quote": "All Evangelical Focus news and opinion,&nbsp; on your WhatsApp Nigeria&rsquo;s National Emergency Management Agency (NEMA) and the Nigerian Red Cross Society have confirmed that 134 people were killed in the four days of attacks, with 155 injured."
-    }
-   ]
-  },
-  {
-   "id": "6b1b32cd99d3f1acef8c16b4",
-   "reason": "Police statement on the Tsurutawa violence",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://channelstv.com/2026/12/09/two-killed-as-mob-attacks-police-operatives-burns-district-heads-palace-in-kaduna",
-     "title": "Two Killed As Mob Attacks Police Operatives, Burns District Head’s Palace In Kaduna",
-     "publisher": "Channels Television",
+     "title": "25 students kidnapped, teacher killed in Nigeria",
+     "publisher": "NewsNation",
      "publishedAt": "2026-12-09"
     }
    ],
    "quotes": [
     {
-     "url": "https://channelstv.com/2026/12/09/two-killed-as-mob-attacks-police-operatives-burns-district-heads-palace-in-kaduna",
-     "quote": "At least two people have been killed and a police operational vehicle burnt after a mob attacked police operatives in Tsurutawa community, Lere Local Government Area of Kaduna State."
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
+     "quote": "Gunmen abducted at least 25 students and killed a teacher"
+    },
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
+     "quote": "Gunmen abducted at least 25 students and killed a teacher"
     }
    ]
   },
   {
    "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "AP report of the same school abduction, carried by Local10",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-     "publisher": "local10.com",
-     "publishedAt": "2026-12-10"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further reports of the school abduction; the rows had no state or a wrong one",
+   "reason": "AP report of the same school abduction",
    "set": {},
    "addSources": [
     {
@@ -202,14 +127,31 @@
      "publisher": "wdtn.com"
     },
     {
-     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
-     "title": "Nigeria police confirm 25 students abducted in Kogi school attack",
-     "publisher": "DNE Africa"
-    },
-    {
      "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WJTV",
      "publisher": "wjtv.com"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "abducted at least 25 students in north-central Nigeria, police said Wednesday"
+    },
+    {
+     "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "abducted at least 25 students in north-central Nigeria, police said Wednesday"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further reports of the same school abduction",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
+     "title": "Nigeria police confirm 25 students abducted in Kogi school attack",
+     "publisher": "DNE Africa"
     },
     {
      "url": "https://wkzo.com/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigerias-kogi-state-lawmaker-says",
@@ -220,16 +162,8 @@
    ],
    "quotes": [
     {
-     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
-    },
-    {
      "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
      "quote": "Police in Nigeria’s Kogi State said gunmen abducted 25 students and killed a teacher in the Kogi school attack on Agunbelewo Secondary School in Ogga, Yagba West, on 8 December."
-    },
-    {
-     "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
     },
     {
      "url": "https://wkzo.com/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigerias-kogi-state-lawmaker-says",
@@ -238,20 +172,40 @@
    ]
   },
   {
-   "id": "6b1b32d099d3f1acef8c16bb",
-   "reason": "Report of the same Agubia attack",
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Army and youth group accounts of the Barkin Ladi attacks",
    "set": {},
    "addSources": [
     {
-     "url": "https://businessday.ng/life/article/ebonyi-campaign-trail-marred-by-fresh-attack-on-ndc-candidate",
-     "title": "Ebonyi campaign trail marred by fresh attack on NDC candidate",
-     "publisher": "Business News Nigeria"
+     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
+     "title": "Why attacks in Barkin Ladi escalated - Army",
+     "publisher": "Daily Trust",
+     "publishedAt": "2026-12-14"
     }
    ],
    "quotes": [
     {
-     "url": "https://businessday.ng/life/article/ebonyi-campaign-trail-marred-by-fresh-attack-on-ndc-candidate",
-     "quote": "Advertisement The incident, which occurred on Thursday at Agubia, Igbudu Ward 1, was the second reported attack on Odoh and his campaign team in Ikwo within three days."
+     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
+     "quote": "The attack, which occurred between December 3 and 5, claimed over 100 lives, including those of security personnel, and displaced residents."
+    }
+   ]
+  },
+  {
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Later coverage of the Plateau attacks",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
+     "title": "Over 130 killed in attacks on Christian communities in Nigeria, including a pastor burnt alive",
+     "publisher": "Evangelical Focus",
+     "publishedAt": "2026-12-14"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
+     "quote": "Do you read Evangelical Focus often? Join those who make it possible! &nbsp; Give here &rarr; The most serious attacks took place on 4 December, when, according to CSW, coordinated attacks were launched against Christian communities in Barkin Ladi."
     }
    ]
   }
@@ -262,94 +216,24 @@
   {
    "row": "6b23c568b4d156070c94e7a1",
    "case": "not_incident",
-   "note": "Retrospective timeline of attacks across 2026; no new incident. The one December attack in window (Kogi school) is already recorded.",
+   "note": "Retrospective timeline of attacks across 2026; no new incident to record.",
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
+     "quote": "This timeline draws on reports available by December 12."
     }
    ]
   },
   {
    "row": "6b231cc1b4d156070c938f08",
    "case": "not_incident",
-   "note": "Retrospective timeline of attacks across 2026; no new incident. The one December attack in window (Kogi school) is already recorded.",
+   "note": "Retrospective timeline of attacks across 2026; no new incident to record.",
    "quotes": [
     {
      "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
-     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
+     "quote": "This timeline draws on reports available by December 12."
     }
    ]
-  },
-  {
-   "row": "6b2078a82d619e8280a20f5d",
-   "case": "not_incident",
-   "note": "Advocacy group's 90-day tally of past violence; no single incident.",
-   "quotes": [
-    {
-     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
-     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b1fd03a5093b46ec8e7e1a4",
-   "case": "not_incident",
-   "note": "Advocacy group's 90-day tally of past violence; no single incident.",
-   "quotes": [
-    {
-     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
-     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b20789c2d619e8280a20f0f",
-   "case": "same_event",
-   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
-   "quotes": [
-    {
-     "url": "https://rsoe-edis.org/eventList/details/1164309/0",
-     "quote": "Social incident - Local security conflict Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi State, local police said on Wednesday.The Kogi State Police Command said the students were kidnapped on Tuesday from the Ogga community in Yagba West district and Ogbom in Yagba East district."
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
-  },
-  {
-   "row": "6b21218b2d619e8280a36050",
-   "case": "same_event",
-   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612100170.html",
-     "quote": "The police say 14 female and 11 male students were taken from Agunbelewo Secondary School in Yagba West, while joint security operations to rescue them continue."
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
-  },
-  {
-   "row": "6b20789c2d619e8280a20f0d",
-   "case": "same_event",
-   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
-   "quotes": [
-    {
-     "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
-     "quote": "Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi state, police said on Wednesday."
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
-  },
-  {
-   "row": "6b1fd0385093b46ec8e7e19c",
-   "case": "same_event",
-   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
-   "quotes": [
-    {
-     "url": "https://newcastleherald.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
-     "quote": "Gunmen have abducted at least 25 students and killed a teacher ‌in an attack on two schools in Nigeria's central Kogi state."
-    }
-   ],
-   "record": "6b188f7acdf8d03dcc4a170b"
   },
   {
    "row": "6b231896b4d156070c93870d",
@@ -364,187 +248,7 @@
    "record": "6b1696f4071c85699b7e185e"
   },
   {
-   "row": "6b21c6a02d619e8280a4f849",
-   "case": "same_event",
-   "note": "Early toll for the 3-4 December Barkin Ladi attacks (Gashish and Ropp).",
-   "quotes": [
-    {
-     "url": "https://osundefender.com/gunmen-kill-30-burn-1000-houses-in-plateau-attacks",
-     "quote": "Gunmen have reportedly killed more than 30 people and razed over 1,000 houses, including places of worship, in coordinated attacks on several communities in Barkin Ladi Local Government Area of Plateau State."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b2075462d619e8280a207cb",
-   "case": "same_event",
-   "note": "Early toll for the 3-4 December Barkin Ladi attacks (Gashish and Ropp).",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/gunmen-kill-over-30-in-plateau-communities-set-several-houses-on-fire",
-     "quote": "No fewer than 30 people were killed and several houses burnt on Friday in a coordinated attack on communities in Barakin-Ladi local government area of Plateau by gunmen."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b21217f2d619e8280a36001",
-   "case": "same_event",
-   "note": "Headline refers to the Barkin Ladi attacks and toll; the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b2078a22d619e8280a20f39",
-   "case": "same_event",
-   "note": "Headline refers to the Barkin Ladi attacks and toll; the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b2078a22d619e8280a20f36",
-   "case": "same_event",
-   "note": "Headline refers to the Barkin Ladi attacks and toll; the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
-     "quote": "•Terrorists took advantage of redeployment of mobile policemen to unleash mayhem —Mutfwan •Ex-Gov Jang alleges security compromise •COAS visits Plateau communities, assures residents of improved security THE Berom Youth Moulders Association (BYM) has disclosed that the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106, following the recovery of eight additional corpses."
-    }
-   ],
-   "record": "6b1696f4071c85699b7e185e"
-  },
-  {
-   "row": "6b2121912d619e8280a36073",
-   "case": "same_event",
-   "note": "ADC statement on the 12 December attack on Atiku's convoy, two supporters killed.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death/amp",
-     "quote": "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has called for an independent investigation into the alleged attack on the convoy of its presidential candidate, Atiku Abubakar, in Rivers State and the reported deaths of two ADC supporters."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b20789e2d619e8280a20f1c",
-   "case": "same_event",
-   "note": "ADC statement on the 12 December attack on Atiku's convoy, two supporters killed.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death/amp",
-     "quote": "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has called for an independent investigation into the alleged attack on the convoy of its presidential candidate, Atiku Abubakar, in Rivers State and the reported deaths of two ADC supporters."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b1fd03f5093b46ec8e7e1c2",
-   "case": "same_event",
-   "note": "ADC statement on the 12 December attack on Atiku's convoy, two supporters killed.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death",
-     "quote": "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has called for an independent investigation into the alleged attack on the convoy of its presidential candidate, Atiku Abubakar, in Rivers State and the reported deaths of two ADC supporters."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b1fd0355093b46ec8e7e191",
-   "case": "same_event",
-   "note": "ADC statement on the 12 December attack on Atiku's convoy, two supporters killed.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death/amp",
-     "quote": "The African Democratic Congress Presidential Campaign Council (ADC-PCC) has called for an independent investigation into the alleged attack on the convoy of its presidential candidate, Atiku Abubakar, in Rivers State and the reported deaths of two ADC supporters."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b2121872d619e8280a36026",
-   "case": "same_event",
-   "note": "Reactions to the 12 December convoy attack.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/2027-nigerians-react-to-alleged-attack-on-atikus-convoy",
-     "quote": "Nigerians on social media have expressed mixed reactions following allegations that the convoy of Democratic Congress (ADC) Presidential candidate,[Atiku](https://leadership.ng/atiku-survives-assassination-attempt-in-rivers-two-adc-supporters-killed-adc-campaign/) Abubakar came under attack during a campaign rally in Rivers State on Saturday."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b1fd0405093b46ec8e7e1c5",
-   "case": "same_event",
-   "note": "APC reaction to the 12 December convoy attack.",
-   "quotes": [
-    {
-     "url": "https://solacebase.com/apc-condemns-attack-on-atiku-calls-for-arrest-of-perpetrators",
-     "quote": "On Saturday, ADC alleged that armed men opened fire on the vehicle conveying the former vice-president and members of his entourage along Obiri-Ikwere Airport Road in Port Harcourt, the Rivers State capital."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b1fd03e5093b46ec8e7e1bb",
-   "case": "same_event",
-   "note": "ADC photographs from the 12 December convoy attack.",
-   "quotes": [
-    {
-     "url": "https://premiumtimesng.com/news/headlines/932296-alleged-attack-on-atiku-adc-releases-photographs-demands-probe-of-rivers-police-officers.html",
-     "quote": "He said two ADC supporters were killed and others were receiving treatment in hospitals across the state."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b2121912d619e8280a36070",
-   "case": "same_event",
-   "note": "Headline names the two slain ADC supporters of the Rivers attack; the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
-     "quote": "Armed persons on Saturday attacked the entourage of former Vice-President Atiku Abubakar in Rivers State, killing two people, his party has said."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b20789e2d619e8280a20f18",
-   "case": "same_event",
-   "note": "Headline names the two slain ADC supporters of the Rivers attack; the row's article cannot be opened.",
-   "quotes": [
-    {
-     "url": "https://www.premiumtimesng.com/regional/south-south-regional/932024-two-killed-as-gunmen-attack-atikus-entourage-in-rivers-adc-says.html",
-     "quote": "Armed persons on Saturday attacked the entourage of former Vice-President Atiku Abubakar in Rivers State, killing two people, his party has said."
-    }
-   ],
-   "record": "6b1dd6b0243cf34199e5f1a2"
-  },
-  {
-   "row": "6b2121872d619e8280a36027",
-   "case": "same_event",
-   "note": "Covers the 13 December Sekona-Moro bus attack and the Oke-Ila herder killings, both already recorded.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun/amp",
-     "quote": "One of the victims of Sunday’s kidnapping attack along the Sekona-Moro road in Ife North Local Government Area of the state, Taiwo, who was shot dead by the assailants, has been buried, even as security operatives intensified efforts to track down the perpetrators and rescue those abducted."
-    }
-   ],
-   "record": "6b1f28b10082fb45967688dd"
-  },
-  {
-   "row": "6b2121812d619e8280a36009",
+   "row": "6b20789f2d619e8280a20f22",
    "case": "same_event",
    "note": "Covers the 13 December Sekona-Moro bus attack and the Oke-Ila herder killings, both already recorded.",
    "quotes": [
@@ -556,22 +260,120 @@
    "record": "6b1f28b10082fb45967688dd"
   },
   {
-   "row": "6b2078a62d619e8280a20f54",
+   "row": "6b2121842d619e8280a36018",
    "case": "same_event",
-   "note": "Covers the 13 December Sekona-Moro bus attack and the Oke-Ila herder killings, both already recorded.",
+   "note": "Same 13 December Agungu bus attack.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/passenger-shot-dead-three-oke-ila-chiefs-abducted-two-herdsmen-killed-in-osun/amp",
-     "quote": "One of the victims of Sunday’s kidnapping attack along the Sekona-Moro road in Ife North Local Government Area of the state, Taiwo, who was shot dead by the assailants, has been buried, even as security operatives intensified efforts to track down the perpetrators and rescue those abducted."
+     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
+     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
     }
    ],
    "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b2078a12d619e8280a20f2b",
+   "case": "same_event",
+   "note": "Same 13 December Agungu bus attack.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/ambush-in-osun-reportedly-leaves-one-dead-and-several-kidnapped",
+     "quote": "By the AFREEQUE newsroom , based on Vanguard , Daily Post , Premium Times and Punch reports An attack on a commercial bus and a car on the Sekona-Ife road in Nigeria’s Osun State left one person dead and several travellers abducted on Sunday evening in Agungu, between Edunabon and Moro, according to Vanguard."
+    }
+   ],
+   "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b2078a62d619e8280a20f50",
+   "case": "same_event",
+   "note": "Same evening and road as the recorded bus attack. Its toll of five rests on unnamed local sources and was not adopted.",
+   "quotes": [
+    {
+     "url": "https://truthnigeria.com/2026/12/five-reported-killed-in-attack-on-travellers-along-osun-road",
+     "quote": "Local sources told TruthNigeria that the attack occurred at approximately 6:00 p.m. on December 13."
+    }
+   ],
+   "record": "6b1f28b10082fb45967688dd"
+  },
+  {
+   "row": "6b2121862d619e8280a36025",
+   "case": "same_event",
+   "note": "Headline matches the Oke-Ila attack (two herders killed, travellers abducted); the row's article cannot be opened.",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/two-herders-killed-and-eight-people-abducted-in-osun",
+     "quote": "By the AFREEQUE newsroom , based on Punch , Vanguard and Tribune Online reports Two Fulani herders, Mohammed and Suleiman, were killed by armed men who also abducted several travellers in Nigeria’s Osun State during two separate attacks on Sunday evening."
+    }
+   ],
+   "record": "6b2ec9b3884aad8597e18818"
+  },
+  {
+   "row": "6b20789f2d619e8280a20f1f",
+   "case": "same_event",
+   "note": "Same Sunday attack on the NDC ward meeting.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/gunmen-attack-ndc-meeting-in-edo-injure-2",
+     "quote": "Two people have been reportedly injured as suspected political thugs on Sunday evening attacked members of the National Democratic Congress (NDC) with guns at their meeting venue in Ward 1, Ikpoba-Okha Local Government Area of Edo State."
+    }
+   ],
+   "record": "6b1fd020851c7ec19f00f3ce"
+  },
+  {
+   "row": "6b20789a2d619e8280a20f07",
+   "case": "same_event",
+   "note": "Same attack on the three Hong communities.",
+   "quotes": [
+    {
+     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
+     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom, Hong Local Government Area, setting churches and shops ablaze, Governor Ahmadu Umaru Fintiri said in a statement issued Monday evening."
+    }
+   ],
+   "record": "6b15ecf8b40e6ebd65e02364"
+  },
+  {
+   "row": "6b20789a2d619e8280a20f05",
+   "case": "same_event",
+   "note": "Same rescue of 26 captives in Kaduna.",
+   "quotes": [
+    {
+     "url": "https://prnigeria.com/2026/12/11/photo-joint-troops-free",
+     "quote": "PHOTO: Joint Troops Free 26 Hostages, Kill Suspected Kidnap Kingpin in Kaduna Operations Troops of Operation FANSAN YAMMA and Operation Enduring Peace (OPEP), working alongside the Office of the National Security Adviser (ONSA) Tactical Team and the Department of State Services (DSS), have rescued 26 abducted persons and killed a suspected kidnap kingpin in separate security operations in Kaduna State."
+    }
+   ],
+   "record": "6b1bdbe610e501d693116ab5"
+  },
+  {
+   "row": "6b1fd03e5093b46ec8e7e1bc",
+   "case": "same_event",
+   "note": "Same Kungurki attack; the article's political clash is also already recorded.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/zamfara-6-killed-women-children-abducted",
+     "quote": "Bandits have killed at least six people and abducted several residents in an attack on Kungurki community, Kaura Namoda Local Government Area of Zamfara State."
+    }
+   ],
+   "record": "6b1dd6b3243cf34199e5f1a4"
+  },
+  {
+   "row": "6b1fd03b5093b46ec8e7e1a9",
+   "case": "same_event",
+   "note": "Same killing of the 67-year-old farmer at Aponmu.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/police-launch-manhunt-over-killing-of-67-year-old-farmer-in-ondo",
+     "quote": "The Ondo State Police Command has launched a manhunt for suspected killers of a 67-year-old farmer, Olayiwola Samson, whose lifeless body was discovered on his farm at Aponmu Farm Settlement."
+    }
+   ],
+   "record": "6b3253708bdf3a20a304e5ec"
   }
  ],
  "leave": [
-  "6b2273822d619e8280a618a8",
-  "6b21218e2d619e8280a36063",
-  "6b2078a32d619e8280a20f3f"
+  "6b2121912d619e8280a36070",
+  "6b20789e2d619e8280a20f18",
+  "6b21217f2d619e8280a36001",
+  "6b2078a22d619e8280a20f36",
+  "6b2078a22d619e8280a20f39"
  ],
  "checked": []
 }
