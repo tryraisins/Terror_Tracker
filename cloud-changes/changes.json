@@ -1,0 +1,442 @@
+{
+ "generatedAt": "2026-12-29T12:16:43Z",
+ "mode": "queue",
+ "statesSearched": [],
+ "add": [
+  {
+   "candidate": {
+    "title": "Armed men attack APM campaign offices in Ibadan, injuring at least three",
+    "description": "Armed men attacked the Allied Peoples Movement's Oyo State secretariat in Oke-Ado and its South-West zonal office on Old Ife Road, Ibadan, in the early hours of 3 December. At least three people were injured, and the party's campaign organisation says four security operatives were shot.",
+    "date": "2026-12-03",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Tribune Online reports that the APM’s South-West Zonal Office in Ibadan was attacked in the early hours of Thursday, 3 December 2026, according to media reports.",
+    "location": {
+     "state": "Oyo",
+     "lga": "Unknown",
+     "town": "Ibadan",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": null,
+     "injured": 3,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "casualtyMeta": {
+     "injured": {
+      "precision": "range",
+      "min": 3,
+      "max": null
+     }
+    },
+    "sources": [
+     {
+      "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
+      "title": "Makinde&#039;s campaign asks Police, DSS to probe attacks on APM offices",
+      "publisher": "Tribune Online",
+      "publishedAt": "2026-12-04"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
+     "quote": "Tribune Online reports that the APM’s South-West Zonal Office in Ibadan was attacked in the early hours of Thursday, 3 December 2026, according to media reports."
+    },
+    {
+     "url": "https://tribuneonlineng.com/makindes-campaign-asks-police-dss-to-probe-attacks-on-apm-offices",
+     "quote": "The zonal office was said to have borne the brunt of the attack, with at least three people injured and hospitalised."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b211e0a2d619e8280a353cf"
+  },
+  {
+   "candidate": {
+    "title": "Gunmen abduct two residents of Ungo village, Wamba, Nasarawa",
+    "description": "Ishaku Tiga Sale and his neighbour Alhaji Usman Saidu were abducted from Ungo village on 1 December. The Nasarawa police commissioner later announced the arrest of three suspects.",
+    "date": "2026-12-01",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The commissioner also disclosed the arrest of three suspects in connection with the abduction of two residents of Ungo Village, Wamba LGA, on December 1.",
+    "location": {
+     "state": "Nasarawa",
+     "lga": "Wamba",
+     "town": "Ungo",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 2,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://businessday.ng/news/article/police-arrest-21-suspects-recover-ammunition-weapons-in-nasarawa",
+      "title": "Police arrest 21 suspects, recover ammunition, weapons in Nasarawa",
+      "publisher": "Business News Nigeria"
+     },
+     {
+      "url": "https://businessday.ng/news-2/article/police-arrest-21-suspects-recover-ammunition-weapons-in-nasarawa",
+      "title": "Police arrest 21 suspects, recover ammunition, weapons in Nasarawa - Businessday NG",
+      "publisher": "businessday.ng"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news/article/police-arrest-21-suspects-recover-ammunition-weapons-in-nasarawa",
+     "quote": "The commissioner also disclosed the arrest of three suspects in connection with the abduction of two residents of Ungo Village, Wamba LGA, on December 1."
+    },
+    {
+     "url": "https://businessday.ng/news-2/article/police-arrest-21-suspects-recover-ammunition-weapons-in-nasarawa",
+     "quote": "The commissioner also disclosed the arrest of three suspects in connection with the abduction of two residents of Ungo Village, Wamba LGA, on December 1."
+    }
+   ],
+   "distinctFrom": [],
+   "row": "6b2121882d619e8280a3602f"
+  }
+ ],
+ "update": [
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Later reports of the Agunbelewo school abduction; rows had wrong state or date",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://ksat.com/news/world/2026/12/09/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+     "publisher": "ksat.com",
+     "publishedAt": "2026-12-09"
+    },
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
+     "title": "25 students kidnapped, teacher killed in Nigeria",
+     "publisher": "NewsNation",
+     "publishedAt": "2026-12-09"
+    },
+    {
+     "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
+     "title": "Police Deploy AIG To Kogi As 13 Abducted Students Remain In Captivity",
+     "publisher": "Arise News",
+     "publishedAt": "2026-12-14"
+    },
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
+     "title": "25 students kidnapped, teacher killed in Nigeria",
+     "publisher": "NewsNation",
+     "publishedAt": "2026-12-09"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://ksat.com/news/world/2026/12/09/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "ABUJA – Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+    },
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
+     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
+    },
+    {
+     "url": "https://arise.tv/police-deploy-aig-to-kogi-as-13-abducted-students-remain-in-captivity",
+     "quote": "The Inspector-General of Police, Olatunji Disu, has deployed Assistant Inspector-General of Police Wilfred Afolabi to Kogi State following the abduction of 25 students from Agunbelewo Secondary School, Ogga, with 13 still held captive."
+    },
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
+     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
+    }
+   ]
+  },
+  {
+   "id": "6b3253748bdf3a20a304e5f1",
+   "reason": "Police statement on the killing of Inspector Saliu",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer",
+     "title": "Oyo CP vows arrest as suspected gunmen kill Police officer",
+     "publisher": "Tribune Online",
+     "publishedAt": "2026-12-15"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/oyo-cp-vows-arrest-as-suspected-gunmen-kill-police-officer",
+     "quote": "The Commissioner of Police, Oyo State Command, Akin Fakorede, has vowed to ensure the arrest and prosecution of those responsible for the killing of Inspector Haruna Saliu, an officer attached to Eleyele Divisional Police Headquarters."
+    }
+   ]
+  },
+  {
+   "id": "6b076d09dd396e04830b9e57",
+   "reason": "Police commissioner's visit to Gurjiya",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://newnationalstar.com/cp-murtala-visits-communities-after-deadly-attacks-in-jigawa",
+     "title": "CP Murtala Visits Communities After Deadly Attacks In Jigawa - New National Star",
+     "publisher": "New National Star",
+     "publishedAt": "2026-12-02"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://newnationalstar.com/cp-murtala-visits-communities-after-deadly-attacks-in-jigawa",
+     "quote": "According to a statement issued on Tuesday by the Jigawa State Police Command’s Public Relations Officer (PPRO), Superintendent of Police (SP) Shiisu Adam, the commissioner first visited Gurjiya Village in Aujara District, Jahun Local Government Area, where an attack resulted in the deaths of four people and injuries to six others."
+    }
+   ]
+  },
+  {
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Later coverage of the Barkin Ladi attacks",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
+     "title": "Why attacks in Barkin Ladi escalated - Army",
+     "publisher": "Daily Trust",
+     "publishedAt": "2026-12-14"
+    },
+    {
+     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
+     "title": "Over 130 killed in attacks on Christian communities in Nigeria, including a pastor burnt alive",
+     "publisher": "Evangelical Focus",
+     "publishedAt": "2026-12-14"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/why-attacks-in-barkin-ladi-escalated-army",
+     "quote": "The attack, which occurred between December 3 and 5, claimed over 100 lives, including those of security personnel, and displaced residents."
+    },
+    {
+     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
+     "quote": "All Evangelical Focus news and opinion,&nbsp; on your WhatsApp Nigeria&rsquo;s National Emergency Management Agency (NEMA) and the Nigerian Red Cross Society have confirmed that 134 people were killed in the four days of attacks, with 155 injured."
+    }
+   ]
+  },
+  {
+   "id": "6b1b32cd99d3f1acef8c16b4",
+   "reason": "Police statement on the Tsurutawa violence",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://channelstv.com/2026/12/09/two-killed-as-mob-attacks-police-operatives-burns-district-heads-palace-in-kaduna",
+     "title": "Two Killed As Mob Attacks Police Operatives, Burns District Head’s Palace In Kaduna",
+     "publisher": "Channels Television",
+     "publishedAt": "2026-12-09"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/09/two-killed-as-mob-attacks-police-operatives-burns-district-heads-palace-in-kaduna",
+     "quote": "At least two people have been killed and a police operational vehicle burnt after a mob attacked police operatives in Tsurutawa community, Lere Local Government Area of Kaduna State."
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "AP report of the same school abduction, carried by Local10",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+     "publisher": "local10.com",
+     "publishedAt": "2026-12-10"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://local10.com/news/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b23c568b4d156070c94e7a1",
+   "case": "not_incident",
+   "note": "Retrospective timeline of attacks across 2026; no new incident. The one December attack in window (Kogi school) is already recorded.",
+   "quotes": [
+    {
+     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
+     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
+    }
+   ]
+  },
+  {
+   "row": "6b231cc1b4d156070c938f08",
+   "case": "not_incident",
+   "note": "Retrospective timeline of attacks across 2026; no new incident. The one December attack in window (Kogi school) is already recorded.",
+   "quotes": [
+    {
+     "url": "https://crispng.com/major-attacks-nigeria-2026-insecurity",
+     "quote": "These 10 major attacks in Nigeria in 2026 show how insecurity disrupted ordinary life."
+    }
+   ]
+  },
+  {
+   "row": "6b2121882d619e8280a36032",
+   "case": "not_incident",
+   "note": "Residents praising a police officer; no incident.",
+   "quotes": [
+    {
+     "url": "https://nationaldailyng.com/enugu-residents-praise-dpo-for-tackling-kidnapping-robbery-at-9th-mile",
+     "quote": "By Alex Olise Residents of the 9th Mile area of Enugu State have commended the Divisional Police Officer (DPO) of 9th Mile Division, CSP Solomon Danja, for his proactive approach to policing and efforts to curb kidnapping, armed robbery and other criminal activities in the community."
+    }
+   ]
+  },
+  {
+   "row": "6b2121882d619e8280a36031",
+   "case": "not_incident",
+   "note": "Football report.",
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/enugu-rangers-enyimba-npfl-derby",
+     "quote": "Enugu Rangers beat Enyimba 2-0 in Aba on Sunday 13 December to strengthen their position at the top of the Nigeria Premier Football League."
+    }
+   ]
+  },
+  {
+   "row": "6b2121862d619e8280a3601f",
+   "case": "not_incident",
+   "note": "Conflict monitor's annual study of past violence.",
+   "quotes": [
+    {
+     "url": "https://businessday.ng/news-2/article/new-report-ranks-nigeria-as-worlds-deadliest-nation-after-ukraine",
+     "quote": "Nigeria is the world&#8217;s second-deadliest country for armed conflict in 2026, after war-torn Ukraine, with someone killed in conflict-related violence Nigeria is the world&#8217;s second-deadliest country for armed conflict in 2026, after war-torn Ukraine, with someone killed in conflict-related violence every 34 minutes, according to a report by a conflict monitor group."
+    }
+   ]
+  },
+  {
+   "row": "6b2078a82d619e8280a20f5d",
+   "case": "not_incident",
+   "note": "Advocacy group's 90-day tally of past violence; no single incident.",
+   "quotes": [
+    {
+     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
+     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b1fd03a5093b46ec8e7e1a4",
+   "case": "not_incident",
+   "note": "Advocacy group's 90-day tally of past violence; no single incident.",
+   "quotes": [
+    {
+     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
+     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b20789f2d619e8280a20f23",
+   "case": "not_incident",
+   "note": "Court sentencing for abductions of 1 and 4 October, older than the window.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/imo-court-sentences-kidnappers-to-death-for-nysc-abduction-90578903",
+     "quote": "Justice Emeka Orafu sentences five individuals to death by hanging in Imo State High Court for kidnapping 20 prospective NYSC members on the Owerri-Onitsha Expressway."
+    }
+   ]
+  },
+  {
+   "row": "6b1fd03f5093b46ec8e7e1bf",
+   "case": "not_incident",
+   "note": "Follow-up on the May and June abductions, older than the 45-day window.",
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/2-weeks-after-tinubus-pledge-parents-of-abducted-borno-children-demand-action",
+     "quote": "At least 42 children were abducted from Mussa community in Askira Uba Local Government Area on May 15, 2026, while another 36 were taken from Lassa on June 29 in the same local government area."
+    }
+   ]
+  },
+  {
+   "row": "6b231cbab4d156070c938ee2",
+   "case": "same_event",
+   "note": "AP report of the 8 December Agunbelewo school abduction.",
+   "quotes": [
+    {
+     "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21cb302d619e8280a502aa",
+   "case": "same_event",
+   "note": "Same Agunbelewo school abduction in Ogga, 8 December.",
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/kogi-school-attack-25-students",
+     "quote": "Police in Nigeria’s Kogi State said gunmen abducted 25 students and killed a teacher in the Kogi school attack on Agunbelewo Secondary School in Ogga, Yagba West, on 8 December."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21218e2d619e8280a36062",
+   "case": "same_event",
+   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
+   "quotes": [
+    {
+     "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21218d2d619e8280a3605e",
+   "case": "same_event",
+   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
+   "quotes": [
+    {
+     "url": "https://wkzo.com/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigerias-kogi-state-lawmaker-says",
+     "quote": "MAIDUGURI, Nigeria, Dec 9 (Reuters) – Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school ​in Nigeria’s central Kogi state, a federal ‌lawmaker said on Wednesday."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  },
+  {
+   "row": "6b21218c2d619e8280a3605c",
+   "case": "same_event",
+   "note": "Same Kogi school abduction of 8 December (Ogga, one teacher killed).",
+   "quotes": [
+    {
+     "url": "https://rsoe-edis.org/eventList/details/1164309/0",
+     "quote": "Social incident - Local security conflict Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi State, local police said on Wednesday.The Kogi State Police Command said the students were kidnapped on Tuesday from the Ogga community in Yagba West district and Ogbom in Yagba East district."
+    }
+   ],
+   "record": "6b188f7acdf8d03dcc4a170b"
+  }
+ ],
+ "leave": [
+  "6b2273802d619e8280a6189f",
+  "6b22737e2d619e8280a6188d",
+  "6b21cb2b2d619e8280a50299",
+  "6b21218c2d619e8280a3605d",
+  "6b2121822d619e8280a3600f",
+  "6b2121812d619e8280a3600d",
+  "6b21217d2d619e8280a35ff9",
+  "6b2078a82d619e8280a20f5c",
+  "6b2078a82d619e8280a20f5b",
+  "6b2078a72d619e8280a20f5a",
+  "6b2078a32d619e8280a20f3e",
+  "6b2078a22d619e8280a20f32",
+  "6b2078992d619e8280a20f00",
+  "6b1fd03c5093b46ec8e7e1b0"
+ ],
+ "checked": []
+}
