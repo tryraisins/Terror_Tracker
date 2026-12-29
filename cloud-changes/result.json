@@ -1,38 +1,25 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2026-12-29T16:19:05.847Z",
+  "finishedAt": "2026-12-29T16:20:41.824Z",
   "activeBefore": 1287,
   "activeAfter": 1287,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b1696f6071c85699b7e1861",
-      "6b10a6f0de8b390e237f26b5",
-      "6b0d5b098e3dc6e6db97b847"
-    ],
+    "updated": [],
     "added": [],
     "matched": [],
-    "closed": [],
+    "closed": [
+      {
+        "row": "6b1b32f55093b46ec8e06ab4",
+        "case": "distinct_events"
+      }
+    ],
     "left": []
   },
-  "skipped": [
-    {
-      "op": "merge",
-      "keep": "6b19e26c4f9e58f327c54d2e",
-      "absorb": [
-        "6b1b32c799d3f1acef8c1696"
-      ],
-      "reason": "the records name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b1b32f55093b46ec8e06ab4",
-      "reason": "a stored pair needs a quote from the sources of both records"
-    }
-  ],
-  "checked": 3,
+  "skipped": [],
+  "checked": 0,
   "pairsQueued": 0
 }
