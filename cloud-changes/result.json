@@ -1,115 +1,73 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-29T12:23:31.217Z",
+  "finishedAt": "2026-12-29T12:26:46.391Z",
   "activeBefore": 1286,
-  "activeAfter": 1286,
+  "activeAfter": 1287,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b3253748bdf3a20a304e5f1",
-      "6b1b32cd99d3f1acef8c16b4",
       "6b188f7acdf8d03dcc4a170b",
-      "6b1b32d099d3f1acef8c16bb"
+      "6b188f7acdf8d03dcc4a170b",
+      "6b1696f4071c85699b7e185e"
     ],
-    "added": [],
+    "added": [
+      {
+        "id": "6b33a6b8532033abcfe0e92e",
+        "title": "Armed men attack APM campaign offices in Ibadan, injuring at least three"
+      }
+    ],
     "matched": [],
     "closed": [
       {
-        "row": "6b2078a82d619e8280a20f5d",
-        "case": "not_incident"
+        "row": "6b211e0a2d619e8280a353cf",
+        "case": "promoted",
+        "record": "6b33a6b8532033abcfe0e92e"
       },
       {
-        "row": "6b1fd03a5093b46ec8e7e1a4",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b20789c2d619e8280a20f0f",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b21218b2d619e8280a36050",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b20789c2d619e8280a20f0d",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b1fd0385093b46ec8e7e19c",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b21c6a02d619e8280a4f849",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b2075462d619e8280a207cb",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b2121912d619e8280a36073",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b20789e2d619e8280a20f1c",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1fd03f5093b46ec8e7e1c2",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1fd0355093b46ec8e7e191",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b2121872d619e8280a36026",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1fd0405093b46ec8e7e1c5",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1fd03e5093b46ec8e7e1bb",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b2121872d619e8280a36027",
+        "row": "6b20789f2d619e8280a20f22",
         "case": "same_event",
         "record": "6b1f28b10082fb45967688dd"
       },
       {
-        "row": "6b2121812d619e8280a36009",
+        "row": "6b2121842d619e8280a36018",
         "case": "same_event",
         "record": "6b1f28b10082fb45967688dd"
       },
       {
-        "row": "6b2078a62d619e8280a20f54",
+        "row": "6b2078a12d619e8280a20f2b",
         "case": "same_event",
         "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b2078a62d619e8280a20f50",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b20789f2d619e8280a20f1f",
+        "case": "same_event",
+        "record": "6b1fd020851c7ec19f00f3ce"
+      },
+      {
+        "row": "6b20789a2d619e8280a20f07",
+        "case": "same_event",
+        "record": "6b15ecf8b40e6ebd65e02364"
+      },
+      {
+        "row": "6b1fd03e5093b46ec8e7e1bc",
+        "case": "same_event",
+        "record": "6b1dd6b3243cf34199e5f1a4"
       }
     ],
     "left": [
-      "6b2273822d619e8280a618a8",
-      "6b21218e2d619e8280a36063",
-      "6b2078a32d619e8280a20f3f"
+      "6b2121912d619e8280a36070",
+      "6b20789e2d619e8280a20f18",
+      "6b21217f2d619e8280a36001",
+      "6b2078a22d619e8280a20f36",
+      "6b2078a22d619e8280a20f39"
     ]
   },
   "skipped": [
@@ -120,20 +78,13 @@
     },
     {
       "op": "update",
-      "id": "6b1696f4071c85699b7e185e",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of evangelicalfocus.com"
-    },
-    {
-      "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
       "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com; the quote is not in the text of wjtv.com"
     },
     {
-      "op": "add",
-      "title": "Armed men attack APM campaign offices in Ibadan, injuring at least three",
-      "row": "6b211e0a2d619e8280a353cf",
-      "existingId": "6b10a6dcde8b390e237f267e",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+      "op": "update",
+      "id": "6b1696f4071c85699b7e185e",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of evangelicalfocus.com"
     },
     {
       "op": "close",
@@ -152,38 +103,28 @@
     },
     {
       "op": "close",
-      "row": "6b21217f2d619e8280a36001",
+      "row": "6b2121862d619e8280a36025",
       "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b2078a22d619e8280a20f39",
-      "reason": "candidate date is 5.0 days from the record"
+      "row": "6b20789a2d619e8280a20f05",
+      "reason": "no quote could be verified in the row's own article: could not open prnigeria.com (publisher: The operation was aborted due to timeout; reader: The operation was aborted due to timeout)"
     },
     {
       "op": "close",
-      "row": "6b2078a22d619e8280a20f36",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b2121912d619e8280a36070",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b20789e2d619e8280a20f18",
-      "reason": "no quote could be verified in the row's own article"
+      "row": "6b1fd03b5093b46ec8e7e1a9",
+      "reason": "candidate is in unknown, record in Ondo; a different state is not a duplicate"
     }
   ],
   "swept": {
-    "scanned": 901,
-    "capturedSources": 13,
+    "scanned": 880,
+    "capturedSources": 7,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
     "lateReportsRequeued": 0,
     "lateReportsDismissed": 0
   },
-  "pairsQueued": 0
+  "pairsQueued": 1
 }
