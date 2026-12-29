@@ -1,148 +1,184 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-29T12:19:50.182Z",
-  "activeBefore": 1285,
+  "finishedAt": "2026-12-29T12:23:31.217Z",
+  "activeBefore": 1286,
   "activeAfter": 1286,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b076d09dd396e04830b9e57"
+      "6b3253748bdf3a20a304e5f1",
+      "6b1b32cd99d3f1acef8c16b4",
+      "6b188f7acdf8d03dcc4a170b",
+      "6b1b32d099d3f1acef8c16bb"
     ],
-    "added": [
-      {
-        "id": "6b33a550a81628718c9fa3f3",
-        "title": "Gunmen abduct two residents of Ungo village, Wamba, Nasarawa"
-      }
-    ],
+    "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b2121882d619e8280a36032",
+        "row": "6b2078a82d619e8280a20f5d",
         "case": "not_incident"
       },
       {
-        "row": "6b2121882d619e8280a36031",
+        "row": "6b1fd03a5093b46ec8e7e1a4",
         "case": "not_incident"
       },
       {
-        "row": "6b2121862d619e8280a3601f",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b20789f2d619e8280a20f23",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1fd03f5093b46ec8e7e1bf",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b21218c2d619e8280a3605c",
+        "row": "6b20789c2d619e8280a20f0f",
         "case": "same_event",
         "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b21218b2d619e8280a36050",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b20789c2d619e8280a20f0d",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1fd0385093b46ec8e7e19c",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b21c6a02d619e8280a4f849",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b2075462d619e8280a207cb",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b2121912d619e8280a36073",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b20789e2d619e8280a20f1c",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1fd03f5093b46ec8e7e1c2",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1fd0355093b46ec8e7e191",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b2121872d619e8280a36026",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1fd0405093b46ec8e7e1c5",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1fd03e5093b46ec8e7e1bb",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b2121872d619e8280a36027",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b2121812d619e8280a36009",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
+      },
+      {
+        "row": "6b2078a62d619e8280a20f54",
+        "case": "same_event",
+        "record": "6b1f28b10082fb45967688dd"
       }
     ],
     "left": [
-      "6b2273802d619e8280a6189f",
-      "6b22737e2d619e8280a6188d",
-      "6b21cb2b2d619e8280a50299",
-      "6b21218c2d619e8280a3605d",
-      "6b2121822d619e8280a3600f",
-      "6b2121812d619e8280a3600d",
-      "6b21217d2d619e8280a35ff9",
-      "6b2078a82d619e8280a20f5c",
-      "6b2078a82d619e8280a20f5b",
-      "6b2078a72d619e8280a20f5a",
-      "6b2078a32d619e8280a20f3e",
-      "6b2078a22d619e8280a20f32",
-      "6b2078992d619e8280a20f00",
-      "6b1fd03c5093b46ec8e7e1b0"
+      "6b2273822d619e8280a618a8",
+      "6b21218e2d619e8280a36063",
+      "6b2078a32d619e8280a20f3f"
     ]
   },
   "skipped": [
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: could not open newsnationnow.com (publisher: HTTP 403; reader: HTTP 401)"
-    },
-    {
-      "op": "update",
-      "id": "6b3253748bdf3a20a304e5f1",
-      "reason": "quotes could not be verified in the cited sources: could not open tribuneonlineng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "quotes could not be verified in the cited sources: could not open newsnationnow.com (publisher: HTTP 403; reader: HTTP 403)"
     },
     {
       "op": "update",
       "id": "6b1696f4071c85699b7e185e",
-      "reason": "quotes could not be verified in the cited sources: could not open evangelicalfocus.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
-    },
-    {
-      "op": "update",
-      "id": "6b1b32cd99d3f1acef8c16b4",
-      "reason": "quotes could not be verified in the cited sources: could not open channelstv.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of evangelicalfocus.com"
     },
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: could not open local10.com (publisher: no article text found on the page; reader: HTTP 401)"
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com; the quote is not in the text of wjtv.com"
     },
     {
       "op": "add",
       "title": "Armed men attack APM campaign offices in Ibadan, injuring at least three",
       "row": "6b211e0a2d619e8280a353cf",
-      "reason": "no quote could be verified in the candidate's sources: could not open tribuneonlineng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
-    },
-    {
-      "op": "close",
-      "row": "6b2121882d619e8280a3602f",
-      "reason": "candidate is in unknown, record in Nasarawa; a different state is not a duplicate"
+      "existingId": "6b10a6dcde8b390e237f267e",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
     },
     {
       "op": "close",
       "row": "6b23c568b4d156070c94e7a1",
-      "reason": "no quote could be verified in the row's own article: could not open crispng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of crispng.com"
     },
     {
       "op": "close",
       "row": "6b231cc1b4d156070c938f08",
-      "reason": "no quote could be verified in the row's own article: could not open crispng.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of crispng.com"
     },
     {
       "op": "close",
-      "row": "6b2078a82d619e8280a20f5d",
-      "reason": "no quote could be verified in the row's own article: could not open sundiatapost.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "row": "6b231896b4d156070c93870d",
+      "reason": "no quote could be verified in the row's own article: could not open premierchristian.news (publisher: bot check (HTTP 403); reader: HTTP 422)"
     },
     {
       "op": "close",
-      "row": "6b1fd03a5093b46ec8e7e1a4",
-      "reason": "no quote could be verified in the row's own article: could not open sundiatapost.com (publisher: bot check (HTTP 403); reader: HTTP 401)"
+      "row": "6b21217f2d619e8280a36001",
+      "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b231cbab4d156070c938ee2",
-      "reason": "the row is in Unknown, the record in Kogi"
+      "row": "6b2078a22d619e8280a20f39",
+      "reason": "candidate date is 5.0 days from the record"
     },
     {
       "op": "close",
-      "row": "6b21cb302d619e8280a502aa",
-      "reason": "candidate is in unknown, record in Kogi; a different state is not a duplicate"
+      "row": "6b2078a22d619e8280a20f36",
+      "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b21218e2d619e8280a36062",
-      "reason": "the row is in Unknown, the record in Kogi"
+      "row": "6b2121912d619e8280a36070",
+      "reason": "no quote could be verified in the row's own article"
     },
     {
       "op": "close",
-      "row": "6b21218d2d619e8280a3605e",
-      "reason": "the lead (Nigeria’s Kogi, Unknown) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
+      "row": "6b20789e2d619e8280a20f18",
+      "reason": "no quote could be verified in the row's own article"
     }
   ],
   "swept": {
-    "scanned": 929,
-    "capturedSources": 10,
+    "scanned": 901,
+    "capturedSources": 13,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
