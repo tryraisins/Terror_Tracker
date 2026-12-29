@@ -1,0 +1,400 @@
+{
+ "generatedAt": "2026-12-29T04:17:46Z",
+ "mode": "daily",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Bandits kill two and abduct seven, including a bride, in Mai Iyali, Goronyo, Sokoto",
+    "description": "Suspected bandits raided Mai Iyali at about 1:30am on Sunday and abducted seven residents, including a newly married woman; one captive later returned. Two men coming back from irrigation farms were shot dead on the road. Police said they were not aware of the incident.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "attackers invaded their village around 1:30am on Sunday",
+    "location": {
+     "state": "Sokoto",
+     "lga": "Goronyo",
+     "town": "Mai Iyali",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 2,
+     "injured": null,
+     "kidnapped": 7,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/gunmen-kill-two-abduct-bride-6-others-in-sokoto/",
+      "title": "Gunmen kill two, abduct bride, 6 others in Sokoto",
+      "publisher": "Daily Trust"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/gunmen-kill-two-abduct-bride-6-others-in-sokoto/",
+     "quote": "Suspected bandits have killed two people and abducted seven others, including a bride and two of her friends, during an attack on Mai Iyali community in Goronyo Local Government Area of Sokoto State."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Two injured in attack on Wereng-Farin Lamba road, Riyom, Plateau",
+    "description": "Gunmen suspected to be Fulani herdsmen attacked two residents on the Wereng-Farin Lamba road on the evening of 27 December. Troops and vigilantes drove the attackers off and the two men were taken to hospital.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident occurred at about 7:45 p.m. on Dec. 27, 2026",
+    "location": {
+     "state": "Plateau",
+     "lga": "Riyom",
+     "town": "Wereng-Farin Lamba road",
+     "precision": "exact"
+    },
+    "group": "Suspected militia",
+    "casualties": {
+     "killed": null,
+     "injured": 2,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://zagazola.org/index.php/breaking-news/troops-rescue-two-residents-injured-in-suspected-fulani-herdsmen-attack-in-plateau",
+      "title": "Troops rescue two residents injured in suspected herdsmen attack in Plateau",
+      "publisher": "Zagazola Makama"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/troops-rescue-two-residents-injured-in-suspected-fulani-herdsmen-attack-in-plateau",
+     "quote": "Zagazola Makama gathered that the incident occurred at about 7:45 p.m."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Rival groups clash and burn houses in Agoi-Ibami, Yakurr, Cross River",
+    "description": "A fight over the leadership of a cultural dance association in Agoi-Ibami turned violent in the early hours of 28 December. Several people were injured and some houses were set ablaze; no death was recorded and police restored calm.",
+    "date": "2026-12-28",
+    "datePrecision": "exact_day",
+    "dateEvidence": "erupted during the community's traditional night dancing activities in the early hours of December 28, 2026",
+    "location": {
+     "state": "Cross River",
+     "lga": "Yakurr",
+     "town": "Agoi-Ibami",
+     "precision": "exact"
+    },
+    "group": "Unknown thugs",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://guardian.ng/news/nigeria/metro/leadership-tussle-leaves-several-injured-houses-burnt-in-cross-river-community/",
+      "title": "Leadership tussle leaves several injured, houses burnt in Cross River community",
+      "publisher": "The Guardian"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/leadership-tussle-leaves-several-injured-houses-burnt-in-cross-river-community/",
+     "quote": "Several residents have been injured and houses burnt following a violent clash between rival groups over the leadership of a traditional cultural association in Agoi-Ibami community, Yakurr Local Council of Cross River State."
+    },
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/leadership-tussle-leaves-several-injured-houses-burnt-in-cross-river-community/",
+     "quote": "The Cross River State Police Command said its intervention, following a distress call, helped to restore calm and prevent further violence in the community."
+    }
+   ]
+  }
+ ],
+ "update": [
+  {
+   "id": "6b32d1db78dc7d63a9327ada",
+   "reason": "Traditional chief and residents put the toll at 21; local government chairman and lawmaker spoke to the raid.",
+   "set": {
+    "title": "Gunmen kill at least 21 in Tungar Sakke, Bukkuyum, Zamfara",
+    "casualties": {
+     "killed": 21
+    },
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+     "title": "Gunmen kill at least 21 in Nigeria's northwest ahead of election rally",
+     "publisher": "Al Jazeera"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+     "quote": "“We held funerals for the 21 people killed by bandits in the attack on the village,” Lawali Bello, the traditional chief of Tungar Sakke, told the AFP news agency late on Monday."
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+     "quote": "Bala Muhammad, the Bukkuyum local government chairman, told AFP that Sunday’s raid was a revenge attack after local vigilantes repelled an earlier assault and killed about 20 bandits."
+    }
+   ]
+  },
+  {
+   "id": "6b317fffb54e8ecd24361292",
+   "reason": "Police and the Otukpo council chairman confirmed the attack (police count 4 dead, chairman 8).",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://allafrica.com/stories/202612280066.html",
+     "title": "8 killed in fresh Benue attack",
+     "publisher": "allAfrica / Leadership"
+    },
+    {
+     "url": "https://www.premiumtimesng.com/regional/north-central/935241-gunmen-kill-10-injure-six-in-fresh-benue-attack.html",
+     "title": "Gunmen kill 10, injure six in fresh Benue attack",
+     "publisher": "Premium Times"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612280066.html",
+     "quote": "However, the Benue State Police Command reported a lower casualty figure, confirming that four people died from gunshot injuries sustained during the attack."
+    },
+    {
+     "url": "https://www.premiumtimesng.com/regional/north-central/935241-gunmen-kill-10-injure-six-in-fresh-benue-attack.html",
+     "quote": "Residents say at least 10 people were killed and six injured in an attack on Ipom community, days after another deadly assault in nearby Ugboju."
+    }
+   ]
+  },
+  {
+   "id": "6b2ba26507f99c7b4ca59b0b",
+   "reason": "PRNigeria report of the same 22 December attack on the Zangula base.",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://prnigeria.com/2026/12/23/troops-eliminate-bandits-7",
+     "title": "Airstrikes kill 14 ISWAP fighters after failed attack",
+     "publisher": "PRNigeria"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://prnigeria.com/2026/12/23/troops-eliminate-bandits-7",
+     "quote": "Security sources told Zagazola Makama that the attack occurred in the early hours of Tuesday, December 22, 2026, when troops of the Forward Operating Base (FOB) Zangula, under 23 Brigade, Sector 4, came under attack."
+    }
+   ]
+  },
+  {
+   "id": "6b2b9b71f18f6aeacb318f7e",
+   "reason": "Anadolu report of the same Kuncin Kalgo raids.",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://usmuslims.com/over-30-villagers-killed-in-fresh-bandit-attack-in-northwest-nigeria-388865h.htm",
+     "title": "Over 30 villagers killed in fresh bandit attack in northwest Nigeria",
+     "publisher": "Anadolu / usmuslims"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://usmuslims.com/over-30-villagers-killed-in-fresh-bandit-attack-in-northwest-nigeria-388865h.htm",
+     "quote": "The attackers carried out multiple raids over the past three days targeting residents of the Kunchin-Kalgo community in the Tsafe Local Government Area, according to survivors and community sources."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b291008b4d156070c9ef067",
+   "case": "distinct_events",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "The article reports the Jama'ar Iya raid in Lere, recorded on its own, not the ADC rally attack.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State."
+    }
+   ]
+  },
+  {
+   "row": "6b27e281b4d156070c9d4c32",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December raid on the Ogga school in Yagba West, one teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://penagencynews.com/gunmen-kill-teacher-abduct-students-at-kogi-school-in-yagba-west",
+     "quote": "Gunmen have attacked Ogga-Ogbom Grammar School in Yagba West Local Government Area of Kogi State, killing a teacher, leaving a student in a coma and abducting an unknown number of students."
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad41e",
+   "case": "same_event",
+   "record": "6b207881c82c12d6419c6b34",
+   "note": "Same 13 December abduction of a woman at Dan'Dace, Dutsen Dari, Koko/Besse.",
+   "quotes": [
+    {
+     "url": "https://www.spyetv.com.ng/2026/12/kebbi-troops-launch-rescue-operation-as.html",
+     "quote": "The incident occurred in the early hours of December 13, 2026, at Dan&#8217;Dace, Dutsen Dari area of Koko/Besse LGA."
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad421",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Same two 18 December Bokkos ambushes, both recorded (Horop and Kaban roads).",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
+     "quote": "The attacks took place on Friday morning along the Horop and Kaban roads, near the border with Nasarawa, less than two weeks after violence in Barkin Ladi left 106 people dead, according to ThisDay."
+    }
+   ]
+  },
+  {
+   "row": "6b2a5906b4d156070ca0c439",
+   "case": "same_event",
+   "record": "6b19389da9c567e121d9bd6a",
+   "note": "Same roadside blast that killed women travellers on the Maiduguri-Damboa road.",
+   "quotes": [
+    {
+     "url": "https://arabnews.com/world/landmine-kills-six-women-in-northeast-nigeria-militia-3015680",
+     "quote": "A land mine explosion killed six women travelers in northeast Nigeria’s Borno state, the latest such blast in the epicenter of a 17-year militant insurgency, militia sources said Tuesday."
+    }
+   ]
+  },
+  {
+   "row": "6b2c5531d74e1ca3dd7fde5c",
+   "case": "same_event",
+   "record": "6b2c3cf89a29cb0e120e5f9c",
+   "note": "Same 23 December attack on Amaechi's campaign in Rivers.",
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/amaechi-escapes-alleged-attack-at-rivers-rally",
+     "quote": "The African Democratic Congress (ADC) vice-presidential candidate, Rotimi Amaechi , reportedly escaped an alleged assassination attempt on Wednesday after gunshots and tear gas disrupted the party’s campaign rally in Rivers State."
+    }
+   ]
+  },
+  {
+   "row": "6b2bb276f3ba201496479e0e",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December raid on the Ogga school in Yagba West, one teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://thenightly.com.au/world/gunmen-in-nigeria-kidnap-25-students-kill-teacher-c-23278025",
+     "quote": "Kogi police command on Wednesday said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue operations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b2bb25ef3ba201496479df0",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December raid on the Ogga school in Yagba West, one teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://yahoo.com/news/world/articles/25-students-kidnapped-teacher-killed-204013670.html",
+     "quote": "Kogi police command said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue operations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b2bb25bf3ba201496479de8",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same 8 December raid on the Ogga school in Yagba West, one teacher killed and students abducted.",
+   "quotes": [
+    {
+     "url": "https://trtafrika.com/english/article/026ff90f23e6",
+     "quote": "Gunmen abducted an unspecified number of students and killed a teacher in an attack on a school in Nigeria's central Kogi state, a federal lawmaker said on Wednesday."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2666ecb4d156070c9ad426",
+  "6b2666ebb4d156070c9ad422",
+  "6b2666eab4d156070c9ad415",
+  "6b2666eab4d156070c9ad412",
+  "6b2666e9b4d156070c9ad40f",
+  "6b2666e9b4d156070c9ad40b",
+  "6b2666e9b4d156070c9ad40a",
+  "6b2a5b8cb4d156070ca0c8e2",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2a5b8ab4d156070ca0c8dd",
+  "6b2a5b8ab4d156070ca0c8da",
+  "6b2a5b89b4d156070ca0c8d7",
+  "6b2a5b8bb4d156070ca0c8e0",
+  "6b29b336b4d156070c9fe54f",
+  "6b2c5a44d74e1ca3dd7fe6ed",
+  "6b2c552fd74e1ca3dd7fde4e",
+  "6b2c551bd74e1ca3dd7fde1f",
+  "6b2c5518d74e1ca3dd7fde12",
+  "6b2c532ed74e1ca3dd7fda73",
+  "6b2c552dd74e1ca3dd7fde4b",
+  "6b2c530ed74e1ca3dd7fda4f",
+  "6b2bb438f3ba20149647a194",
+  "6b2bb27df3ba201496479e1a",
+  "6b2bb271f3ba201496479e09",
+  "6b2bb24af3ba201496479dd2",
+  "6b2bad06f3ba2014964797ba",
+  "6b2bad06f3ba2014964797b6",
+  "6b2bad06f3ba2014964797b4",
+  "6b2bad05f3ba2014964797ad",
+  "6b2bad05f3ba2014964797ac"
+ ]
+}
