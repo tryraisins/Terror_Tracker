@@ -1,0 +1,117 @@
+{
+  "mode": "apply",
+  "scan": "daily",
+  "finishedAt": "2026-12-29T04:19:36.888Z",
+  "activeBefore": 1282,
+  "activeAfter": 1284,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b32d1db78dc7d63a9327ada",
+      "6b317fffb54e8ecd24361292",
+      "6b2ba26507f99c7b4ca59b0b",
+      "6b2b9b71f18f6aeacb318f7e"
+    ],
+    "added": [
+      {
+        "id": "6b3334b9bb6701eecf91974c",
+        "title": "Bandits kill two and abduct seven, including a bride, in Mai Iyali, Goronyo, Sokoto"
+      },
+      {
+        "id": "6b3334bbbb6701eecf919750",
+        "title": "Two injured in attack on Wereng-Farin Lamba road, Riyom, Plateau"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2666ebb4d156070c9ad41e",
+        "case": "same_event",
+        "record": "6b207881c82c12d6419c6b34"
+      },
+      {
+        "row": "6b2bb276f3ba201496479e0e",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b2bb25ef3ba201496479df0",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b2bb25bf3ba201496479de8",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      }
+    ],
+    "left": [
+      "6b2666ecb4d156070c9ad426",
+      "6b2666ebb4d156070c9ad422",
+      "6b2666eab4d156070c9ad415",
+      "6b2666eab4d156070c9ad412",
+      "6b2666e9b4d156070c9ad40f",
+      "6b2666e9b4d156070c9ad40b",
+      "6b2666e9b4d156070c9ad40a",
+      "6b2a5b8cb4d156070ca0c8e2",
+      "6b2a5b8bb4d156070ca0c8df",
+      "6b2a5b8bb4d156070ca0c8de",
+      "6b2a5b8ab4d156070ca0c8dd",
+      "6b2a5b8ab4d156070ca0c8da",
+      "6b2a5b89b4d156070ca0c8d7",
+      "6b2a5b8bb4d156070ca0c8e0",
+      "6b29b336b4d156070c9fe54f",
+      "6b2c5a44d74e1ca3dd7fe6ed",
+      "6b2c552fd74e1ca3dd7fde4e",
+      "6b2c551bd74e1ca3dd7fde1f",
+      "6b2c5518d74e1ca3dd7fde12",
+      "6b2c532ed74e1ca3dd7fda73",
+      "6b2c552dd74e1ca3dd7fde4b",
+      "6b2c530ed74e1ca3dd7fda4f",
+      "6b2bb438f3ba20149647a194",
+      "6b2bb27df3ba201496479e1a",
+      "6b2bb271f3ba201496479e09",
+      "6b2bb24af3ba201496479dd2",
+      "6b2bad06f3ba2014964797ba",
+      "6b2bad06f3ba2014964797b6",
+      "6b2bad06f3ba2014964797b4",
+      "6b2bad05f3ba2014964797ad",
+      "6b2bad05f3ba2014964797ac"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "add",
+      "title": "Rival groups clash and burn houses in Agoi-Ibami, Yakurr, Cross River",
+      "reason": "no quote could be verified in the candidate's sources: the quote is not in the text of guardian.ng"
+    },
+    {
+      "op": "close",
+      "row": "6b291008b4d156070c9ef067",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of theeagleonline.com.ng"
+    },
+    {
+      "op": "close",
+      "row": "6b27e281b4d156070c9d4c32",
+      "reason": "the lead (Kogi School, Yagba West) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b2666ebb4d156070c9ad421",
+      "reason": "the lead (Nigeria’s Plateau State, Unknown) and the record (Horop, Bokkos) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b2a5906b4d156070ca0c439",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of arabnews.com"
+    },
+    {
+      "op": "close",
+      "row": "6b2c5531d74e1ca3dd7fde5c",
+      "reason": "the lead (Rivers Rally, Unknown) and the record (Aluu, Ikwerre) name a different settlement or LGA; leave both"
+    }
+  ],
+  "pairsQueued": 0
+}
