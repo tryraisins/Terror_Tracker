@@ -1,92 +1,10 @@
 {
- "generatedAt": "2026-12-29T16:17:53Z",
+ "generatedAt": "2026-12-29T16:19:53Z",
  "mode": "confirm",
  "statesSearched": [],
  "add": [],
- "update": [
-  {
-   "id": "6b1696f6071c85699b7e1861",
-   "reason": "Navy spokesperson confirmed the ambush; three personnel killed",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [
-    {
-     "url": "https://www.arise.tv/navy-lieutenant-two-others-killed-in-lake-chad-ambush/",
-     "title": "Navy Lieutenant, two others killed in Lake Chad ambush",
-     "publisher": "Arise News",
-     "publishedAt": "2026-12-04T09:00:00Z"
-    },
-    {
-     "url": "https://premiumtimesng.com/news/top-news/930120-navy-lieutenant-two-others-killed-in-lake-chad-ambush.html",
-     "title": "Navy lieutenant, two others killed in Lake Chad ambush",
-     "publisher": "Premium Times",
-     "publishedAt": "2026-12-04T09:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://www.arise.tv/navy-lieutenant-two-others-killed-in-lake-chad-ambush/",
-     "quote": "Three naval personnel, including Lieutenant Lukman Akinsanya, died"
-    },
-    {
-     "url": "https://premiumtimesng.com/news/top-news/930120-navy-lieutenant-two-others-killed-in-lake-chad-ambush.html",
-     "quote": "When contacted on Thursday evening, navy spokesperson Abiodun Folorunsho disputed the social media accounts but confirmed that a fatal ambush occurred."
-    }
-   ]
-  },
-  {
-   "id": "6b10a6f0de8b390e237f26b5",
-   "reason": "The record's own report states one resident was killed",
-   "set": {
-    "status": "developing"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://saharareporters.com/2026/12/02/breaking-iswap-terrorists-attack-borno-community-kill-resident-burn-down-church-pastors",
-     "quote": "Suspected Boko Haram/Islamic State West Africa Province (ISWAP) terrorists have attacked Payadana community in Askira-Uba Local Government Area of Borno State, killing a resident, burning down a church, a pastor\u2019s residence, several homes and shops."
-    }
-   ]
-  },
-  {
-   "id": "6b0d5b098e3dc6e6db97b847",
-   "reason": "Jigawa police confirmed the inspector's killing",
-   "set": {
-    "status": "confirmed"
-   },
-   "addSources": [],
-   "quotes": [
-    {
-     "url": "https://www.arise.tv/jigawa-police-inspector-killed-by-gunmen-in-taura-checkpoint-attack/",
-     "quote": "The Jigawa State Police Command confirmed the incident in a statement issued on Sunday by its spokesperson, Shi\u2019isu Lawan Adam."
-    },
-    {
-     "url": "https://www.arise.tv/jigawa-police-inspector-killed-by-gunmen-in-taura-checkpoint-attack/",
-     "quote": "Gunmen have killed a police inspector, Abdullahi Kawu, and stolen his service rifle after attacking police officers at a checkpoint in Taura Local Government Area of Jigawa State."
-    }
-   ]
-  }
- ],
- "merge": [
-  {
-   "keep": "6b19e26c4f9e58f327c54d2e",
-   "absorb": [
-    "6b1b32c799d3f1acef8c1696"
-   ],
-   "reason": "'Bwalwaha' is the Mbalwaha attack misspelled: a statement days later cites fourteen dead and a nine-year-old child abducted in Hong LGA",
-   "quotes": [
-    {
-     "url": "https://www.thenigerianvoice.com/news/377762/boko-haram-terrorists-kill-14-residents-in-adamawa.html",
-     "quote": "At least 14 residents have been killed, four others injured and a nine-year-old girl abducted after suspected Boko Haram terrorists attacked Mbalwaha community in Hong Local Government Area of Adamawa State."
-    },
-    {
-     "url": "https://nigeriannewsdirect.com/apc-guber-candidate-condemns-renewed-attack-in-adamawa-communities",
-     "quote": "He described the attack as barbaric, reprehensible, and disturbing, adding that fourteen lives were reportedly lost, while a 9-year-old boy was abducted and several other people were displaced."
-    }
-   ]
-  }
- ],
+ "update": [],
+ "merge": [],
  "delete": [],
  "reviews": [
   {
@@ -95,12 +13,12 @@
    "note": "Different attacks: the Gashala communities on 5 December, and the later Bwalwaha report.",
    "quotes": [
     {
-     "url": "https://www.legit.ng/nigeria/1745187-boko-haram-kills-8-burns-houses-worship-centres",
-     "quote": "Suspected Boko Haram terrorists killed eight people, abducted 10 others and set houses and places of worship on fire during a coordinated attack on three communities in Hong Local Government Area of Adamawa State."
+     "url": "https://leadership.ng/boko-haram-kills-8-in-adamawa",
+     "quote": "The attackers also killed eight people, critically injured two others and destroyed several houses and places of worship during the raids on Gashala Kufom, Gashala Mamuda and Gashala Zugba communities."
     },
     {
      "url": "https://nigeriannewsdirect.com/apc-guber-candidate-condemns-renewed-attack-in-adamawa-communities",
-     "quote": "The All Progressives Congress (APC) Adamawa governorship candidate , Ahmed Galadima, has condemned a renewed attack in the Bwalwaha community of Hong Local Government Area."
+     "quote": "Galadima condemned the attack in a statement issued by his Media Aide, Adamu Sambo, on Thursday in Yola."
     }
    ]
   }
