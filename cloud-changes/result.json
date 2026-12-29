@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2026-12-29T16:17:10.294Z",
+  "finishedAt": "2026-12-29T16:19:05.847Z",
   "activeBefore": 1287,
   "activeAfter": 1287,
   "errors": 0,
@@ -9,78 +9,23 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b33a6b8532033abcfe0e92e",
-      "6b0e0430ca28639d63925193",
-      "6b0e0448ca28639d63925256",
-      "6b0e0439ca28639d6392521f",
-      "6b0ffdd5c0fc12dca3bf50bd",
-      "6b0eac7bfcd78f002bb9ea9c",
-      "6b0eac7dfcd78f002bb9eaa1",
-      "6b0d5b038e3dc6e6db97b842",
-      "6b0eac91fcd78f002bb9eac0",
-      "6b0b615593055239bc9e7109",
-      "6b0ab8af854d24c34798d358",
-      "6b0e0431ca28639d6392519d",
-      "6b076d09dd396e04830b9e57",
-      "6b076d25dd396e04830b9e5f",
-      "6b08bde991af256e968eec58"
+      "6b1696f6071c85699b7e1861",
+      "6b10a6f0de8b390e237f26b5",
+      "6b0d5b098e3dc6e6db97b847"
     ],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b33a70529491a15b64a9dea",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b32d26429491a15b6497e1d",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b1b32f55093b46ec8e06ab3",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b0f55ebd1fe28eafa254928",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5eb",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e6",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4165d74e1ca3dd83e5e5",
-        "case": "distinct_events"
-      }
-    ],
-    "left": [
-      "6b2f4166d74e1ca3dd83e5f1",
-      "6b2f4166d74e1ca3dd83e5ef",
-      "6b2f4164d74e1ca3dd83e5e1",
-      "6b2f4164d74e1ca3dd83e5df",
-      "6b2f4164d74e1ca3dd83e5db",
-      "6b2f4164d74e1ca3dd83e5da"
-    ]
+    "closed": [],
+    "left": []
   },
   "skipped": [
     {
-      "op": "update",
-      "id": "6b1696f6071c85699b7e1861",
-      "reason": "no quote states 3 killed"
-    },
-    {
-      "op": "update",
-      "id": "6b10a6f0de8b390e237f26b5",
-      "reason": "no quote states 1 killed"
-    },
-    {
-      "op": "update",
-      "id": "6b0d5b098e3dc6e6db97b847",
-      "reason": "no quote states 1 killed"
+      "op": "merge",
+      "keep": "6b19e26c4f9e58f327c54d2e",
+      "absorb": [
+        "6b1b32c799d3f1acef8c1696"
+      ],
+      "reason": "the records name a different settlement or LGA; leave both"
     },
     {
       "op": "close",
@@ -88,6 +33,6 @@
       "reason": "a stored pair needs a quote from the sources of both records"
     }
   ],
-  "checked": 40,
+  "checked": 3,
   "pairsQueued": 0
 }
