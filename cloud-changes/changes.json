@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:16:11.378Z",
+ "generatedAt": "2026-12-30T12:18:00.598Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
@@ -18,7 +18,7 @@
    "quotes": [
     {
      "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state"
     }
    ]
   },
@@ -36,26 +36,7 @@
    "quotes": [
     {
      "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further reports of the same school attack held in the queue",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://wtop.com/national/2026/12/gunmen-kidnap-at-least-25-students-and-kill-a-teacher-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say &#8211; WTOP News",
-     "publisher": "wtop.com",
-     "publishedAt": "2026-12-10T00:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://wtop.com/national/2026/12/gunmen-kidnap-at-least-25-students-and-kill-a-teacher-in-north-central-nigeria-police-say",
-     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state"
     }
    ]
   },
