@@ -1,0 +1,73 @@
+{
+  "mode": "apply",
+  "scan": "confirm",
+  "finishedAt": "2026-12-30T16:15:10.900Z",
+  "activeBefore": 1299,
+  "activeAfter": 1299,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b0cb1d738f1f042a1d7d04c",
+      "6b04c9af6c6bfbc7eef407f3",
+      "6b06c38a5d36be6208644cd1",
+      "6b04c9996c6bfbc7eef407a9",
+      "6b00d41a1af15ae41bd98640",
+      "6b017d5fb5a3f5c89c71713f",
+      "6b0225b83de9ea36132f068a",
+      "6b07570c283e74e8f6b95965",
+      "6b07570b283e74e8f6b95963",
+      "6b00d4321af15ae41bd986c6",
+      "6b0572d91fd52b12f0718d9e",
+      "6b0e9135958804257e9cd52b"
+    ],
+    "added": [],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b3485f929491a15b64bd35d",
+        "case": "distinct_events"
+      }
+    ],
+    "left": [
+      "6b2f4164d74e1ca3dd83e5d9",
+      "6b2f4164d74e1ca3dd83e5d8",
+      "6b2f4163d74e1ca3dd83e5d7",
+      "6b2f4163d74e1ca3dd83e5d2",
+      "6b2f4166d74e1ca3dd83e5f1",
+      "6b2f4166d74e1ca3dd83e5ef",
+      "6b2f4164d74e1ca3dd83e5e1",
+      "6b2f4164d74e1ca3dd83e5df",
+      "6b2f4164d74e1ca3dd83e5db",
+      "6b2f4164d74e1ca3dd83e5da"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "merge",
+      "keep": "6b19e26c4f9e58f327c54d2e",
+      "absorb": [
+        "6b1b32c799d3f1acef8c1696"
+      ],
+      "reason": "the records name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "update",
+      "id": "6b34236768f28c91fbe9c5cc",
+      "reason": "no quote states 2 injured"
+    },
+    {
+      "op": "update",
+      "id": "6b0421168f43c9a497ef2fae",
+      "reason": "no quote states 1 killed"
+    },
+    {
+      "op": "update",
+      "id": "6b076d09dd396e04830b9e55",
+      "reason": "no quote states 1 injured"
+    }
+  ],
+  "checked": 40,
+  "pairsQueued": 0
+}
