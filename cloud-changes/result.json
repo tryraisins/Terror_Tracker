@@ -1,0 +1,34 @@
+{
+  "mode": "apply",
+  "scan": "queue",
+  "finishedAt": "2026-12-30T12:21:27.418Z",
+  "activeBefore": 1299,
+  "activeAfter": 1299,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [],
+    "added": [],
+    "matched": [],
+    "closed": [],
+    "left": [
+      "6b231cbab4d156070c938ee2",
+      "6b21218e2d619e8280a36062",
+      "6b20789c2d619e8280a20f10",
+      "6b1fd0305093b46ec8e7e176",
+      "6b1fd02d5093b46ec8e7e16b"
+    ]
+  },
+  "skipped": [],
+  "swept": {
+    "scanned": 809,
+    "capturedSources": 0,
+    "staleReferences": 0,
+    "exhausted": 0,
+    "permanentRejections": 0,
+    "lateReportsRequeued": 0,
+    "lateReportsDismissed": 0
+  },
+  "pairsQueued": 0
+}
