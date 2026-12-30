@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:14:54.022Z",
+ "generatedAt": "2026-12-30T12:16:11.378Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
@@ -13,40 +13,49 @@
      "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say – WDTN.com",
      "publisher": "wdtn.com"
-    },
-    {
-     "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WJTV",
-     "publisher": "wjtv.com"
-    },
-    {
-     "url": "https://wtop.com/national/2026/12/gunmen-kidnap-at-least-25-students-and-kill-a-teacher-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say &#8211; WTOP News",
-     "publisher": "wtop.com",
-     "publishedAt": "2026-12-10T00:00:00Z"
-    },
-    {
-     "url": "https://thepointng.com/15-killed-20-abducted-houses-razed-as-gunmen-attack-kogi-school-adamawa-village",
-     "title": "15 killed, 20 abducted, houses razed as gunmen attack Kogi school, Adamawa village - ThePointNG",
-     "publisher": "thepointng.com"
     }
    ],
    "quotes": [
     {
      "url": "https://wdtn.com/news/u-s-world/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
-    },
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further reports of the same school attack held in the queue",
+   "set": {},
+   "addSources": [
     {
      "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
-    },
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WJTV",
+     "publisher": "wjtv.com"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://wjtv.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further reports of the same school attack held in the queue",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://wtop.com/national/2026/12/gunmen-kidnap-at-least-25-students-and-kill-a-teacher-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say &#8211; WTOP News",
+     "publisher": "wtop.com",
+     "publishedAt": "2026-12-10T00:00:00Z"
+    }
+   ],
+   "quotes": [
     {
      "url": "https://wtop.com/national/2026/12/gunmen-kidnap-at-least-25-students-and-kill-a-teacher-in-north-central-nigeria-police-say",
      "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
-    },
-    {
-     "url": "https://thepointng.com/15-killed-20-abducted-houses-razed-as-gunmen-attack-kogi-school-adamawa-village",
-     "quote": "The Kogi State Police Command has confirmed the abduction of 19 students in an attack on Agunbelewo Secondary School, Ogga, in the Yagba West Local Government Area of Kogi State."
     }
    ]
   },
@@ -60,7 +69,20 @@
      "title": "25 students kidnapped, teacher killed in Nigeria",
      "publisher": "NewsNation",
      "publishedAt": "2026-12-09T00:00:00Z"
-    },
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
+     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further reports of the same school attack held in the queue",
+   "set": {},
+   "addSources": [
     {
      "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
      "title": "25 students kidnapped, teacher killed in Nigeria",
@@ -70,49 +92,8 @@
    ],
    "quotes": [
     {
-     "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria",
-     "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
-    },
-    {
      "url": "https://newsnationnow.com/world/25-students-kidnapped-teacher-killed-in-nigeria?ipid=promo-link-block4",
      "quote": "(AP Photo/Sunday Alamba, File) MAIDUGURI, Nigeria (Reuters) &#8211; Gunmen abducted at least 25 students and killed a teacher in an attack on two schools in Nigeria&#8217;s central Kogi state, local police said on Wednesday."
-    }
-   ]
-  },
-  {
-   "id": "6b1696f4071c85699b7e185e",
-   "reason": "Further reports of the same Barkin Ladi attacks",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "title": "Over 130 killed in attacks on Christian communities in Nigeria, including a pastor burnt alive",
-     "publisher": "Evangelical Focus",
-     "publishedAt": "2026-12-14T00:00:00Z"
-    },
-    {
-     "url": "https://leadership.ng/plateau-killings-cds-mourns-victims-vows-to-bring-perpetrators-to-justice",
-     "title": "Plateau Killings: CDS Mourns Victims, Vows To Bring Perpetrators To Justice",
-     "publisher": "leadership.ng"
-    },
-    {
-     "url": "https://leadership.ng/they-burnt-mother-her-4-children-alive-inside-their-home-plateau-attack-survivor-recounts-sad-ordeals",
-     "title": "‘They Burnt Mother, Her 4 Children Alive Inside Their Home’ — Plateau Attack Survivor Recounts Sad Ordeals",
-     "publisher": "Leadership Newspapers"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "quote": "At least 134 people have been killed and thousands displaced in a series of armed attacks"
-    },
-    {
-     "url": "https://leadership.ng/plateau-killings-cds-mourns-victims-vows-to-bring-perpetrators-to-justice",
-     "quote": "The Chief of Defence Staff (CDS), General Olufemi Oluyede, has commiserated with families affected by the recent attacks in Barkin Ladi Local Government Area of Plateau State, assuring residents that the Armed Forces of Nigeria will ensure those responsible are brought to justice."
-    },
-    {
-     "url": "https://leadership.ng/they-burnt-mother-her-4-children-alive-inside-their-home-plateau-attack-survivor-recounts-sad-ordeals",
-     "quote": "A mother and her four children were burnt alive inside their home when terrorists attacked Exland community, popularly known as Gindin Akwati, in Barkin Ladi Local Government Area of Plateau State, on December 4, a survivor has recounted."
     }
    ]
   }
@@ -120,18 +101,6 @@
  "merge": [],
  "delete": [],
  "reviews": [
-  {
-   "row": "6b1f28c65093b46ec8e6de2b",
-   "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Same 12 December attack on the Atiku convoy and deaths of two ADC supporters in Rivers.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/adc-pcc-demands-probe-into-alleged-rivers-attack-two-supporters-death",
-     "quote": "live bullets were fired at the vehicle conveying Atiku and other vehicles in his convoy on Obiri-Ikwere Airport Road."
-    }
-   ]
-  },
   {
    "row": "6b1fd02d5093b46ec8e7e16b",
    "case": "same_event",
