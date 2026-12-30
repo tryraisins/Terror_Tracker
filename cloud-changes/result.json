@@ -1,17 +1,14 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-30T12:17:20.155Z",
+  "finishedAt": "2026-12-30T12:18:49.277Z",
   "activeBefore": 1299,
   "activeAfter": 1299,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b188f7acdf8d03dcc4a170b",
-      "6b188f7acdf8d03dcc4a170b"
-    ],
+    "updated": [],
     "added": [],
     "matched": [],
     "closed": [],
@@ -21,12 +18,17 @@
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com"
+      "reason": "quotes could not be verified in the cited sources: could not open wdtn.com (publisher: HTTP 403; reader: HTTP 403)"
     },
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
       "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wjtv.com"
+    },
+    {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: could not open newsnationnow.com (publisher: HTTP 403; reader: HTTP 403)"
     },
     {
       "op": "update",
@@ -40,8 +42,8 @@
     }
   ],
   "swept": {
-    "scanned": 814,
-    "capturedSources": 5,
+    "scanned": 809,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
