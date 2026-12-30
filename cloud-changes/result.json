@@ -1,115 +1,23 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-30T21:18:38.942Z",
-  "activeBefore": 1299,
+  "finishedAt": "2026-12-30T21:20:25.748Z",
+  "activeBefore": 1304,
   "activeAfter": 1304,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [],
-    "added": [
-      {
-        "id": "6b357511ae1f13efdf716d29",
-        "title": "Suspected herders kill at least seven in Igblagidi, Otukpo, Benue"
-      },
-      {
-        "id": "6b357512ae1f13efdf716d2e",
-        "title": "Gunmen attack police checkpoint at Mabushi, Zangon Kataf, Kaduna; four security personnel reported killed"
-      },
-      {
-        "id": "6b357513ae1f13efdf716d32",
-        "title": "Insurgents ambush troops near Chollori, Gubio, Borno; three soldiers wounded"
-      },
-      {
-        "id": "6b357514ae1f13efdf716d36",
-        "title": "ISWAP attacks military position at Wulgo, Ngala, Borno; three wounded"
-      },
-      {
-        "id": "6b357517ae1f13efdf716d3a",
-        "title": "Terrorists ambush troops near Kango, Maru, Zamfara; one soldier wounded"
-      }
+    "updated": [
+      "6b34236768f28c91fbe9c5cc",
+      "6b34236368f28c91fbe9c5c3"
     ],
+    "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b2a5906b4d156070ca0c439",
-        "case": "same_event",
-        "record": "6b19389da9c567e121d9bd6a"
-      },
-      {
-        "row": "6b2b03b8b4d156070ca1c3c3",
-        "case": "same_event",
-        "record": "6b2a77b058d5b2f4750d0e34"
-      },
-      {
-        "row": "6b2b03b1b4d156070ca1c38a",
-        "case": "same_event",
-        "record": "6b28697ce46c764abfcda42c"
-      },
-      {
-        "row": "6b2b03b1b4d156070ca1c388",
-        "case": "same_event",
-        "record": "6b28697ce46c764abfcda42c"
-      }
-    ],
-    "left": [
-      "6b2a5b8ab4d156070ca0c8dd",
-      "6b2a5b8ab4d156070ca0c8da",
-      "6b2a5b89b4d156070ca0c8d7",
-      "6b2a5b8bb4d156070ca0c8e0",
-      "6b29b336b4d156070c9fe54f",
-      "6b29afffb4d156070c9fdef0",
-      "6b290960b4d156070c9ee866",
-      "6b2866deb4d156070c9e06fb",
-      "6b286157b4d156070c9dfcfd",
-      "6b286156b4d156070c9dfcfb",
-      "6b286154b4d156070c9dfcf9",
-      "6b27e7eab4d156070c9d5642",
-      "6b27e283b4d156070c9d4c40",
-      "6b27e282b4d156070c9d4c3b",
-      "6b27e282b4d156070c9d4c38",
-      "6b27e280b4d156070c9d4c2d",
-      "6b2b03b8b4d156070ca1c3c4",
-      "6b2b03b8b4d156070ca1c3c2",
-      "6b2b03b7b4d156070ca1c3b8",
-      "6b2b03b6b4d156070ca1c3b5",
-      "6b2b03b6b4d156070ca1c3b4",
-      "6b2b03b5b4d156070ca1c3ad",
-      "6b2b03b5b4d156070ca1c3aa",
-      "6b2b03b5b4d156070ca1c3a9",
-      "6b2b03b4b4d156070ca1c3a2",
-      "6b2b03b4b4d156070ca1c3a1",
-      "6b2b03b4b4d156070ca1c39d",
-      "6b2b03b3b4d156070ca1c39c",
-      "6b2b03b3b4d156070ca1c39b",
-      "6b2b03b3b4d156070ca1c399",
-      "6b2b03b3b4d156070ca1c396",
-      "6b2b03b2b4d156070ca1c38f"
-    ]
+    "closed": [],
+    "left": []
   },
   "skipped": [
-    {
-      "op": "update",
-      "id": "6b34236768f28c91fbe9c5cc",
-      "reason": "quotes could not be verified in the cited sources: could not open saharareporters.com (publisher: bot check (HTTP 403); reader: HTTP 403)"
-    },
-    {
-      "op": "update",
-      "id": "6b34236368f28c91fbe9c5c3",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of guardian.ng"
-    },
-    {
-      "op": "close",
-      "row": "6b27e281b4d156070c9d4c32",
-      "reason": "the lead (Kogi School, Yagba West) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "close",
-      "row": "6b2666ebb4d156070c9ad421",
-      "reason": "the lead (Nigeria’s Plateau State, Unknown) and the record (Horop, Bokkos) name a different settlement or LGA; leave both"
-    },
     {
       "op": "close",
       "row": "6b291008b4d156070c9ef067",
