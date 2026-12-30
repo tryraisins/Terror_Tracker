@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-30T12:14:20.431Z",
+  "finishedAt": "2026-12-30T12:15:52.078Z",
   "activeBefore": 1299,
   "activeAfter": 1299,
   "errors": 0,
@@ -9,217 +9,29 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b3253708bdf3a20a304e5ec",
-      "6b15ecf8b40e6ebd65e02364",
-      "6b149b704497778648d6789d",
-      "6b134991b3b9daf258112c97",
-      "6b1ea8d825df7be36e38b1a0",
-      "6b0ffdd5c0fc12dca3bf50bd",
-      "6b19e26c4f9e58f327c54d2e"
+      "6b1696f4071c85699b7e185e"
     ],
     "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b1fd0315093b46ec8e7e17b",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b1fd0305093b46ec8e7e178",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b1f28bb5093b46ec8e6dde9",
-        "case": "same_event",
-        "record": "6b188f7acdf8d03dcc4a170b"
-      },
-      {
-        "row": "6b231896b4d156070c93870d",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1fd02f5093b46ec8e7e172",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1fcc7e5093b46ec8e7d9cc",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1f28bd5093b46ec8e6ddf9",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1f28bd5093b46ec8e6ddf8",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1f28bd5093b46ec8e6ddf7",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b20789a2d619e8280a20f05",
-        "case": "same_event",
-        "record": "6b1bdbe610e501d693116ab5"
-      },
-      {
-        "row": "6b1fd0345093b46ec8e7e190",
+        "row": "6b1f28c65093b46ec8e6de2b",
         "case": "same_event",
         "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1f28c75093b46ec8e6de3b",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1f28c65093b46ec8e6de33",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1f28c15093b46ec8e6de10",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1f28b85093b46ec8e6ddd7",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1ea8f55093b46ec8e61945",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1ea8f45093b46ec8e61943",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      },
-      {
-        "row": "6b1fd0335093b46ec8e7e186",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
-      },
-      {
-        "row": "6b1f28c45093b46ec8e6de1d",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
-      },
-      {
-        "row": "6b1fd02f5093b46ec8e7e174",
-        "case": "same_event",
-        "record": "6b188f7dcdf8d03dcc4a1714"
-      },
-      {
-        "row": "6b1f28c35093b46ec8e6de16",
-        "case": "same_event",
-        "record": "6b188f7dcdf8d03dcc4a1714"
-      },
-      {
-        "row": "6b1f24285093b46ec8e6d756",
-        "case": "same_event",
-        "record": "6b0ffdd5c0fc12dca3bf50bd"
-      },
-      {
-        "row": "6b1f28c45093b46ec8e6de22",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28c25093b46ec8e6de14",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28c05093b46ec8e6de05",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28bc5093b46ec8e6ddef",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28bc5093b46ec8e6dded",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b95093b46ec8e6dddb",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b95093b46ec8e6ddda",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b85093b46ec8e6ddd9",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b75093b46ec8e6ddd1",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b65093b46ec8e6ddce",
-        "case": "not_incident"
-      },
-      {
-        "row": "6b1f28b65093b46ec8e6ddc9",
-        "case": "not_incident"
       }
     ],
-    "left": [
-      "6b23c568b4d156070c94e7a1",
-      "6b231cc1b4d156070c938f08",
-      "6b1fd0335093b46ec8e7e188",
-      "6b1fd0315093b46ec8e7e17e",
-      "6b1fd02f5093b46ec8e7e16f",
-      "6b1fd02e5093b46ec8e7e16e",
-      "6b1fd02c5093b46ec8e7e167",
-      "6b1f28c65093b46ec8e6de28",
-      "6b1f28c45093b46ec8e6de1f",
-      "6b1f28c35093b46ec8e6de17",
-      "6b1f28c15093b46ec8e6de0d",
-      "6b1f28bf5093b46ec8e6de03",
-      "6b1f28be5093b46ec8e6de01",
-      "6b1f28be5093b46ec8e6de00",
-      "6b1f28be5093b46ec8e6ddfd",
-      "6b1f28bd5093b46ec8e6ddf6",
-      "6b1f28bd5093b46ec8e6ddf5",
-      "6b1f28bc5093b46ec8e6ddeb",
-      "6b1f28b85093b46ec8e6ddd8",
-      "6b1f28b55093b46ec8e6ddc6",
-      "6b1f28b45093b46ec8e6ddbe",
-      "6b1f28b45093b46ec8e6ddbd",
-      "6b1f242d5093b46ec8e6d75b",
-      "6b1f241f5093b46ec8e6d749",
-      "6b1f23ee5093b46ec8e6d713",
-      "6b1ea8f45093b46ec8e61941",
-      "6b1ea8f25093b46ec8e61934"
-    ]
+    "left": []
   },
   "skipped": [
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com; the quote is not in the text of wjtv.com; could not open newsnationnow.com (publisher: HTTP 403; reader: HTTP 403)"
+      "reason": "quotes could not be verified in the cited sources: could not open wdtn.com (publisher: HTTP 403; reader: HTTP 403); the quote is not in the text of wjtv.com; the quote is not in the text of thepointng.com"
     },
     {
       "op": "update",
-      "id": "6b1696f4071c85699b7e185e",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of evangelicalfocus.com"
-    },
-    {
-      "op": "close",
-      "row": "6b1f28c65093b46ec8e6de2b",
-      "reason": "no quote could be verified in the row's own article: the quote is not in the text of tribuneonlineng.com"
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: could not open newsnationnow.com (publisher: HTTP 403; reader: HTTP 403)"
     },
     {
       "op": "close",
@@ -228,8 +40,8 @@
     }
   ],
   "swept": {
-    "scanned": 833,
-    "capturedSources": 13,
+    "scanned": 819,
+    "capturedSources": 5,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
