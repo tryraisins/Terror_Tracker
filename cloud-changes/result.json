@@ -1,95 +1,18 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2026-12-30T04:18:02.407Z",
-  "activeBefore": 1292,
+  "finishedAt": "2026-12-30T04:19:40.722Z",
+  "activeBefore": 1299,
   "activeAfter": 1299,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b34235d68f28c91fbe9c5be",
-      "6b2edd72b354b439335df031"
-    ],
-    "added": [
-      {
-        "id": "6b3485e9aeec193d30d8d23c",
-        "title": "Gunmen abduct four men in Anguwan Kubewa, Karim Lamido, Taraba"
-      },
-      {
-        "id": "6b3485eaaeec193d30d8d240",
-        "title": "Gunmen behead herder in Janjala, Kagarko, Kaduna"
-      },
-      {
-        "id": "6b3485ebaeec193d30d8d244",
-        "title": "Troops free six travellers abducted on Bangi-Mangoro route, Mariga, Niger"
-      },
-      {
-        "id": "6b3485ecaeec193d30d8d248",
-        "title": "Armed militiamen abduct woman from home in Der Kwagas Lahir, Mangu, Plateau"
-      },
-      {
-        "id": "6b3485edaeec193d30d8d24c",
-        "title": "Troops repel attack on military base at Kawuri, Konduga, Borno"
-      },
-      {
-        "id": "6b3485eeaeec193d30d8d250",
-        "title": "Thugs attack Tinubu Must Go supporters at Dangi Bridge, Kano"
-      },
-      {
-        "id": "6b3485efaeec193d30d8d254",
-        "title": "One killed in roadside attack on the Karim Lamido-Jen road, Taraba"
-      }
-    ],
+    "updated": [],
+    "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b2666ecb4d156070c9ad429",
-        "case": "same_event",
-        "record": "6b1f28b10082fb45967688dd"
-      }
-    ],
-    "left": [
-      "6b27bd84b4d156070c9d1a4c",
-      "6b27b837b4d156070c9d110f",
-      "6b2714c6b4d156070c9c1ade",
-      "6b270fbbb4d156070c9c154f",
-      "6b2666edb4d156070c9ad435",
-      "6b2666edb4d156070c9ad431",
-      "6b2666edb4d156070c9ad42e",
-      "6b2666ecb4d156070c9ad42b",
-      "6b2666ebb4d156070c9ad423",
-      "6b2666ecb4d156070c9ad426",
-      "6b2666ebb4d156070c9ad422",
-      "6b2666eab4d156070c9ad415",
-      "6b2666eab4d156070c9ad412",
-      "6b2666e9b4d156070c9ad40f",
-      "6b2666e9b4d156070c9ad40b",
-      "6b2666e9b4d156070c9ad40a",
-      "6b2a5b8cb4d156070ca0c8e2",
-      "6b2a5b8bb4d156070ca0c8df",
-      "6b2a5b8bb4d156070ca0c8de",
-      "6b2b03c2b4d156070ca1c411",
-      "6b2b03c2b4d156070ca1c40f",
-      "6b2b03c1b4d156070ca1c40d",
-      "6b2b03c1b4d156070ca1c40a",
-      "6b2b03c1b4d156070ca1c407",
-      "6b2b03bfb4d156070ca1c3fd",
-      "6b2b03bfb4d156070ca1c3fc",
-      "6b2b03bfb4d156070ca1c3fb",
-      "6b2b03beb4d156070ca1c3f6",
-      "6b2b03beb4d156070ca1c3f5",
-      "6b2b03bdb4d156070ca1c3f3",
-      "6b2b03bdb4d156070ca1c3ee",
-      "6b2b03bcb4d156070ca1c3ec",
-      "6b2b03bbb4d156070ca1c3df",
-      "6b2b03bbb4d156070ca1c3de",
-      "6b2b03bbb4d156070ca1c3db",
-      "6b2b03bab4d156070ca1c3d2",
-      "6b2b03b9b4d156070ca1c3c6",
-      "6b2b03b9b4d156070ca1c3c5"
-    ]
+    "closed": [],
+    "left": []
   },
   "skipped": [
     {
@@ -98,5 +21,5 @@
       "reason": "no quote could be verified in the row's own article: the quote is not in the text of theeagleonline.com.ng"
     }
   ],
-  "pairsQueued": 1
+  "pairsQueued": 0
 }
