@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-30T12:15:52.078Z",
+  "finishedAt": "2026-12-30T12:17:20.155Z",
   "activeBefore": 1299,
   "activeAfter": 1299,
   "errors": 0,
@@ -9,24 +9,24 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b1696f4071c85699b7e185e"
+      "6b188f7acdf8d03dcc4a170b",
+      "6b188f7acdf8d03dcc4a170b"
     ],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b1f28c65093b46ec8e6de2b",
-        "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
-      }
-    ],
+    "closed": [],
     "left": []
   },
   "skipped": [
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: could not open wdtn.com (publisher: HTTP 403; reader: HTTP 403); the quote is not in the text of wjtv.com; the quote is not in the text of thepointng.com"
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wdtn.com"
+    },
+    {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wjtv.com"
     },
     {
       "op": "update",
@@ -40,7 +40,7 @@
     }
   ],
   "swept": {
-    "scanned": 819,
+    "scanned": 814,
     "capturedSources": 5,
     "staleReferences": 0,
     "exhausted": 0,
