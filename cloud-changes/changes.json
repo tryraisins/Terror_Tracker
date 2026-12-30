@@ -1,0 +1,426 @@
+{
+ "generatedAt": "2026-12-30T04:16:48.170Z",
+ "mode": "daily",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Gunmen abduct four men in Anguwan Kubewa, Karim Lamido, Taraba",
+    "description": "Gunmen abducted four men in Anguwan Kubewa village on 24 December, according to a resident. The same resident said gunmen shot another villager and took a motorcycle the next day.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Ibrahim Abubakar further disclosed that four men were also abducted by gunmen in the village on December 24.",
+    "location": {
+     "state": "Taraba",
+     "lga": "Karim Lamido",
+     "town": "Anguwan Kubewa",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 4,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+      "title": "Gunmen abduct seven in Taraba",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-29T18:48:37Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/gunmen-abduct-seven-in-taraba/",
+     "quote": "Ibrahim Abubakar further disclosed that four men were also abducted by gunmen in the village on December 24."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen behead herder in Janjala, Kagarko, Kaduna",
+    "description": "Gunmen suspected to be bandits killed a herder, Jirbin Janjala, as he walked back to his settlement with three grandchildren. The account is from residents of Janjala.",
+    "date": "2026-12-24",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the incident happened on Thursday at about 4:12pm in the area (report published Wednesday 30 December).",
+    "location": {
+     "state": "Kaduna",
+     "lga": "Kagarko",
+     "town": "Janjala",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "casualties": {
+     "killed": 1,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/gunmen-behead-herder-in-kaduna-community/",
+      "title": "Gunmen behead herder in Kaduna community",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-30T04:03:07Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/gunmen-behead-herder-in-kaduna-community/",
+     "quote": "Gunmen suspected to be bandits have beheaded a herder, identified as Jirbin Janjala, in Janjala community in Kagarko LGA of Kaduna State."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Troops free six travellers abducted on Bangi-Mangoro route, Mariga, Niger",
+    "description": "The army said troops came under fire near Maretu on 27 December, forced the gunmen to withdraw and freed six people abducted while travelling from Bangi to Mangoro.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the rescue operation was conducted on Sunday, 27 December",
+    "location": {
+     "state": "Niger",
+     "lga": "Mariga",
+     "town": "Maretu, Bangi-Mangoro route",
+     "precision": "exact"
+    },
+    "group": "Suspected militants",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 6,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://allafrica.com/stories/202612290139.html",
+      "title": "Troops rescue six abducted travellers in Niger community",
+      "publisher": "Premium Times (allAfrica)",
+      "publishedAt": "2026-12-29T06:46:33Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612290139.html",
+     "quote": "Troops of the Nigerian Army have rescued six kidnapped travellers in Maretu village, Mariga Local Government Area of Niger State, following a gun battle with suspected terrorists."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Armed militiamen abduct woman from home in Der Kwagas Lahir, Mangu, Plateau",
+    "description": "Armed men fired shots and took a 30-year-old woman, Asma'u Aliyu, from her home on the night of 28 December. Security sources said searches had not found her.",
+    "date": "2026-12-28",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the kidnapping occurred at about 9:30 p.m. on December 28",
+    "location": {
+     "state": "Plateau",
+     "lga": "Mangu",
+     "town": "Der Kwagas Lahir",
+     "precision": "exact"
+    },
+    "group": "Suspected militia",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 1,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://zagazola.org/index.php/breaking-news/again-armed-militia-elements-abduct-woman-from-residence-rob-reverend-of-370-000-in-separate-attacks-in-plateau",
+      "title": "Armed militia elements abduct woman from residence in Plateau",
+      "publisher": "Zagazola Makama"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/again-armed-militia-elements-abduct-woman-from-residence-rob-reverend-of-370-000-in-separate-attacks-in-plateau",
+     "quote": "Suspected Armed Local Militiamen have abducted a 30-year-old woman, Mrs Asma'u Aliyu, from her residence in Mangu Local Government Area of Plateau State"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Troops repel attack on military base at Kawuri, Konduga, Borno",
+    "description": "Suspected militants attacked the forward operating base at Kawuri on the evening of 26 December and were driven off by troops and vigilantes. One vigilante was injured.",
+    "date": "2026-12-26",
+    "datePrecision": "exact_day",
+    "dateEvidence": "the attack occurred at about 7:50 p.m. on Dec. 26, 2026",
+    "location": {
+     "state": "Borno",
+     "lga": "Konduga",
+     "town": "Kawuri",
+     "precision": "exact"
+    },
+    "group": "Suspected militants",
+    "casualties": {
+     "killed": null,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://zagazola.org/index.php/breaking-news/troops-foil-terrorist-attack-on-military-base-in-borno-neutralise-several-insurgent",
+      "title": "Troops foil terrorist attack on military base in Borno",
+      "publisher": "Zagazola Makama"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/troops-foil-terrorist-attack-on-military-base-in-borno-neutralise-several-insurgent",
+     "quote": "the attack occurred at about 7:50 p.m. on Dec. 26, 2026, when suspected terrorists launched an assault on troops of the 222 Battalion (Mechanised) stationed at FOB Kawuri."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Thugs attack Tinubu Must Go supporters at Dangi Bridge, Kano",
+    "description": "Men with knives and sticks attacked supporters gathered to await the ADC presidential candidate on 29 December, injuring several and damaging vehicles. The group's convener said five were receiving medical attention.",
+    "date": "2026-12-29",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident occurred on Tuesday evening (report published Wednesday 30 December).",
+    "location": {
+     "state": "Kano",
+     "lga": "Unknown",
+     "town": "Dangi Bridge, Kano",
+     "precision": "exact"
+    },
+    "group": "Political thugs",
+    "casualties": {
+     "killed": null,
+     "injured": 5,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/many-injured-as-thugs-attack-tinubu-must-go-members-in-kano/",
+      "title": "Many injured as thugs attack 'TinubuMustGo' protesters in Kano",
+      "publisher": "Daily Trust",
+      "publishedAt": "2026-12-30T03:34:36Z"
+     }
+    ],
+    "status": "developing",
+    "tags": [],
+    "casualtyMeta": {
+     "injured": {
+      "precision": "range",
+      "min": 5,
+      "max": null,
+      "note": "Organiser's count of people receiving medical attention"
+     }
+    }
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/many-injured-as-thugs-attack-tinubu-must-go-members-in-kano/",
+     "quote": "Several supporters of the Tinubu Must Go Movement (TMG) reportedly sustained injuries after suspected thugs attacked them at Dangi Bridge in Kano metropolis, Kano State."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "One killed in roadside attack on the Karim Lamido-Jen road, Taraba",
+    "description": "Armed assailants reportedly blocked the road on 27 December and attacked travellers, killing one person and seriously injuring the person's brother. The account has not been officially confirmed.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident reportedly occurred on Sunday, December 27, 2026",
+    "location": {
+     "state": "Taraba",
+     "lga": "Karim Lamido",
+     "town": "Karim Lamido-Jen road",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://newsagentdata.com/news/a/1530920974-fear-grips-taraba-community-as-one-dies-in-fresh-roadside",
+      "title": "Fear grips Taraba community as one dies in fresh roadside attack",
+      "publisher": "NewsAgent Data"
+     }
+    ],
+    "status": "unconfirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://newsagentdata.com/news/a/1530920974-fear-grips-taraba-community-as-one-dies-in-fresh-roadside",
+     "quote": "One person has reportedly been killed while his brother sustained serious injuries following an attack by suspected armed assailants along the Karim Lamido–Jen road in Taraba State."
+    }
+   ]
+  }
+ ],
+ "update": [
+  {
+   "id": "6b34235d68f28c91fbe9c5be",
+   "reason": "A second report names the pastor and the road where the ambush happened",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/plateau-local-militiamen-ambush-pastor-kill-and-steal-his-motorcycle-in-bokkos-robbery",
+     "title": "Militiamen ambush pastor, kill him and steal motorcycle in Bokkos",
+     "publisher": "Zagazola Makama"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/plateau-local-militiamen-ambush-pastor-kill-and-steal-his-motorcycle-in-bokkos-robbery",
+     "quote": "the victim, identified as Pastor Lucky Hassan Mallo, a resident of Mawuri Village, who had been shot dead by the assailants."
+    }
+   ]
+  },
+  {
+   "id": "6b2edd72b354b439335df031",
+   "reason": "A later report adds two injured civilians in the Kubutava attack",
+   "set": {
+    "casualties": {
+     "injured": 2
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/troops-neutralise-five-terrorists-after-attack-on-adamawa-community-two-civilians-killed",
+     "title": "Troops neutralise five terrorists after attack on Adamawa community",
+     "publisher": "Zagazola Makama"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://zagazola.org/index.php/breaking-news/troops-neutralise-five-terrorists-after-attack-on-adamawa-community-two-civilians-killed",
+     "quote": "The attack also claimed the lives of two civilians, while two others sustained injuries and were evacuated to a hospital for medical attention."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2666ecb4d156070c9ad429",
+   "case": "same_event",
+   "record": "6b1f28b10082fb45967688dd",
+   "note": "Same road at Agbungbu (Sekona-Moro axis), same evening of 13 December as the recorded bus ambush. Toll of five is uncorroborated.",
+   "quotes": [
+    {
+     "url": "https://truthnigeria.com/2026/12/five-reported-killed-in-attack-on-travellers-along-osun-road",
+     "quote": "At least five people have reportedly been killed in an attack by suspected Fulani Ethnic Militia terrorists on travellers along the Agbungbun Road, around the Sekona–Moro axis of Osun State."
+    }
+   ]
+  },
+  {
+   "row": "6b2bacecf3ba20149647976e",
+   "case": "same_event",
+   "record": "6b290ff85a8858a31e27f9f2",
+   "note": "Same Jama'ar Iya raid in Lere: cleric and in-law killed, more than 20 abducted.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/bandits-kill-imam-abduct-20-in-kaduna-community",
+     "quote": "Bandits have killed two people and abducted more than 20 residents, including women and children, during an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b27bd84b4d156070c9d1a4c",
+  "6b27b837b4d156070c9d110f",
+  "6b2714c6b4d156070c9c1ade",
+  "6b270fbbb4d156070c9c154f",
+  "6b2666edb4d156070c9ad435",
+  "6b2666edb4d156070c9ad431",
+  "6b2666edb4d156070c9ad42e",
+  "6b2666ecb4d156070c9ad42b",
+  "6b2666ebb4d156070c9ad423",
+  "6b2666ecb4d156070c9ad426",
+  "6b2666ebb4d156070c9ad422",
+  "6b2666eab4d156070c9ad415",
+  "6b2666eab4d156070c9ad412",
+  "6b2666e9b4d156070c9ad40f",
+  "6b2666e9b4d156070c9ad40b",
+  "6b2666e9b4d156070c9ad40a",
+  "6b2a5b8cb4d156070ca0c8e2",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2b03c2b4d156070ca1c411",
+  "6b2b03c2b4d156070ca1c40f",
+  "6b2b03c1b4d156070ca1c40d",
+  "6b2b03c1b4d156070ca1c40a",
+  "6b2b03c1b4d156070ca1c407",
+  "6b2b03bfb4d156070ca1c3fd",
+  "6b2b03bfb4d156070ca1c3fc",
+  "6b2b03bfb4d156070ca1c3fb",
+  "6b2b03beb4d156070ca1c3f6",
+  "6b2b03beb4d156070ca1c3f5",
+  "6b2b03bdb4d156070ca1c3f3",
+  "6b2b03bdb4d156070ca1c3ee",
+  "6b2b03bcb4d156070ca1c3ec",
+  "6b2b03bbb4d156070ca1c3df",
+  "6b2b03bbb4d156070ca1c3de",
+  "6b2b03bbb4d156070ca1c3db",
+  "6b2b03bab4d156070ca1c3d2",
+  "6b2b03b9b4d156070ca1c3c6",
+  "6b2b03b9b4d156070ca1c3c5"
+ ]
+}
