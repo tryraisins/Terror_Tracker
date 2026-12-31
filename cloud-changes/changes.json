@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:10:44.654Z",
+ "generatedAt": "2026-12-31T12:14:18.978Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -41,7 +41,8 @@
     }
    ],
    "distinctFrom": [
-    "6b0e0458ca28639d639252c3"
+    "6b0e0458ca28639d639252c3",
+    "6b364604b722035f5a757165"
    ]
   }
  ],
@@ -60,24 +61,31 @@
    "quotes": [
     {
      "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
+     "quote": "No group immediately claimed responsibility for the attack."
+    }
+   ]
+  },
+  {
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Further report of the 3-5 December Barkin Ladi attacks",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
+     "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - The Korea Times",
+     "publisher": "The Korea Times",
+     "publishedAt": "2026-12-06T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
+     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in Plateau state"
     }
    ]
   }
  ],
  "reviews": [
-  {
-   "row": "6b1ea8e75093b46ec8e61913",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Same Yagba West school abduction with one teacher killed.",
-   "quotes": [
-    {
-     "url": "https://canberratimes.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
-     "quote": "Gunmen have abducted at least 25 students and killed a teacher"
-    }
-   ]
-  },
   {
    "row": "6b1dd6d15093b46ec8e4f614",
    "case": "same_event",
@@ -86,7 +94,7 @@
    "quotes": [
     {
      "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
-     "quote": "Gunmen abducted at least 25 students and ‌killed a teacher in an attack"
+     "quote": "Gunmen abducted at least 25 students and killed a teacher in attacks on two schools in Nigeria's central Kogi state, police said on Wednesday."
     }
    ]
   },
@@ -98,55 +106,7 @@
    "quotes": [
     {
      "url": "https://yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html",
-     "quote": "Gunmen abducted at least 25 students and killed a teacher in attacks on two schools"
-    }
-   ]
-  },
-  {
-   "row": "6b1e7eab5093b46ec8e5dea6",
-   "case": "same_event",
-   "record": "6b1fd021851c7ec19f00f42f",
-   "note": "Same stabbing of News Central bureau chief Amadin Uyi in Abuja on 11 December.",
-   "quotes": [
-    {
-     "url": "https://thesun.ng/news-central-condemns-attack-on-bureau-chief-amadin-uyi",
-     "quote": "during an assault along the Murtala Mohammed Expressway in Abuja"
-    }
-   ]
-  },
-  {
-   "row": "6b1d2d4a5093b46ec8e41002",
-   "case": "same_event",
-   "record": "6b325550afaeae56e3b36011",
-   "note": "Same killing of two herders near Dorowan Dan Mallam on 11 December.",
-   "quotes": [
-    {
-     "url": "https://blueprint.ng/miyetti-allah-laments-alleged-killing-of-members-loss-of-cattle",
-     "quote": "saying they were attacked around midnight of Friday, near the Police Staff College area"
-    }
-   ]
-  },
-  {
-   "row": "6b1ea8ec5093b46ec8e6191e",
-   "case": "same_event",
-   "record": "6b2a79269844876906edf28a",
-   "note": "Debiro raid and the Dikwa road bomb in this article are both already recorded.",
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612040252.html",
-     "quote": "the insurgents raided four rural communities: Debiro, Dakwaima, Tarfa and Dalwa"
-    }
-   ]
-  },
-  {
-   "row": "6b1e7eab5093b46ec8e5de9e",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Survivor account of the 4 December Gindin Akwati killings, part of the recorded Barkin Ladi attacks.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/mother-4-children-set-ablaze-in-their-home-plateau-attack-survivor-recounts",
-     "quote": "A survivor of the December 4 terrorist attack on Exland community"
+     "quote": "A federal lawmaker from the region, Leke Abejide, said earlier that some teachers were injured."
     }
    ]
   },
@@ -161,261 +121,7 @@
      "quote": "At least 72 people died in coordinated raids on civilians in north-central Nigeria"
     }
    ]
-  },
-  {
-   "row": "6b1d2d445093b46ec8e40fe1",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
-   "quotes": [
-    {
-     "url": "https://gbcghanaonline.com/africa/central-nigeria/2026",
-     "quote": "At least 72 people died in coordinated raids on civilians in north-central Nigeria"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d65093b46ec8e4f62a",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
-   "quotes": [
-    {
-     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
-     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in Plateau state"
-    }
-   ]
-  },
-  {
-   "row": "6b1d2d465093b46ec8e40fe7",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
-   "quotes": [
-    {
-     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
-     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in Plateau state"
-    }
-   ]
-  },
-  {
-   "row": "6b1e7ea75093b46ec8e5de81",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
-   "quotes": [
-    {
-     "url": "https://persecution.org/2026/12/07/98-christians-buried-after-attacks-in-nigeria",
-     "quote": "At least 98 Christians killed in coordinated attacks on communities in Barkin Ladi Local Government Area"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6ce5093b46ec8e4f606",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
-   "quotes": [
-    {
-     "url": "https://persecution.org/2026/12/07/98-christians-buried-after-attacks-in-nigeria",
-     "quote": "At least 98 Christians killed in coordinated attacks on communities in Barkin Ladi Local Government Area"
-    }
-   ]
-  },
-  {
-   "row": "6b1e7ea75093b46ec8e5de7e",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
-   "quotes": [
-    {
-     "url": "https://aa.com.tr/en/africa/death-toll-from-attacks-in-nigeria-s-plateau-state-rises-to-98/4149979",
-     "quote": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau state has risen to 98"
-    }
-   ]
-  },
-  {
-   "row": "6b1d2d455093b46ec8e40fe5",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Early toll for the recorded 3-5 December Barkin Ladi attacks.",
-   "quotes": [
-    {
-     "url": "https://tribuneonlineng.com/plateau-under-siege-many-flee-as-gunmen-kill-62-burn-over-1000-houses/amp",
-     "quote": "Thousands of residents have been displaced, and several are still unaccounted for."
-    }
-   ]
-  },
-  {
-   "row": "6b1ea8ed5093b46ec8e61924",
-   "case": "not_incident",
-   "note": "Council chairmen's political statement backing the governor; no violent incident.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/cross-river-council-chairmen-rally-behind-otu-attack-opposition",
-     "quote": "The 18 local government chairmen in Cross River State have closed ranks behind Governor Bassey Otu"
-    }
-   ]
-  },
-  {
-   "row": "6b1ea5155093b46ec8e6137f",
-   "case": "not_incident",
-   "note": "Police eight-month arrest and rescue statistics, not a single incident.",
-   "quotes": [
-    {
-     "url": "https://tori.ng/news/328463/fct-police-arrest-over-2600-suspects-and-rescue-35.html",
-     "quote": "The FCT Police Command has arrested 2,683 suspects for various crimes over eight months"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d55093b46ec8e4f625",
-   "case": "not_incident",
-   "note": "Child nutrition programme; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/unicef-katsina-strengthen-partnership-against-child-malnutrition",
-     "quote": "are strengthening their partnership to prevent and treat child malnutrition"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d55093b46ec8e4f620",
-   "case": "not_incident",
-   "note": "Donation of a military medical centre; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/army-receives-donated-medical-centre-in-osun",
-     "quote": "has received a medical centre donated to the Nigerian Army Engineering Construction Command"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d45093b46ec8e4f61f",
-   "case": "not_incident",
-   "note": "Flood relief distribution; no violent incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/nema-distributes-relief-materials-to-anambra-flood-victims",
-     "quote": "has distributed livelihood equipment, food items and household supplies to victims of flooding"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d45093b46ec8e4f61e",
-   "case": "not_incident",
-   "note": "Gas industry safety workshop; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/anambra-urges-stricter-safety-compliance-across-lpg-industry",
-     "quote": "has called for stricter enforcement of safety standards and regulatory requirements"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d25093b46ec8e4f61b",
-   "case": "not_incident",
-   "note": "Manufacturers' economic policy appeal; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/manufacturers-seek-policies-to-cut-production-costs-boost-industries",
-     "quote": "has called on the Nigerian Government to urgently implement policies that reduce production costs"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6d25093b46ec8e4f617",
-   "case": "not_incident",
-   "note": "Social programme briefing; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/ng-cares-nasarawa-targets-sustainable-impact-as-beneficiaries-hit-800000",
-     "quote": "says more than 800,000 people have benefited from the Nigeria Community Actions"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6cc5093b46ec8e4f5fb",
-   "case": "not_incident",
-   "note": "Courtesy visit remarks by army and police commanders; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/army-commander-calls-for-stronger-security-agency-cooperation",
-     "quote": "has called for stronger synergy and operational cooperation among security agencies"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6cb5093b46ec8e4f5f2",
-   "case": "not_incident",
-   "note": "Grant disbursement to women's groups; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/gombe-state-begins-%E2%82%A6671-1-million-disbursement-to-womens-groups",
-     "quote": "The Gombe State Government has commenced the disbursement"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6c85093b46ec8e4f5eb",
-   "case": "not_incident",
-   "note": "Football report; no incident.",
-   "quotes": [
-    {
-     "url": "https://sports247.ng/from-falconets-glory-to-bayelsa-queens-debut-ramotalahi-announces-her-arrival-in-style",
-     "quote": "has made an encouraging start to life at Bayelsa Queens"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6c75093b46ec8e4f5e4",
-   "case": "not_incident",
-   "note": "Tag archive page listing 2021 stories; no current incident.",
-   "quotes": [
-    {
-     "url": "https://thewillnews.com/tag/gunmen/page/37",
-     "quote": "BEVERLY HILLS, May 13, (THEWILL) - Gunmen on Wednesday night, attacked the Bende Divisional Headquarters"
-    }
-   ]
-  },
-  {
-   "row": "6b1dd6c65093b46ec8e4f5e2",
-   "case": "not_incident",
-   "note": "Government response on press freedom; no incident.",
-   "quotes": [
-    {
-     "url": "https://von.gov.ng/akwa-ibom-state-rejects-ipi-allegations",
-     "quote": "Akwa Ibom State has rejected allegations by the International Press Institute"
-    }
-   ]
   }
  ],
- "leave": [
-  "6b1ea8f05093b46ec8e6192d",
-  "6b1ea8e55093b46ec8e61911",
-  "6b1ea8e45093b46ec8e6190e",
-  "6b1ea8e45093b46ec8e6190c",
-  "6b1ea8df5093b46ec8e618fb",
-  "6b1e7eab5093b46ec8e5de9f",
-  "6b1e7eaa5093b46ec8e5de93",
-  "6b1e7ea85093b46ec8e5de85",
-  "6b1e7ea15093b46ec8e5de65",
-  "6b1e7ea15093b46ec8e5de64",
-  "6b1e7e9f5093b46ec8e5de5f",
-  "6b1e7e9e5093b46ec8e5de56",
-  "6b1dd6d95093b46ec8e4f642",
-  "6b1dd6d95093b46ec8e4f640",
-  "6b1dd6d75093b46ec8e4f62e",
-  "6b1dd6d25093b46ec8e4f618",
-  "6b1dd6d05093b46ec8e4f60d",
-  "6b1dd6cf5093b46ec8e4f60c",
-  "6b1dd6cf5093b46ec8e4f60b",
-  "6b1dd6cf5093b46ec8e4f607",
-  "6b1dd6ce5093b46ec8e4f601",
-  "6b1dd6cb5093b46ec8e4f5f1",
-  "6b1dd6ca5093b46ec8e4f5ed",
-  "6b1dd6c85093b46ec8e4f5e6",
-  "6b1d2d4b5093b46ec8e4100c",
-  "6b1d2d445093b46ec8e40fe2"
- ]
+ "leave": []
 }
