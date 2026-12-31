@@ -1,0 +1,139 @@
+{
+  "mode": "apply",
+  "scan": "queue",
+  "finishedAt": "2026-12-31T12:10:18.119Z",
+  "activeBefore": 1306,
+  "activeAfter": 1308,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b188f7acdf8d03dcc4a170b",
+      "6b1c840ad6b3b61e1502b61c",
+      "6b0ffdd5c0fc12dca3bf50bd",
+      "6b1dd6b3243cf34199e5f1a4",
+      "6b3253708bdf3a20a304e5ec",
+      "6b1696f4071c85699b7e185e",
+      "6b04c9af6c6bfbc7eef407f3"
+    ],
+    "added": [
+      {
+        "id": "6b364604b722035f5a757165",
+        "title": "Forest guard killed in attack on Jol, Riyom, Plateau"
+      },
+      {
+        "id": "6b364608b722035f5a75716a",
+        "title": "Suspected Lakurawa fighters kill eight and burn five villages in Shanga, Kebbi"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b1ea5105093b46ec8e61377",
+        "case": "promoted",
+        "record": "6b364604b722035f5a757165"
+      },
+      {
+        "row": "6b1e7b545093b46ec8e5d96c",
+        "case": "promoted",
+        "record": "6b364608b722035f5a75716a"
+      },
+      {
+        "row": "6b1ea8ed5093b46ec8e61923",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7eab5093b46ec8e5dea4",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7eab5093b46ec8e5dea3",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7eab5093b46ec8e5dea0",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7eaa5093b46ec8e5de98",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7e9f5093b46ec8e5de5e",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1e7e9c5093b46ec8e5de50",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1dd6d85093b46ec8e4f637",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1dd6c75093b46ec8e4f5e3",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1dd6c65093b46ec8e4f5dc",
+        "case": "same_event",
+        "record": "6b1dd6b0243cf34199e5f1a2"
+      },
+      {
+        "row": "6b1ea8ea5093b46ec8e61919",
+        "case": "same_event",
+        "record": "6b15ecf8b40e6ebd65e02364"
+      },
+      {
+        "row": "6b1e7ea25093b46ec8e5de68",
+        "case": "same_event",
+        "record": "6b15ecf8b40e6ebd65e02364"
+      },
+      {
+        "row": "6b1dd6ca5093b46ec8e4f5ee",
+        "case": "same_event",
+        "record": "6b15ecf8b40e6ebd65e02364"
+      },
+      {
+        "row": "6b1ea8e95093b46ec8e61916",
+        "case": "same_event",
+        "record": "6b188f7dcdf8d03dcc4a1714"
+      }
+    ],
+    "left": []
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wpri.com"
+    },
+    {
+      "op": "add",
+      "title": "Gunmen kill five in Kafi Abu and Rakwok attacks, Barkin Ladi",
+      "row": "6b1ea5105093b46ec8e61377",
+      "existingId": "6b0e0458ca28639d639252c3",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    }
+  ],
+  "swept": {
+    "scanned": 786,
+    "capturedSources": 16,
+    "staleReferences": 0,
+    "exhausted": 0,
+    "permanentRejections": 0,
+    "lateReportsRequeued": 0,
+    "lateReportsDismissed": 0
+  },
+  "pairsQueued": 0
+}
