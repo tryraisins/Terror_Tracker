@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:07:18.960Z",
+ "generatedAt": "2026-12-31T12:10:44.654Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -39,122 +39,13 @@
      "url": "https://alltimepost.com/2026/12/six-killed-two-abducted-in-fresh-plateau-attacks",
      "quote": "the Plateau State Police Command confirmed five deaths in its account of the incidents, comprising three persons killed in Kafi Abu"
     }
-   ]
-  },
-  {
-   "row": "6b1ea5105093b46ec8e61377",
-   "candidate": {
-    "title": "Forest guard killed in attack on Jol, Riyom, Plateau",
-    "description": "A 22-year-old newly trained Federal Forest Guard was killed in an attack on Jol in Riyom District.",
-    "date": "2026-11-30",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The attacks occurred on Monday, in Jol, Riyom District.",
-    "location": {
-     "state": "Plateau",
-     "lga": "Riyom",
-     "town": "Jol",
-     "precision": "exact"
-    },
-    "group": "Unknown Gunmen",
-    "casualties": {
-     "killed": 1,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://alltimepost.com/2026/12/six-killed-two-abducted-in-fresh-plateau-attacks",
-      "title": "Six Killed, Two Abducted In Fresh Plateau Attacks - Alltimepost.com",
-      "publisher": "Alltimepost",
-      "publishedAt": "2026-12-02T12:00:00Z"
-     }
-    ],
-    "status": "developing"
-   },
-   "quotes": [
-    {
-     "url": "https://alltimepost.com/2026/12/six-killed-two-abducted-in-fresh-plateau-attacks",
-     "quote": "Among those killed was a 22-year-old newly trained Federal Forest Guard who was attacked in Jol"
-    }
-   ]
-  },
-  {
-   "row": "6b1e7b545093b46ec8e5d96c",
-   "candidate": {
-    "title": "Suspected Lakurawa fighters kill eight and burn five villages in Shanga, Kebbi",
-    "description": "Suspected Lakurawa terrorists attacked communities in Shanga Local Government Area, killing at least eight people, injuring several others and burning five villages.",
-    "date": "2026-12-02",
-    "datePrecision": "exact_day",
-    "dateEvidence": "The latest attack reportedly occurred between 10am and 11am on Wednesday, December 2.",
-    "location": {
-     "state": "Kebbi",
-     "lga": "Shanga",
-     "town": "Unknown",
-     "precision": "approximate_lga",
-     "notes": "Only the LGA is named."
-    },
-    "group": "Lakurawa",
-    "casualties": {
-     "killed": 8,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "casualtyMeta": {
-     "killed": {
-      "precision": "range",
-      "min": 8,
-      "max": null
-     }
-    },
-    "sources": [
-     {
-      "url": "https://nationalwire.com.ng/gbenga-hashim-condemns-fresh-attack-in-shanga-lg-as-terrorists-burn-5-more-villages-kill-8-in-kebbi",
-      "title": "Gbenga Hashim Condemns Fresh Attack in Shanga LG as Terrorists Burn 5 More Villages, Kill 8 in Kebbi - National Wire",
-      "publisher": "National Wire",
-      "publishedAt": "2026-12-03T12:00:00Z"
-     },
-     {
-      "url": "https://leadership.ng/olawepo-hashim-condemns-fresh-terrorist-attack-in-shanga-mourns-borgu-borno-killings",
-      "title": "Olawepo-Hashim Condemns Fresh Terrorist Attack In Shanga, Mourns Borgu, Borno Killings",
-      "publisher": "Leadership"
-     }
-    ],
-    "status": "developing"
-   },
-   "quotes": [
-    {
-     "url": "https://nationalwire.com.ng/gbenga-hashim-condemns-fresh-attack-in-shanga-lg-as-terrorists-burn-5-more-villages-kill-8-in-kebbi",
-     "quote": "renewed attacks in Shanga Local Government Area of Kebbi State, where suspected Lakurawa terrorists reportedly killed at least eight people"
-    },
-    {
-     "url": "https://leadership.ng/olawepo-hashim-condemns-fresh-terrorist-attack-in-shanga-mourns-borgu-borno-killings",
-     "quote": "renewed attacks in Shanga Local Government Area of Kebbi State, where suspected Lakurawa terrorists reportedly killed at least eight people"
-    }
+   ],
+   "distinctFrom": [
+    "6b0e0458ca28639d639252c3"
    ]
   }
  ],
  "update": [
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "http://english.news.cn/20261209/46e1a4d6fb8f4d04a6088854883249a9/c.html",
-     "title": "Teacher killed, students abducted in school attack in central Nigeria",
-     "publisher": "Xinhua",
-     "publishedAt": "2026-12-09T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "http://english.news.cn/20261209/46e1a4d6fb8f4d04a6088854883249a9/c.html",
-     "quote": "A teacher was killed and an unspecified number of students were abducted after gunmen attacked a school"
-    }
-   ]
-  },
   {
    "id": "6b188f7acdf8d03dcc4a170b",
    "reason": "Further report of the Kogi school attack",
@@ -169,291 +60,362 @@
    "quotes": [
     {
      "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
-    }
-   ]
-  },
-  {
-   "id": "6b1c840ad6b3b61e1502b61c",
-   "reason": "Further report of the Garin Alkali attack",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://ewn.co.za/suspected-jihadists-kill-five-nigerian-customs-police-officers-militias",
-     "title": "Suspected jihadists kill five Nigerian customs, police officers: militias",
-     "publisher": "EWN",
-     "publishedAt": "2026-12-11T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://ewn.co.za/suspected-jihadists-kill-five-nigerian-customs-police-officers-militias",
-     "quote": "stormed Garin Alkali village outside the town of Gashua late Thursday"
-    }
-   ]
-  },
-  {
-   "id": "6b0ffdd5c0fc12dca3bf50bd",
-   "reason": "Further report of the Kainji area attacks",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://neptuneprime.com.ng/over-40-killed-hundreds-missing-as-terrorists-attack-three-villages-in-niger",
-     "title": "Over 40 killed, hundreds missing as terrorists attack three villages in Niger - Neptune Prime",
-     "publisher": "Neptune Prime"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://neptuneprime.com.ng/over-40-killed-hundreds-missing-as-terrorists-attack-three-villages-in-niger",
-     "quote": "coordinated attacks by suspected terrorists on three villages in Borgu Local Government Area of Niger State"
-    }
-   ]
-  },
-  {
-   "id": "6b1dd6b3243cf34199e5f1a4",
-   "reason": "Further report of the Kungurki night raid",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://knowefritin.ng/2026/12/12/gunmen-kill-at-least-10-abduct-several-in-night-attack-on-zamfara-community-as-amnesty-demands-probe",
-     "title": "Gunmen Kill at Least 10, Abduct Several in Night Attack on Zamfara Community as Amnesty Demands Probe",
-     "publisher": "Knowefritin",
-     "publishedAt": "2026-12-12T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://knowefritin.ng/2026/12/12/gunmen-kill-at-least-10-abduct-several-in-night-attack-on-zamfara-community-as-amnesty-demands-probe",
-     "quote": "gunmen attacked Kungurki Ward in Kaura Namoda Local Government Area of Zamfara State"
-    }
-   ]
-  },
-  {
-   "id": "6b3253708bdf3a20a304e5ec",
-   "reason": "Further report of the Aponmu farm killing",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://impactngr.com/daughter-demands-justice-as-assailants-hack-father-to-death-inside-his-farm-in-ondo-community",
-     "title": "Daughter demands justice as assailants hack father to death inside his farm in Ondo community",
-     "publisher": "Impact NGR"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://impactngr.com/daughter-demands-justice-as-assailants-hack-father-to-death-inside-his-farm-in-ondo-community",
-     "quote": "was said to have been hacked to death on his farm at Aponmu along the Akure-Ondo highway"
-    }
-   ]
-  },
-  {
-   "id": "6b1696f4071c85699b7e185e",
-   "reason": "Army account of the 3-4 December Barkin Ladi attacks",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thisdaylive.com/2026/12/13/plateau-attacks-army-rejects-complicity-claim-says-two-soldiers-killed",
-     "title": "Plateau Attacks: Army Rejects Complicity Claim, Says Two Soldiers Killed",
-     "publisher": "ThisDay",
-     "publishedAt": "2026-12-13T12:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thisdaylive.com/2026/12/13/plateau-attacks-army-rejects-complicity-claim-says-two-soldiers-killed",
-     "quote": "the attacks of December 3 and 4, 2026, in Gashish and Ropp districts of Barkin Ladi"
-    }
-   ]
-  },
-  {
-   "id": "6b04c9af6c6bfbc7eef407f3",
-   "reason": "Later report on the Uduere killings",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://businessday.ng/uncategorized/article/omo-agege-delta-govt-trade-words-over-uduere-killing",
-     "title": "Omo-Agege, Delta Govt trade words over Uduere killing - Businessday NG",
-     "publisher": "BusinessDay"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://businessday.ng/uncategorized/article/omo-agege-delta-govt-trade-words-over-uduere-killing",
-     "quote": "have traded accusations over the November 23 killings at Uduere community"
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   }
  ],
  "reviews": [
   {
-   "row": "6b1ea8ed5093b46ec8e61923",
+   "row": "6b1ea8e75093b46ec8e61913",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same Yagba West school abduction with one teacher killed.",
    "quotes": [
     {
-     "url": "https://thewillnews.com/gunmen-attack-atikus-convoy-in-rivers-adc",
-     "quote": "leaving two party supporters dead in a separate incident ahead of the campaign rally"
+     "url": "https://canberratimes.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
+     "quote": "Gunmen have abducted at least 25 students and killed a teacher"
     }
    ]
   },
   {
-   "row": "6b1e7eab5093b46ec8e5dea4",
+   "row": "6b1dd6d15093b46ec8e4f614",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same Yagba West school abduction with one teacher killed.",
    "quotes": [
     {
-     "url": "https://thesun.ng/2027-apc-demands-action-over-alleged-attack-on-atiku",
-     "quote": "Atiku, the presidential candidate of the African Democratic Congress (ADC), was reportedly targeted on Saturday"
+     "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
+     "quote": "Gunmen abducted at least 25 students and ‌killed a teacher in an attack"
     }
    ]
   },
   {
-   "row": "6b1e7eab5093b46ec8e5dea3",
+   "row": "6b1dd6cd5093b46ec8e4f5fd",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same Yagba West school abduction with one teacher killed.",
    "quotes": [
     {
-     "url": "https://solacebase.com/apc-condemns-attack-on-atiku-calls-for-arrest-of-perpetrators",
-     "quote": "On Saturday, ADC alleged that armed men opened fire on the vehicle conveying the former vice-president"
+     "url": "https://yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html",
+     "quote": "Gunmen abducted at least 25 students and killed a teacher in attacks on two schools"
     }
    ]
   },
   {
-   "row": "6b1e7eab5093b46ec8e5dea0",
+   "row": "6b1e7eab5093b46ec8e5dea6",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b1fd021851c7ec19f00f42f",
+   "note": "Same stabbing of News Central bureau chief Amadin Uyi in Abuja on 11 December.",
    "quotes": [
     {
-     "url": "https://blueprint.ng/breaking-atiku-survives-alleged-assassination-attempt-in-rivers-adc-claims-says-two-supporters-killed",
-     "quote": "claiming that two of its supporters were killed in separate incidents ahead of the rally"
+     "url": "https://thesun.ng/news-central-condemns-attack-on-bureau-chief-amadin-uyi",
+     "quote": "during an assault along the Murtala Mohammed Expressway in Abuja"
     }
    ]
   },
   {
-   "row": "6b1e7eaa5093b46ec8e5de98",
+   "row": "6b1d2d4a5093b46ec8e41002",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b325550afaeae56e3b36011",
+   "note": "Same killing of two herders near Dorowan Dan Mallam on 11 December.",
    "quotes": [
     {
-     "url": "https://blueprint.ng/rivers-apc-condemns-attack-on-atiku-demands-arrest-of-perpetrators",
-     "quote": "The reaction followed allegations by the ADC Presidential Campaign Council that armed men opened fire on the vehicle conveying Atiku"
+     "url": "https://blueprint.ng/miyetti-allah-laments-alleged-killing-of-members-loss-of-cattle",
+     "quote": "saying they were attacked around midnight of Friday, near the Police Staff College area"
     }
    ]
   },
   {
-   "row": "6b1e7e9f5093b46ec8e5de5e",
+   "row": "6b1ea8ec5093b46ec8e6191e",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b2a79269844876906edf28a",
+   "note": "Debiro raid and the Dikwa road bomb in this article are both already recorded.",
    "quotes": [
     {
-     "url": "https://leadership.ng/atiku-survives-assassination-attempt-in-rivers-two-adc-supporters-killed-adc-campaign",
-     "quote": "two ADC supporters were killed earlier while travelling to the venue of Atiku’s campaign rally"
+     "url": "https://allafrica.com/stories/202612040252.html",
+     "quote": "the insurgents raided four rural communities: Debiro, Dakwaima, Tarfa and Dalwa"
     }
    ]
   },
   {
-   "row": "6b1e7e9c5093b46ec8e5de50",
+   "row": "6b1e7eab5093b46ec8e5de9e",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Survivor account of the 4 December Gindin Akwati killings, part of the recorded Barkin Ladi attacks.",
    "quotes": [
     {
-     "url": "https://gwg.ng/2026/12/12/adc-candidates-raise-alarm-over-plot-to-kill-atiku",
-     "quote": "also condemned the killing of two party supporters who were reportedly travelling to the venue of the presidential campaign rally"
+     "url": "https://leadership.ng/mother-4-children-set-ablaze-in-their-home-plateau-attack-survivor-recounts",
+     "quote": "A survivor of the December 4 terrorist attack on Exland community"
     }
    ]
   },
   {
-   "row": "6b1dd6d85093b46ec8e4f637",
+   "row": "6b1e7ea75093b46ec8e5de82",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
    "quotes": [
     {
-     "url": "https://blueprint.ng/breaking-atiku-survives-alleged-assassination-attempt-in-rivers-adc-claims-says-two-supporters-killed",
-     "quote": "claiming that two of its supporters were killed in separate incidents ahead of the rally"
+     "url": "https://gbcghanaonline.com/africa/central-nigeria/2026/2",
+     "quote": "At least 72 people died in coordinated raids on civilians in north-central Nigeria"
     }
    ]
   },
   {
-   "row": "6b1dd6c75093b46ec8e4f5e3",
+   "row": "6b1d2d445093b46ec8e40fe1",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
    "quotes": [
     {
-     "url": "https://thewillnews.com/gunmen-attack-atikus-convoy-in-rivers-adc",
-     "quote": "leaving two party supporters dead in a separate incident ahead of the campaign rally"
+     "url": "https://gbcghanaonline.com/africa/central-nigeria/2026",
+     "quote": "At least 72 people died in coordinated raids on civilians in north-central Nigeria"
     }
    ]
   },
   {
-   "row": "6b1dd6c65093b46ec8e4f5dc",
+   "row": "6b1dd6d65093b46ec8e4f62a",
    "case": "same_event",
-   "record": "6b1dd6b0243cf34199e5f1a2",
-   "note": "Reports the 12 December gunfire on Atiku's convoy and two ADC supporters killed in Rivers, already recorded.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
    "quotes": [
     {
-     "url": "https://newtelegraphng.com/rivers-rally-adc-alleges-assassination-attempt-on-atiku-says-two-supporters-killed",
-     "quote": "The campaign council further added that two of its supporters were killed in a separate incident"
+     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
+     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in Plateau state"
     }
    ]
   },
   {
-   "row": "6b1ea8ea5093b46ec8e61919",
+   "row": "6b1d2d465093b46ec8e40fe7",
    "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same Gashala communities attack in Hong: seven or eight killed and residents abducted.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Amnesty and BYM tolls for the 3-5 December Barkin Ladi attacks already recorded.",
    "quotes": [
     {
-     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
-     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom"
+     "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
+     "quote": "Gunmen killed at least 72 people in simultaneous attacks on civilians in Plateau state"
     }
    ]
   },
   {
-   "row": "6b1e7ea25093b46ec8e5de68",
+   "row": "6b1e7ea75093b46ec8e5de81",
    "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same Gashala communities attack in Hong: seven or eight killed and residents abducted.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
    "quotes": [
     {
-     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
-     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom"
+     "url": "https://persecution.org/2026/12/07/98-christians-buried-after-attacks-in-nigeria",
+     "quote": "At least 98 Christians killed in coordinated attacks on communities in Barkin Ladi Local Government Area"
     }
    ]
   },
   {
-   "row": "6b1dd6ca5093b46ec8e4f5ee",
+   "row": "6b1dd6ce5093b46ec8e4f606",
    "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same Gashala communities attack in Hong: seven or eight killed and residents abducted.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
    "quotes": [
     {
-     "url": "https://f.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
-     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom"
+     "url": "https://persecution.org/2026/12/07/98-christians-buried-after-attacks-in-nigeria",
+     "quote": "At least 98 Christians killed in coordinated attacks on communities in Barkin Ladi Local Government Area"
     }
    ]
   },
   {
-   "row": "6b1ea8e95093b46ec8e61916",
+   "row": "6b1e7ea75093b46ec8e5de7e",
    "case": "same_event",
-   "record": "6b188f7dcdf8d03dcc4a1714",
-   "note": "Same Gidan Bango attack in Wurno: two killed and villagers abducted.",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Mass burial of victims of the recorded 3-4 December Barkin Ladi attacks.",
    "quotes": [
     {
-     "url": "https://dailytrust.com/bandits-kill-two-abduct-villagers-in-sokoto",
-     "quote": "He said the assailants killed two persons at Gidan Bango and abducted 22 others"
+     "url": "https://aa.com.tr/en/africa/death-toll-from-attacks-in-nigeria-s-plateau-state-rises-to-98/4149979",
+     "quote": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau state has risen to 98"
+    }
+   ]
+  },
+  {
+   "row": "6b1d2d455093b46ec8e40fe5",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Early toll for the recorded 3-5 December Barkin Ladi attacks.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/plateau-under-siege-many-flee-as-gunmen-kill-62-burn-over-1000-houses/amp",
+     "quote": "Thousands of residents have been displaced, and several are still unaccounted for."
+    }
+   ]
+  },
+  {
+   "row": "6b1ea8ed5093b46ec8e61924",
+   "case": "not_incident",
+   "note": "Council chairmen's political statement backing the governor; no violent incident.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/cross-river-council-chairmen-rally-behind-otu-attack-opposition",
+     "quote": "The 18 local government chairmen in Cross River State have closed ranks behind Governor Bassey Otu"
+    }
+   ]
+  },
+  {
+   "row": "6b1ea5155093b46ec8e6137f",
+   "case": "not_incident",
+   "note": "Police eight-month arrest and rescue statistics, not a single incident.",
+   "quotes": [
+    {
+     "url": "https://tori.ng/news/328463/fct-police-arrest-over-2600-suspects-and-rescue-35.html",
+     "quote": "The FCT Police Command has arrested 2,683 suspects for various crimes over eight months"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d55093b46ec8e4f625",
+   "case": "not_incident",
+   "note": "Child nutrition programme; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/unicef-katsina-strengthen-partnership-against-child-malnutrition",
+     "quote": "are strengthening their partnership to prevent and treat child malnutrition"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d55093b46ec8e4f620",
+   "case": "not_incident",
+   "note": "Donation of a military medical centre; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/army-receives-donated-medical-centre-in-osun",
+     "quote": "has received a medical centre donated to the Nigerian Army Engineering Construction Command"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d45093b46ec8e4f61f",
+   "case": "not_incident",
+   "note": "Flood relief distribution; no violent incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/nema-distributes-relief-materials-to-anambra-flood-victims",
+     "quote": "has distributed livelihood equipment, food items and household supplies to victims of flooding"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d45093b46ec8e4f61e",
+   "case": "not_incident",
+   "note": "Gas industry safety workshop; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/anambra-urges-stricter-safety-compliance-across-lpg-industry",
+     "quote": "has called for stricter enforcement of safety standards and regulatory requirements"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d25093b46ec8e4f61b",
+   "case": "not_incident",
+   "note": "Manufacturers' economic policy appeal; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/manufacturers-seek-policies-to-cut-production-costs-boost-industries",
+     "quote": "has called on the Nigerian Government to urgently implement policies that reduce production costs"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6d25093b46ec8e4f617",
+   "case": "not_incident",
+   "note": "Social programme briefing; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/ng-cares-nasarawa-targets-sustainable-impact-as-beneficiaries-hit-800000",
+     "quote": "says more than 800,000 people have benefited from the Nigeria Community Actions"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6cc5093b46ec8e4f5fb",
+   "case": "not_incident",
+   "note": "Courtesy visit remarks by army and police commanders; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/army-commander-calls-for-stronger-security-agency-cooperation",
+     "quote": "has called for stronger synergy and operational cooperation among security agencies"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6cb5093b46ec8e4f5f2",
+   "case": "not_incident",
+   "note": "Grant disbursement to women's groups; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/gombe-state-begins-%E2%82%A6671-1-million-disbursement-to-womens-groups",
+     "quote": "The Gombe State Government has commenced the disbursement"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6c85093b46ec8e4f5eb",
+   "case": "not_incident",
+   "note": "Football report; no incident.",
+   "quotes": [
+    {
+     "url": "https://sports247.ng/from-falconets-glory-to-bayelsa-queens-debut-ramotalahi-announces-her-arrival-in-style",
+     "quote": "has made an encouraging start to life at Bayelsa Queens"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6c75093b46ec8e4f5e4",
+   "case": "not_incident",
+   "note": "Tag archive page listing 2021 stories; no current incident.",
+   "quotes": [
+    {
+     "url": "https://thewillnews.com/tag/gunmen/page/37",
+     "quote": "BEVERLY HILLS, May 13, (THEWILL) - Gunmen on Wednesday night, attacked the Bende Divisional Headquarters"
+    }
+   ]
+  },
+  {
+   "row": "6b1dd6c65093b46ec8e4f5e2",
+   "case": "not_incident",
+   "note": "Government response on press freedom; no incident.",
+   "quotes": [
+    {
+     "url": "https://von.gov.ng/akwa-ibom-state-rejects-ipi-allegations",
+     "quote": "Akwa Ibom State has rejected allegations by the International Press Institute"
     }
    ]
   }
  ],
- "leave": []
+ "leave": [
+  "6b1ea8f05093b46ec8e6192d",
+  "6b1ea8e55093b46ec8e61911",
+  "6b1ea8e45093b46ec8e6190e",
+  "6b1ea8e45093b46ec8e6190c",
+  "6b1ea8df5093b46ec8e618fb",
+  "6b1e7eab5093b46ec8e5de9f",
+  "6b1e7eaa5093b46ec8e5de93",
+  "6b1e7ea85093b46ec8e5de85",
+  "6b1e7ea15093b46ec8e5de65",
+  "6b1e7ea15093b46ec8e5de64",
+  "6b1e7e9f5093b46ec8e5de5f",
+  "6b1e7e9e5093b46ec8e5de56",
+  "6b1dd6d95093b46ec8e4f642",
+  "6b1dd6d95093b46ec8e4f640",
+  "6b1dd6d75093b46ec8e4f62e",
+  "6b1dd6d25093b46ec8e4f618",
+  "6b1dd6d05093b46ec8e4f60d",
+  "6b1dd6cf5093b46ec8e4f60c",
+  "6b1dd6cf5093b46ec8e4f60b",
+  "6b1dd6cf5093b46ec8e4f607",
+  "6b1dd6ce5093b46ec8e4f601",
+  "6b1dd6cb5093b46ec8e4f5f1",
+  "6b1dd6ca5093b46ec8e4f5ed",
+  "6b1dd6c85093b46ec8e4f5e6",
+  "6b1d2d4b5093b46ec8e4100c",
+  "6b1d2d445093b46ec8e40fe2"
+ ]
 }
