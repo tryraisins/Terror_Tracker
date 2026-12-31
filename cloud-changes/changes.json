@@ -1,0 +1,310 @@
+{
+ "generatedAt": "2026-12-31T21:15:59Z",
+ "mode": "daily",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "One killed as suspected thugs attack residents during PDP rally in Dadin-Kowa, Gombe",
+    "description": "Police say suspected thugs accompanying a PDP campaign team attacked two residents with machetes in Dadin-Kowa. One of them, 25, died in hospital and the other was injured; four suspects were arrested.",
+    "date": "2026-12-29",
+    "datePrecision": "exact_day",
+    "dateEvidence": "In a statement issued on Thursday by the Police Public Relations Officer, DSP Buhari Abdullahi, the command said the incident occurred on December 29, 2026, when suspected thugs accompanying the PDP campaign team allegedly attacked two residents with machetes.",
+    "location": {
+     "state": "Gombe",
+     "lga": "Yamaltu/Deba",
+     "town": "Dadin-Kowa",
+     "precision": "exact"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://guardian.ng/news/nigeria/metro/gombe-police-arrest-four-over-deadly-attack-during-pdp-rally/",
+      "title": "Gombe police arrest four over deadly attack during PDP rally",
+      "publisher": "Guardian"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/gombe-police-arrest-four-over-deadly-attack-during-pdp-rally/",
+     "quote": "In a statement issued on Thursday by the Police Public Relations Officer, DSP Buhari Abdullahi, the command said the incident occurred on December 29, 2026, when suspected thugs accompanying the PDP campaign team allegedly attacked two residents with machetes."
+    },
+    {
+     "url": "https://guardian.ng/news/nigeria/metro/gombe-police-arrest-four-over-deadly-attack-during-pdp-rally/",
+     "quote": "Sani sustained deep cuts to his head, neck and left hand, while another victim, 22-year-old Abba Bala, suffered a neck injury."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen ambush vehicle and abduct trader on Okene Road near Kogi-Edo boundary",
+    "description": "A family source said gunmen fired on a vehicle travelling from Abuja at about 1am and dragged a woman trader into the forest, demanding a ransom. The driver and another passenger escaped.",
+    "date": "2026-12-30",
+    "datePrecision": "exact_day",
+    "dateEvidence": "John was reportedly returning from Abuja, where she had gone to purchase goods for her business, when the incident occurred at about 1am on Wednesday, December 30, 2026.",
+    "location": {
+     "state": "Kogi",
+     "lga": "Unknown",
+     "town": "Unknown",
+     "precision": "approximate_state"
+    },
+    "group": "Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 1,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://advocatengr.com/2026/12/31/gunmen-open-fire-on-vehicle-abduct-trader-returning-from-abuja-on-kogi-edo-road/",
+      "title": "Gunmen Open Fire on Vehicle, Abduct Trader Returning from Abuja on Kogi-Edo Road",
+      "publisher": "Advocate"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://advocatengr.com/2026/12/31/gunmen-open-fire-on-vehicle-abduct-trader-returning-from-abuja-on-kogi-edo-road/",
+     "quote": "John was reportedly returning from Abuja, where she had gone to purchase goods for her business, when the incident occurred at about 1am on Wednesday, December 30, 2026."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Gunmen raid businessman's home and seize wife and son in Old Muri, Taraba",
+    "description": "Suspected kidnappers entered Old Muri at midnight and seized a businessman's wife and son. The businessman stabbed one attacker dead, and residents and police later rescued the two captives.",
+    "date": "2026-12-29",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Daily Trust gathered that the incident occurred at Old Muri town in Karim Lamido Local Government Area of the state on Tuesday.",
+    "location": {
+     "state": "Taraba",
+     "lga": "Karim Lamido",
+     "town": "Old Muri",
+     "precision": "exact"
+    },
+    "group": "Gunmen",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 2,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytrust.com/man-kills-kidnapper-to-prevent-wife-sons-abduction-in-taraba/",
+      "title": "Man Kills Kidnapper To Prevent Wife, Son's Abduction In Taraba",
+      "publisher": "Daily Trust"
+     },
+     {
+      "url": "https://leadership.ng/police-rescue-14-kidnap-victims-arrest-suspects-in-nationwide-operations/",
+      "title": "Police Rescue 14 Kidnap Victims, Arrest Suspects In Nationwide Operations",
+      "publisher": "Leadership"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/man-kills-kidnapper-to-prevent-wife-sons-abduction-in-taraba/",
+     "quote": "It was gathered that a group of gunmen suspected to be kidnappers entered Old Muri town at midnight on Tuesday and went straight to the house of a businessman with the intention of kidnapping him and his family."
+    },
+    {
+     "url": "https://leadership.ng/police-rescue-14-kidnap-victims-arrest-suspects-in-nationwide-operations/",
+     "quote": "In Taraba State, police night patrol operatives responded to an attack on a resident of Old Muri by suspected gunmen."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "APC secretariat and billboards damaged during ADC presidential rally in Kaduna",
+    "description": "The APC says party property, including parts of its state secretariat, was destroyed during ADC campaign activity, including 131 billboards. Police reported arrests over destroyed campaign materials; the ADC denies responsibility.",
+    "date": "2026-12-28",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident, which reportedly occurred on Monday, December 28, 2026, has heightened political tension, with the APC calling on security agencies to investigate the matter and ensure that those responsible are brought to justice.",
+    "location": {
+     "state": "Kaduna",
+     "lga": "Unknown",
+     "town": "Kaduna",
+     "precision": "approximate_lga"
+    },
+    "group": "Suspected political thugs",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.channelstv.com/2026/12/30/kaduna-apc-condemns-destruction-of-campaign-materials-police-arrest-55-suspected-billboard-vandals/",
+      "title": "Kaduna APC Condemns Destruction Of Campaign Materials, Police Arrest 55 Suspected Billboard Vandals",
+      "publisher": "Channels TV"
+     },
+     {
+      "url": "https://dailytrust.com/adc-apc-trade-words-over-alleged-destruction-of-131-billboards-in-kaduna/",
+      "title": "ADC, APC Trade Words Over Alleged Destruction Of 131 Billboards In Kaduna",
+      "publisher": "Daily Trust"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/30/kaduna-apc-condemns-destruction-of-campaign-materials-police-arrest-55-suspected-billboard-vandals/",
+     "quote": "The incident, which reportedly occurred on Monday, December 28, 2026, has heightened political tension, with the APC calling on security agencies to investigate the matter and ensure that those responsible are brought to justice."
+    },
+    {
+     "url": "https://dailytrust.com/adc-apc-trade-words-over-alleged-destruction-of-131-billboards-in-kaduna/",
+     "quote": "While the APC accused suspected ADC supporters of vandalising its campaign billboards and public infrastructure during and after Monday’s rally, the ADC governorship candidate’s Chief Press Secretary, Abdulwaheed Olayinka Adubi, distanced the party from the allegations, challenging the ruling party to provide evidence and identify those responsible."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Troops repel attack on Lilo community, Gusau, Zamfara",
+    "description": "The army said troops responded to a terrorist attack on Lilo community and repelled it, killing one attacker while the others fled. No civilian casualties were reported.",
+    "date": "2026-12-26",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The Army disclosed that on December 26, 2026, troops of Sector 2, acting on credible intelligence about the presence of terrorist elements in Tsamiya village, Tangaza Local Government Area of Sokoto State, conducted a raid on the area.",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Gusau",
+     "town": "Lilo",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://allafrica.com/stories/202612290129.html",
+      "title": "Nigeria: Troops Foil Attacks in Zamfara, Sokoto, Rescue Six Kidnapped Victims in Niger",
+      "publisher": "allAfrica"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612290129.html",
+     "quote": "In a separate operation on the same day, troops of Sector 2 responded to a terrorist attack on Lilo community in Gusau Local Government Area of Zamfara State."
+    }
+   ]
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2c5523d74e1ca3dd7fde34",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same firewood-collector ambush near Kuncin Kalgo, Tsafe, on 21 December as the stored record.",
+   "quotes": [
+    {
+     "url": "https://africa.dailynewsegypt.com/zamfara-attack-niger-kidnapping",
+     "quote": "A Zamfara attack on villagers returning with firewood killed at least 24 people near Kunchin-Kalgo in Nigeria’s north-west on Monday 21 December 2026, residents and a rescuer said."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2666ebb4d156070c9ad423",
+  "6b2666ecb4d156070c9ad426",
+  "6b2666ebb4d156070c9ad422",
+  "6b2666eab4d156070c9ad415",
+  "6b2666eab4d156070c9ad412",
+  "6b2666e9b4d156070c9ad40f",
+  "6b2666e9b4d156070c9ad40b",
+  "6b2666e9b4d156070c9ad40a",
+  "6b2a5b8cb4d156070ca0c8e2",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2a5b8ab4d156070ca0c8dd",
+  "6b2a5b8ab4d156070ca0c8da",
+  "6b2a5b89b4d156070ca0c8d7",
+  "6b2a5b8bb4d156070ca0c8e0",
+  "6b29b336b4d156070c9fe54f",
+  "6b29afffb4d156070c9fdef0",
+  "6b290960b4d156070c9ee866",
+  "6b2866deb4d156070c9e06fb",
+  "6b286157b4d156070c9dfcfd",
+  "6b2c5a51d74e1ca3dd7fe6fe",
+  "6b2c5532d74e1ca3dd7fde62",
+  "6b2c5531d74e1ca3dd7fde5d",
+  "6b2c552fd74e1ca3dd7fde4f",
+  "6b2c552ad74e1ca3dd7fde49",
+  "6b2c5523d74e1ca3dd7fde33",
+  "6b2c5523d74e1ca3dd7fde32",
+  "6b2c5522d74e1ca3dd7fde30",
+  "6b2c551ed74e1ca3dd7fde28",
+  "6b2c551ed74e1ca3dd7fde27",
+  "6b2c551bd74e1ca3dd7fde1c",
+  "6b2c551bd74e1ca3dd7fde1f",
+  "6b2c5518d74e1ca3dd7fde12",
+  "6b2c532ed74e1ca3dd7fda73",
+  "6b2c530ed74e1ca3dd7fda4f",
+  "6b2bb438f3ba20149647a194",
+  "6b2bb27df3ba201496479e1a",
+  "6b2bb271f3ba201496479e09",
+  "6b2bb24af3ba201496479dd2"
+ ]
+}
