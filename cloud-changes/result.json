@@ -1,0 +1,58 @@
+{
+  "mode": "apply",
+  "scan": "confirm",
+  "finishedAt": "2026-12-31T16:16:15.048Z",
+  "activeBefore": 1309,
+  "activeAfter": 1309,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b3334b9bb6701eecf91974c",
+      "6b36474c4be28d35178c33f6",
+      "6b364604b722035f5a757165",
+      "6afeda72e8dbcf7286a178ca",
+      "6afeda6ce8dbcf7286a178c3",
+      "6afb8e336ac9996f3cc2b547",
+      "6afb8e366ac9996f3cc2b55a",
+      "6afeda86e8dbcf7286a17911",
+      "6aff82b141fda400e11e8ed4",
+      "6b0572d71fd52b12f0718d9c",
+      "6afd893a01aedf06ea559182",
+      "6afeef7f1fa0684b0b1f8e1d",
+      "6afd893b01aedf06ea559184",
+      "6afa3da36fec1dde84982cb1"
+    ],
+    "added": [],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b364752b4cab9e4f95f5e4e",
+        "case": "distinct_events"
+      }
+    ],
+    "left": [
+      "6b2f4164d74e1ca3dd83e5d9",
+      "6b2f4164d74e1ca3dd83e5d8",
+      "6b2f4163d74e1ca3dd83e5d7",
+      "6b2f4163d74e1ca3dd83e5d2",
+      "6b2f4166d74e1ca3dd83e5f1",
+      "6b2f4166d74e1ca3dd83e5ef",
+      "6b2f4164d74e1ca3dd83e5e1",
+      "6b2f4164d74e1ca3dd83e5df",
+      "6b2f4164d74e1ca3dd83e5db",
+      "6b2f4164d74e1ca3dd83e5da",
+      "6b1b32f55093b46ec8e06ab5"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b017d56b5a3f5c89c717130",
+      "reason": "no quote states 1 killed"
+    }
+  ],
+  "checked": 40,
+  "pairsQueued": 0
+}
