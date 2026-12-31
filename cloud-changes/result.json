@@ -1,0 +1,121 @@
+{
+  "mode": "apply",
+  "scan": "daily",
+  "finishedAt": "2026-12-31T04:16:37.964Z",
+  "activeBefore": 1304,
+  "activeAfter": 1305,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [],
+    "added": [
+      {
+        "id": "6b35d6fa6d6e01c30bfaaa3a",
+        "title": "Suspected insurgents burn houses in Mussa Burda, Askira-Uba, Borno"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2c5c7dd74e1ca3dd7feafc",
+        "case": "same_event",
+        "record": "6b2a626b16fd53cc9f235874"
+      },
+      {
+        "row": "6b2c5a64d74e1ca3dd7fe713",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      }
+    ],
+    "left": [
+      "6b291008b4d156070c9ef067",
+      "6b27e280b4d156070c9d4c2c",
+      "6b27e280b4d156070c9d4c28",
+      "6b27bd8cb4d156070c9d1a57",
+      "6b29affcb4d156070c9fdeed",
+      "6b27bd84b4d156070c9d1a4c",
+      "6b27b837b4d156070c9d110f",
+      "6b2714c6b4d156070c9c1ade",
+      "6b270fbbb4d156070c9c154f",
+      "6b2666edb4d156070c9ad435",
+      "6b2666edb4d156070c9ad431",
+      "6b2666edb4d156070c9ad42e",
+      "6b2666ecb4d156070c9ad42b",
+      "6b2bacecf3ba20149647976e",
+      "6b2b03b0b4d156070ca1c383",
+      "6b2b03b0b4d156070ca1c380",
+      "6b2b03b0b4d156070ca1c37c",
+      "6b2b03afb4d156070ca1c378",
+      "6b2b03afb4d156070ca1c374",
+      "6b2b03adb4d156070ca1c368",
+      "6b2b03adb4d156070ca1c367",
+      "6b2b03acb4d156070ca1c361",
+      "6b2b03acb4d156070ca1c35d",
+      "6b2b03abb4d156070ca1c356",
+      "6b2b03abb4d156070ca1c355",
+      "6b2b03abb4d156070ca1c353",
+      "6b2b015db4d156070ca1bf84",
+      "6b2c5a52d74e1ca3dd7fe6ff"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "add",
+      "title": "Gunmen shoot man dead in Evbukhu, Ikpoba-Okha, Edo",
+      "existingId": "6b1fd020851c7ec19f00f3ce",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "close",
+      "row": "6b27e281b4d156070c9d4c32",
+      "reason": "the lead (Kogi School, Yagba West) and the record (Ogga, Yagba West) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b2666ebb4d156070c9ad421",
+      "reason": "the lead (Nigeria’s Plateau State, Unknown) and the record (Horop, Bokkos) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b29b335b4d156070c9fe54a",
+      "reason": "the lead (Kogi Community, Lokoja) and the record (Tsanawa, Lokoja) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b2b03b1b4d156070ca1c386",
+      "reason": "candidate is in fct, record in Zamfara; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b2b03b0b4d156070ca1c382",
+      "reason": "candidate is in fct, record in Zamfara; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b2b03aeb4d156070ca1c36b",
+      "reason": "the lead (Least, Unknown) and the record (Kuncin Kalgo, Tsafe) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b290e55b4d156070c9eee57",
+      "reason": "candidate date is 4.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b290e58b4d156070c9eee61",
+      "reason": "candidate date is 4.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b2866d3b4d156070c9e06ef",
+      "reason": "candidate is in sokoto, record in Plateau; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b2866e9b4d156070c9e070c",
+      "reason": "candidate date is 4.0 days from the record"
+    }
+  ],
+  "pairsQueued": 0
+}
