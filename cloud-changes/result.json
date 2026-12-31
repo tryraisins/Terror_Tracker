@@ -1,116 +1,148 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2026-12-31T12:10:18.119Z",
-  "activeBefore": 1306,
+  "finishedAt": "2026-12-31T12:13:37.580Z",
+  "activeBefore": 1308,
   "activeAfter": 1308,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b188f7acdf8d03dcc4a170b",
-      "6b1c840ad6b3b61e1502b61c",
-      "6b0ffdd5c0fc12dca3bf50bd",
-      "6b1dd6b3243cf34199e5f1a4",
-      "6b3253708bdf3a20a304e5ec",
-      "6b1696f4071c85699b7e185e",
-      "6b04c9af6c6bfbc7eef407f3"
-    ],
-    "added": [
-      {
-        "id": "6b364604b722035f5a757165",
-        "title": "Forest guard killed in attack on Jol, Riyom, Plateau"
-      },
-      {
-        "id": "6b364608b722035f5a75716a",
-        "title": "Suspected Lakurawa fighters kill eight and burn five villages in Shanga, Kebbi"
-      }
-    ],
+    "updated": [],
+    "added": [],
     "matched": [],
     "closed": [
       {
-        "row": "6b1ea5105093b46ec8e61377",
-        "case": "promoted",
-        "record": "6b364604b722035f5a757165"
-      },
-      {
-        "row": "6b1e7b545093b46ec8e5d96c",
-        "case": "promoted",
-        "record": "6b364608b722035f5a75716a"
-      },
-      {
-        "row": "6b1ea8ed5093b46ec8e61923",
+        "row": "6b1ea8e75093b46ec8e61913",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b188f7acdf8d03dcc4a170b"
       },
       {
-        "row": "6b1e7eab5093b46ec8e5dea4",
+        "row": "6b1e7eab5093b46ec8e5dea6",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1fd021851c7ec19f00f42f"
       },
       {
-        "row": "6b1e7eab5093b46ec8e5dea3",
+        "row": "6b1d2d4a5093b46ec8e41002",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b325550afaeae56e3b36011"
       },
       {
-        "row": "6b1e7eab5093b46ec8e5dea0",
+        "row": "6b1ea8ec5093b46ec8e6191e",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b2a79269844876906edf28a"
       },
       {
-        "row": "6b1e7eaa5093b46ec8e5de98",
+        "row": "6b1e7eab5093b46ec8e5de9e",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1e7e9f5093b46ec8e5de5e",
+        "row": "6b1d2d445093b46ec8e40fe1",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1e7e9c5093b46ec8e5de50",
+        "row": "6b1e7ea75093b46ec8e5de81",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1dd6d85093b46ec8e4f637",
+        "row": "6b1dd6ce5093b46ec8e4f606",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1dd6c75093b46ec8e4f5e3",
+        "row": "6b1e7ea75093b46ec8e5de7e",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1dd6c65093b46ec8e4f5dc",
+        "row": "6b1d2d455093b46ec8e40fe5",
         "case": "same_event",
-        "record": "6b1dd6b0243cf34199e5f1a2"
+        "record": "6b1696f4071c85699b7e185e"
       },
       {
-        "row": "6b1ea8ea5093b46ec8e61919",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
+        "row": "6b1ea8ed5093b46ec8e61924",
+        "case": "not_incident"
       },
       {
-        "row": "6b1e7ea25093b46ec8e5de68",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
+        "row": "6b1ea5155093b46ec8e6137f",
+        "case": "not_incident"
       },
       {
-        "row": "6b1dd6ca5093b46ec8e4f5ee",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
+        "row": "6b1dd6d55093b46ec8e4f625",
+        "case": "not_incident"
       },
       {
-        "row": "6b1ea8e95093b46ec8e61916",
-        "case": "same_event",
-        "record": "6b188f7dcdf8d03dcc4a1714"
+        "row": "6b1dd6d55093b46ec8e4f620",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6d45093b46ec8e4f61f",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6d45093b46ec8e4f61e",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6d25093b46ec8e4f61b",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6d25093b46ec8e4f617",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6cc5093b46ec8e4f5fb",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6cb5093b46ec8e4f5f2",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6c85093b46ec8e4f5eb",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6c75093b46ec8e4f5e4",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1dd6c65093b46ec8e4f5e2",
+        "case": "not_incident"
       }
     ],
-    "left": []
+    "left": [
+      "6b1ea8f05093b46ec8e6192d",
+      "6b1ea8e55093b46ec8e61911",
+      "6b1ea8e45093b46ec8e6190e",
+      "6b1ea8e45093b46ec8e6190c",
+      "6b1ea8df5093b46ec8e618fb",
+      "6b1e7eab5093b46ec8e5de9f",
+      "6b1e7eaa5093b46ec8e5de93",
+      "6b1e7ea85093b46ec8e5de85",
+      "6b1e7ea15093b46ec8e5de65",
+      "6b1e7ea15093b46ec8e5de64",
+      "6b1e7e9f5093b46ec8e5de5f",
+      "6b1e7e9e5093b46ec8e5de56",
+      "6b1dd6d95093b46ec8e4f642",
+      "6b1dd6d95093b46ec8e4f640",
+      "6b1dd6d75093b46ec8e4f62e",
+      "6b1dd6d25093b46ec8e4f618",
+      "6b1dd6d05093b46ec8e4f60d",
+      "6b1dd6cf5093b46ec8e4f60c",
+      "6b1dd6cf5093b46ec8e4f60b",
+      "6b1dd6cf5093b46ec8e4f607",
+      "6b1dd6ce5093b46ec8e4f601",
+      "6b1dd6cb5093b46ec8e4f5f1",
+      "6b1dd6ca5093b46ec8e4f5ed",
+      "6b1dd6c85093b46ec8e4f5e6",
+      "6b1d2d4b5093b46ec8e4100c",
+      "6b1d2d445093b46ec8e40fe2"
+    ]
   },
   "skipped": [
     {
@@ -122,13 +154,38 @@
       "op": "add",
       "title": "Gunmen kill five in Kafi Abu and Rakwok attacks, Barkin Ladi",
       "row": "6b1ea5105093b46ec8e61377",
-      "existingId": "6b0e0458ca28639d639252c3",
+      "existingId": "6b364604b722035f5a757165",
       "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "close",
+      "row": "6b1dd6d15093b46ec8e4f614",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of newsaf.cgtn.com"
+    },
+    {
+      "op": "close",
+      "row": "6b1dd6cd5093b46ec8e4f5fd",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of yahoo.com"
+    },
+    {
+      "op": "close",
+      "row": "6b1e7ea75093b46ec8e5de82",
+      "reason": "no quote could be verified in the row's own article: could not open gbcghanaonline.com (publisher: The operation was aborted due to timeout; reader: The operation was aborted due to timeout)"
+    },
+    {
+      "op": "close",
+      "row": "6b1dd6d65093b46ec8e4f62a",
+      "reason": "candidate is in fct, record in Plateau; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b1d2d465093b46ec8e40fe7",
+      "reason": "candidate is in fct, record in Plateau; a different state is not a duplicate"
     }
   ],
   "swept": {
-    "scanned": 786,
-    "capturedSources": 16,
+    "scanned": 747,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
