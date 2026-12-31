@@ -1,0 +1,372 @@
+{
+ "generatedAt": "2026-12-31T16:14:04Z",
+ "mode": "confirm",
+ "statesSearched": [],
+ "add": [],
+ "update": [
+  {
+   "id": "6b3334b9bb6701eecf91974c",
+   "reason": "Second outlet reports the Mai Iyali attack",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://thesun.ng/three-killed-seven-abducted-in-fresh-katsina-sokoto-attacks/",
+     "title": "Three killed, seven abducted in fresh Katsina, Sokoto attacks",
+     "publisher": "The Sun",
+     "publishedAt": "2026-12-29T06:04:12Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://thesun.ng/three-killed-seven-abducted-in-fresh-katsina-sokoto-attacks/",
+     "quote": "In a separate attack on Mai Iyali community in Goronyo Local Government Area of Sokoto State, two people were killed and seven residents abducted."
+    }
+   ]
+  },
+  {
+   "id": "6b36474c4be28d35178c33f6",
+   "reason": "Plateau police statement confirms the five deaths",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://allafrica.com/stories/202612020395.html",
+     "title": "Newly Recruited Forest Guard Among Victims As Gunmen Kill Six, Abduct Two in Plateau",
+     "publisher": "allAfrica",
+     "publishedAt": "2026-12-02T15:25:52Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://alltimepost.com/2026/12/six-killed-two-abducted-in-fresh-plateau-attacks",
+     "quote": "However, the Plateau State Police Command confirmed five deaths in its account of the incidents, comprising three persons killed in Kafi Abu and two others ambushed along Rakok Road."
+    },
+    {
+     "url": "https://allafrica.com/stories/202612020395.html",
+     "quote": "alleging that the assailants struck Jol community in Riyom and Kafi Abu and Rakwok communities in Barkin Ladi on Monday, 30 November."
+    }
+   ]
+  },
+  {
+   "id": "6b364604b722035f5a757165",
+   "reason": "Two further reports of the Jol killing",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://allafrica.com/stories/202612020395.html",
+     "title": "Newly Recruited Forest Guard Among Victims As Gunmen Kill Six, Abduct Two in Plateau",
+     "publisher": "allAfrica",
+     "publishedAt": "2026-12-02T15:25:52Z"
+    },
+    {
+     "url": "https://allafrica.com/stories/202612020168.html",
+     "title": "Gunmen Kill Forest Guard, 5 Others in Plateau",
+     "publisher": "allAfrica",
+     "publishedAt": "2026-12-02T12:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612020395.html",
+     "quote": "Among those killed was a newly recruited member of the National Forest Guards, identified as Godwin Pam, 22, who was reportedly killed barely two days after graduating from an eight-week training programme."
+    },
+    {
+     "url": "https://allafrica.com/stories/202612020168.html",
+     "quote": "The attacks occurred in Jol community in Riyom District of Riyom Local Government Area (LGA), and Kafi Abu in Gashish District and Rakwok in Ropp District of Barkin Ladi LGA."
+    }
+   ]
+  },
+  {
+   "id": "6afeda72e8dbcf7286a178ca",
+   "reason": "Kogi police statement confirms the rescue",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://allafrica.com/stories/202611200235.html",
+     "title": "Police Rescue 15 Kidnapped Victims in Kogi Forest",
+     "publisher": "allAfrica",
+     "publishedAt": "2026-11-20T07:19:54Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://ait.live/kogi-joint-security-team-rescues-15-kidnap-victims-from-kabba-forest",
+     "quote": "A statement by the Police Public Relations Officer, Kogi State Command, ASP Saliu Oyiza Afusat, says the joint security operation led to the rescue of fifteen kidnap victims."
+    },
+    {
+     "url": "https://allafrica.com/stories/202611200235.html",
+     "quote": "The Kogi State Police Command has rescued 15 kidnapped victims from a kidnappers' den in Magaru Forest, Kakun-Kabba"
+    }
+   ]
+  },
+  {
+   "id": "6afeda6ce8dbcf7286a178c3",
+   "reason": "NSCDC statement confirms the clash",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202611180674.html",
+     "quote": "The Jigawa State Command of the Nigeria Security and Civil Defence Corps (NSCDC) confirmed the incident in a statement issued on Wednesday by its Public Relations Officer, ASC Badruddeen Tijjani Mahmud."
+    }
+   ]
+  },
+  {
+   "id": "6afb8e336ac9996f3cc2b547",
+   "reason": "NSCDC statement confirms the attack",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/gunmen-kill-man-injure-parents-in-jigawa-midnight-attack",
+     "quote": "The Public Relations Officer of the Nigeria Security and Civil Defence Corps, Jigawa State Command, ASC Badaruddeen Tijjani, confirmed the attack in a statement issued to journalists in Dutse on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "6afb8e366ac9996f3cc2b55a",
+   "reason": "Edo police spokesperson confirms the attack",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/edo-police-hunt-gunmen-over-killing-abduction",
+     "quote": "Confirming the incident, the Edo State Police Command spokesperson, ASP Eno Ikoedem, said the police had commenced efforts to rescue the victim and track down the fleeing gunmen."
+    }
+   ]
+  },
+  {
+   "id": "6afeda86e8dbcf7286a17911",
+   "reason": "Police statement confirms the hijack and killing",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://dateline.ng/ogun-police-launch-manhunt-as-hijackers-kill-petrol-truck-driver-steal-tanker",
+     "quote": "According to police reports, the Premium Motor Spirit (PMS) tanker had departed from the Dangote Refinery and was en route to Kishi in Oyo State when it was ambushed around the Oke-Ako axis of Ijebu-Ode."
+    }
+   ]
+  },
+  {
+   "id": "6aff82b141fda400e11e8ed4",
+   "reason": "Police statement confirms the ambush and soldiers' deaths",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202611240345.html",
+     "quote": "The Taraba State Police Command confirmed the killing of the two soldiers in a statement issued on Monday by its Force Public Relations Officer, Ani Iniedu."
+    }
+   ]
+  },
+  {
+   "id": "6b0572d71fd52b12f0718d9c",
+   "reason": "Osun police confirm one person killed at Isokun",
+   "set": {
+    "status": "confirmed",
+    "casualties": {
+     "killed": 1
+    }
+   },
+   "addSources": [],
+   "quotes": [
+    {
+     "url": "https://voiceairmedia.com/2026/11/23/cult-clash-claims-two-lives-in-osun",
+     "quote": "When contacted, the Osun State Police Command Public Relations Officer, Abiodun Ojelabi, said one person each was killed in the Isokun and Omi-Eran incidents."
+    }
+   ]
+  },
+  {
+   "id": "6b017d56b5a3f5c89c717130",
+   "reason": "Set the one death the reports describe",
+   "set": {
+    "casualties": {
+     "killed": 1
+    }
+   },
+   "addSources": [
+    {
+     "url": "https://www.legit.ng/nigeria/1742526-gunmen-kill-plateau-state-university-security-guard-fresh-attack/",
+     "title": "Gunmen Ambush, Kill University Security Guard Returning Home With Wife",
+     "publisher": "Legit.ng",
+     "publishedAt": "2026-11-20T19:52:12Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://www.legit.ng/nigeria/1742526-gunmen-kill-plateau-state-university-security-guard-fresh-attack/",
+     "quote": "Gunmen have killed a security guard attached to Plateau State University, Bokkos, in an attack on Thursday night, November 19, 2026"
+    },
+    {
+     "url": "https://www.legit.ng/nigeria/1742526-gunmen-kill-plateau-state-university-security-guard-fresh-attack/",
+     "quote": "when armed men ambushed and shot him dead near his residence in Darwat community, Ropp District."
+    }
+   ]
+  },
+  {
+   "id": "6afd893a01aedf06ea559182",
+   "reason": "Second report of the Agui Rido abductions",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "title": "Kaduna: Again, bandits abduct nine, injure residents",
+     "publisher": "Blueprint",
+     "publishedAt": "2026-11-18T07:38:37Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "quote": "said four persons, comprising three children and an adult aged about 25, were abducted from their residence in Agui Rido."
+    }
+   ]
+  },
+  {
+   "id": "6afeef7f1fa0684b0b1f8e1d",
+   "reason": "Second report of the Kaso Kurmi attack",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "title": "Kaduna: Again, bandits abduct nine, injure residents",
+     "publisher": "Blueprint",
+     "publishedAt": "2026-11-18T07:38:37Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "quote": "A resident of Kaso Kurmi, Ishaya Gana, also confirmed the abduction, saying four persons, including two women carrying children aged about four and six years, were taken away."
+    }
+   ]
+  },
+  {
+   "id": "6afd893b01aedf06ea559184",
+   "reason": "Second report naming the Anguwan Suleja attack",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "title": "Kaduna: Again, bandits abduct nine, injure residents",
+     "publisher": "Blueprint",
+     "publishedAt": "2026-11-18T07:38:37Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/kaduna-again-bandits-abduct-nine-injure-residents/",
+     "quote": "affected Agui Rido, Anguwan Suleja in Kaso Kakau Ward and Kaso Kurmi"
+    }
+   ]
+  },
+  {
+   "id": "6afa3da36fec1dde84982cb1",
+   "reason": "Kano police statement confirms the Bichi clash and five injured",
+   "set": {
+    "status": "confirmed"
+   },
+   "addSources": [
+    {
+     "url": "https://streamlinefeed.co.ke/news/kano-police-confirm-bichi-clash-as-government-calls-attack-fictitious",
+     "title": "Kano police confirm Bichi clash as government calls attack fictitious",
+     "publisher": "Streamlinefeed",
+     "publishedAt": "2026-11-17T07:27:43Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://streamlinefeed.co.ke/news/kano-police-confirm-bichi-clash-as-government-calls-attack-fictitious",
+     "quote": "Police said campaign banners and billboards belonging to the parties were destroyed alongside the vehicles, and that five injured people were taken to hospital."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b364752b4cab9e4f95f5e4e",
+   "case": "distinct_events",
+   "note": "Kafi Abu/Rakwok shootings on Monday 30 November are earlier than the weekend village raids of 3-4 December.",
+   "quotes": [
+    {
+     "url": "https://alltimepost.com/2026/12/six-killed-two-abducted-in-fresh-plateau-attacks",
+     "quote": "The attacks occurred on Monday, in Jol, Riyom District, and Kafi Abu in Gashish District and Rakwok in Ropp District of Barkin Ladi."
+    },
+    {
+     "url": "https://tribuneonlineng.com/plateau-attacks-death-toll-rises-to-106-10000-displaced-three-missing-bym",
+     "quote": "the death toll in the weekend attack in Barakin-Ladi Local Government Area of Plateau State has risen to 106"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2f4164d74e1ca3dd83e5d9",
+  "6b2f4164d74e1ca3dd83e5d8",
+  "6b2f4163d74e1ca3dd83e5d7",
+  "6b2f4163d74e1ca3dd83e5d2",
+  "6b2f4166d74e1ca3dd83e5f1",
+  "6b2f4166d74e1ca3dd83e5ef",
+  "6b2f4164d74e1ca3dd83e5e1",
+  "6b2f4164d74e1ca3dd83e5df",
+  "6b2f4164d74e1ca3dd83e5db",
+  "6b2f4164d74e1ca3dd83e5da",
+  "6b1b32f55093b46ec8e06ab5"
+ ],
+ "checked": [
+  "6b35d6fa6d6e01c30bfaaa3a",
+  "6b3485efaeec193d30d8d254",
+  "6b3334b9bb6701eecf91974c",
+  "6b3334bbbb6701eecf919750",
+  "6b364608b722035f5a75716a",
+  "6b364604b722035f5a757165",
+  "6b36474c4be28d35178c33f6",
+  "6aff82b141fda400e11e8ed4",
+  "6b00d40c1af15ae41bd98622",
+  "6b0572d71fd52b12f0718d9c",
+  "6b017d56b5a3f5c89c717130",
+  "6afeda72e8dbcf7286a178ca",
+  "6b002b8173c4ca4b535fc7df",
+  "6aff82c741fda400e11e8edd",
+  "6afeda6ce8dbcf7286a178c3",
+  "6b002b7d73c4ca4b535fc7ce",
+  "6b00b11841417d16f2ecfbea",
+  "6aff82c741fda400e11e8edf",
+  "6b00d41a1af15ae41bd9863e",
+  "6afeda75e8dbcf7286a178cc",
+  "6afce09c8128a0b7567e81f9",
+  "6b00af256f07849f163755a3",
+  "6b00af246f07849f163755a2",
+  "6afc39194be0cbe377eb6319",
+  "6aff82b141fda400e11e8ed2",
+  "6afd893a01aedf06ea559182",
+  "6afeef7f1fa0684b0b1f8e1d",
+  "6afc39084be0cbe377eb62e3",
+  "6afd893b01aedf06ea559184",
+  "6afe31fba07461f56e34f4e7",
+  "6afb8e336ac9996f3cc2b547",
+  "6afb8e366ac9996f3cc2b55a",
+  "6afa3da36fec1dde84982cb1",
+  "6afc390a4be0cbe377eb62ed",
+  "6b0a0bdd44f68fd08e7a1348",
+  "6afeda86e8dbcf7286a17911",
+  "6afc390b4be0cbe377eb62ef",
+  "6afc38f44be0cbe377eb6299",
+  "6afef4637165d52d28ff1083",
+  "6afb8e466ac9996f3cc2b567"
+ ]
+}
