@@ -1,0 +1,88 @@
+{
+  "mode": "apply",
+  "scan": "daily",
+  "finishedAt": "2026-12-31T21:17:06.611Z",
+  "activeBefore": 1309,
+  "activeAfter": 1313,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [],
+    "added": [
+      {
+        "id": "6b36c64846b0a0bc03f70728",
+        "title": "One killed as suspected thugs attack residents during PDP rally in Dadin-Kowa, Gombe"
+      },
+      {
+        "id": "6b36c64a46b0a0bc03f7072c",
+        "title": "Gunmen ambush vehicle and abduct trader on Okene Road near Kogi-Edo boundary"
+      },
+      {
+        "id": "6b36c64c46b0a0bc03f70731",
+        "title": "Gunmen raid businessman's home and seize wife and son in Old Muri, Taraba"
+      },
+      {
+        "id": "6b36c64c46b0a0bc03f70736",
+        "title": "Troops repel attack on Lilo community, Gusau, Zamfara"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b2c5523d74e1ca3dd7fde34",
+        "case": "same_event",
+        "record": "6b2b9b71f18f6aeacb318f7e"
+      }
+    ],
+    "left": [
+      "6b2666ebb4d156070c9ad423",
+      "6b2666ecb4d156070c9ad426",
+      "6b2666ebb4d156070c9ad422",
+      "6b2666eab4d156070c9ad415",
+      "6b2666eab4d156070c9ad412",
+      "6b2666e9b4d156070c9ad40f",
+      "6b2666e9b4d156070c9ad40b",
+      "6b2666e9b4d156070c9ad40a",
+      "6b2a5b8cb4d156070ca0c8e2",
+      "6b2a5b8bb4d156070ca0c8df",
+      "6b2a5b8bb4d156070ca0c8de",
+      "6b2a5b8ab4d156070ca0c8dd",
+      "6b2a5b8ab4d156070ca0c8da",
+      "6b2a5b89b4d156070ca0c8d7",
+      "6b2a5b8bb4d156070ca0c8e0",
+      "6b29b336b4d156070c9fe54f",
+      "6b29afffb4d156070c9fdef0",
+      "6b290960b4d156070c9ee866",
+      "6b2866deb4d156070c9e06fb",
+      "6b286157b4d156070c9dfcfd",
+      "6b2c5a51d74e1ca3dd7fe6fe",
+      "6b2c5532d74e1ca3dd7fde62",
+      "6b2c5531d74e1ca3dd7fde5d",
+      "6b2c552fd74e1ca3dd7fde4f",
+      "6b2c552ad74e1ca3dd7fde49",
+      "6b2c5523d74e1ca3dd7fde33",
+      "6b2c5523d74e1ca3dd7fde32",
+      "6b2c5522d74e1ca3dd7fde30",
+      "6b2c551ed74e1ca3dd7fde28",
+      "6b2c551ed74e1ca3dd7fde27",
+      "6b2c551bd74e1ca3dd7fde1c",
+      "6b2c551bd74e1ca3dd7fde1f",
+      "6b2c5518d74e1ca3dd7fde12",
+      "6b2c532ed74e1ca3dd7fda73",
+      "6b2c530ed74e1ca3dd7fda4f",
+      "6b2bb438f3ba20149647a194",
+      "6b2bb27df3ba201496479e1a",
+      "6b2bb271f3ba201496479e09",
+      "6b2bb24af3ba201496479dd2"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "add",
+      "title": "APC secretariat and billboards damaged during ADC presidential rally in Kaduna",
+      "reason": "outside scope: no organized armed/security-incident context"
+    }
+  ],
+  "pairsQueued": 1
+}
