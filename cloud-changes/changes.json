@@ -1,0 +1,306 @@
+{
+ "generatedAt": "2026-12-31T04:14:50Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Gunmen shoot man dead in Evbukhu, Ikpoba-Okha, Edo",
+    "description": "Suspected cultists shot dead a man identified as Zamani along the Benin-Sapele Road in Evbukhu. A woman nearby was hit by a stray bullet. Police confirmed the killing but had not established a cult link.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident occurred on Sunday along the Benin-Sapele Road, where the victim was said to be relaxing at a spot when his assailants struck.",
+    "location": {
+     "state": "Edo",
+     "lga": "Ikpoba-Okha",
+     "town": "Evbukhu",
+     "precision": "exact"
+    },
+    "group": "Cultists",
+    "casualties": {
+     "killed": 1,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://pmnewsnigeria.com/2026/12/30/maphite-leadership-crisis-turns-bloody-as-gunmen-kill-man-in-benin/",
+      "title": "Maphite leadership crisis turns bloody as gunmen kill man in Benin",
+      "publisher": "P.M. News",
+      "publishedAt": "2026-12-30T09:00:00Z"
+     }
+    ],
+    "status": "confirmed",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://pmnewsnigeria.com/2026/12/30/maphite-leadership-crisis-turns-bloody-as-gunmen-kill-man-in-benin/",
+     "quote": "Gunmen suspected to be cultists have shot dead a man identified as Zamani in the Evbukhu area of Ikpoba-Okha Local Government Area of Edo State."
+    },
+    {
+     "url": "https://pmnewsnigeria.com/2026/12/30/maphite-leadership-crisis-turns-bloody-as-gunmen-kill-man-in-benin/",
+     "quote": "A woman who owns a shop close to the scene was also hit by a stray bullet."
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Suspected insurgents burn houses in Mussa Burda, Askira-Uba, Borno",
+    "description": "Suspected insurgents entered Mussa Burda at night and set three houses ablaze. Some residents fled. No loss of life was reported.",
+    "date": "2026-12-27",
+    "datePrecision": "exact_day",
+    "dateEvidence": "Suspected insurgents attacked the Mussa Burda community in Askira-Uba Local Government Area of Borno State on Sunday night, December 27, 2026.",
+    "location": {
+     "state": "Borno",
+     "lga": "Askira-Uba",
+     "town": "Mussa Burda",
+     "precision": "exact"
+    },
+    "group": "Boko Haram",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://dailytimesng.com/suspected-insurgents-attack-mussa-burda-in-borno-burn-three-houses/",
+      "title": "Suspected insurgents attack Mussa Burda in Borno, burn three houses",
+      "publisher": "Daily Times"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://dailytimesng.com/suspected-insurgents-attack-mussa-burda-in-borno-burn-three-houses/",
+     "quote": "Suspected insurgents attacked the Mussa Burda community in Askira-Uba Local Government Area of Borno State on Sunday night, December 27, 2026."
+    },
+    {
+     "url": "https://dailytimesng.com/suspected-insurgents-attack-mussa-burda-in-borno-burn-three-houses/",
+     "quote": "The attackers reportedly entered the community at about 9:00 p.m. and set three houses ablaze."
+    }
+   ]
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b27e281b4d156070c9d4c32",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same Ogga-Ogbom Grammar School attack of 8 December.",
+   "quotes": [
+    {
+     "url": "https://penagencynews.com/gunmen-kill-teacher-abduct-students-at-kogi-school-in-yagba-west",
+     "quote": "The attack happened at about 1pm on Tuesday, 8 December 2026, while classes were in session at the school in Agunbelewo, Ogga, according to Daily Trust and Arise News."
+    }
+   ]
+  },
+  {
+   "row": "6b2666ebb4d156070c9ad421",
+   "case": "same_event",
+   "record": "6b25bebcf56e3ef6075f5d0c",
+   "note": "Both ambushes of 18 December are recorded (Horop and Kaban roads).",
+   "quotes": [
+    {
+     "url": "https://afreeque.com/en/news/five-killed-in-two-ambushes-in-plateau-state",
+     "quote": "Five people were killed and two others injured in two ambushes targeting travellers in Mushere district, Bokkos, in Nigeria’s Plateau State, on Friday 18 December 2026, Vanguard reports."
+    }
+   ]
+  },
+  {
+   "row": "6b29b335b4d156070c9fe54a",
+   "case": "same_event",
+   "record": "6b28697ce46c764abfcda42c",
+   "note": "Same Tsanawa attack of 19 December, four killed.",
+   "quotes": [
+    {
+     "url": "https://allafrica.com/stories/202612210198.html",
+     "quote": "Bandits have reportedly killed four people in an attack on Tsanawa community in Kupa District, Lokoja Local Government Area of Kogi State"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b1b4d156070ca1c386",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo firewood ambush; the article is in Zamfara, not the FCT.",
+   "quotes": [
+    {
+     "url": "https://wral.com/news/ap/68cc3-gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b0b4d156070ca1c382",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo firewood ambush; the article is in Zamfara, not the FCT.",
+   "quotes": [
+    {
+     "url": "https://yahoo.com/news/world/articles/gunmen-kill-least-24-abduct-193218620.html",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03aeb4d156070ca1c36b",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Kunchin-Kalgo ambush is this record; the Dogo Danga abduction in the same report is also recorded.",
+   "quotes": [
+    {
+     "url": "https://usnews.com/news/world/articles/2026-12-22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
+     "quote": "Gunmen on motorcycles killed 24 ​villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route in Zamfara state's Tsafe district ​on Monday."
+    }
+   ]
+  },
+  {
+   "row": "6b2c5c7dd74e1ca3dd7feafc",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same Ilu-Abo abduction of a widow, her son and a relative on 21 December.",
+   "quotes": [
+    {
+     "url": "https://advocatengr.com/2026/12/23/tragedy-returns-to-ondo-family-as-gunmen-abduct-widow-16-year-old-son-relative-months-after-killing-husband",
+     "quote": "were kidnapped on Monday night, December 21, shortly after returning from their shop at Oba-Ile, a neighbouring community."
+    }
+   ]
+  },
+  {
+   "row": "6b2c5a64d74e1ca3dd7fe713",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same Ogga/Ogbom school attack.",
+   "quotes": [
+    {
+     "url": "https://ourhomelandghana.com/gunmen-abduct-at-least-25-students-kill-teacher-in-nigeria",
+     "quote": "Kogi police command said the students ​were kidnapped on Tuesday from Ogga community in ​Yagba West district and Ogbom in Yagba East ⁠district"
+    }
+   ]
+  },
+  {
+   "row": "6b290e55b4d156070c9eee57",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Police response to the recorded Barkin Ladi (Gashish) raids.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/plateau-attack-igp-deploys-four-police-units-to-affected-communities-pledges-arrests",
+     "quote": "The Inspector-General of Police, Olatunji Disu, has ordered the deployment of four additional police units to communities in Gashish District of Barkin Ladi Local Government Area of Plateau State following recent attacks"
+    }
+   ]
+  },
+  {
+   "row": "6b290e58b4d156070c9eee61",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Army reinforcement after the recorded Barkin Ladi raids.",
+   "quotes": [
+    {
+     "url": "https://tvcnews.tv/army-reinforces-plateau-with-two-battalions-after-deadly-attacks",
+     "quote": "The reinforcement follows recent attacks in the state, particularly in Barkin Ladi Local Government Area, which claimed civilian lives, displaced residents"
+    }
+   ]
+  },
+  {
+   "row": "6b2866d3b4d156070c9e06ef",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Burial of the victims of the recorded Plateau raids; the Sokoto guess is wrong.",
+   "quotes": [
+    {
+     "url": "https://channelstv.com/2026/12/07/plateau-buries-98-victims-of-fresh-attacks",
+     "quote": "The victims from Kuzen, Tisan, Kurra Berom and Kakuruk communities were given a mass burial on Sunday"
+    }
+   ]
+  },
+  {
+   "row": "6b2866e9b4d156070c9e070c",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reaction to the recorded Barkin Ladi raids.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/plateau-killings-david-mark-calls-for-decisive-action-condemns-massacre",
+     "quote": "Affected communities reportedly include Kafi Abu, Exland (Gidan Akwati), Kakuruk, Kura Berom, Ngar, Kachin, Kuzen, Zat and Razat in Gashish District, as well as Rakwok in Ropp District."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b291008b4d156070c9ef067",
+  "6b27e280b4d156070c9d4c2c",
+  "6b27e280b4d156070c9d4c28",
+  "6b27bd8cb4d156070c9d1a57",
+  "6b29affcb4d156070c9fdeed",
+  "6b27bd84b4d156070c9d1a4c",
+  "6b27b837b4d156070c9d110f",
+  "6b2714c6b4d156070c9c1ade",
+  "6b270fbbb4d156070c9c154f",
+  "6b2666edb4d156070c9ad435",
+  "6b2666edb4d156070c9ad431",
+  "6b2666edb4d156070c9ad42e",
+  "6b2666ecb4d156070c9ad42b",
+  "6b2bacecf3ba20149647976e",
+  "6b2b03b0b4d156070ca1c383",
+  "6b2b03b0b4d156070ca1c380",
+  "6b2b03b0b4d156070ca1c37c",
+  "6b2b03afb4d156070ca1c378",
+  "6b2b03afb4d156070ca1c374",
+  "6b2b03adb4d156070ca1c368",
+  "6b2b03adb4d156070ca1c367",
+  "6b2b03acb4d156070ca1c361",
+  "6b2b03acb4d156070ca1c35d",
+  "6b2b03abb4d156070ca1c356",
+  "6b2b03abb4d156070ca1c355",
+  "6b2b03abb4d156070ca1c353",
+  "6b2b015db4d156070ca1bf84",
+  "6b2c5a52d74e1ca3dd7fe6ff"
+ ]
+}
