@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2027-01-01T21:18:51.599Z",
+  "finishedAt": "2027-01-01T21:20:15.211Z",
   "activeBefore": 1325,
   "activeAfter": 1325,
   "errors": 0,
@@ -12,10 +12,7 @@
     "added": [],
     "matched": [],
     "closed": [],
-    "left": [
-      "6b2666ecb4d156070c9ad426",
-      "6b2b090cb4d156070ca1c99f"
-    ]
+    "left": []
   },
   "skipped": [
     {
