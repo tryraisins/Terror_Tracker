@@ -1,29 +1,24 @@
 {
   "mode": "apply",
   "scan": "daily",
-  "finishedAt": "2027-01-01T04:28:47.770Z",
+  "finishedAt": "2027-01-01T04:30:02.977Z",
   "activeBefore": 1317,
-  "activeAfter": 1317,
+  "activeAfter": 1318,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [],
-    "added": [],
+    "added": [
+      {
+        "id": "6b372bc8755df855752313ca",
+        "title": "Suspected terrorists abduct 79 commuters on Bulazarma-Biu road in Borno; troops free them"
+      }
+    ],
     "matched": [],
     "closed": [],
-    "left": [
-      "6b27e281b4d156070c9d4c32",
-      "6b29b335b4d156070c9fe54a"
-    ]
+    "left": []
   },
-  "skipped": [
-    {
-      "op": "add",
-      "title": "Suspected terrorists abduct 79 commuters on Bulazarma-Biu road in Borno; troops free them",
-      "existingId": "6b3485edaeec193d30d8d24c",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
-    }
-  ],
+  "skipped": [],
   "pairsQueued": 0
 }
