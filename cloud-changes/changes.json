@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:12:40Z",
+ "generatedAt": "2027-01-01T12:13:55Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -201,17 +201,6 @@
     {
      "url": "https://tribuneonlineng.com/security-operatives-rescue-11-abducted-students-in-kogi",
      "quote": "Security operatives have rescued 11 students abducted by armed men during attacks on schools in Kogi State, as joint security operations continue to secure the release of the remaining victims."
-    }
-   ]
-  },
-  {
-   "row": "6b1c84225093b46ec8e2cf33",
-   "case": "same_event",
-   "record": "6b188f7acdf8d03dcc4a170b",
-   "note": "Same 8 December raid on the Ogga and Ogbom schools in Kogi: a teacher killed and students abducted.",
-   "quotes": [
-    {
-     "url": "https://sabcnews.com/sabcnews/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools"
     }
    ]
   },
