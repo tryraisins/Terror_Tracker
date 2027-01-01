@@ -1,0 +1,435 @@
+{
+ "generatedAt": "2027-01-01T21:16:56.782Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 9,
+     "displaced": null
+    },
+    "status": "developing",
+    "tags": [],
+    "title": "Bandits abduct village head, imam and seven others at wedding in Goronyo, Sokoto",
+    "description": "Armed men stormed a wedding ceremony in Zangon Alhaji Madu and abducted nine people, including the village head and an imam. A source said the imam and one other person were later released.",
+    "date": "2026-12-29",
+    "dateEvidence": "the armed men stormed the community on Tuesday at about 12:40pm",
+    "location": {
+     "state": "Sokoto",
+     "lga": "Goronyo",
+     "town": "Zangon Alhaji Madu",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "sources": [
+     {
+      "url": "https://dailytrust.com/imam-village-head-abducted-during-wedding-ceremony-in-sokoto/",
+      "title": "Imam, Village Head abducted during wedding ceremony in Sokoto",
+      "publisher": "Daily Trust",
+      "publishedAt": "2027-01-01T06:00:00Z"
+     },
+     {
+      "url": "https://leadership.ng/bandits-abduct-village-head-imam-seven-others-at-sokoto-wedding/",
+      "title": "Bandits Abduct Village Head, Imam, Seven Others At Sokoto Wedding",
+      "publisher": "Leadership",
+      "publishedAt": "2027-01-01T07:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/imam-village-head-abducted-during-wedding-ceremony-in-sokoto/",
+     "quote": "Bandits have abducted a village head, an Imam and seven other people during a wedding ceremony in Zangon Alhaji Madu community in Goronyo Local Government Area of Sokoto State."
+    },
+    {
+     "url": "https://leadership.ng/bandits-abduct-village-head-imam-seven-others-at-sokoto-wedding/",
+     "quote": "The attackers reportedly stormed the community on Tuesday at about 12:40pm while the wedding ceremony was ongoing and took away nine people."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": 3,
+     "displaced": null
+    },
+    "status": "developing",
+    "tags": [],
+    "title": "Gunmen abduct three from residence in Masaka, Nasarawa",
+    "description": "Armed men seized a young man, his girlfriend and her friend from a residence in the Jankanwa area of Masaka and demanded ransom. Relatives accused police of failing to pursue the kidnappers.",
+    "date": "2026-12-29",
+    "dateEvidence": "the abduction occurred on Tuesday at about 7pm",
+    "location": {
+     "state": "Nasarawa",
+     "lga": "Karu",
+     "town": "Masaka",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "sources": [
+     {
+      "url": "https://saharareporters.com/2026/12/31/breaking-bandits-abduct-man-girlfriend-female-friend-demand-n35m-ransom-nasarawa",
+      "title": "Bandits Abduct Man, Girlfriend, Female Friend, Demand N35m Ransom In Nasarawa",
+      "publisher": "SaharaReporters",
+      "publishedAt": "2026-12-31T12:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://saharareporters.com/2026/12/31/breaking-bandits-abduct-man-girlfriend-female-friend-demand-n35m-ransom-nasarawa",
+     "quote": "Gunmen suspected to be bandits have abducted a young man, his girlfriend and her female friend in Jankanwa, Ruga Tanko, Masaka, in the Karu Local Government Area of Nasarawa State"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "status": "developing",
+    "tags": [],
+    "title": "Gunmen open fire on herders in Kassa, Barkin Ladi, killing 29 cattle",
+    "description": "The cattle breeders association MACBAN said gunmen opened fire on Fulani herders tending cattle in Kassa, killing 29 animals. No human casualties were reported.",
+    "date": "2026-12-31",
+    "dateEvidence": "It said the attack occurred on December 31, 2026, at about 1:00 p.m.",
+    "location": {
+     "state": "Plateau",
+     "lga": "Barkin Ladi",
+     "town": "Kassa",
+     "precision": "exact"
+    },
+    "group": "Unknown Gunmen",
+    "sources": [
+     {
+      "url": "https://dailytrust.com/29-cattle-killed-as-gunmen-open-fire-on-herders-in-plateau/",
+      "title": "29 cattle killed as Gunmen open fire on herders in Plateau",
+      "publisher": "Daily Trust",
+      "publishedAt": "2027-01-01T06:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://dailytrust.com/29-cattle-killed-as-gunmen-open-fire-on-herders-in-plateau/",
+     "quote": "Gunmen have opened fire on Fulani herders, killing 29 cattle in Kassa community, Barkin Ladi Local Government Area of Plateau State."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "status": "developing",
+    "tags": [],
+    "title": "Troops repel armed men blocking road at Turare, Bukkuyum, Zamfara",
+    "description": "Armed men mounted a roadblock at Turare and troops responding to a distress call drove them into the bush, recovering an RPG and a pistol. The army released no casualty figures.",
+    "date": "2026-12-30",
+    "dateEvidence": "The incident occurred on Wednesday, December 30, 2026",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Bukkuyum",
+     "town": "Turare",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "sources": [
+     {
+      "url": "https://leadership.ng/army-repels-zamfara-roadblock-attack-recovers-rpg-pistol/",
+      "title": "Army Repels Zamfara Roadblock Attack, Recovers RPG, Pistol",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-31T12:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://leadership.ng/army-repels-zamfara-roadblock-attack-recovers-rpg-pistol/",
+     "quote": "The incident occurred on Wednesday, December 30, 2026, following a distress call received by troops deployed at Gummi, reporting that terrorists had mounted a roadblock at Turare in Bukkuyum Local Government Area of the state."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": 1,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "status": "unconfirmed",
+    "tags": [],
+    "title": "Campaign coordinator injured in alleged political attack at 9th Mile, Enugu",
+    "description": "The PBAT Door-to-Door Movement said its Enugu coordinator was assaulted and seriously injured at 9th Mile by people it linked to the NDC. The account is the group's own statement and has not been independently confirmed.",
+    "date": "2026-12-29",
+    "dateEvidence": "on Tuesday at 9th Mile, Enugu state",
+    "location": {
+     "state": "Enugu",
+     "lga": "Unknown",
+     "town": "9th Mile",
+     "precision": "exact"
+    },
+    "group": "Political Thugs",
+    "sources": [
+     {
+      "url": "https://blueprint.ng/pbat-movement-decries-alleged-ndc-attack-on-coordinator-demands-investigation/",
+      "title": "PBAT movement decries alleged NDC attack on coordinator, demands investigation",
+      "publisher": "Blueprint",
+      "publishedAt": "2026-12-31T12:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/pbat-movement-decries-alleged-ndc-attack-on-coordinator-demands-investigation/",
+     "quote": "The PBAT Door-to-Door Movement has condemned the alleged unprovoked attack on its Enugu State Coordinator, Hon. Felix Ije, and members of his campaign team by suspected elements of the Nigeria Democratic Congress (NDC) on Tuesday at 9th Mile, Enugu state."
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "status": "developing",
+    "tags": [],
+    "title": "Hunters and youths free abducted residents after bandit raid on Gora, Karim Lamido",
+    "description": "Armed men on motorcycles raided Gora town, looted shops and seized an unspecified number of residents. Local hunters and youths fought them and rescued the captives.",
+    "date": "2026-12-31",
+    "dateEvidence": "which occurred in the early hours of Thursday",
+    "location": {
+     "state": "Taraba",
+     "lga": "Karim Lamido",
+     "town": "Gora",
+     "precision": "exact"
+    },
+    "group": "Bandits",
+    "sources": [
+     {
+      "url": "https://www.beloud.com/news/155028715",
+      "title": "Hunters overpower bandits, rescue abducted women, children in Taraba community",
+      "publisher": "Daily Post (via Beloud)",
+      "publishedAt": "2026-12-31T20:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://www.beloud.com/news/155028715",
+     "quote": "Local hunters and youths in Gora town, of Karim-Lamido Local Government council of Taraba State, have reportedly confronted armed bandits, rescued several abducted residents"
+    }
+   ],
+   "distinctFrom": []
+  },
+  {
+   "candidate": {
+    "datePrecision": "exact_day",
+    "casualties": {
+     "killed": 3,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "status": "unconfirmed",
+    "tags": [],
+    "title": "Three killed in suspected cult attacks in Delta communities",
+    "description": "Three people were reportedly killed in separate incidents along Jakpa Road in Uvwie and in Agbarho in the early hours of New Year's Day. Police had not issued a statement.",
+    "date": "2027-01-01",
+    "dateEvidence": "in the early hours of New Year’s Day",
+    "location": {
+     "state": "Delta",
+     "lga": "Unknown",
+     "town": "Unknown",
+     "precision": "approximate_state"
+    },
+    "group": "Cultists",
+    "sources": [
+     {
+      "url": "https://theeagleonline.com.ng/three-killed-in-suspected-cult-related-attacks-in-delta-communities/",
+      "title": "Three killed in suspected cult-related attacks in Delta communities",
+      "publisher": "The Eagle Online",
+      "publishedAt": "2027-01-01T12:00:00Z"
+     }
+    ]
+   },
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/three-killed-in-suspected-cult-related-attacks-in-delta-communities/",
+     "quote": "Three individuals were reportedly killed in separate incidents in parts of Delta State in the early hours of New Year’s Day"
+    }
+   ],
+   "distinctFrom": []
+  }
+ ],
+ "update": [
+  {
+   "id": "6b2b9b71f18f6aeacb318f7e",
+   "reason": "Adds AP report carried by further outlets; no figure changes",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://lanacion.com.ar/usa/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria-nid22122026",
+     "title": "Gunmen kill at least 24 and abduct dozens more in northwestern Nigeria",
+     "publisher": "La Nacion (AP)",
+     "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/gunmen-kill-least-24-abduct-193309822.html",
+     "title": "Gunmen kill at least 24 and abduct dozens more in northwestern Nigeria",
+     "publisher": "Yahoo News (AP)",
+     "publishedAt": "2026-12-22T19:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://lanacion.com.ar/usa/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria-nid22122026",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area."
+    },
+    {
+     "url": "https://ca.news.yahoo.com/gunmen-kill-least-24-abduct-193309822.html",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo in the Tsafe local government area."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b2b03c1b4d156070ca1c407",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "AP account of the Kunchin-Kalgo firewood ambush already recorded.",
+   "quotes": [
+    {
+     "url": "https://ctvnews.ca/world/article/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria",
+     "quote": "Gunmen killed at least 24 people in an ambush in Nigeria"
+    }
+   ]
+  },
+  {
+   "row": "6b2666ecb4d156070c9ad426",
+   "case": "distinct_events",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Arrest follow-up on the 2-5 December Barkin Ladi attacks, not the herders vehicle attack it was held against.",
+   "quotes": [
+    {
+     "url": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks",
+     "quote": "Operatives of the Department of State Services (DSS) and the Nigeria Police Force arrested the suspects during coordinated operations across Plateau and Bauchi states"
+    }
+   ]
+  },
+  {
+   "row": "6b2b090cb4d156070ca1c99f",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Governor comment on the Barkin Ladi attacks already recorded.",
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/mutfwang-blames-kwara-troop-shift-for-plateau-attacks",
+     "quote": "Plateau State Governor Caleb Mutfwang has blamed the redeployment of security personnel from parts of his state to Kwara State for the coordinated attacks in Barkin Ladi Local Government Area"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b27b837b4d156070c9d110f",
+  "6b2714c6b4d156070c9c1ade",
+  "6b270fbbb4d156070c9c154f",
+  "6b2666edb4d156070c9ad435",
+  "6b2666edb4d156070c9ad431",
+  "6b2666edb4d156070c9ad42e",
+  "6b2666ecb4d156070c9ad42b",
+  "6b2666ebb4d156070c9ad423",
+  "6b2666ebb4d156070c9ad422",
+  "6b2666eab4d156070c9ad415",
+  "6b2666eab4d156070c9ad412",
+  "6b2666e9b4d156070c9ad40f",
+  "6b2666e9b4d156070c9ad40b",
+  "6b2666e9b4d156070c9ad40a",
+  "6b2a5b8cb4d156070ca0c8e2",
+  "6b2a5b8bb4d156070ca0c8df",
+  "6b2a5b8bb4d156070ca0c8de",
+  "6b2a5b8ab4d156070ca0c8dd",
+  "6b2a5b8ab4d156070ca0c8da",
+  "6b2b0bb7b4d156070ca1cdd5",
+  "6b2b0bb3b4d156070ca1cdcb",
+  "6b2baa46f3ba201496479309",
+  "6b2b03c2b4d156070ca1c411",
+  "6b2b03c2b4d156070ca1c40f",
+  "6b2b03c1b4d156070ca1c40d",
+  "6b2b03c1b4d156070ca1c40a",
+  "6b2b03bfb4d156070ca1c3fd",
+  "6b2b03bfb4d156070ca1c3fc",
+  "6b2b03bfb4d156070ca1c3fb",
+  "6b2b03beb4d156070ca1c3f6",
+  "6b2b03beb4d156070ca1c3f5",
+  "6b2b03bdb4d156070ca1c3f3",
+  "6b2b03bdb4d156070ca1c3ee",
+  "6b2b03bcb4d156070ca1c3ec",
+  "6b2b03bbb4d156070ca1c3df"
+ ]
+}
