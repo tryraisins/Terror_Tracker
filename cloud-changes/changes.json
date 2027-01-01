@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:13:55Z",
+ "generatedAt": "2027-01-01T12:16:50Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [
@@ -45,52 +45,10 @@
     }
    ],
    "distinctFrom": [
-    "6b188f7dcdf8d03dcc4a1714"
+    "6b188f7dcdf8d03dcc4a1714",
+    "6b15ecfeb40e6ebd65e02369"
    ],
    "row": "6b1c842a5093b46ec8e2cf5e"
-  },
-  {
-   "candidate": {
-    "title": "Suspected thugs attack APC campaign office in Dandaru, Mokola, Ibadan",
-    "description": "The APC governorship campaign organisation said suspected political thugs fired shots and destroyed campaign materials at its Dandaru office around midnight, and also attacked Minister Joseph Tegbe's office in Yemetu. It blamed APM members; that is an allegation.",
-    "date": "2026-12-02",
-    "datePrecision": "exact_day",
-    "dateEvidence": "Spokesperson for the Senator Sharafadeen Alli Campaign Organisation (SSACO), Bisi Oladele, at a press conference on Wednesday, alleged that one Hon.",
-    "location": {
-     "state": "Oyo",
-     "lga": "Unknown",
-     "town": "Dandaru, Mokola",
-     "precision": "exact"
-    },
-    "group": "Suspected political thugs",
-    "casualties": {
-     "killed": null,
-     "injured": null,
-     "kidnapped": null,
-     "displaced": null
-    },
-    "sources": [
-     {
-      "url": "https://newscentraltv.com/suspected-thugs-attack-apc-office-in-oyo",
-      "title": "Suspected Thugs Attack APC Office in Oyo",
-      "publisher": "News Central",
-      "publishedAt": "2026-12-02T00:00:00Z"
-     }
-    ],
-    "status": "developing",
-    "tags": []
-   },
-   "quotes": [
-    {
-     "url": "https://newscentraltv.com/suspected-thugs-attack-apc-office-in-oyo",
-     "quote": "Suspected political thugs have vandalised the All Progressives Congress (APC) campaign office in Dandaru, Mokola, and Minister Joseph Tegbe’s office in Yemetu, Ibadan, Oyo State."
-    }
-   ],
-   "distinctFrom": [
-    "6b33a6b8532033abcfe0e92e",
-    "6b10a6dcde8b390e237f267e"
-   ],
-   "row": "6b1c80b55093b46ec8e2c9ed"
   }
  ],
  "update": [
@@ -105,21 +63,9 @@
      "publishedAt": "2026-12-09T00:00:00Z"
     },
     {
-     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | The Hill",
-     "publisher": "thehill.com",
-     "publishedAt": "2026-12-09T00:00:00Z"
-    },
-    {
      "url": "https://lanacion.com.ar/usa/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say-nid09122026",
      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
      "publisher": "lanacion.com.ar",
-     "publishedAt": "2026-12-09T00:00:00Z"
-    },
-    {
-     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-     "publisher": "wkbn.com",
      "publishedAt": "2026-12-09T00:00:00Z"
     },
     {
@@ -138,19 +84,11 @@
    "quotes": [
     {
      "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
-    },
-    {
-     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said, adding that the exact number of abducted children was still being established."
     },
     {
      "url": "https://lanacion.com.ar/usa/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say-nid09122026",
-     "quote": "Armed assailants killed a teacher at a Nigerian school; at least twenty-five students were abducted during the raid."
-    },
-    {
-     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "by: DYEPKAZAH SHIBAYAN, Associated Press by: DYEPKAZAH SHIBAYAN, Associated Press ABUJA, Nigeria (AP) — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said, adding that the exact number of abducted children was still being established."
     },
     {
      "url": "https://piqmarkets.com/story/gunmen-abduct-students-and-kill-teacher-at-kogi-state-school",
@@ -158,35 +96,107 @@
     },
     {
      "url": "https://cp24.com/news/world/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "EST ABUJA, Nigeria — Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria, police said Wednesday."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said, adding that the exact number of abducted children was still being established."
+    }
+   ]
+  },
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further AP copies of the same Ogga school raid",
+   "addSources": [
+    {
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | The Hill",
+     "publisher": "thehill.com",
+     "publishedAt": "2026-12-09T00:00:00Z"
+    },
+    {
+     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+     "publisher": "wkbn.com",
+     "publishedAt": "2026-12-09T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said, adding that the exact number of abducted children was still being established."
+    },
+    {
+     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said, adding that the exact number of abducted children was still being established."
     }
    ]
   },
   {
    "id": "6b1696f4071c85699b7e185e",
-   "reason": "Vice President's condolence visit reports on the same attacks",
+   "reason": "Report on the Vice President's visit over the same attacks",
    "addSources": [
     {
-     "url": "https://businessday.ng/news-2/article/fg-orders-emergency-aid-for-attacked-victims-as-shettima-visits-plateau",
-     "title": "FG orders emergency aid for attacked victims as Shettima visits Plateau - Businessday NG",
-     "publisher": "BusinessDay",
-     "publishedAt": "2026-12-11T00:00:00Z"
-    },
-    {
-     "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
-     "title": "[UPDATED] Shettima Visits Survivors Of Deadly Attacks In Plateau",
+     "url": "https://channelstv.com/2026/12/10/plateau-attack-shettima-to-visit-state-commiserate-with-victims-families",
+     "title": "Plateau Attack: Shettima To Visit State, Commiserate With Victims’ Families",
      "publisher": "Channels TV",
-     "publishedAt": "2026-12-11T00:00:00Z"
+     "publishedAt": "2026-12-10T00:00:00Z"
     }
    ],
    "quotes": [
     {
-     "url": "https://businessday.ng/news-2/article/fg-orders-emergency-aid-for-attacked-victims-as-shettima-visits-plateau",
-     "quote": "The Federal Government has directed the National Emergency Management Agency (NEMA) and the Plateau State Emergency Management Agency (SEMA) to provide emergency relief, shelter and other assistance to victims displaced by attacks on communities in Gindin Akwati, Barkin-Ladi Local Government Area of Plateau State."
-    },
+     "url": "https://channelstv.com/2026/12/10/plateau-attack-shettima-to-visit-state-commiserate-with-victims-families",
+     "quote": "The latest attacks, which affected communities in Gashish District of Barkin Ladi Local Government Area, have resulted in significant loss of lives and widespread destruction of property."
+    }
+   ]
+  },
+  {
+   "id": "6b0eac7bfcd78f002bb9ea9c",
+   "reason": "Further report of the same attack on Customs officers",
+   "addSources": [
     {
-     "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
-     "quote": "Vice President Kashim Shettima has assured victims of the recent attacks in Plateau State of the Federal Government’s commitment to their recovery, promising that houses destroyed during the attacks will be rebuilt in record time to enable displaced residents to celebrate Christmas in their homes."
+     "url": "https://businessday.ng/bd-weekender/article/months-after-customs-officers-killing-hoodlums-attack-team-steal-seized-drugs-in-ogun",
+     "title": "Months after customs officer’s killing, hoodlums attack team, steal seized drugs in Ogun",
+     "publisher": "Business News Nigeria",
+     "publishedAt": "2026-12-02T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://businessday.ng/bd-weekender/article/months-after-customs-officers-killing-hoodlums-attack-team-steal-seized-drugs-in-ogun",
+     "quote": "Hoodlums suspected to be loyal to drug smugglers have attacked officers of the Nigeria Customs Service (NCS), Federal Operations Unit (FOU), Zone A, Ikeja, and carted away part of the seized cannabis being conveyed to the unit’s office in Ogun State."
+    }
+   ]
+  },
+  {
+   "id": "6b188f7dcdf8d03dcc4a1714",
+   "reason": "Further report of the same Wurno attack",
+   "addSources": [
+    {
+     "url": "https://21stcenturychronicle.com/bandits-kill-two-kidnap-17-in-sokoto",
+     "title": "Bandits kill two, kidnap 17 in Sokoto - 21st CENTURY CHRONICLE",
+     "publisher": "21stcenturychronicle.com",
+     "publishedAt": "2026-12-08T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://21stcenturychronicle.com/bandits-kill-two-kidnap-17-in-sokoto",
+     "quote": "Suspected bandits have killed two persons, injured two others and abducted 17 villagers during an attack on Yantabau and Gidan Bango communities in Wurno Local Government Area of Sokoto State ."
+    }
+   ]
+  },
+  {
+   "id": "6b1a8a4b5dfed1796cfd5340",
+   "reason": "Further report of the same convoy attack",
+   "addSources": [
+    {
+     "url": "https://leadership.ng/2027-six-injured-as-suspected-thugs-attack-bauchi-pdp-govship-candidates-convoy-police-give-different-account",
+     "title": "2027: Six Injured As Suspected Thugs Attack Bauchi PDP Gov'ship Candidate's Convoy, Police Give Different Account",
+     "publisher": "LEADERSHIP Newspapers",
+     "publishedAt": "2026-12-10T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://leadership.ng/2027-six-injured-as-suspected-thugs-attack-bauchi-pdp-govship-candidates-convoy-police-give-different-account",
+     "quote": "The campaign entourage of the Bauchi State governorship candidate of the Peoples Democratic Party (PDP), Malam Usman Adamu Ahmed Suphi, has reportedly come under attack by suspected political thugs in Kafin Madaki, headquarters of Ganjuwa Local Government Area of the state."
     }
    ]
   }
@@ -200,151 +210,7 @@
    "quotes": [
     {
      "url": "https://tribuneonlineng.com/security-operatives-rescue-11-abducted-students-in-kogi",
-     "quote": "Security operatives have rescued 11 students abducted by armed men during attacks on schools in Kogi State, as joint security operations continue to secure the release of the remaining victims."
-    }
-   ]
-  },
-  {
-   "row": "6b1c842b5093b46ec8e2cf67",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-     "quote": "Community leader says more bodies have been discovered in different locations following the attacks."
-    }
-   ]
-  },
-  {
-   "row": "6b1c84255093b46ec8e2cf41",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities",
-     "quote": "Legit.ng journalist Adekunle Dada has over eight years of experience covering metro, government policy, and international issues Plateau State - The number of people killed in attacks on communities in Nigeria&#039;s Plateau State has risen to 80, according to a local government official and a youth group who spoke on Sunday, December 6, 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfc5093b46ec8e1b135",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
-     "quote": "Vice President Kashim Shettima has assured victims of the recent attacks in Plateau State of the Federal Government’s commitment to their recovery, promising that houses destroyed during the attacks will be rebuilt in record time to enable displaced residents to celebrate Christmas in their homes."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfc5093b46ec8e1b134",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://channelstv.com/2026/12/10/plateau-attack-shettima-to-visit-state-commiserate-with-victims-families",
-     "quote": "The latest attacks, which affected communities in Gashish District of Barkin Ladi Local Government Area, have resulted in significant loss of lives and widespread destruction of property."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfb5093b46ec8e1b12b",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://opendoors.org.au/frontline-faith/nigeria-devastating-attacks-claim-over-80-lives",
-     "quote": "On Thursday night, 3 December, armed Islamic extremists attacked communities outside of Jos, Plateau State, Nigeria ."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfa5093b46ec8e1b124",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://bordermail.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
-     "quote": "Attacks on communities in Nigeria's ‌Plateau state have killed 80 people, a local government official and a youth group say, highlighting recurrent violence in the central state fuelled by disputes over land, ‌ethnicity and religion."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfa5093b46ec8e1b122",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://bordermail.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
-     "quote": "Attacks on communities in Nigeria's ‌Plateau state have killed 80 people, a local government official and a youth group say, highlighting recurrent violence in the central state fuelled by disputes over land, ‌ethnicity and religion."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbeb5093b46ec8e1b0cb",
-   "case": "same_event",
-   "record": "6b1696f4071c85699b7e185e",
-   "note": "Reports on the 3-4 December attacks on Barkin Ladi villages already held by this record.",
-   "quotes": [
-    {
-     "url": "https://legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities",
-     "quote": "Legit.ng journalist Adekunle Dada has over eight years of experience covering metro, government policy, and international issues Plateau State - The number of people killed in attacks on communities in Nigeria&#039;s Plateau State has risen to 80, according to a local government official and a youth group who spoke on Sunday, December 6, 2026."
-    }
-   ]
-  },
-  {
-   "row": "6b1d2d425093b46ec8e40fd1",
-   "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same early December night raid on the Gashala communities in Hong LGA, seven or eight reported dead.",
-   "quotes": [
-    {
-     "url": "https://allafrica.com/stories/202612070130.html",
-     "quote": "The terrorists invaded Gashala Kufom, Gashala Mamuda and Gashala Zugba communities, where they reportedly operated between 11:25pm on Saturday and 2am on Sunday, throwing residents into panic and confusion."
-    }
-   ]
-  },
-  {
-   "row": "6b1bdbfa5093b46ec8e1b12a",
-   "case": "same_event",
-   "record": "6b15ecf8b40e6ebd65e02364",
-   "note": "Same raid on Gashala Kufom, Gashala Mamuda and Gashala Zugba in Hong LGA.",
-   "quotes": [
-    {
-     "url": "https://trtafrika.com/english/article/f3d05f7059fc",
-     "quote": "The attackers raided Gashala Kufom, Gashala Mamuda and Gashala Zugba communities in Hoba Chiefdom, Hong Local Government Area, setting churches and shops ablaze, Governor Ahmadu Umaru Fintiri said in a statement issued on Monday evening."
-    }
-   ]
-  },
-  {
-   "row": "6b1d2d345093b46ec8e40f9d",
-   "case": "same_event",
-   "record": "6b1c840ad6b3b61e1502b61c",
-   "note": "Same 10 December attack on the Garin-Alkali police division and Customs checkpoint, four officers killed.",
-   "quotes": [
-    {
-     "url": "https://thesun.ng/yobe-cp-visits-police-station-attacked-by-boko-haram",
-     "quote": "The attack occurred at about 9:30 pm on December 10, when armed men suspected to be members of Boko Haram stormed Garin-Alkali town and launched simultaneous attacks on the Police Division and a Nigerian Customs Service checkpoint."
-    }
-   ]
-  },
-  {
-   "row": "6b1c84205093b46ec8e2cf2c",
-   "case": "same_event",
-   "record": "6b1c840ad6b3b61e1502b61c",
-   "note": "Same 10 December attack on the Garin-Alkali police division and Customs checkpoint, four officers killed.",
-   "quotes": [
-    {
-     "url": "https://leadership.ng/boko-haram-insurgents-kill-4-customs-officers-in-yobe",
-     "quote": "Suspected Boko Haram insurgents have killed four officers of the Nigeria Customs Service during an attack on Garin-Alkali community in Bursari local government area of Yobe State."
+     "quote": "The attacks, which occurred on Tuesday, December 8, 2026, also claimed the life of a teacher identified as Seun Abraham."
     }
    ]
   },
@@ -356,153 +222,233 @@
    "quotes": [
     {
      "url": "https://legit.ng/nigeria/1746275-yobe-attack-customs-officers-killed-suspected-boko-haram-fighters-burn-police-vehicles",
-     "quote": "Suspected Boko Haram fighters stormed Garin-Alkali in Yobe State on Thursday night, targeting a police division and a Customs checkpoint"
+     "quote": "The state police Public Relations Officer, ASP Yusuf Adamu Aliyu, said the armed men arrived in the community at around 9:30pm on Thursday night, December 10, 2026."
     }
    ]
   },
   {
-   "row": "6b1d29875093b46ec8e409b8",
+   "row": "6b1bdbf15093b46ec8e1b0ee",
    "case": "same_event",
-   "record": "6b0eac7bfcd78f002bb9ea9c",
-   "note": "Same 29 November attack on Customs officers and theft of seized cannabis on the Ilara path.",
+   "record": "6b04c9af6c6bfbc7eef407f3",
+   "note": "Later report on the 23 November attack on the NDC consultation in Uduere, Ughelli North.",
    "quotes": [
     {
-     "url": "https://tribuneonlineng.com/months-after-officers-killing-hoodlums-attack-customs-again-in-ogun/",
-     "quote": "Hoodlums suspected to be loyal to drug smugglers have attacked officers of the Nigeria Customs Service (NCS), Federal Operations Unit (FOU), Zone A, Ikeja, and carted away part of the seized cannabis being conveyed to the unit&#8217;s office in Ogun State."
+     "url": "https://thesun.ng/omo-agege-accuses-oborevwori-of-masterminding-uduere-attack",
+     "quote": "&nbsp; From Joe Obukata Ogbodu , Warri Former deputy Senate president, Ovie Omo-Agege, has accused Delta State Governor Sheriff Oborevwori of being behind the November 23 attack on his political consultation in Uduere, Ughelli North, alleging that the violence was a planned assassination attempt on him rather than a political clash."
     }
    ]
   },
   {
-   "row": "6b1bdbee5093b46ec8e1b0e2",
+   "row": "6b1bdbf05093b46ec8e1b0ec",
    "case": "same_event",
-   "record": "6b0eac7bfcd78f002bb9ea9c",
-   "note": "Same 29 November attack on Customs officers and theft of seized cannabis on the Ilara path.",
+   "record": "6b04c9af6c6bfbc7eef407f3",
+   "note": "Later report on the 23 November attack on the NDC consultation in Uduere, Ughelli North.",
    "quotes": [
     {
-     "url": "https://businessday.ng/bd-weekender/article/months-after-customs-officers-killing-hoodlums-attack-team-steal-seized-drugs-in-ogun",
-     "quote": "Hoodlums suspected to be loyal to drug smugglers have attacked officers of the Nigeria Customs Service (NCS), Federal Operations Unit (FOU), Zone A, Ikeja, and carted away part of the seized cannabis being conveyed to the unit’s office in Ogun State."
+     "url": "https://thisdaylive.com/2026/12/11/omo-agege-demands-thorough-probe-of-oborevwori-24-others-over-uduere-attack",
+     "quote": "Former Deputy President of the Senate, Senator Ovie Omo-Agege, has called on the Inspector-General of Police (IGP), Olatunji Disu, to thoroughly investigate Delta State Governor, Sheriff Oborevwori, and Chairman of Ughelli North Local Government, Jaro Egbo, over the November 23 attack on his supporters in Uduere community, which claimed three lives and left several others injured."
     }
    ]
   },
   {
-   "row": "6b1c842f5093b46ec8e2cf8b",
-   "case": "same_event",
-   "record": "6b325550afaeae56e3b36011",
-   "note": "Same 11 December killing of two herders near Dorowan Dan Mallam, Jos South.",
+   "row": "6b1d2d3d5093b46ec8e40fc1",
+   "case": "not_incident",
+   "note": "Advocacy group's 90-day tally of killings, not a datable incident.",
    "quotes": [
     {
-     "url": "https://dailynigerian.com/two-fulani-herders-killed",
-     "quote": "By Muhammad Tanko Shittu &#8212; The Miyetti Allah Cattle Breeders Association of Nigeria, MACBAN, Plateau State chapter, has alleged that two Fulani herders were killed and 120 cattle rustled by armed assailants in Jos South Local Government Area of the state."
+     "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
+     "quote": "ABUJA (Sundiata Post) &#8211; The International Society for Civil Liberties and Rule of Law (Intersociety) has raised the alarm over what it describes as an unprecedented escalation of attacks against Christians in Nigeria, reporting that at least 1,800 Christians were killed in different parts of the country within 90 days between September 8 and December 8, 2026."
     }
    ]
   },
   {
-   "row": "6b1c842a5093b46ec8e2cf61",
-   "case": "same_event",
-   "record": "6b188f7dcdf8d03dcc4a1714",
-   "note": "Same night attack on Gidan Bango and neighbouring Yantabau in Wurno LGA, two killed.",
+   "row": "6b1d2d2f5093b46ec8e40f8f",
+   "case": "not_incident",
+   "note": "Amnesty report summarising a year of campaign violence, not a single incident.",
    "quotes": [
     {
-     "url": "https://metrodailyng.com/bandits-kill-two-abduct-villagers-in-sokoto",
-     "quote": "Suspected bandits have killed two persons, injured two others and abducted some villagers in a renewed attack on two communities in Wurno Local Government Area of Sokoto State."
+     "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+     "quote": "The organisation disclosed that at least 132 incidents of campaign-related violence were recorded between January and October 2026, including 70 brutal attacks and 27 deaths across 19 states and the Federal Capital Territory (FCT)."
     }
    ]
   },
   {
-   "row": "6b1bdbed5093b46ec8e1b0da",
-   "case": "same_event",
-   "record": "6b188f7dcdf8d03dcc4a1714",
-   "note": "Same night attack on Gidan Bango and neighbouring Yantabau in Wurno LGA, two killed.",
+   "row": "6b1bdbf85093b46ec8e1b112",
+   "case": "not_incident",
+   "note": "Amnesty report summarising a year of campaign violence, not a single incident.",
    "quotes": [
     {
-     "url": "https://21stcenturychronicle.com/bandits-kill-two-kidnap-17-in-sokoto",
-     "quote": "Suspected bandits have killed two persons, injured two others and abducted 17 villagers during an attack on Yantabau and Gidan Bango communities in Wurno Local Government Area of Sokoto State ."
+     "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+     "quote": "The organisation disclosed that at least 132 incidents of campaign-related violence were recorded between January and October 2026, including 70 brutal attacks and 27 deaths across 19 states and the Federal Capital Territory (FCT)."
     }
    ]
   },
   {
-   "row": "6b1c84285093b46ec8e2cf4f",
-   "case": "same_event",
-   "record": "6b19389da9c567e121d9bd6a",
-   "note": "Same 7 December IED blast that killed women travellers on the Damboa-Maiduguri road.",
+   "row": "6b1d29975093b46ec8e409cc",
+   "case": "not_incident",
+   "note": "Police eight-month performance briefing, no specific attack.",
    "quotes": [
     {
-     "url": "https://naijafeministsmedia.org.ng/cost-of-conflict-six-women-killed-in-ied-attack-on-damboa-maiduguri-highway-in-borno",
-     "quote": "Six women were killed and four other passengers injured on Monday, 7 December 2026, when the commercial Toyota Sharon vehicle they were travelling in ran over an improvised explosive device (IED) along the Damboa-Maiduguri highway in Borno State."
+     "url": "https://tori.ng/news/328463/fct-police-arrest-over-2600-suspects-and-rescue-35.html",
+     "quote": "The FCT Police Command has arrested 2,683 suspects for various crimes over eight months."
     }
    ]
   },
   {
-   "row": "6b1c84275093b46ec8e2cf4d",
-   "case": "same_event",
-   "record": "6b19389da9c567e121d9bd6a",
-   "note": "Same 7 December IED blast that killed women travellers on the Damboa-Maiduguri road.",
+   "row": "6b1c84265093b46ec8e2cf48",
+   "case": "not_incident",
+   "note": "Study of violence in Benue from 2020 to 2026, no specific incident.",
    "quotes": [
     {
-     "url": "https://www.channelstv.com/2026/12/08/six-killed-four-injured-as-another-suspected-ied-explodes-in-borno",
-     "quote": "Five days after a suspected Improvised Explosive Device (IED) killed nine persons along Gamboru Ngala-Maiduguri Road, another IED has again killed 6 persons as well as injured four others along the 87-kilometer Maiduguri-Damboa Road in Borno State."
+     "url": "https://thenigeriannews.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+     "quote": "At least 2,228 people were killed, 500 injured and 371 kidnapped in violent attacks in Benue State between June 2020 and October 2026, while 452,175 people were internally displaced in the state, a new conflict analysis has shown."
     }
    ]
   },
   {
-   "row": "6b1c84265093b46ec8e2cf4a",
-   "case": "same_event",
-   "record": "6b1bdbe610e501d693116ab5",
-   "note": "Same rescue of 26 abducted people in Kaduna on 10 December.",
+   "row": "6b1bdbec5093b46ec8e1b0d3",
+   "case": "not_incident",
+   "note": "Study of violence in Benue from 2020 to 2026, no specific incident.",
    "quotes": [
     {
-     "url": "https://prnigeria.com/2026/12/11/photo-joint-troops-free",
-     "quote": "PHOTO: Joint Troops Free 26 Hostages, Kill Suspected Kidnap Kingpin in Kaduna Operations Troops of Operation FANSAN YAMMA and Operation Enduring Peace (OPEP), working alongside the Office of the National Security Adviser (ONSA) Tactical Team and the Department of State Services (DSS), have rescued 26 abducted persons and killed a suspected kidnap kingpin in separate security operations in Kaduna State."
+     "url": "https://thenigeriannews.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+     "quote": "At least 2,228 people were killed, 500 injured and 371 kidnapped in violent attacks in Benue State between June 2020 and October 2026, while 452,175 people were internally displaced in the state, a new conflict analysis has shown."
     }
    ]
   },
   {
-   "row": "6b1c841d5093b46ec8e2cf1e",
-   "case": "same_event",
-   "record": "6b1c8408d6b3b61e1502b612",
-   "note": "Same killing of five travellers heading to an APC gathering in Birnin Magaji.",
+   "row": "6b1c842d5093b46ec8e2cf76",
+   "case": "not_incident",
+   "note": "Court judgment on an October 2026 abduction, outside the window.",
    "quotes": [
     {
-     "url": "https://saharareporters.com/2026/12/11/five-travellers-heading-apc-gathering-reportedly-killed-bandits-after-losing-their-way",
-     "quote": "Five people travelling from Gusau, the Zamfara State capital, to Birnin Magaji Local Government Area to attend an All Progressives Congress (APC) political gathering have reportedly been killed by bandits after losing their way."
+     "url": "https://naijanewshouse.com/nysc-corps-members",
+     "quote": "Three men have been sentenced to death by hanging by an Imo State High Court over the kidnapping of 20 National Youth Service Corps (NYSC) members who were travelling to their orientation camps."
     }
    ]
   },
   {
-   "row": "6b1c80b85093b46ec8e2c9ee",
-   "case": "same_event",
-   "record": "6b0ffdd5c0fc12dca3bf50bd",
-   "note": "Same 30 November raids on villages in the Kainji area of Borgu LGA.",
+   "row": "6b1bdbf75093b46ec8e1b10f",
+   "case": "not_incident",
+   "note": "Court judgment on an October 2026 abduction, outside the window.",
    "quotes": [
     {
-     "url": "https://solacebase.com/bandits-kill-over-40-residents-in-raids-on-three-villages-in-niger",
-     "quote": "Meanwhile, Reuters reported that more than 40 people were killed in raids on three villages in the Kainji area of Borgu LGA, Niger State ."
+     "url": "https://ng.headtopics.com/news/three-men-sentenced-to-death-for-nysc-corps-members-90562754",
+     "quote": "In Imo state, high court sentenced Usman Aliyu, Babangida Aliyu and Mohammed Ali to death by hanging for abducting 20 National Youth Service Corps members, demanding ransom up to N1 billion."
     }
    ]
   },
   {
-   "row": "6b1bdbf85093b46ec8e1b115",
-   "case": "same_event",
-   "record": "6b1b32d099d3f1acef8c16bb",
-   "note": "Same 10 December attack on the NDC candidate's rally at Agubia, Ikwo.",
+   "row": "6b1bdbf05093b46ec8e1b0e9",
+   "case": "not_incident",
+   "note": "Court judgment on an October 2026 abduction, outside the window.",
    "quotes": [
     {
-     "url": "https://naijanews.com/2026/12/11/gunmen-attack-ebonyi-ndc-candidate",
-     "quote": "The attack occurred on Thursday at Agubia, Igbudu Ward 1, in Ikwo Local Government Area of Ebonyi State."
+     "url": "https://afreeque.com/en/news/nigeria-sentences-five-kidnappers-to-death-including-three-over-abduction-of-20-nysc",
+     "quote": "By the AFREEQUE newsroom , based on Leadership , Vanguard , Punch , Premium Times , ThisDay and Daily Post reports Imo State High Court has sentenced three men to death by hanging for abducting 20 national service candidates on 1 October 2026 near Umunoha, according to Vanguard."
     }
    ]
   },
   {
-   "row": "6b1bdbf35093b46ec8e1b0fa",
-   "case": "same_event",
-   "record": "6b1a8a4b5dfed1796cfd5340",
-   "note": "Same 9 December attack on the PDP candidate's convoy in Kafin Madaki.",
+   "row": "6b1bdbfd5093b46ec8e1b13a",
+   "case": "not_incident",
+   "note": "Investigation into years of past vigilante killings.",
    "quotes": [
     {
-     "url": "https://leadership.ng/2027-six-injured-as-suspected-thugs-attack-bauchi-pdp-govship-candidates-convoy-police-give-different-account",
-     "quote": "The campaign entourage of the Bauchi State governorship candidate of the Peoples Democratic Party (PDP), Malam Usman Adamu Ahmed Suphi, has reportedly come under attack by suspected political thugs in Kafin Madaki, headquarters of Ganjuwa Local Government Area of the state."
+     "url": "https://ripplesnigeria.com/investigation-reign-of-blood-trail-of-killed-youths-line-kogi-vigilante-lane-part-1",
+     "quote": "In this investigation, HAMMAD ADBULRASHEED exposes years of extrajudicial killings carried out by the Atakpo vigilante group in Ankpa Local Government Area of Kogi State, where young people have been summarily executed based on mere suspicions or accusations of theft."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbfb5093b46ec8e1b12f",
+   "case": "not_incident",
+   "note": "Army recruitment ceremony, not an incident.",
+   "quotes": [
+    {
+     "url": "https://saharareporters.com/2026/12/07/nigerian-army-graduates-5206-new-soldiers-after-tinubu-approved-recruitment-28000",
+     "quote": "The Nigerian Army has graduated 5,206 new soldiers as part of efforts to expand its manpower and operational capacity amid the country’s persistent security challenges."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf95093b46ec8e1b11f",
+   "case": "not_incident",
+   "note": "Campaign trip cancelled because of weather.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/just-in-obi-kwankwaso-cancel-jigawa-campaign-trip",
+     "quote": "The Nigeria Democratic Congress (NDC) presidential candidate, Peter Obi, and his running mate, Rabiu Kwankwaso, have cancelled their campaign trip to Jigawa State scheduled for Thursday due to unfavourable weather conditions."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf95093b46ec8e1b11c",
+   "case": "not_incident",
+   "note": "Political statement on state police, not an incident.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/aiyedatiwa-says-state-police-vindicates-amotekun-commends-tinubu",
+     "quote": "Governor Lucky Aiyedatiwa of Ondo State has described the establishment of state police as a validation of the Amotekun security model, saying the development reinforces the need for states to play a direct role in protecting lives and property."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf95093b46ec8e1b11b",
+   "case": "not_incident",
+   "note": "Road accident, not an attack.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/truck-crushes-two-to-death-in-ondo-road-accident",
+     "quote": "Two persons have been killed while three others sustained injuries in a road accident involving a truck and a motorcycle along the Akure-Ondo Expressway in Ondo town, Ondo State."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf35093b46ec8e1b0f5",
+   "case": "not_incident",
+   "note": "Suspected domestic crime against a child, not an attack within scope.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/kwara-pandemonium-as-missing-2-year-old-girls-body-recovered-from-well",
+     "quote": "Pandemonium broke out in the Onilaru area, Ogidi in Ilorin West Local Government Area of Kwara State on Tuesday, December 8, 2026, when a two- year- old girl was allegedly thrown into a deep domestic well by her mother’s neighbour."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf25093b46ec8e1b0f3",
+   "case": "not_incident",
+   "note": "Police statement on a vehicle shortage, not an incident.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/police-raise-alarm-over-shortage-of-patrol-vehicles-in-cross-river/amp",
+     "quote": "The Cross River State Police Command has raised the alarm over a shortage of operational vehicles, disclosing that most of its formations lack serviceable patrol vans while the command has only one armoured personnel carrier (APC)."
     }
    ]
   }
+ ],
+ "leave": [
+  "6b1d2d425093b46ec8e40fd2",
+  "6b1d2d3f5093b46ec8e40fcb",
+  "6b1d2d3e5093b46ec8e40fc3",
+  "6b1d2d3d5093b46ec8e40fbe",
+  "6b1d29925093b46ec8e409c8",
+  "6b1c841d5093b46ec8e2cf1b",
+  "6b1bdbf95093b46ec8e1b120",
+  "6b1bdbf35093b46ec8e1b0f7",
+  "6b1bdbf15093b46ec8e1b0ef",
+  "6b1bdbef5093b46ec8e1b0e8",
+  "6b1bdbeb5093b46ec8e1b0cd",
+  "6b1bdbe95093b46ec8e1b0c5",
+  "6b1d2d435093b46ec8e40fd8",
+  "6b1c842b5093b46ec8e2cf6a",
+  "6b1bdbfa5093b46ec8e1b124",
+  "6b1d2d425093b46ec8e40fd1",
+  "6b1c842c5093b46ec8e2cf6f",
+  "6b1c84275093b46ec8e2cf4d",
+  "6b1c84205093b46ec8e2cf2c",
+  "6b1bdbfa5093b46ec8e1b122",
+  "6b1d29875093b46ec8e409b8",
+  "6b1c84225093b46ec8e2cf33"
  ]
 }
