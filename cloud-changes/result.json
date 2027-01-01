@@ -1,7 +1,7 @@
 {
   "mode": "apply",
   "scan": "confirm",
-  "finishedAt": "2027-01-01T16:18:10.253Z",
+  "finishedAt": "2027-01-01T16:19:29.319Z",
   "activeBefore": 1320,
   "activeAfter": 1320,
   "errors": 0,
@@ -9,74 +9,16 @@
     "deleted": [],
     "merged": [],
     "updated": [
-      "6af994c980f354cf80361b56",
-      "6afa3dae6fec1dde84982cd6",
-      "6afb8e336ac9996f3cc2b545",
-      "6af576a512ec0ea5043228e8",
-      "6af9bee01e7f7918f157c3a7",
-      "6afb8e376ac9996f3cc2b55c",
-      "6af739e3829eb127cf90df05",
-      "6af61fa33ce10f214e7aab02",
-      "6b00b9b013abc1ab38228be4",
-      "6b372b0594f11f1f4a886dbb",
-      "6af576a512ec0ea5043228f9",
-      "6b379977c0b3fa9bc2312b82",
-      "6af7757cf31497835f216dca",
-      "6b34235d68f28c91fbe9c5be",
-      "6b372b0394f11f1f4a886db3",
-      "6aef16d34eb3d454f18fb835",
-      "6ae785b113b9a8d25a8e9733",
-      "6a9389a4d17b55c4bc6dbeed",
-      "6aef17694eb3d454f18fba41"
+      "6afb8e426ac9996f3cc2b55e"
     ],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b36c652b4cab9e4f960497c",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4163d74e1ca3dd83e5d2",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4166d74e1ca3dd83e5ef",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4164d74e1ca3dd83e5db",
-        "case": "distinct_events"
-      },
-      {
-        "row": "6b2f4164d74e1ca3dd83e5e1",
-        "case": "distinct_events"
-      }
-    ],
+    "closed": [],
     "left": [
-      "6b2f4164d74e1ca3dd83e5d9",
-      "6b2f4164d74e1ca3dd83e5d8",
-      "6b2f4163d74e1ca3dd83e5d7",
-      "6b2f4166d74e1ca3dd83e5f1",
-      "6b2f4164d74e1ca3dd83e5df",
-      "6b2f4164d74e1ca3dd83e5da"
+      "6b1b32f55093b46ec8e06ab5"
     ]
   },
-  "skipped": [
-    {
-      "op": "merge",
-      "keep": "6b19e26c4f9e58f327c54d2e",
-      "absorb": [
-        "6b1b32c799d3f1acef8c1696"
-      ],
-      "reason": "the records name a different settlement or LGA; leave both"
-    },
-    {
-      "op": "update",
-      "id": "6afb8e426ac9996f3cc2b55e",
-      "reason": "no quote states 1 kidnapped"
-    }
-  ],
-  "checked": 44,
+  "skipped": [],
+  "checked": 1,
   "pairsQueued": 0
 }
