@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2027-01-01T12:02:54.878Z",
+  "exportedAt": "2027-01-01T12:22:10.354Z",
   "mode": "queue",
   "states": [
     "Abia",
@@ -41,7 +41,7 @@
     "Zamfara"
   ],
   "windowHours": 0,
-  "editableSince": "2026-11-17T12:02:50.771Z",
+  "editableSince": "2026-11-17T12:22:07.415Z",
   "limits": {
     "delete": 10,
     "absorb": 15,
@@ -6247,6 +6247,11 @@
           "url": "https://www.riotimesonline.com/bauchi-pdp-convoy-attack-rival-accounts/",
           "title": "Bauchi PDP convoy attack: rival accounts",
           "publisher": "The Rio Times"
+        },
+        {
+          "url": "https://leadership.ng/2027-six-injured-as-suspected-thugs-attack-bauchi-pdp-govship-candidates-convoy-police-give-different-account",
+          "title": "2027: Six Injured As Suspected Thugs Attack Bauchi PDP Gov'ship Candidate's Convoy, Police Give Different Account",
+          "publisher": "LEADERSHIP Newspapers"
         }
       ],
       "status": "confirmed",
@@ -6947,6 +6952,21 @@
           "url": "http://english.news.cn/20261209/46e1a4d6fb8f4d04a6088854883249a9/c.html",
           "title": "Teacher killed, students abducted in school attack in central Nigeria",
           "publisher": "Xinhua"
+        },
+        {
+          "url": "https://lanacion.com.ar/usa/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say-nid09122026",
+          "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+          "publisher": "lanacion.com.ar"
+        },
+        {
+          "url": "https://piqmarkets.com/story/gunmen-abduct-students-and-kill-teacher-at-kogi-state-school",
+          "title": "Gunmen abduct students and kill teacher at Kogi state school | PiQ Markets",
+          "publisher": "piqmarkets.com"
+        },
+        {
+          "url": "https://cp24.com/news/world/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+          "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+          "publisher": "cp24.com"
         }
       ],
       "status": "confirmed",
@@ -7256,6 +7276,11 @@
           "url": "https://legit.ng/nigeria/1745620-bandits-kill-2-abduct-villagers-sokotos-wurno-lga-night-attack",
           "title": "Bandits kill 2, injure 2, abduct villagers in night attack on Yantabau and Gidan Bango, Wurno LGA",
           "publisher": ""
+        },
+        {
+          "url": "https://21stcenturychronicle.com/bandits-kill-two-kidnap-17-in-sokoto",
+          "title": "Bandits kill two, kidnap 17 in Sokoto - 21st CENTURY CHRONICLE",
+          "publisher": "21stcenturychronicle.com"
         }
       ],
       "status": "confirmed",
@@ -7472,6 +7497,40 @@
         "lagos",
         "deepseek-verified"
       ]
+    },
+    {
+      "_id": "6b379977c0b3fa9bc2312b82",
+      "title": "Lawyer injured in attack at his Sokoto law office",
+      "description": "Unidentified men attacked lawyer Muhammad Mansur Aliyu at his office in Sokoto at night, and one reportedly said he had been hired to kill him. The lawyer suffered a fractured leg.",
+      "date": "2026-12-06T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Sokoto",
+        "lga": "Unknown",
+        "town": "Sokoto",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Unknown Gunmen",
+      "casualties": {
+        "killed": null,
+        "injured": 1,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://tribuneonlineng.com/nba-condemns-attack-on-sokoto-lawyer-demands-probe",
+          "title": "NBA condemns attack on Sokoto lawyer, demands probe",
+          "publisher": "Tribune"
+        }
+      ],
+      "status": "developing",
+      "tags": []
     },
     {
       "_id": "6b1a8a485dfed1796cfd533e",
@@ -8351,6 +8410,21 @@
           "url": "https://koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria",
           "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - The Korea Times",
           "publisher": "The Korea Times"
+        },
+        {
+          "url": "https://businessday.ng/news-2/article/fg-orders-emergency-aid-for-attacked-victims-as-shettima-visits-plateau",
+          "title": "FG orders emergency aid for attacked victims as Shettima visits Plateau - Businessday NG",
+          "publisher": "BusinessDay"
+        },
+        {
+          "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
+          "title": "[UPDATED] Shettima Visits Survivors Of Deadly Attacks In Plateau",
+          "publisher": "Channels TV"
+        },
+        {
+          "url": "https://channelstv.com/2026/12/10/plateau-attack-shettima-to-visit-state-commiserate-with-victims-families",
+          "title": "Plateau Attack: Shettima To Visit State, Commiserate With Victims’ Families",
+          "publisher": "Channels TV"
         }
       ],
       "status": "developing",
@@ -8710,6 +8784,40 @@
         "repelled",
         "deepseek-verified"
       ]
+    },
+    {
+      "_id": "6b3798b248f46c8ed247aa84",
+      "title": "Suspected thugs attack APC campaign office in Dandaru, Mokola, Ibadan",
+      "description": "The APC governorship campaign organisation said suspected political thugs fired shots and destroyed campaign materials at its Dandaru office around midnight, and also attacked Minister Joseph Tegbe's office in Yemetu. It blamed APM members; that is an allegation.",
+      "date": "2026-12-02T00:00:00.000Z",
+      "datePrecision": "exact_day",
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "location": {
+        "state": "Oyo",
+        "lga": "Unknown",
+        "town": "Dandaru, Mokola",
+        "precision": "exact",
+        "notes": ""
+      },
+      "group": "Suspected political thugs",
+      "casualties": {
+        "killed": null,
+        "injured": null,
+        "kidnapped": null,
+        "displaced": null
+      },
+      "sources": [
+        {
+          "url": "https://newscentraltv.com/suspected-thugs-attack-apc-office-in-oyo",
+          "title": "Suspected Thugs Attack APC Office in Oyo",
+          "publisher": "News Central"
+        }
+      ],
+      "status": "developing",
+      "tags": []
     },
     {
       "_id": "6b0f55c9bb23877e2c87a6bd",
@@ -9699,6 +9807,11 @@
           "url": "https://tribuneonlineng.com/months-after-officers-killing-hoodlums-attack-customs-again-in-ogun/",
           "title": "Months after officer's killing, hoodlums attack Customs again in Ogun",
           "publisher": "Tribune Online"
+        },
+        {
+          "url": "https://businessday.ng/bd-weekender/article/months-after-customs-officers-killing-hoodlums-attack-team-steal-seized-drugs-in-ogun",
+          "title": "Months after customs officer’s killing, hoodlums attack team, steal seized drugs in Ogun",
+          "publisher": "Business News Nigeria"
         }
       ],
       "status": "developing",
@@ -11984,6 +12097,11 @@
           "url": "https://businessday.ng/uncategorized/article/omo-agege-delta-govt-trade-words-over-uduere-killing",
           "title": "Omo-Agege, Delta Govt trade words over Uduere killing - Businessday NG",
           "publisher": "BusinessDay"
+        },
+        {
+          "url": "https://thesun.ng/omo-agege-accuses-oborevwori-of-masterminding-uduere-attack",
+          "title": "Omo-Agege accuses Oborevwori of masterminding Uduere attack",
+          "publisher": "The Sun Nigeria"
         }
       ],
       "status": "confirmed",
@@ -15615,106 +15733,6 @@
       "published": null
     },
     {
-      "row": "6b1d2d435093b46ec8e40fd8",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion",
-      "publisher": "RFI",
-      "title": "Plateau attacks leave scores dead as Nigerian governor blames &#039;invasion&#039;",
-      "state": "Plateau",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d2d435093b46ec8e40fd7",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-      "publisher": "Al Jazeera",
-      "title": "Death toll in central Nigeria village attacks rises to 98",
-      "state": "Plateau",
-      "published": "2026-12-07",
-      "lead": {
-        "date": "2026-12-06",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d2d425093b46ec8e40fd2",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://ddindia.co.in/tag/nigeria-church-attacks",
-      "publisher": "DD India",
-      "title": "Nigeria church attacks Archives - DD India",
-      "state": "Kaduna",
-      "published": "2026-12-05",
-      "lead": {
-        "date": "2026-11-30",
-        "datePrecision": "exact_day",
-        "state": "Kaduna",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": null,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d2d425093b46ec8e40fd1",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://dailypost.ng/2026/12/06/fintiri-mourns-as-fresh-attacks-in-adamawa-claim-7-lives",
-      "publisher": "Daily Post Nigeria",
-      "title": "Fintiri mourns as fresh attacks in Adamawa claim seven lives",
-      "state": "Adamawa",
-      "published": "2026-12-06",
-      "lead": {
-        "date": "2026-12-06",
-        "datePrecision": "exact_day",
-        "state": "Adamawa",
-        "lga": "Hong",
-        "town": "Unknown",
-        "group": "Boko Haram",
-        "casualties": {
-          "killed": 7,
-          "injured": 0,
-          "kidnapped": 6,
-          "displaced": 0
-        }
-      }
-    },
-    {
       "row": "6b1d2d405093b46ec8e40fcd",
       "type": "fetch",
       "queued": "2026-12-12",
@@ -15724,156 +15742,6 @@
       "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | The Hill",
       "state": "Unknown",
       "published": null
-    },
-    {
-      "row": "6b1d2d3f5093b46ec8e40fcb",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-report",
-      "publisher": "Punch Newspapers",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
-      "state": "Benue",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-01-01",
-        "datePrecision": "date_range",
-        "state": "Benue",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 228,
-          "injured": 500,
-          "kidnapped": 371,
-          "displaced": 175
-        }
-      }
-    },
-    {
-      "row": "6b1d2d3e5093b46ec8e40fc3",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-says-report",
-      "publisher": "Punch Newspapers",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years, says report",
-      "state": "Benue",
-      "published": "2026-12-12",
-      "lead": {
-        "date": "2026-01-01",
-        "datePrecision": "date_range",
-        "state": "Benue",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 228,
-          "injured": 500,
-          "kidnapped": 371,
-          "displaced": 175
-        }
-      }
-    },
-    {
-      "row": "6b1d2d3d5093b46ec8e40fc1",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://sundiatapost.com/1400-christians-killed-in-90-days-in-taraba-plateau-as-national-toll-hits-1800-intersociety",
-      "publisher": "Sundiata Post",
-      "title": "1,400 Christians Killed in 90 Days in Taraba, Plateau as National Toll Hits 1,800 – Intersociety",
-      "state": "Taraba",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-09-08",
-        "datePrecision": "date_range",
-        "state": "Taraba",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d2d3d5093b46ec8e40fbe",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-says-report?amp=",
-      "publisher": "Punch Newspapers",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years, says report",
-      "state": "Benue",
-      "published": "2026-12-12",
-      "lead": {
-        "date": "2026-01-01",
-        "datePrecision": "date_range",
-        "state": "Benue",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 228,
-          "injured": 500,
-          "kidnapped": 371,
-          "displaced": 175
-        }
-      }
-    },
-    {
-      "row": "6b1d2d345093b46ec8e40f9d",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://thesun.ng/yobe-cp-visits-police-station-attacked-by-boko-haram",
-      "publisher": "The Sun Nigeria",
-      "title": "Yobe CP visits police station attacked by Boko Haram",
-      "state": "Yobe",
-      "published": "2026-12-12",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Yobe",
-        "lga": "Bursari",
-        "town": "Unknown",
-        "group": "Boko Haram",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d2d305093b46ec8e40f93",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://examiner.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
-      "publisher": "examiner.com.au",
-      "title": "Gunmen in Nigeria kidnap 25 students, kill teacher",
-      "state": "Kogi",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-09",
-        "datePrecision": "exact_day",
-        "state": "Kogi",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": 25,
-          "displaced": 0
-        }
-      }
     },
     {
       "row": "6b1d2d2f5093b46ec8e40f8f",
@@ -15901,378 +15769,6 @@
       }
     },
     {
-      "row": "6b1d29975093b46ec8e409cc",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://tori.ng/news/328463/fct-police-arrest-over-2600-suspects-and-rescue-35.html",
-      "publisher": "tori.ng",
-      "title": "FCT Police Arrest Over 2,600 Suspects and Rescue 35 Kidnap Victims",
-      "state": "FCT",
-      "published": "2026-12-03",
-      "lead": {
-        "date": "2026-03-24",
-        "datePrecision": "exact_day",
-        "state": "FCT",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 35,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1d29925093b46ec8e409c8",
-      "type": "fetch",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://dailypost-ng.com/2026/12/stop-killings-anambra-motorcycle.html",
-      "publisher": "DAILY POST",
-      "title": "Stop the killings! - Anambra motorcycle operators seek gov’t intervention over rising fatal attacks",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1d29875093b46ec8e409b8",
-      "type": "unverified",
-      "queued": "2026-12-12",
-      "lastLooked": null,
-      "url": "https://punchng.com/smugglers-attack-customs-in-ogun-cart-away-cannabis-sativa?amp=",
-      "publisher": "Punch Newspapers",
-      "title": "Smugglers attack Customs in Ogun, cart away cannabis sativa",
-      "state": "Ogun",
-      "published": "2026-12-02",
-      "lead": {
-        "date": "2026-12-01",
-        "datePrecision": "exact_day",
-        "state": "Ogun",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842f5093b46ec8e2cf8f",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://businessday.ng/news-2/article/fg-orders-emergency-aid-for-attacked-victims-as-shettima-visits-plateau",
-      "publisher": "BusinessDay",
-      "title": "FG orders emergency aid for attacked victims as Shettima visits Plateau - Businessday NG",
-      "state": "Plateau",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin-Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": null
-        }
-      }
-    },
-    {
-      "row": "6b1c842f5093b46ec8e2cf8b",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://dailynigerian.com/two-fulani-herders-killed",
-      "publisher": "Daily Nigerian",
-      "title": "Two Fulani herders killed, 120 cattle rustled in Plateau, MACBAN alleges &#8212; Daily Nigerian",
-      "state": "Plateau",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Jos South",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842e5093b46ec8e2cf88",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://tribuneonlineng.com/security-operatives-rescue-11-abducted-students-in-kogi",
-      "publisher": "Tribune Online",
-      "title": "Security operatives rescue 11 abducted students in Kogi",
-      "state": "Kogi",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-08",
-        "datePrecision": "exact_day",
-        "state": "Kogi",
-        "lga": "Yagba West",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 11,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842e5093b46ec8e2cf80",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
-      "publisher": "Channels TV",
-      "title": "[UPDATED] Shettima Visits Survivors Of Deadly Attacks In Plateau",
-      "state": "Plateau",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 10
-        }
-      }
-    },
-    {
-      "row": "6b1c842d5093b46ec8e2cf76",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://naijanewshouse.com/nysc-corps-members",
-      "publisher": "naijanewshouse",
-      "title": "Three Kidnappers Bag Death Sentence for Abducting 20 NYSC Corps Members in Imo - Naija News House",
-      "state": "Imo",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-08",
-        "datePrecision": "exact_day",
-        "state": "Imo",
-        "lga": "Mbaitoli",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 20,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842c5093b46ec8e2cf71",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://usnews.com/news/world/articles/2026-12-05/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says",
-      "publisher": "usnews.com",
-      "title": "At Least 30 Killed in Attacks in Nigeria&#x27;s Plateau State, Youth Group Says",
-      "state": "Plateau",
-      "published": "2026-12-05",
-      "lead": {
-        "date": "2026-12-05",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 30,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842c5093b46ec8e2cf6f",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://investing.com/news/world-news/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says-5068892",
-      "publisher": "investing.com",
-      "title": "At least 30 killed in attacks in Nigeria’s Plateau state, youth group says By Reuters",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1c842b5093b46ec8e2cf6b",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://johninengland.substack.com/p/nigerias-christians",
-      "publisher": "johninengland.substack.com",
-      "title": "Nigeria’s Christians, mass murder, abductions and rape",
-      "state": "Plateau",
-      "published": "2026-12-10",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 1,
-          "injured": 0,
-          "kidnapped": null,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842b5093b46ec8e2cf6a",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion",
-      "publisher": "RFI",
-      "title": "Plateau attacks leave scores dead as Nigerian governor blames &#039;invasion&#039;",
-      "state": "Plateau",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842b5093b46ec8e2cf67",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-      "publisher": "Al Jazeera",
-      "title": "Death toll in central Nigeria village attacks rises to 98",
-      "state": "Plateau",
-      "published": "2026-12-07",
-      "lead": {
-        "date": "2026-12-06",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842a5093b46ec8e2cf61",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://metrodailyng.com/bandits-kill-two-abduct-villagers-in-sokoto",
-      "publisher": "metrodailyng.com",
-      "title": "Bandits kill two, abduct villagers in Sokoto - METRO DAILY Ng",
-      "state": "Sokoto",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-08",
-        "datePrecision": "exact_day",
-        "state": "Sokoto",
-        "lga": "Wurno",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": 2,
-          "injured": 2,
-          "kidnapped": 22,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c842a5093b46ec8e2cf5e",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://tribuneonlineng.com/nba-condemns-attack-on-sokoto-lawyer-demands-probe",
-      "publisher": "Tribune Online",
-      "title": "NBA condemns attack on Sokoto lawyer, demands probe",
-      "state": "Sokoto",
-      "published": "2026-12-10",
-      "lead": {
-        "date": "2026-12-05",
-        "datePrecision": "exact_day",
-        "state": "Sokoto",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84285093b46ec8e2cf53",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://lanacion.com.ar/usa/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say-nid09122026",
-      "publisher": "lanacion.com.ar",
-      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-      "state": "FCT",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-09",
-        "datePrecision": "exact_day",
-        "state": "FCT",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 5,
-          "displaced": 0
-        }
-      }
-    },
-    {
       "row": "6b1c84285093b46ec8e2cf51",
       "type": "fetch",
       "queued": "2026-12-11",
@@ -16282,580 +15778,6 @@
       "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
       "state": "Unknown",
       "published": null
-    },
-    {
-      "row": "6b1c84285093b46ec8e2cf4f",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://naijafeministsmedia.org.ng/cost-of-conflict-six-women-killed-in-ied-attack-on-damboa-maiduguri-highway-in-borno",
-      "publisher": "Naija Feminists Media",
-      "title": "Cost of Conflict: Six Women Killed in IED Attack on Damboa-Maiduguri Highway in Borno - Naija Feminists Media",
-      "state": "Borno",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-07",
-        "datePrecision": "exact_day",
-        "state": "Borno",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84275093b46ec8e2cf4d",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://dailypost-ng.com/2026/12/deadly-roadside-bombing-kills-6-women.html",
-      "publisher": "DAILY POST",
-      "title": "Deadly roadside bombing kills 6 women on Damboa-Maiduguri road",
-      "state": "Borno",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-09",
-        "datePrecision": "exact_day",
-        "state": "Borno",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 6,
-          "injured": 4,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84265093b46ec8e2cf4a",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://prnigeria.com/2026/12/11/photo-joint-troops-free",
-      "publisher": "prnigeria.com",
-      "title": "PHOTO: Joint Troops Free 26 Hostages, Kill Suspected Kidnap Kingpin in Kaduna Operations - PRNigeria News",
-      "state": "Kaduna",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-10",
-        "datePrecision": "exact_day",
-        "state": "Kaduna",
-        "lga": "Unknown",
-        "town": "Kaduna Operations",
-        "group": "Bandits",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 26,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84265093b46ec8e2cf48",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://thenigeriannews.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
-      "publisher": "thenigeriannews.com",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report – TheNigerian",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1c84255093b46ec8e2cf41",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities",
-      "publisher": "Legit.ng",
-      "title": "Tragedy as Plateau attack death toll rises to 80 as Bodies",
-      "state": "Plateau",
-      "published": "2026-12-06",
-      "lead": {
-        "date": "2026-12-06",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84225093b46ec8e2cf33",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://sabcnews.com/sabcnews/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools",
-      "publisher": "SABC News",
-      "title": "Nigeria police rescue 11 of 25 students kidnapped from Kogi schools",
-      "state": "Kogi",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Kogi",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 6,
-          "injured": 0,
-          "kidnapped": 25,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84215093b46ec8e2cf2e",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
-      "publisher": "CGTN",
-      "title": "Gunmen abduct at least 25 students, kill teacher in Nigeria school attacks",
-      "state": "Kogi",
-      "published": "2026-12-10",
-      "lead": {
-        "date": "2026-12-08",
-        "datePrecision": "exact_day",
-        "state": "Kogi",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 25,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c84205093b46ec8e2cf2c",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://dailypost.ng/2026/12/11/gunmen-attack-police-station-reportedly-killed-four-customs-in-yobe",
-      "publisher": "Daily Post Nigeria",
-      "title": "Gunmen attack police station, reportedly kill four customs officers in Yobe",
-      "state": "Yobe",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Yobe",
-        "lga": "Bursari",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": 4,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c841f5093b46ec8e2cf28",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://legit.ng/nigeria/1746275-yobe-attack-customs-officers-killed-suspected-boko-haram-fighters-burn-police-vehicles",
-      "publisher": "Legit.ng",
-      "title": "Yobe attack: Gunmen storm police division, Customs checkpoint, kill 4 officers",
-      "state": "Yobe",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-10",
-        "datePrecision": "exact_day",
-        "state": "Yobe",
-        "lga": "Bursari",
-        "town": "Unknown",
-        "group": "Boko Haram",
-        "casualties": {
-          "killed": 4,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c841d5093b46ec8e2cf1e",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://saharareporters.com/2026/12/11/five-travellers-heading-apc-gathering-reportedly-killed-bandits-after-losing-their-way",
-      "publisher": "Sahara Reporters",
-      "title": "Five Travellers Heading To APC Gathering Reportedly Killed By Bandits After Losing Their Way In Zamfara",
-      "state": "Zamfara",
-      "published": null,
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Zamfara",
-        "lga": "Birnin Magaji",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 5,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c841d5093b46ec8e2cf1b",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-report",
-      "publisher": "Punch Newspapers",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
-      "state": "Benue",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-01-01",
-        "datePrecision": "date_range",
-        "state": "Benue",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 228,
-          "injured": 500,
-          "kidnapped": 371,
-          "displaced": 175
-        }
-      }
-    },
-    {
-      "row": "6b1c80b85093b46ec8e2c9ee",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://solacebase.com/bandits-kill-over-40-residents-in-raids-on-three-villages-in-niger",
-      "publisher": "SolaceBase",
-      "title": "Bandits ‘kill over 40 residents’ in raids on three villages in Niger - SolaceBase",
-      "state": "Niger",
-      "published": "2026-12-02",
-      "lead": {
-        "date": "2026-11-30",
-        "datePrecision": "exact_day",
-        "state": "Niger",
-        "lga": "Borgu",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": 40,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1c80b55093b46ec8e2c9ed",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://newscentraltv.com/suspected-thugs-attack-apc-office-in-oyo",
-      "publisher": "News Central",
-      "title": "Suspected Thugs Attack APC Office in Oyo",
-      "state": "Oyo",
-      "published": "2026-12-02",
-      "lead": {
-        "date": "2026-12-02",
-        "datePrecision": "exact_day",
-        "state": "Oyo",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfd5093b46ec8e1b13a",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://ripplesnigeria.com/investigation-reign-of-blood-trail-of-killed-youths-line-kogi-vigilante-lane-part-1",
-      "publisher": "Ripples Nigeria",
-      "title": "INVESTIGATION… Reign of Blood: Trail of killed youths line Kogi vigilante lane (Part 1)",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbfc5093b46ec8e1b135",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://channelstv.com/2026/12/11/just-in-shettima-visits-survivors-of-deadly-attacks-in-plateau",
-      "publisher": "Channels TV",
-      "title": "[UPDATED] Shettima Visits Survivors Of Deadly Attacks In Plateau",
-      "state": "Plateau",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-11",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 10
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfc5093b46ec8e1b134",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://channelstv.com/2026/12/10/plateau-attack-shettima-to-visit-state-commiserate-with-victims-families",
-      "publisher": "Channels TV",
-      "title": "Plateau Attack: Shettima To Visit State, Commiserate With Victims’ Families",
-      "state": "Plateau",
-      "published": "2026-12-10",
-      "lead": {
-        "date": "2025-12-07",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Barkin Ladi",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 2,
-          "injured": null,
-          "kidnapped": 0,
-          "displaced": null
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfb5093b46ec8e1b12f",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://saharareporters.com/2026/12/07/nigerian-army-graduates-5206-new-soldiers-after-tinubu-approved-recruitment-28000",
-      "publisher": "Sahara Reporters",
-      "title": "Nigerian Army Graduates 5206 New Soldiers After Tinubu Approved Recruitment Of 28,000 Personnel",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbfb5093b46ec8e1b12d",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://piqmarkets.com/story/gunmen-abduct-students-and-kill-teacher-at-kogi-state-school",
-      "publisher": "piqmarkets.com",
-      "title": "Gunmen abduct students and kill teacher at Kogi state school | PiQ Markets",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbfb5093b46ec8e1b12c",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://thepress.com.ng/one-teacher-killed-as-gunmen-abduct-students-in-kogi-school",
-      "publisher": "ThePress News",
-      "title": "One Teacher Killed As Gunmen Abduct Students In Kogi School - ThePress News",
-      "state": "Kogi",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-09",
-        "datePrecision": "exact_day",
-        "state": "Kogi",
-        "lga": "Yagba West",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": null,
-          "injured": null,
-          "kidnapped": null,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfb5093b46ec8e1b12b",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://opendoors.org.au/frontline-faith/nigeria-devastating-attacks-claim-over-80-lives",
-      "publisher": "opendoors.org.au",
-      "title": "Nigeria: Devastating Attacks Claim Over 80 Lives",
-      "state": "Plateau",
-      "published": "2026-12-09",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": null,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfa5093b46ec8e1b12a",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://trtafrika.com/english/article/f3d05f7059fc",
-      "publisher": "TRT Afrika",
-      "title": "TRT Afrika - Boko Haram terrorists kill seven people, abduct six others in northeastern Nigeria",
-      "state": "Adamawa",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-07",
-        "datePrecision": "exact_day",
-        "state": "Adamawa",
-        "lga": "Hong",
-        "town": "Unknown",
-        "group": "Boko Haram",
-        "casualties": {
-          "killed": 7,
-          "injured": 0,
-          "kidnapped": 6,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfa5093b46ec8e1b124",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion",
-      "publisher": "RFI",
-      "title": "Plateau attacks leave scores dead as Nigerian governor blames &#039;invasion&#039;",
-      "state": "Plateau",
-      "published": "2026-12-08",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "exact_day",
-        "state": "Plateau",
-        "lga": "Unknown",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": 0,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
-    },
-    {
-      "row": "6b1bdbfa5093b46ec8e1b122",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://thecanadianpressnews.ca/world/survivors-of-nigeria-s-plateau-attacks-say-soldiers-failed-to-help-as-gunmen-killed-dozens/article_818346de-c433-53ab-902c-71ec006d927b.html",
-      "publisher": "thecanadianpressnews.ca",
-      "title": "Survivors of Nigeria’s Plateau attacks say soldiers failed to help as gunmen killed dozens",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf95093b46ec8e1b120",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://opera.news/ng/en/news/detail?news_entry_id=56123440261211en_ng",
-      "publisher": "opera.news",
-      "title": "UK advises against all travel to Sokoto in revised Nigeria travel advisory",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf95093b46ec8e1b11f",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://leadership.ng/just-in-obi-kwankwaso-cancel-jigawa-campaign-trip",
-      "publisher": "LEADERSHIP Newspapers",
-      "title": "JUST-IN: Obi, Kwankwaso Cancel Jigawa Campaign Trip",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf95093b46ec8e1b11c",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://tribuneonlineng.com/aiyedatiwa-says-state-police-vindicates-amotekun-commends-tinubu",
-      "publisher": "Tribune Online",
-      "title": "Aiyedatiwa says state police vindicates Amotekun, commends Tinubu",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf95093b46ec8e1b11b",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://leadership.ng/truck-crushes-two-to-death-in-ondo-road-accident",
-      "publisher": "LEADERSHIP Newspapers",
-      "title": "‎Truck Crushes Two To Death In Ondo Road Accident",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf85093b46ec8e1b115",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://naijanews.com/2026/12/11/gunmen-attack-ebonyi-ndc-candidate",
-      "publisher": "Naija News",
-      "title": "Gunmen Attack Ebonyi NDC Senatorial Candidate, Scores Injured",
-      "state": "Ebonyi",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-10",
-        "datePrecision": "exact_day",
-        "state": "Ebonyi",
-        "lga": "Ikwo",
-        "town": "Unknown",
-        "group": "Unknown Gunmen",
-        "casualties": {
-          "killed": 0,
-          "injured": null,
-          "kidnapped": 0,
-          "displaced": 0
-        }
-      }
     },
     {
       "row": "6b1bdbf85093b46ec8e1b112",
@@ -16883,20 +15805,232 @@
       }
     },
     {
-      "row": "6b1bdbf75093b46ec8e1b110",
+      "row": "6b1bdbe95093b46ec8e1b0c4",
       "type": "unverified",
       "queued": "2026-12-11",
       "lastLooked": null,
-      "url": "https://cp24.com/news/world/2026/12/10/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-      "publisher": "cp24.com",
-      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-      "state": "FCT",
+      "url": "https://johninengland.substack.com/p/nigerias-christians",
+      "publisher": "johninengland.substack.com",
+      "title": "Nigeria’s Christians, mass murder, abductions and rape",
+      "state": "Plateau",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-03",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1bdbe95093b46ec8e1b0c0",
+      "type": "unverified",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://punchng.com/gunmen-kill-mother-two-sons-in-benue-community-attack",
+      "publisher": "Punch Newspapers",
+      "title": "Gunmen kill mother, two sons in Benue community attack",
+      "state": "Benue",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1bdbe85093b46ec8e1b0bf",
+      "type": "fetch",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://dailypost.ng/2026/12/09/troops-foil-kidnap-attempt-rescue-victim-in-benue",
+      "publisher": "Daily Post Nigeria",
+      "title": "Troops foil kidnap attempt, rescue victim in Benue",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1bdbe85093b46ec8e1b0bd",
+      "type": "unverified",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://punchng.com/suspected-bandits-kill-woman-two-sons-in-benue?amp=",
+      "publisher": "Punch Newspapers",
+      "title": "Suspected bandits kill woman, two sons in Benue",
+      "state": "Benue",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-10",
+        "datePrecision": "exact_day",
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1bdbe85093b46ec8e1b0ba",
+      "type": "unverified",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-report",
+      "publisher": "Punch Newspapers",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
+      "state": "Benue",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b1bd8995093b46ec8e1a8f7",
+      "type": "unverified",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://dailynigerian.com/bandits-reportedly-kill-2",
+      "publisher": "Daily Nigerian",
+      "title": "Bandits reportedly kill over 50 in Niger attacks, behead victims &#8212; Daily Nigerian",
+      "state": "Niger",
+      "published": "2026-12-02",
+      "lead": {
+        "date": "2026-11-30",
+        "datePrecision": "date_range",
+        "state": "Niger",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 50,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1bd8895093b46ec8e1a8dd",
+      "type": "unverified",
+      "queued": "2026-12-11",
+      "lastLooked": null,
+      "url": "https://tasnimnews.ir/en/news/2026/12/02/3763703/dozens-reportedly-killed-in-central-nigeria-gunman-attacks",
+      "publisher": "Tasnim",
+      "title": "Dozens Reportedly Killed in Central Nigeria Gunman Attacks - Other Media news - Tasnim News Agency",
+      "state": "Niger",
+      "published": "2026-12-02",
+      "lead": {
+        "date": "2026-11-30",
+        "datePrecision": "exact_day",
+        "state": "Niger",
+        "lga": "Borgu",
+        "town": "Central Nigeria Gunman",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 50,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32ef5093b46ec8e06aa9",
+      "type": "held_lead",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://gazettengr.com/the-governor-described-the-incident-as-barbaric-cowardly-and-an-assault-on-peace-loving-citizens",
+      "publisher": "Peoples Gazette Nigeria",
+      "title": "Boko Haram attack on communities in Hoba Chiefdom, Hong LGA, Adamawa",
+      "state": "Adamawa",
+      "published": "2026-12-06",
+      "existingId": "6b15ecf8b40e6ebd65e02364",
+      "lead": {
+        "date": "2026-12-05",
+        "datePrecision": "exact_day",
+        "state": "Adamawa",
+        "lga": "Hong",
+        "town": "Hoba Chiefdom (Kufom, Gashala Mamuda, Gashala Zugba)",
+        "group": "Boko Haram",
+        "casualties": {
+          "killed": 7,
+          "injured": null,
+          "kidnapped": 6,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b1b32ee5093b46ec8e06aa7",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://thisdaylive.com/2026/12/10/gunmen-abduct-25-students-in-kogi",
+      "publisher": "ThisDay",
+      "title": "Gunmen Abduct 25 Students in Kogi",
+      "state": "Kogi",
       "published": "2026-12-10",
       "lead": {
         "date": "2026-12-09",
         "datePrecision": "exact_day",
-        "state": "FCT",
-        "lga": "Unknown",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32ee5093b46ec8e06aa3",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://saharareporters.com/2026/12/10/kogi-police-confirm-saharareporters-report-raise-abducted-students-figure-19-25-silent",
+      "publisher": "Sahara Reporters",
+      "title": "Kogi Police Confirm SaharaReporters’ Report, Raise Abducted Students Figure From 19 To 25, Silent On Farmers’ Abduction",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
         "town": "Unknown",
         "group": "Unknown Gunmen",
         "casualties": {
@@ -16908,34 +16042,134 @@
       }
     },
     {
-      "row": "6b1bdbf75093b46ec8e1b10f",
+      "row": "6b1b32ed5093b46ec8e06aa1",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://ng.headtopics.com/news/three-men-sentenced-to-death-for-nysc-corps-members-90562754",
-      "publisher": "ng.headtopics.com",
-      "title": "Three Men Sentenced to Death for NYSC Corps Members Kidnapping",
-      "state": "Imo",
+      "url": "https://punchng.com/suspected-bandits-kill-woman-two-sons-in-benue",
+      "publisher": "Punch Newspapers",
+      "title": "Suspected bandits kill woman, two sons in Benue",
+      "state": "Benue",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-10",
+        "datePrecision": "exact_day",
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 5,
+          "injured": 0,
+          "kidnapped": 8,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32ec5093b46ec8e06a9d",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://naijanews.com/2026/12/10/bandits-invade-benue-kill-mother-two-children",
+      "publisher": "Naija News",
+      "title": "Suspected Bandits Invade Benue Community, Kill Mother, Two Children",
+      "state": "Benue",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-10",
+        "datePrecision": "exact_day",
+        "state": "Benue",
+        "lga": "Otukpo",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32eb5093b46ec8e06a9c",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://opendoors.org.au/frontline-faith/nigeria-devastating-attacks-claim-over-80-lives",
+      "publisher": "opendoors.org.au",
+      "title": "Nigeria: Devastating Attacks Claim Over 80 Lives",
+      "state": "Plateau",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-03",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32eb5093b46ec8e06a9b",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+      "publisher": "Tribune Online",
+      "title": "Electoral violence: Amnesty International records 27 deaths, 70 attacks in 19 states",
+      "state": "FCT",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-11-20",
+        "datePrecision": "exact_day",
+        "state": "FCT",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32ea5093b46ec8e06a97",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion",
+      "publisher": "RFI",
+      "title": "Plateau attacks leave scores dead as Nigerian governor blames &#039;invasion&#039;",
+      "state": "Plateau",
       "published": "2026-12-08",
       "lead": {
-        "date": "2026-12-08",
+        "date": "2026-12-03",
         "datePrecision": "exact_day",
-        "state": "Imo",
+        "state": "Plateau",
         "lga": "Unknown",
         "town": "Unknown",
         "group": "Unknown Gunmen",
         "casualties": {
           "killed": 0,
           "injured": 0,
-          "kidnapped": 20,
+          "kidnapped": 0,
           "displaced": 0
         }
       }
     },
     {
-      "row": "6b1bdbf75093b46ec8e1b10d",
+      "row": "6b1b32ea5093b46ec8e06a91",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
       "url": "https://gbcghanaonline.com/africa/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-attack/2026/2",
       "publisher": "GBC Ghana Online",
@@ -16958,9 +16192,9 @@
       }
     },
     {
-      "row": "6b1bdbf65093b46ec8e1b10c",
+      "row": "6b1b32e95093b46ec8e06a90",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
       "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
       "publisher": "CGTN",
@@ -16983,45 +16217,109 @@
       }
     },
     {
-      "row": "6b1bdbf35093b46ec8e1b0fa",
+      "row": "6b1b32e85093b46ec8e06a85",
       "type": "fetch",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://leadership.ng/2027-six-injured-as-suspected-thugs-attack-bauchi-pdp-govship-candidates-convoy-police-give-different-account",
-      "publisher": "LEADERSHIP Newspapers",
-      "title": "2027: Six Injured As Suspected Thugs Attack Bauchi PDP Gov'ship Candidate's Convoy, Police Give Different Account",
+      "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+      "publisher": "rochesterfirst.com",
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | RochesterFirst",
       "state": "Unknown",
       "published": null
     },
     {
-      "row": "6b1bdbf35093b46ec8e1b0f7",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://saharareporters.com/2026/12/10/exclusive-two-year-old-disappears-while-mother-prays-found-dead-well-police-arrest",
-      "publisher": "Sahara Reporters",
-      "title": "EXCLUSIVE: Two-Year-Old Disappears While Mother Prays, Found Dead In Well As Police Arrest Neighbour Who Lost Child A Week Earlier",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf35093b46ec8e1b0f5",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://leadership.ng/kwara-pandemonium-as-missing-2-year-old-girls-body-recovered-from-well",
-      "publisher": "Leadership Newspapers",
-      "title": "Kwara: Pandemonium As Missing 2-year-old Girl's Body Recovered From Well",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf35093b46ec8e1b0f4",
+      "row": "6b1b32e85093b46ec8e06a82",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://northerndailyleader.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
-      "publisher": "northerndailyleader.com.au",
+      "url": "https://punchng.com/ied-blast-kills-six-women-in-borno",
+      "publisher": "Punch Newspapers",
+      "title": "IED blast kills six women in Borno",
+      "state": "Borno",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Borno",
+        "lga": "Gamboru Ngala",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 6,
+          "injured": 4,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32e75093b46ec8e06a7c",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://en.apa.az/africa/teacher-killed-students-abducted-in-school-attack-in-central-nigeria-541249",
+      "publisher": "en.apa.az",
+      "title": "Teacher killed, 19 students abducted in armed attack on school in Nigeria - UPDATED",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 19,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32e65093b46ec8e06a7b",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://en.apa.az/africa/teacher-killed-19-students-abducted-in-armed-attack-on-school-in-nigeria-updated-541249",
+      "publisher": "Apa.az",
+      "title": "Teacher killed, 19 students abducted in armed attack on school in Nigeria - UPDATED",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 19,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32e65093b46ec8e06a78",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://thewillnews.com/tinubu-approves-new-army-barracks-in-jigawa-to-strengthen-border-security",
+      "publisher": "thewill news media",
+      "title": "Tinubu Approves New Army Barracks In Jigawa To Strengthen Border Security",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1b32e65093b46ec8e06a75",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://dailyadvertiser.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
+      "publisher": "dailyadvertiser.com.au",
       "title": "Gunmen in Nigeria kidnap 25 students, kill teacher",
       "state": "Kogi",
       "published": "2026-12-09",
@@ -17041,143 +16339,260 @@
       }
     },
     {
-      "row": "6b1bdbf25093b46ec8e1b0f3",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://tribuneonlineng.com/police-raise-alarm-over-shortage-of-patrol-vehicles-in-cross-river/amp",
-      "publisher": "Tribune Online",
-      "title": "Police raise alarm over shortage of patrol vehicles in Cross River",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf15093b46ec8e1b0ef",
+      "row": "6b1b32e55093b46ec8e06a73",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://independent.ng/citing-us-citizenship-omo-agege-petitions-trump-over-attack",
-      "publisher": "Independent Newspaper Nigeria",
-      "title": "Citing US Citizenship, Omo-Agege Petitions Trump Over Attack",
-      "state": "Lagos",
-      "published": "2026-12-11",
+      "url": "https://aciafrica.org/news/25841/catholic-commission-appeals-for-urgent-aid-as-attacks-leave-134-dead-in-nigerias-plateau-state",
+      "publisher": "aciafrica.org",
+      "title": "Catholic Commission Appeals for Urgent Aid as Attacks Leave 134 Dead in Nigeria’s Plateau State",
+      "state": "Plateau",
+      "published": "2026-12-08",
       "lead": {
-        "date": "2026-09-20",
+        "date": "2026-12-07",
         "datePrecision": "exact_day",
-        "state": "Lagos",
-        "lga": "Unknown",
-        "town": "Unknown",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Nigeria’s Plateau State",
         "group": "Unknown Gunmen",
         "casualties": {
           "killed": 0,
-          "injured": 0,
+          "injured": 155,
           "kidnapped": 0,
-          "displaced": 0
+          "displaced": null
         }
       }
     },
     {
-      "row": "6b1bdbf15093b46ec8e1b0ee",
+      "row": "6b1b32e25093b46ec8e06a66",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://thesun.ng/omo-agege-accuses-oborevwori-of-masterminding-uduere-attack",
-      "publisher": "The Sun Nigeria",
-      "title": "Omo-Agege accuses Oborevwori of masterminding Uduere attack",
-      "state": "Delta",
-      "published": "2026-12-11",
+      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-report",
+      "publisher": "Punch Newspapers",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
+      "state": "Benue",
+      "published": "2026-12-08",
       "lead": {
-        "date": "2026-09-20",
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b1b32e15093b46ec8e06a62",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://freedomonline.com.ng/uduere-killings-omo-agege-says-he-warned-police-dss-two-months-before-attack",
+      "publisher": "freedomonline.com.ng",
+      "title": "Uduere Killings: Omo-Agege Says He Warned Police, DSS Two Months Before Attack",
+      "state": "Delta",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
         "datePrecision": "exact_day",
         "state": "Delta",
-        "lga": "Unknown",
+        "lga": "Uvwie",
         "town": "Unknown",
         "group": "Unknown Gunmen",
         "casualties": {
-          "killed": 0,
-          "injured": 0,
+          "killed": 6,
+          "injured": null,
           "kidnapped": 0,
           "displaced": 0
         }
       }
     },
     {
-      "row": "6b1bdbf05093b46ec8e1b0ec",
+      "row": "6b1b32e05093b46ec8e06a5e",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://thisdaylive.com/2026/12/11/omo-agege-demands-thorough-probe-of-oborevwori-24-others-over-uduere-attack",
-      "publisher": "THISDAYLIVE",
-      "title": "Omo-Agege Demands Thorough Probe of Oborevwori, 24 Others over Uduere Attack",
-      "state": "Delta",
-      "published": null
-    },
-    {
-      "row": "6b1bdbf05093b46ec8e1b0e9",
-      "type": "unverified",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://afreeque.com/en/news/nigeria-sentences-five-kidnappers-to-death-including-three-over-abduction-of-20-nysc",
-      "publisher": "afreeque.com",
-      "title": "Nigeria sentences five men to death in two kidnapping cases",
+      "url": "https://leadership.ng/imo-court-sentences-five-kidnap-convicts-to-death-over-nysc-members-abduction",
+      "publisher": "leadership.ng",
+      "title": "Imo Court Sentences Five Kidnap Convicts To Death Over NYSC Members' Abduction",
       "state": "Imo",
       "published": "2026-12-09",
       "lead": {
-        "date": "2026-10-01",
+        "date": "2026-10-23",
         "datePrecision": "exact_day",
         "state": "Imo",
         "lga": "Mbaitoli",
         "town": "Unknown",
         "group": "Unknown Gunmen",
         "casualties": {
-          "killed": 0,
+          "killed": null,
           "injured": 0,
+          "kidnapped": 5,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32de5093b46ec8e06a59",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://ourhomelandghana.com/gunmen-abduct-at-least-25-students-kill-teacher-in-nigeria",
+      "publisher": "ourhomelandghana.com",
+      "title": "Gunmen abduct at least 25 students, kill teacher in Nigeria",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32de5093b46ec8e06a58",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://johninengland.substack.com/p/nigerias-christians",
+      "publisher": "johninengland.substack.com",
+      "title": "Nigeria’s Christians, mass murder, abductions and rape",
+      "state": "Plateau",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-03",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 1,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b32de5093b46ec8e06a57",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://citypost.ng/fg-arraigns-yobe-village-head-ganga-over-alleged-terrorism-attacks-on-community",
+      "publisher": "citypost.ng",
+      "title": "FG arraigns Yobe Village head Ganga over alleged terrorism, attacks on community",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1b32db5093b46ec8e06a44",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://nairavoice.com.ng/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-raid",
+      "publisher": "nairavoice.com.ng",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid - NAIRAVOICE.COM.NG",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1b32db5093b46ec8e06a43",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://thetimes.com.ng/2026/12/commanding-officer-killed-as-nigerian-forces-lose-ground-on-borno-frontlines",
+      "publisher": "The Times Nigeria",
+      "title": "Commanding Officer Killed as Nigerian Forces Lose Ground on Borno Frontlines",
+      "state": "Borno",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-12-05",
+        "datePrecision": "exact_day",
+        "state": "Borno",
+        "lga": "Kukawa",
+        "town": "Unknown",
+        "group": "Boko Haram",
+        "casualties": {
+          "killed": 4,
+          "injured": 0,
+          "kidnapped": 10,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1b2f375093b46ec8e06424",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://tribuneonlineng.com/gunmen-kill-newly-recruited-forest-guard-five-others-in-plateau-communities",
+      "publisher": "Tribune Online",
+      "title": "Gunmen kill newly-recruited forest guard, five others in Plateau communities",
+      "state": "Plateau",
+      "published": "2026-12-02",
+      "lead": {
+        "date": "2026-11-30",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Riyom",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
           "kidnapped": 2,
           "displaced": 0
         }
       }
     },
     {
-      "row": "6b1bdbef5093b46ec8e1b0e8",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://leadership.ng/imo-adc-campaign-raises-the-alarm-over-attack-abduction-of-members",
-      "publisher": "LEADERSHIP Newspapers",
-      "title": "Imo ADC Campaign Raises THE Alarm Over Attack, Abduction Of Members",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbee5093b46ec8e1b0e2",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://businessday.ng/bd-weekender/article/months-after-customs-officers-killing-hoodlums-attack-team-steal-seized-drugs-in-ogun",
-      "publisher": "Business News Nigeria",
-      "title": "Months after customs officer’s killing, hoodlums attack team, steal seized drugs in Ogun",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbed5093b46ec8e1b0da",
-      "type": "fetch",
-      "queued": "2026-12-11",
-      "lastLooked": null,
-      "url": "https://21stcenturychronicle.com/bandits-kill-two-kidnap-17-in-sokoto",
-      "publisher": "21stcenturychronicle.com",
-      "title": "Bandits kill two, kidnap 17 in Sokoto - 21st CENTURY CHRONICLE",
-      "state": "Unknown",
-      "published": null
-    },
-    {
-      "row": "6b1bdbec5093b46ec8e1b0d3",
+      "row": "6b1b2f2f5093b46ec8e06405",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://thenigeriannews.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
-      "publisher": "thenigeriannews.com",
-      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report – TheNigerian",
+      "url": "https://newscentraltv.com/six-killed-two-abducted-in-plateau-community-attacks",
+      "publisher": "News Central",
+      "title": "Six Killed, Two Abducted in Plateau Community Attacks",
+      "state": "Plateau",
+      "published": "2026-12-02",
+      "lead": {
+        "date": "2026-11-30",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 6,
+          "injured": 2,
+          "kidnapped": 2,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a755093b46ec8df2b23",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://parrotnigeria.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+      "publisher": "parrotnigeria.com",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
       "state": "Benue",
       "published": "2026-12-09",
       "lead": {
@@ -17196,17 +16611,175 @@
       }
     },
     {
-      "row": "6b1bdbec5093b46ec8e1b0d0",
+      "row": "6b1a8a755093b46ec8df2b22",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://thecourier.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
-      "publisher": "thecourier.com.au",
-      "title": "Gunmen in Nigeria kidnap 25 students, kill teacher",
-      "state": "Kogi",
+      "url": "https://ng.headtopics.com/news/benue-2-228-killed-452-175-displaced-in-six-years-90572406",
+      "publisher": "ng.headtopics.com",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years",
+      "state": "Benue",
       "published": "2026-12-09",
       "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b1a8a755093b46ec8df2b21",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://punchng.com/benue-2228-killed-452175-displaced-in-six-years-report",
+      "publisher": "punchng.com",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
+      "state": "Benue",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b1a8a755093b46ec8df2b20",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://beloud.com/news/151459779",
+      "publisher": "beloud.com",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years, Plateau, Plateau Beloud",
+      "state": "Benue",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b1a8a735093b46ec8df2b14",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://validviewnetwork.com/police-nab-two-over-machete-attack-on-abeokuta-meat-seller",
+      "publisher": "ValidView Network",
+      "title": "Police Nab Two Over Machete Attack On Abeokuta Meat Seller",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1a8a725093b46ec8df2b08",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+      "publisher": "wnct.com",
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WNCT",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1a8a715093b46ec8df2b02",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://ourhomelandghana.com/gunmen-abduct-at-least-25-students-kill-teacher-in-nigeria",
+      "publisher": "ourhomelandghana.com",
+      "title": "Gunmen abduct at least 25 students, kill teacher in Nigeria",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
         "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a705093b46ec8df2afd",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+      "publisher": "wtnh.com",
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WTNH.com",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1a8a705093b46ec8df2afc",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://punchng.com/nba-demands-probe-into-attack-on-lawyer-in-sokoto",
+      "publisher": "Punch Newspapers",
+      "title": "NBA demands probe into attack on lawyer in Sokoto",
+      "state": "Sokoto",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-05",
+        "datePrecision": "exact_day",
+        "state": "Sokoto",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a705093b46ec8df2af9",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://independent.co.uk/news/nigeria-abuja-africa-b3100132.html",
+      "publisher": "independent.co.uk",
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-10",
         "datePrecision": "exact_day",
         "state": "Kogi",
         "lga": "Unknown",
@@ -17221,34 +16794,20 @@
       }
     },
     {
-      "row": "6b1bdbeb5093b46ec8e1b0cd",
-      "type": "unverified",
-      "queued": "2026-12-11",
+      "row": "6b1a8a6e5093b46ec8df2af5",
+      "type": "fetch",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://ntm.ng/2026/12/11/bandits-kill-police-corporal-abduct-45-in-fresh-taraba-and-zamfara-attacks",
-      "publisher": "Naija Times",
-      "title": "Bandits Kill Police Corporal, Abduct 45 In Fresh Taraba And Zamfara Attacks - Naija Times",
-      "state": "Taraba",
-      "published": "2026-12-11",
-      "lead": {
-        "date": "2026-12-03",
-        "datePrecision": "date_range",
-        "state": "Taraba",
-        "lga": "Karim-Lamido",
-        "town": "Unknown",
-        "group": "Bandits",
-        "casualties": {
-          "killed": null,
-          "injured": 0,
-          "kidnapped": 45,
-          "displaced": null
-        }
-      }
+      "url": "https://leadership.ng/3-sentenced-to-death-in-imo-for-kidnap-of-nysc-members",
+      "publisher": "leadership.ng",
+      "title": "3 Sentenced To Death In Imo For Kidnap Of NYSC Members",
+      "state": "Unknown",
+      "published": null
     },
     {
-      "row": "6b1bdbeb5093b46ec8e1b0cb",
+      "row": "6b1a8a6d5093b46ec8df2af2",
       "type": "unverified",
-      "queued": "2026-12-11",
+      "queued": "2026-12-10",
       "lastLooked": null,
       "url": "https://legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities",
       "publisher": "Legit.ng",
@@ -17271,19 +16830,635 @@
       }
     },
     {
-      "row": "6b1bdbe95093b46ec8e1b0c5",
-      "type": "fetch",
-      "queued": "2026-12-11",
+      "row": "6b1a8a6c5093b46ec8df2ae6",
+      "type": "unverified",
+      "queued": "2026-12-10",
       "lastLooked": null,
-      "url": "https://dailypost.ng/2026/12/06/troops-rescue-man-attacked-over-ransom-for-five-children-in-katsina",
-      "publisher": "dailypost.ng",
-      "title": "Troops rescue man attacked over ransom for five children in Katsina - Daily Post Nigeria",
+      "url": "https://thesourceng.com/kogi-schools-abduction-teacher-killed-25-students-four-farmers-missing",
+      "publisher": "The Source",
+      "title": "Kogi Schools Abduction: Teacher Killed, 25 Students, Four Farmers Missing | The Source",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 4,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a6b5093b46ec8df2ae2",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://premiumtimesng.com/news/headlines/931383-kogi-school-attack-police-confirm-25-students-abducted.html",
+      "publisher": "Premium Times Nigeria",
+      "title": "Kogi School Attack: Police confirm 25 students abducted",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a6a5093b46ec8df2add",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://theeagleonline.com.ng/plateau-attacks-elderly-woman-trapped-among-corpses-rescued-alive-after-three-days",
+      "publisher": "theeagleonline.com.ng",
+      "title": "Plateau attacks: Elderly woman trapped among corpses rescued alive after three days |",
+      "state": "Plateau",
+      "published": "2026-12-07",
+      "lead": {
+        "date": "2026-12-06",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a6a5093b46ec8df2adc",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://thesun.ng/plateau-attacks-how-elderly-woman-survived-while-trapped-among-corpses",
+      "publisher": "The Sun Nigeria",
+      "title": "Plateau attacks: How elderly woman survived while trapped among corpses &#8211; The Sun Nigeria",
+      "state": "Plateau",
+      "published": "2026-12-07",
+      "lead": {
+        "date": "2026-12-06",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 300
+        }
+      }
+    },
+    {
+      "row": "6b1a8a6a5093b46ec8df2ad7",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
+      "publisher": "Al Jazeera",
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "state": "Plateau",
+      "published": "2026-12-07",
+      "lead": {
+        "date": "2026-12-06",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a685093b46ec8df2acc",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://riotimesonline.com/adamawa-raid-14-dead-boko-haram-mbalwaha",
+      "publisher": "riotimesonline.com",
+      "title": "14 Dead in Nigeria Raid Blamed on Boko Haram",
+      "state": "Adamawa",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Adamawa",
+        "lga": "Unknown",
+        "town": "Nigeria Raid Blamed",
+        "group": "Boko Haram",
+        "casualties": {
+          "killed": 14,
+          "injured": 4,
+          "kidnapped": 1,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b1a8a675093b46ec8df2aca",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://thefact.ng/police-arrest-113-suspects-rescue-16-in-72-hours",
+      "publisher": "thefact.ng",
+      "title": "Police Arrest 113 Suspects, Rescue 16 In 72 Hours - TheFact Daily",
       "state": "Unknown",
       "published": null
+    },
+    {
+      "row": "6b1a8a675093b46ec8df2ac8",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://dailyasset.ng/gunmen-strike-kogi-adamawa-kill-15-abduct-20-students",
+      "publisher": "dailyasset.ng",
+      "title": "Gunmen Strike Kogi, Adamawa, kill 15, Abduct 20 Students",
+      "state": "Kogi",
+      "published": "2026-12-10",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 15,
+          "injured": 0,
+          "kidnapped": 19,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b1a8a665093b46ec8df2ac3",
+      "type": "fetch",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://ripplesnigeria.com/opinion-a-word-for-governor-adeleke",
+      "publisher": "Ripples Nigeria",
+      "title": "OPINION: A word for Governor Adeleke!",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b1a8a655093b46ec8df2ac0",
+      "type": "unverified",
+      "queued": "2026-12-10",
+      "lastLooked": null,
+      "url": "https://punchng.com/?p=2331234",
+      "publisher": "Punch Newspapers",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
+      "state": "Benue",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b19e2825093b46ec8ddec69",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://blueprint.ng/mob-kills-2-burns-police-vehicle-district-head-s-palace-in-kaduna",
+      "publisher": "Blueprint",
+      "title": "Mob kills 2, burns Police vehicle, district head ’s palace in Kaduna - Blueprint Newspapers Limited",
+      "state": "Kaduna",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kaduna",
+        "lga": "Lere",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": 2,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2815093b46ec8ddec65",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://saharareporters.com/2026/12/09/breaking-fresh-list-confirms-29-abducted-including-25-students-tuesdays-terrorist",
+      "publisher": "Sahara Reporters",
+      "title": "BREAKING: Fresh List Confirms 29 Abducted, Including 25 Students, In Tuesday’s Terrorist Attacks On Kogi Communities",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Bandits",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 29,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2805093b46ec8ddec59",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://thenightly.com.au/world/gunmen-in-nigeria-kidnap-25-students-kill-teacher-c-23278025",
+      "publisher": "thenightly.com.au",
+      "title": "Gunmen in kidnap 25 students, kill teacher",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e27f5093b46ec8ddec55",
+      "type": "fetch",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://britannica.com/place/Nigeria/Climate",
+      "publisher": "Britannica",
+      "title": "Nigeria - Climate, Rainfall, Humidity",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b19e27f5093b46ec8ddec54",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://dailypost.ng/2026/12/09/25-students-confirmed-abducted-as-assailants-attack-school-gun-teacher-down-in-kogi",
+      "publisher": "dailypost.ng",
+      "title": "25 students confirmed abducted as assailants attack school, gun teacher down in Kogi - Daily Post Nigeria",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Yagba West",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e27e5093b46ec8ddec41",
+      "type": "fetch",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://britannica.com/place/Plateau-state-Nigeria",
+      "publisher": "Britannica",
+      "title": "Plateau | Nigeria, Map, Location, & Facts",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b19e27c5093b46ec8ddec2b",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://yahoo.com/news/world/articles/25-students-kidnapped-teacher-killed-204013670.html",
+      "publisher": "yahoo.com",
+      "title": "25 students kidnapped, teacher killed in Nigeria",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e27a5093b46ec8ddec1b",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://trtafrika.com/english/article/026ff90f23e6",
+      "publisher": "TRT Afrika",
+      "title": "TRT Afrika - Gunmen kidnap students and kill teacher in Nigeria&#x27;s Kogi state, lawmaker says",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 39,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2785093b46ec8ddec0b",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://theinsight.com.ng/2027-obis-ndc-suffers-more-attacks-and-126-peace-deals-are-violated",
+      "publisher": "The Insight",
+      "title": "2027: Obi&#039;s NDC suffers more attacks, and 126 peace deals are violated. - The Insight",
+      "state": "Delta",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-11-23",
+        "datePrecision": "exact_day",
+        "state": "Delta",
+        "lga": "Ughelli North",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 6,
+          "injured": 1,
+          "kidnapped": 0,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2765093b46ec8ddebfc",
+      "type": "fetch",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://21stcenturychronicle.com/three-to-die-%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0%E2%81%A0by-hanging-for-nysc-membe",
+      "publisher": "21stcenturychronicle.com",
+      "title": "Three to die ‌‌‌‌‌‍⁠⁠‍⁠‍⁠⁠⁠⁠⁠‌‌by hanging for NYSC members’ abduction - 21st CENTURY CHRONICLE",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b19e2755093b46ec8ddebf4",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://winnipegfreepress.com/world/2026/12/09/gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+      "publisher": "winnipegfreepress.com",
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+      "state": "FCT",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "FCT",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2745093b46ec8ddebe3",
+      "type": "fetch",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://businessday.ng/news/article/tinubu-govt-claims-rescue-of-13855-kidnap-victims-in-two-years-says-insecurity-eases",
+      "publisher": "Businessday NG",
+      "title": "Tinubu Govt claims rescue of 13,855 kidnap victims in two years, says insecurity eases",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b19e2715093b46ec8ddebd0",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://malaysia.news.yahoo.com/gunmen-kidnap-students-kill-teacher-130714098.html",
+      "publisher": "Yahoo News Malaysia",
+      "title": "Gunmen kidnap at least 25 students, kill teacher in Nigeria&#x27;s Kogi",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 25,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19e2715093b46ec8ddebcf",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+      "publisher": "Internazionale",
+      "title": "Gunmen kidnap students and kill teacher in Nigeria’s Kogi state, lawmaker says",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Nigeria’s Kogi",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": null,
+          "kidnapped": 39,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b19387552a96a85c9e3e372",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://newscentraltv.com/mutfwang-blames-kwara-troop-shift-for-plateau-attacks",
+      "publisher": "News Central",
+      "title": "Mutfwang Blames Kwara Troop Shift for Plateau Attacks",
+      "state": "Kwara",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-08",
+        "datePrecision": "exact_day",
+        "state": "Kwara",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 0,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": null
+        }
+      }
+    },
+    {
+      "row": "6b19386b52a96a85c9e3e32d",
+      "type": "fetch",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://xn--anadoluajans-d5b.gov.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
+      "publisher": "Anadolu Ajansı",
+      "title": "Boko Haram attack kills 7, abducts 6 in northeastern Nigeria",
+      "state": "Unknown",
+      "published": null
+    },
+    {
+      "row": "6b19386852a96a85c9e3e31d",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://parrotnigeria.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+      "publisher": "parrotnigeria.com",
+      "title": "Benue: 2,228 killed, 452,175 displaced in six years – Report",
+      "state": "Benue",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-01-01",
+        "datePrecision": "date_range",
+        "state": "Benue",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": 228,
+          "injured": 500,
+          "kidnapped": 371,
+          "displaced": 175
+        }
+      }
+    },
+    {
+      "row": "6b19386552a96a85c9e3e30d",
+      "type": "unverified",
+      "queued": "2026-12-09",
+      "lastLooked": null,
+      "url": "https://leadership.ng/kogi-school-attack-gunmen-kill-teacher-shoot-student-abduct-others",
+      "publisher": "Leadership Newspapers",
+      "title": "Kogi School Attack: Gunmen Kill Teacher, Shoot Student, Abduct Others",
+      "state": "Kogi",
+      "published": "2026-12-09",
+      "lead": {
+        "date": "2026-12-09",
+        "datePrecision": "exact_day",
+        "state": "Kogi",
+        "lga": "Unknown",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": null,
+          "displaced": 0
+        }
+      }
+    },
+    {
+      "row": "6b188f9f52a96a85c9e2bf3b",
+      "type": "unverified",
+      "queued": "2026-12-08",
+      "lastLooked": null,
+      "url": "https://leadership.ng/nscea-condemns-plateau-killings-warns-against-reprisal-attacks",
+      "publisher": "Leadership",
+      "title": "NSCEA Condemns Plateau Killings, Warns Against Reprisal Attacks",
+      "state": "Plateau",
+      "published": "2026-12-08",
+      "lead": {
+        "date": "2026-12-04",
+        "datePrecision": "exact_day",
+        "state": "Plateau",
+        "lga": "Barkin Ladi",
+        "town": "Unknown",
+        "group": "Unknown Gunmen",
+        "casualties": {
+          "killed": null,
+          "injured": 0,
+          "kidnapped": 0,
+          "displaced": null
+        }
+      }
     }
   ],
   "reviewRecords": [],
   "reviewBacklog": {
-    "queue": 583
+    "queue": 525
   }
 }
