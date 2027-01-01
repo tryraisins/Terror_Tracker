@@ -1,179 +1,160 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2027-01-01T12:16:10.629Z",
-  "activeBefore": 1318,
-  "activeAfter": 1319,
+  "finishedAt": "2027-01-01T12:19:26.240Z",
+  "activeBefore": 1319,
+  "activeAfter": 1320,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
     "updated": [
-      "6b1696f4071c85699b7e185e"
+      "6b1696f4071c85699b7e185e",
+      "6b0eac7bfcd78f002bb9ea9c",
+      "6b188f7dcdf8d03dcc4a1714",
+      "6b1a8a4b5dfed1796cfd5340"
     ],
     "added": [
       {
-        "id": "6b3798b248f46c8ed247aa84",
-        "title": "Suspected thugs attack APC campaign office in Dandaru, Mokola, Ibadan"
+        "id": "6b379977c0b3fa9bc2312b82",
+        "title": "Lawyer injured in attack at his Sokoto law office"
       }
     ],
     "matched": [],
     "closed": [
       {
-        "row": "6b1c80b55093b46ec8e2c9ed",
+        "row": "6b1c842a5093b46ec8e2cf5e",
         "case": "promoted",
-        "record": "6b3798b248f46c8ed247aa84"
+        "record": "6b379977c0b3fa9bc2312b82"
       },
       {
-        "row": "6b1c842b5093b46ec8e2cf67",
+        "row": "6b1c842e5093b46ec8e2cf88",
         "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
+        "record": "6b188f7acdf8d03dcc4a170b"
       },
       {
-        "row": "6b1c84255093b46ec8e2cf41",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1bdbfb5093b46ec8e1b12b",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1bdbeb5093b46ec8e1b0cb",
-        "case": "same_event",
-        "record": "6b1696f4071c85699b7e185e"
-      },
-      {
-        "row": "6b1bdbfa5093b46ec8e1b12a",
-        "case": "same_event",
-        "record": "6b15ecf8b40e6ebd65e02364"
-      },
-      {
-        "row": "6b1d2d345093b46ec8e40f9d",
+        "row": "6b1c841f5093b46ec8e2cf28",
         "case": "same_event",
         "record": "6b1c840ad6b3b61e1502b61c"
       },
       {
-        "row": "6b1c842f5093b46ec8e2cf8b",
+        "row": "6b1bdbf05093b46ec8e1b0ec",
         "case": "same_event",
-        "record": "6b325550afaeae56e3b36011"
+        "record": "6b04c9af6c6bfbc7eef407f3"
       },
       {
-        "row": "6b1c842a5093b46ec8e2cf61",
-        "case": "same_event",
-        "record": "6b188f7dcdf8d03dcc4a1714"
+        "row": "6b1d2d3d5093b46ec8e40fc1",
+        "case": "not_incident"
       },
       {
-        "row": "6b1c84285093b46ec8e2cf4f",
-        "case": "same_event",
-        "record": "6b19389da9c567e121d9bd6a"
+        "row": "6b1d29975093b46ec8e409cc",
+        "case": "not_incident"
       },
       {
-        "row": "6b1c84265093b46ec8e2cf4a",
-        "case": "same_event",
-        "record": "6b1bdbe610e501d693116ab5"
+        "row": "6b1c84265093b46ec8e2cf48",
+        "case": "not_incident"
       },
       {
-        "row": "6b1c841d5093b46ec8e2cf1e",
-        "case": "same_event",
-        "record": "6b1c8408d6b3b61e1502b612"
+        "row": "6b1bdbec5093b46ec8e1b0d3",
+        "case": "not_incident"
       },
       {
-        "row": "6b1c80b85093b46ec8e2c9ee",
-        "case": "same_event",
-        "record": "6b0ffdd5c0fc12dca3bf50bd"
+        "row": "6b1c842d5093b46ec8e2cf76",
+        "case": "not_incident"
       },
       {
-        "row": "6b1bdbf85093b46ec8e1b115",
-        "case": "same_event",
-        "record": "6b1b32d099d3f1acef8c16bb"
+        "row": "6b1bdbf75093b46ec8e1b10f",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf05093b46ec8e1b0e9",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbfb5093b46ec8e1b12f",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf95093b46ec8e1b11f",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf95093b46ec8e1b11c",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf95093b46ec8e1b11b",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf35093b46ec8e1b0f5",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf25093b46ec8e1b0f3",
+        "case": "not_incident"
       }
     ],
-    "left": []
+    "left": [
+      "6b1d2d425093b46ec8e40fd2",
+      "6b1d2d3f5093b46ec8e40fcb",
+      "6b1d2d3e5093b46ec8e40fc3",
+      "6b1d2d3d5093b46ec8e40fbe",
+      "6b1d29925093b46ec8e409c8",
+      "6b1c841d5093b46ec8e2cf1b",
+      "6b1bdbf95093b46ec8e1b120",
+      "6b1bdbf35093b46ec8e1b0f7",
+      "6b1bdbf15093b46ec8e1b0ef",
+      "6b1bdbef5093b46ec8e1b0e8",
+      "6b1bdbeb5093b46ec8e1b0cd",
+      "6b1bdbe95093b46ec8e1b0c5",
+      "6b1d2d435093b46ec8e40fd8",
+      "6b1c842b5093b46ec8e2cf6a",
+      "6b1bdbfa5093b46ec8e1b124",
+      "6b1d2d425093b46ec8e40fd1",
+      "6b1c842c5093b46ec8e2cf6f",
+      "6b1c84275093b46ec8e2cf4d",
+      "6b1c84205093b46ec8e2cf2c",
+      "6b1bdbfa5093b46ec8e1b122",
+      "6b1d29875093b46ec8e409b8",
+      "6b1c84225093b46ec8e2cf33"
+    ]
   },
   "skipped": [
     {
       "op": "update",
       "id": "6b188f7acdf8d03dcc4a170b",
-      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wpri.com; could not open thehill.com (publisher: HTTP 403; reader: HTTP 403); could not open wkbn.com (publisher: HTTP 403; reader: HTTP 403)"
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wpri.com"
     },
     {
-      "op": "add",
-      "title": "Lawyer injured in attack at his Sokoto law office",
-      "row": "6b1c842a5093b46ec8e2cf5e",
-      "existingId": "6b15ecfeb40e6ebd65e02369",
-      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: could not open thehill.com (publisher: HTTP 403; reader: HTTP 403); the quote is not in the text of wkbn.com"
     },
     {
       "op": "close",
-      "row": "6b1c842e5093b46ec8e2cf88",
+      "row": "6b1bdbf15093b46ec8e1b0ee",
+      "reason": "candidate date is 64.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b1d2d2f5093b46ec8e40f8f",
       "reason": "no quote could be verified in the row's own article: the quote is not in the text of tribuneonlineng.com"
     },
     {
       "op": "close",
-      "row": "6b1bdbfc5093b46ec8e1b135",
-      "reason": "candidate date is 8.0 days from the record"
+      "row": "6b1bdbf85093b46ec8e1b112",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of tribuneonlineng.com"
     },
     {
       "op": "close",
-      "row": "6b1bdbfc5093b46ec8e1b134",
-      "reason": "candidate date is 361.0 days from the record"
-    },
-    {
-      "op": "close",
-      "row": "6b1bdbfa5093b46ec8e1b124",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b1bdbfa5093b46ec8e1b122",
-      "reason": "the row is in Unknown, the record in Plateau"
-    },
-    {
-      "op": "close",
-      "row": "6b1d2d425093b46ec8e40fd1",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b1c84205093b46ec8e2cf2c",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b1c841f5093b46ec8e2cf28",
-      "reason": "no quote could be verified in the row's own article: the quote is not in the text of legit.ng"
-    },
-    {
-      "op": "close",
-      "row": "6b1d29875093b46ec8e409b8",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b1bdbee5093b46ec8e1b0e2",
-      "reason": "candidate is in unknown, record in Ogun; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
-      "row": "6b1bdbed5093b46ec8e1b0da",
-      "reason": "candidate is in unknown, record in Sokoto; a different state is not a duplicate"
-    },
-    {
-      "op": "close",
-      "row": "6b1c84275093b46ec8e2cf4d",
-      "reason": "no quote could be verified in the row's own article"
-    },
-    {
-      "op": "close",
-      "row": "6b1bdbf35093b46ec8e1b0fa",
-      "reason": "candidate is in unknown, record in Bauchi; a different state is not a duplicate"
+      "row": "6b1bdbfd5093b46ec8e1b13a",
+      "reason": "no quote could be verified in the row's own article: could not open ripplesnigeria.com (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
     }
   ],
   "swept": {
-    "scanned": 715,
-    "capturedSources": 5,
+    "scanned": 693,
+    "capturedSources": 8,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
