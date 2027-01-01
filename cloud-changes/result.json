@@ -1,5 +1,184 @@
 {
-  "finishedAt": "2027-01-01T12:13:22.071Z",
-  "errors": 1,
-  "error": "✖ Invalid input: expected string, received undefined\n  → at reviews[1].quotes[0].quote"
+  "mode": "apply",
+  "scan": "queue",
+  "finishedAt": "2027-01-01T12:16:10.629Z",
+  "activeBefore": 1318,
+  "activeAfter": 1319,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b1696f4071c85699b7e185e"
+    ],
+    "added": [
+      {
+        "id": "6b3798b248f46c8ed247aa84",
+        "title": "Suspected thugs attack APC campaign office in Dandaru, Mokola, Ibadan"
+      }
+    ],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b1c80b55093b46ec8e2c9ed",
+        "case": "promoted",
+        "record": "6b3798b248f46c8ed247aa84"
+      },
+      {
+        "row": "6b1c842b5093b46ec8e2cf67",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1c84255093b46ec8e2cf41",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1bdbfb5093b46ec8e1b12b",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1bdbeb5093b46ec8e1b0cb",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1bdbfa5093b46ec8e1b12a",
+        "case": "same_event",
+        "record": "6b15ecf8b40e6ebd65e02364"
+      },
+      {
+        "row": "6b1d2d345093b46ec8e40f9d",
+        "case": "same_event",
+        "record": "6b1c840ad6b3b61e1502b61c"
+      },
+      {
+        "row": "6b1c842f5093b46ec8e2cf8b",
+        "case": "same_event",
+        "record": "6b325550afaeae56e3b36011"
+      },
+      {
+        "row": "6b1c842a5093b46ec8e2cf61",
+        "case": "same_event",
+        "record": "6b188f7dcdf8d03dcc4a1714"
+      },
+      {
+        "row": "6b1c84285093b46ec8e2cf4f",
+        "case": "same_event",
+        "record": "6b19389da9c567e121d9bd6a"
+      },
+      {
+        "row": "6b1c84265093b46ec8e2cf4a",
+        "case": "same_event",
+        "record": "6b1bdbe610e501d693116ab5"
+      },
+      {
+        "row": "6b1c841d5093b46ec8e2cf1e",
+        "case": "same_event",
+        "record": "6b1c8408d6b3b61e1502b612"
+      },
+      {
+        "row": "6b1c80b85093b46ec8e2c9ee",
+        "case": "same_event",
+        "record": "6b0ffdd5c0fc12dca3bf50bd"
+      },
+      {
+        "row": "6b1bdbf85093b46ec8e1b115",
+        "case": "same_event",
+        "record": "6b1b32d099d3f1acef8c16bb"
+      }
+    ],
+    "left": []
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wpri.com; could not open thehill.com (publisher: HTTP 403; reader: HTTP 403); could not open wkbn.com (publisher: HTTP 403; reader: HTTP 403)"
+    },
+    {
+      "op": "add",
+      "title": "Lawyer injured in attack at his Sokoto law office",
+      "row": "6b1c842a5093b46ec8e2cf5e",
+      "existingId": "6b15ecfeb40e6ebd65e02369",
+      "reason": "held: Nearby event identity requires review before insertion: DeepSeek duplicate check is disabled or unconfigured"
+    },
+    {
+      "op": "close",
+      "row": "6b1c842e5093b46ec8e2cf88",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of tribuneonlineng.com"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbfc5093b46ec8e1b135",
+      "reason": "candidate date is 8.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbfc5093b46ec8e1b134",
+      "reason": "candidate date is 361.0 days from the record"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbfa5093b46ec8e1b124",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbfa5093b46ec8e1b122",
+      "reason": "the row is in Unknown, the record in Plateau"
+    },
+    {
+      "op": "close",
+      "row": "6b1d2d425093b46ec8e40fd1",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b1c84205093b46ec8e2cf2c",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b1c841f5093b46ec8e2cf28",
+      "reason": "no quote could be verified in the row's own article: the quote is not in the text of legit.ng"
+    },
+    {
+      "op": "close",
+      "row": "6b1d29875093b46ec8e409b8",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbee5093b46ec8e1b0e2",
+      "reason": "candidate is in unknown, record in Ogun; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbed5093b46ec8e1b0da",
+      "reason": "candidate is in unknown, record in Sokoto; a different state is not a duplicate"
+    },
+    {
+      "op": "close",
+      "row": "6b1c84275093b46ec8e2cf4d",
+      "reason": "no quote could be verified in the row's own article"
+    },
+    {
+      "op": "close",
+      "row": "6b1bdbf35093b46ec8e1b0fa",
+      "reason": "candidate is in unknown, record in Bauchi; a different state is not a duplicate"
+    }
+  ],
+  "swept": {
+    "scanned": 715,
+    "capturedSources": 5,
+    "staleReferences": 0,
+    "exhausted": 0,
+    "permanentRejections": 0,
+    "lateReportsRequeued": 0,
+    "lateReportsDismissed": 0
+  },
+  "pairsQueued": 0
 }
