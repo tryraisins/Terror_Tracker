@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T21:18:15.018Z",
+ "generatedAt": "2027-01-01T21:19:39.132Z",
  "statesSearched": [
   "Abia",
   "Adamawa",
@@ -74,7 +74,11 @@
    "quotes": [
     {
      "url": "https://theeagleonline.com.ng/three-killed-in-suspected-cult-related-attacks-in-delta-communities/",
-     "quote": "The incidents were reported along Jakpa Road in Uvwie Local Government Area and in Agbarho community."
+     "quote": "The police had yet to issue an official statement on the reported incidents at the time of filing this report."
+    },
+    {
+     "url": "https://theeagleonline.com.ng/three-killed-in-suspected-cult-related-attacks-in-delta-communities/",
+     "quote": "According to the sources, he went to the location but was later found dead following an alleged attack."
     }
    ],
    "distinctFrom": []
@@ -84,8 +88,5 @@
  "merge": [],
  "delete": [],
  "reviews": [],
- "leave": [
-  "6b2666ecb4d156070c9ad426",
-  "6b2b090cb4d156070ca1c99f"
- ]
+ "leave": []
 }
