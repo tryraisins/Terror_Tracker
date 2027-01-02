@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T12:14:20Z",
+ "generatedAt": "2027-01-02T12:16:44Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
@@ -18,7 +18,7 @@
    "quotes": [
     {
      "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   },
@@ -54,7 +54,7 @@
    "quotes": [
     {
      "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   },
@@ -72,7 +72,7 @@
    "quotes": [
     {
      "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   },
@@ -90,7 +90,7 @@
    "quotes": [
     {
      "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   },
@@ -108,63 +108,7 @@
    "quotes": [
     {
      "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "Armed assailants killed a teacher and abducted at least 25 students in north-central Nigeria"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://nairavoice.com.ng/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-raid",
-     "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid - NAIRAVOICE.COM.NG",
-     "publisher": "nairavoice.com.ng"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://nairavoice.com.ng/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-raid",
-     "quote": "The attack on Kogi State&#8217;s Agunbelewo Secondary School, where a total of 85 students were enrolled, only became public on Wednesday."
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
-     "title": "Gunmen kidnap students and kill teacher in Nigeria\u2019s Kogi state, lawmaker says",
-     "publisher": "Internazionale",
-     "publishedAt": "2026-12-09T00:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
-     "quote": "Several other teachers were wounded in Tuesday\u2019s raid on Ogga-Ogbom Grammar School in the town of Ogga, after which the gunmen fled with the abducted students to a nearby forest, said Leke Abejide, who serves in Nigeria\u2019s House of Representatives."
-    }
-   ]
-  },
-  {
-   "id": "6b15ecf8b40e6ebd65e02364",
-   "reason": "Further report of the Hoba Chiefdom raid",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://gazettengr.com/the-governor-described-the-incident-as-barbaric-cowardly-and-an-assault-on-peace-loving-citizens",
-     "title": "Boko Haram attack on communities in Hoba Chiefdom, Hong LGA, Adamawa",
-     "publisher": "Peoples Gazette Nigeria",
-     "publishedAt": "2026-12-06T00:00:00Z"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://gazettengr.com/the-governor-described-the-incident-as-barbaric-cowardly-and-an-assault-on-peace-loving-citizens",
-     "quote": "According to the statement, the suspects attacked three communities including Kufom, Gashala Mamuda and Gashala Zugba, where seven persons were confirmed killed and six others abducted."
+     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
     }
    ]
   }
@@ -172,17 +116,6 @@
  "merge": [],
  "delete": [],
  "reviews": [
-  {
-   "row": "6b1b32de5093b46ec8e06a57",
-   "case": "not_incident",
-   "note": "Court arraignment over attacks dated 2024-2025.",
-   "quotes": [
-    {
-     "url": "https://citypost.ng/fg-arraigns-yobe-village-head-ganga-over-alleged-terrorism-attacks-on-community",
-     "quote": "The Federal Government has arraigned the village head of Azare community in Gujba Local Government Area of Yobe State, Lawan Aliyu Ganga, before the Federal High Court in Abuja over alleged terrorism, conspiracy and attacks on residents of Zango community."
-    }
-   ]
-  },
   {
    "row": "6b1a8a665093b46ec8df2ac3",
    "case": "not_incident",
