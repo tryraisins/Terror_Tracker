@@ -1,0 +1,310 @@
+{
+ "generatedAt": "2027-01-02T04:18:32.651Z",
+ "statesSearched": [
+  "Abia",
+  "Adamawa",
+  "Akwa Ibom",
+  "Anambra",
+  "Bauchi",
+  "Bayelsa",
+  "Benue",
+  "Borno",
+  "Cross River",
+  "Delta",
+  "Ebonyi",
+  "Edo",
+  "Ekiti",
+  "Enugu",
+  "FCT",
+  "Gombe",
+  "Imo",
+  "Jigawa",
+  "Kaduna",
+  "Kano",
+  "Katsina",
+  "Kebbi",
+  "Kogi",
+  "Kwara",
+  "Lagos",
+  "Nasarawa",
+  "Niger",
+  "Ogun",
+  "Ondo",
+  "Osun",
+  "Oyo",
+  "Plateau",
+  "Rivers",
+  "Sokoto",
+  "Taraba",
+  "Yobe",
+  "Zamfara"
+ ],
+ "add": [
+  {
+   "candidate": {
+    "title": "Landmine blast kills seven travellers at Tashar Markellu, Borno",
+    "description": "A remotely detonated mine, believed to have been planted by ISWAP, missed a military patrol and hit a car travelling from Maiduguri to Damasak. Militia sources said all seven people inside died, including a woman and her two children.",
+    "date": "2026-12-30",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The blast happened on Wednesday when a remotely detonated mine, believed to have been planted by Islamic State West Africa Province (ISWAP) militants on a highway, missed a military patrol and hit a car",
+    "location": {
+     "state": "Borno",
+     "lga": "Unknown",
+     "town": "Tashar Markellu",
+     "precision": "exact"
+    },
+    "group": "ISWAP",
+    "casualties": {
+     "killed": 7,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://www.vanguardngr.com/2027/01/landmine-blast-kills-seven-in-borno-report/",
+      "title": "Landmine blast kills seven in Borno - Report",
+      "publisher": "Vanguard",
+      "publishedAt": "2027-01-01T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://www.vanguardngr.com/2027/01/landmine-blast-kills-seven-in-borno-report/",
+     "quote": "“All the seven people, including a woman and her two children, were killed in the explosion,” said Babakura Kolo"
+    }
+   ]
+  },
+  {
+   "candidate": {
+    "title": "Troops repel terrorists who mounted roadblock at Turare, Bukkuyum, Zamfara",
+    "description": "Armed men set up a roadblock at Turare in Bukkuyum on the road towards Zuru. Troops from Gummi engaged them, cleared the road and recovered an RPG and a pistol. No casualty figure was released.",
+    "date": "2026-12-30",
+    "datePrecision": "exact_day",
+    "dateEvidence": "The incident occurred on Wednesday, December 30, 2026",
+    "location": {
+     "state": "Zamfara",
+     "lga": "Bukkuyum",
+     "town": "Turare",
+     "precision": "exact"
+    },
+    "group": "armed terrorists",
+    "casualties": {
+     "killed": null,
+     "injured": null,
+     "kidnapped": null,
+     "displaced": null
+    },
+    "sources": [
+     {
+      "url": "https://leadership.ng/army-repels-zamfara-roadblock-attack-recovers-rpg-pistol/",
+      "title": "Army Repels Zamfara Roadblock Attack, Recovers RPG, Pistol",
+      "publisher": "Leadership",
+      "publishedAt": "2026-12-31T12:00:00Z"
+     }
+    ],
+    "status": "developing",
+    "tags": []
+   },
+   "quotes": [
+    {
+     "url": "https://leadership.ng/army-repels-zamfara-roadblock-attack-recovers-rpg-pistol/",
+     "quote": "reporting that terrorists had mounted a roadblock at Turare in Bukkuyum Local Government Area of the state."
+    }
+   ]
+  }
+ ],
+ "update": [],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b290960b4d156070c9ee866",
+   "case": "same_event",
+   "record": "6b2517058080db3a4454aa63",
+   "note": "Same Kirfi abduction, rescue and arrest of 17 December; the record already cites this report.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/kidnapping-bauchi-police-rescue-50-year-old-man-arrest-suspect",
+     "quote": "The Bauchi State Police Command has rescued an abducted 50-year-old man and arrested a suspected kidnapper in Kirfi Local Government Area"
+    }
+   ]
+  },
+  {
+   "row": "6b29b336b4d156070c9fe54f",
+   "case": "same_event",
+   "record": "6b231ca34c9f17d5c50ecfec",
+   "note": "Same killing of a medical doctor in Otukpo on 16 December.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/just-ib-gunmen-storm-benue-hospital-kill-doctor-injure-4-others",
+     "quote": "Gunmen have killed a medical doctor, Dr Edache Ochola, and injured four other persons during a deadly invasion of his hospital"
+    }
+   ]
+  },
+  {
+   "row": "6b27e283b4d156070c9d4c40",
+   "case": "same_event",
+   "record": "6b23c54a660adf7425cc6791",
+   "note": "Same Mama attack in Wamba that killed an Anglican priest and five others.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1747072-gunmen-kill-anglican-priest-nasarawa-community",
+     "quote": "following a reported attack in Mama community that claimed the lives of six people, including an Anglican priest."
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c2d",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Same school attack at Ogga on 8 December; the record already cites this report.",
+   "quotes": [
+    {
+     "url": "https://kogireports.com/gunmen-kill-teacher-abduct-students-in-attack-on-kogi-secondary-school",
+     "quote": "Armed bandits on Tuesday morning invaded Ogga-Ogbom Grammar School, Agunbelewo, in Ogga, Yagba West Local Government Area of Kogi State"
+    }
+   ]
+  },
+  {
+   "row": "6b27e7eab4d156070c9d5642",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Same Barkin Ladi attacks; the record holds this toll of 80 and later figures.",
+   "quotes": [
+    {
+     "url": "https://bordermail.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+     "quote": "have killed 80 people, a local government official and a youth group say"
+    }
+   ]
+  },
+  {
+   "row": "6b27bd8cb4d156070c9d1a57",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Same Barkin Ladi village attacks with 80 reported dead.",
+   "quotes": [
+    {
+     "url": "https://bordermail.com.au/story/9404087/bandit-attacks-leave-80-dead-in-central-nigeria",
+     "quote": "have killed 80 people, a local government official and a youth group say"
+    }
+   ]
+  },
+  {
+   "row": "6b27e280b4d156070c9d4c28",
+   "case": "same_event",
+   "record": "6b1a8a4b5dfed1796cfd5340",
+   "note": "Same attack on the PDP candidate's convoy with six injured; the record cites this report.",
+   "quotes": [
+    {
+     "url": "https://www.naijanews.com/2026/12/10/bauchi-pdp-guber-candidates-convoy-attacked",
+     "quote": "were reportedly injured on Wednesday when his convoy was attacked in Kafin Madaki, headquarters of Ganjuwa Local Government Area."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03bbb4d156070ca1c3db",
+   "case": "same_event",
+   "record": "6b2a626b16fd53cc9f235874",
+   "note": "Same abduction of a widow, her son and a relative at Ilu-Abo.",
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/22/gunmen-abduct-widow-two-others-in-ondo-community/",
+     "quote": "Gunmen have abducted a widow and two others in Ilu-Abo, Akure North Local Government Area of Ondo State"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b5b4d156070ca1c3ad",
+   "case": "same_event",
+   "record": "6b2b9b8cf18f6aeacb318f9a",
+   "note": "Headline is the aftermath of the same attack on the NDC rally of 22 December.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/enugu-cp-orders-probe-into-shooting-that-disrupted-ndc-rally/",
+     "quote": "has ordered a thorough investigation into a shooting incident that disrupted the National Democratic Congress (NDC) campaign rally in Nsukka."
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b4b4d156070ca1c39d",
+   "case": "same_event",
+   "record": "6b2ba26507f99c7b4ca59b0b",
+   "note": "Same attack on the Zangula-Kilba Junction base in which 14 attackers were killed.",
+   "quotes": [
+    {
+     "url": "https://prnigeria.com/2026/12/23/photo-airstrikes-kill-iswap/",
+     "quote": "Troops of the Nigerian Army under Operation Hadin Kai have repelled an attack by suspected Islamic State West Africa Province (ISWAP) terrorists"
+    }
+   ]
+  },
+  {
+   "row": "6b2b03b6b4d156070ca1c3b4",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kuncin Kalgo ambush of 21 December reported by AP.",
+   "quotes": [
+    {
+     "url": "https://www.channelstv.com/2026/12/23/suspected-bandits-kill-25-villagers-in-zamfara-community/",
+     "quote": "The Zamfara State Police Command has confirmed that 25 villagers were killed in an ambush by suspected bandits in Kuncin Kalgo community"
+    }
+   ]
+  },
+  {
+   "row": "6b2bad00f3ba20149647979d",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo ambush in Tsafe, Zamfara, on 21 December.",
+   "quotes": [
+    {
+     "url": "https://lanacion.com.ar/usa/gunmen-kill-at-least-24-and-abduct-dozens-more-in-northwestern-nigeria-nid22122026",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  },
+  {
+   "row": "6b2b0bbbb4d156070ca1cdd8",
+   "case": "same_event",
+   "record": "6b2b9b71f18f6aeacb318f7e",
+   "note": "Same Kunchin-Kalgo ambush in Tsafe, Zamfara, on 21 December.",
+   "quotes": [
+    {
+     "url": "https://ca.news.yahoo.com/gunmen-kill-least-24-abduct-193309822.html",
+     "quote": "The gunmen attacked residents returning from gathering firewood Monday in the community of Kunchin-Kalgo"
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b2a5b89b4d156070ca0c8d7",
+  "6b2a5b8bb4d156070ca0c8e0",
+  "6b29afffb4d156070c9fdef0",
+  "6b2866deb4d156070c9e06fb",
+  "6b286157b4d156070c9dfcfd",
+  "6b286156b4d156070c9dfcfb",
+  "6b286154b4d156070c9dfcf9",
+  "6b27e282b4d156070c9d4c3b",
+  "6b27e282b4d156070c9d4c38",
+  "6b2666ebb4d156070c9ad421",
+  "6b291008b4d156070c9ef067",
+  "6b27e280b4d156070c9d4c2c",
+  "6b29affcb4d156070c9fdeed",
+  "6b2b03bbb4d156070ca1c3de",
+  "6b2b03bab4d156070ca1c3d2",
+  "6b2b03b9b4d156070ca1c3c6",
+  "6b2b03b9b4d156070ca1c3c5",
+  "6b2b03b8b4d156070ca1c3c4",
+  "6b2b03b8b4d156070ca1c3c2",
+  "6b2b03b7b4d156070ca1c3b8",
+  "6b2b03b6b4d156070ca1c3b5",
+  "6b2b03b5b4d156070ca1c3aa",
+  "6b2b03b5b4d156070ca1c3a9",
+  "6b2b03b4b4d156070ca1c3a2",
+  "6b2b03b4b4d156070ca1c3a1",
+  "6b2b03b3b4d156070ca1c39c",
+  "6b2b03b3b4d156070ca1c39b"
+ ]
+}
