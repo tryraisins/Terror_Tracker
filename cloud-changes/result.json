@@ -1,0 +1,259 @@
+{
+  "mode": "apply",
+  "scan": "queue",
+  "finishedAt": "2027-01-02T12:13:39.439Z",
+  "activeBefore": 1325,
+  "activeAfter": 1325,
+  "errors": 0,
+  "applied": {
+    "deleted": [],
+    "merged": [],
+    "updated": [
+      "6b1696f4071c85699b7e185e",
+      "6b0ffdd5c0fc12dca3bf50bd",
+      "6b19e26c4f9e58f327c54d2e",
+      "6b04c9af6c6bfbc7eef407f3"
+    ],
+    "added": [],
+    "matched": [],
+    "closed": [
+      {
+        "row": "6b1b32ee5093b46ec8e06aa7",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32ea5093b46ec8e06a91",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32e95093b46ec8e06a90",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32e75093b46ec8e06a7c",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32e65093b46ec8e06a7b",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32e65093b46ec8e06a75",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1b32de5093b46ec8e06a59",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1a8a715093b46ec8df2b02",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1a8a6c5093b46ec8df2ae6",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1a8a675093b46ec8df2ac8",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b19e2805093b46ec8ddec59",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b19e27c5093b46ec8ddec2b",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b19e27a5093b46ec8ddec1b",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b19e2715093b46ec8ddebd0",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b19386552a96a85c9e3e30d",
+        "case": "same_event",
+        "record": "6b188f7acdf8d03dcc4a170b"
+      },
+      {
+        "row": "6b1bdbe95093b46ec8e1b0c4",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1b32eb5093b46ec8e06a9c",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1b32de5093b46ec8e06a58",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1a8a6d5093b46ec8df2af2",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1a8a6a5093b46ec8df2add",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1a8a6a5093b46ec8df2adc",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1a8a6a5093b46ec8df2ad7",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b188f9f52a96a85c9e2bf3b",
+        "case": "same_event",
+        "record": "6b1696f4071c85699b7e185e"
+      },
+      {
+        "row": "6b1b32ec5093b46ec8e06a9d",
+        "case": "same_event",
+        "record": "6b1b32d699d3f1acef8c175b"
+      },
+      {
+        "row": "6b1bd8995093b46ec8e1a8f7",
+        "case": "same_event",
+        "record": "6b0ffdd5c0fc12dca3bf50bd"
+      },
+      {
+        "row": "6b19e2825093b46ec8ddec69",
+        "case": "same_event",
+        "record": "6b1b32cd99d3f1acef8c16b4"
+      },
+      {
+        "row": "6b1b2f375093b46ec8e06424",
+        "case": "same_event",
+        "record": "6b364604b722035f5a757165"
+      },
+      {
+        "row": "6b1b2f2f5093b46ec8e06405",
+        "case": "same_event",
+        "record": "6b36474c4be28d35178c33f6"
+      },
+      {
+        "row": "6b1d2d2f5093b46ec8e40f8f",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1bdbf85093b46ec8e1b112",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1b32eb5093b46ec8e06a9b",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1b32e65093b46ec8e06a78",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1b32e05093b46ec8e06a5e",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1a8a6e5093b46ec8df2af5",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1a8a755093b46ec8df2b23",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b19386852a96a85c9e3e31d",
+        "case": "not_incident"
+      },
+      {
+        "row": "6b1a8a755093b46ec8df2b22",
+        "case": "not_incident"
+      }
+    ],
+    "left": [
+      "6b1bdbe95093b46ec8e1b0c0",
+      "6b1bdbe85093b46ec8e1b0bf",
+      "6b1bdbe85093b46ec8e1b0bd",
+      "6b1bdbe85093b46ec8e1b0ba",
+      "6b1b32ee5093b46ec8e06aa3",
+      "6b1b32ed5093b46ec8e06aa1",
+      "6b1b32ea5093b46ec8e06a97",
+      "6b1b32e85093b46ec8e06a82",
+      "6b1b32e25093b46ec8e06a66",
+      "6b1b32db5093b46ec8e06a43",
+      "6b1a8a755093b46ec8df2b21",
+      "6b1a8a755093b46ec8df2b20",
+      "6b1a8a735093b46ec8df2b14",
+      "6b1a8a705093b46ec8df2afc",
+      "6b1a8a705093b46ec8df2af9",
+      "6b1a8a6b5093b46ec8df2ae2",
+      "6b1a8a675093b46ec8df2aca",
+      "6b1a8a655093b46ec8df2ac0",
+      "6b19e2815093b46ec8ddec65",
+      "6b19e27f5093b46ec8ddec55",
+      "6b19e27f5093b46ec8ddec54",
+      "6b19e27e5093b46ec8ddec41",
+      "6b19e2785093b46ec8ddec0b",
+      "6b19e2765093b46ec8ddebfc",
+      "6b19e2755093b46ec8ddebf4",
+      "6b19e2745093b46ec8ddebe3",
+      "6b19386b52a96a85c9e3e32d"
+    ]
+  },
+  "skipped": [
+    {
+      "op": "update",
+      "id": "6b188f7acdf8d03dcc4a170b",
+      "reason": "quotes could not be verified in the cited sources: the quote is not in the text of wpri.com; could not open thehill.com (publisher: HTTP 403; reader: HTTP 403); the quote is not in the text of wkbn.com; the quote is not in the text of rochesterfirst.com; the quote is not in the text of wnct.com; the quote is not in the text of wtnh.com"
+    },
+    {
+      "op": "close",
+      "row": "6b1b32ef5093b46ec8e06aa9",
+      "reason": "the lead (Hoba Chiefdom (Kufom, Gashala Mamuda, Gashala Zugba), Hong) and the record (Gashala Kufom, Gashala Mamuda and Gashala Zugba, Hong) name a different settlement or LGA; leave both"
+    },
+    {
+      "op": "close",
+      "row": "6b1b32de5093b46ec8e06a57",
+      "reason": "no quote could be verified in the row's own article: could not open citypost.ng (publisher: The operation was aborted due to timeout; reader: HTTP 422)"
+    },
+    {
+      "op": "close",
+      "row": "6b1a8a665093b46ec8df2ac3",
+      "reason": "no quote could be verified in the row's own article: could not open ripplesnigeria.com (publisher: bot check (HTTP 403); reader: The operation was aborted due to timeout)"
+    }
+  ],
+  "swept": {
+    "scanned": 638,
+    "capturedSources": 10,
+    "staleReferences": 0,
+    "exhausted": 0,
+    "permanentRejections": 0,
+    "lateReportsRequeued": 0,
+    "lateReportsDismissed": 0
+  },
+  "pairsQueued": 0
+}
