@@ -1,132 +1,19 @@
 {
- "generatedAt": "2027-01-02T12:16:44Z",
+ "generatedAt": "2027-01-02T12:18:24Z",
  "mode": "queue",
  "statesSearched": [],
  "add": [],
- "update": [
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say \u2013 WPRI.com",
-     "publisher": "wpri.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | The Hill",
-     "publisher": "thehill.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-     "publisher": "wkbn.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | RochesterFirst",
-     "publisher": "rochesterfirst.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WNCT",
-     "publisher": "wnct.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  },
-  {
-   "id": "6b188f7acdf8d03dcc4a170b",
-   "reason": "Further report of the Ogga school attack in Kogi",
-   "set": {},
-   "addSources": [
-    {
-     "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WTNH.com",
-     "publisher": "wtnh.com"
-    }
-   ],
-   "quotes": [
-    {
-     "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
-     "quote": "The gunmen killed a male teacher and kidnapped at least 14 girls and 11 boys, police said"
-    }
-   ]
-  }
- ],
+ "update": [],
  "merge": [],
  "delete": [],
- "reviews": [
-  {
-   "row": "6b1a8a665093b46ec8df2ac3",
-   "case": "not_incident",
-   "note": "Opinion column on state governance.",
-   "quotes": [
-    {
-     "url": "https://ripplesnigeria.com/opinion-a-word-for-governor-adeleke",
-     "quote": "Governor Ademola Adeleke of Osun State has just been inaugurated for a second term in office."
-    }
-   ]
-  }
- ],
- "leave": []
+ "reviews": [],
+ "leave": [
+  "6b1d2d465093b46ec8e40fec",
+  "6b1d2d405093b46ec8e40fcd",
+  "6b1c84285093b46ec8e2cf51",
+  "6b1b32e85093b46ec8e06a85",
+  "6b1a8a725093b46ec8df2b08",
+  "6b1a8a705093b46ec8df2afd",
+  "6b1a8a665093b46ec8df2ac3"
+ ]
 }
