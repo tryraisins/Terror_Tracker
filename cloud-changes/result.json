@@ -1,26 +1,17 @@
 {
   "mode": "apply",
   "scan": "queue",
-  "finishedAt": "2027-01-02T12:15:59.144Z",
+  "finishedAt": "2027-01-02T12:18:10.661Z",
   "activeBefore": 1325,
   "activeAfter": 1325,
   "errors": 0,
   "applied": {
     "deleted": [],
     "merged": [],
-    "updated": [
-      "6b188f7acdf8d03dcc4a170b",
-      "6b188f7acdf8d03dcc4a170b",
-      "6b15ecf8b40e6ebd65e02364"
-    ],
+    "updated": [],
     "added": [],
     "matched": [],
-    "closed": [
-      {
-        "row": "6b1b32de5093b46ec8e06a57",
-        "case": "not_incident"
-      }
-    ],
+    "closed": [],
     "left": []
   },
   "skipped": [
@@ -61,8 +52,8 @@
     }
   ],
   "swept": {
-    "scanned": 627,
-    "capturedSources": 4,
+    "scanned": 623,
+    "capturedSources": 0,
     "staleReferences": 0,
     "exhausted": 0,
     "permanentRejections": 0,
