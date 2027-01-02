@@ -1,0 +1,678 @@
+{
+ "generatedAt": "2027-01-02T12:08:59Z",
+ "mode": "queue",
+ "statesSearched": [],
+ "add": [],
+ "update": [
+  {
+   "id": "6b188f7acdf8d03dcc4a170b",
+   "reason": "Further report of the Ogga school attack in Kogi",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say \u2013 WPRI.com",
+     "publisher": "wpri.com"
+    },
+    {
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | The Hill",
+     "publisher": "thehill.com"
+    },
+    {
+     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+     "publisher": "wkbn.com"
+    },
+    {
+     "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | RochesterFirst",
+     "publisher": "rochesterfirst.com"
+    },
+    {
+     "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WNCT",
+     "publisher": "wnct.com"
+    },
+    {
+     "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say | WTNH.com",
+     "publisher": "wtnh.com"
+    },
+    {
+     "url": "https://nairavoice.com.ng/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-raid",
+     "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid - NAIRAVOICE.COM.NG",
+     "publisher": "nairavoice.com.ng"
+    },
+    {
+     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+     "title": "Gunmen kidnap students and kill teacher in Nigeria\u2019s Kogi state, lawmaker says",
+     "publisher": "Internazionale",
+     "publishedAt": "2026-12-09T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://wpri.com/news/us-and-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://thehill.com/homenews/ap/ap-international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://wkbn.com/news/national-world/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://rochesterfirst.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://wnct.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://wtnh.com/news/international/ap-gunmen-kill-a-teacher-and-kidnap-25-students-in-north-central-nigeria-police-say",
+     "quote": "The attack occurred Tuesday at the Agunbelewo secondary school in Kogi state, and a search was underway."
+    },
+    {
+     "url": "https://nairavoice.com.ng/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-raid",
+     "quote": "The attack on Kogi State&#8217;s Agunbelewo Secondary School, where a total of 85 students were enrolled, only became public on Wednesday."
+    },
+    {
+     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/09/gunmen-kidnap-students-and-kill-teacher-in-nigeria-s-kogi-state-lawmaker-says",
+     "quote": "Several other teachers were wounded in Tuesday\u2019s raid on Ogga-Ogbom Grammar School in the town of Ogga, after which the gunmen fled with the abducted students to a nearby forest, said Leke Abejide, who serves in Nigeria\u2019s House of Representatives."
+    }
+   ]
+  },
+  {
+   "id": "6b1696f4071c85699b7e185e",
+   "reason": "Further report of the early December Barkin Ladi attacks",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://aciafrica.org/news/25841/catholic-commission-appeals-for-urgent-aid-as-attacks-leave-134-dead-in-nigerias-plateau-state",
+     "title": "Catholic Commission Appeals for Urgent Aid as Attacks Leave 134 Dead in Nigeria\u2019s Plateau State",
+     "publisher": "aciafrica.org",
+     "publishedAt": "2026-12-08T00:00:00Z"
+    },
+    {
+     "url": "https://newscentraltv.com/mutfwang-blames-kwara-troop-shift-for-plateau-attacks",
+     "title": "Mutfwang Blames Kwara Troop Shift for Plateau Attacks",
+     "publisher": "News Central",
+     "publishedAt": "2026-12-09T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://aciafrica.org/news/25841/catholic-commission-appeals-for-urgent-aid-as-attacks-leave-134-dead-in-nigerias-plateau-state",
+     "quote": "The report says that armed groups launched multiple attacks on December 4 in several communities in Barkin Ladi LGA, including Rakwok, Bet-Zat, Ex-Land (Gindin Akwati), Kakuruk, Nghar, Tisan, Kurra Berom, Razat, Kachin and Kuzen."
+    },
+    {
+     "url": "https://newscentraltv.com/mutfwang-blames-kwara-troop-shift-for-plateau-attacks",
+     "quote": "Plateau State Governor Caleb Mutfwang has blamed the redeployment of security personnel from parts of his state to Kwara State for the coordinated attacks in Barkin Ladi Local Government Area, stating that the withdrawal created a security gap that assailants exploited."
+    }
+   ]
+  },
+  {
+   "id": "6b0ffdd5c0fc12dca3bf50bd",
+   "reason": "Further report of the 30 November Borgu raids, with police statement",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://tasnimnews.ir/en/news/2026/12/02/3763703/dozens-reportedly-killed-in-central-nigeria-gunman-attacks",
+     "title": "Dozens Reportedly Killed in Central Nigeria Gunman Attacks - Other Media news - Tasnim News Agency",
+     "publisher": "Tasnim",
+     "publishedAt": "2026-12-02T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://tasnimnews.ir/en/news/2026/12/02/3763703/dozens-reportedly-killed-in-central-nigeria-gunman-attacks",
+     "quote": "Wasiu Abiodun, spokesman for the Niger State police, told Xinhua by telephone that the attackers raided Kokonji and Wawa communities in Borgu Local Government Area on Monday, setting houses ablaze."
+    }
+   ]
+  },
+  {
+   "id": "6b19e26c4f9e58f327c54d2e",
+   "reason": "Further report of the 8 December Mbalwaha raid",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://riotimesonline.com/adamawa-raid-14-dead-boko-haram-mbalwaha",
+     "title": "14 Dead in Nigeria Raid Blamed on Boko Haram",
+     "publisher": "riotimesonline.com",
+     "publishedAt": "2026-12-10T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://riotimesonline.com/adamawa-raid-14-dead-boko-haram-mbalwaha",
+     "quote": "By Samuel Ncube \u00b7 9 Dec ember 2026 \u00b7 4 min read Suspected Boko Haram fighters killed 14 people in Mbalwaha, a community in Nigeria&#8217;s north-eastern Adamawa State, early on Tuesday 8 December 2026."
+    }
+   ]
+  },
+  {
+   "id": "6b04c9af6c6bfbc7eef407f3",
+   "reason": "Later report on the 23 November Uduere attack",
+   "set": {},
+   "addSources": [
+    {
+     "url": "https://freedomonline.com.ng/uduere-killings-omo-agege-says-he-warned-police-dss-two-months-before-attack",
+     "title": "Uduere Killings: Omo-Agege Says He Warned Police, DSS Two Months Before Attack",
+     "publisher": "freedomonline.com.ng",
+     "publishedAt": "2026-12-10T00:00:00Z"
+    }
+   ],
+   "quotes": [
+    {
+     "url": "https://freedomonline.com.ng/uduere-killings-omo-agege-says-he-warned-police-dss-two-months-before-attack",
+     "quote": "The disclosure has introduced a significant new dimension to investigations into the November 23 violence, particularly concerning whether security agencies received, assessed and acted upon the warnings before the incident."
+    }
+   ]
+  }
+ ],
+ "merge": [],
+ "delete": [],
+ "reviews": [
+  {
+   "row": "6b1b32ee5093b46ec8e06aa7",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://thisdaylive.com/2026/12/10/gunmen-abduct-25-students-in-kogi",
+     "quote": "The attack, carried out by unidentified armed men, resulted in the death of a male teacher identified as Seun Abraham, while students fled the school premises."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32ea5093b46ec8e06a91",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://gbcghanaonline.com/africa/gunmen-kill-teacher-and-abduct-25-students-in-nigeria-school-attack/2026/2",
+     "quote": "By; Nana Karikari, Senior Global Affairs Correspondent At least 25 students were kidnapped and a male teacher was killed when armed attackers stormed educational facilities in Nigeria\u2019s central Kogi state on Tuesday, police confirmed on Wednesday ."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e95093b46ec8e06a90",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html",
+     "quote": "The attacks took place on Tuesday in Ogga community in Yagba West district and Ogbom in Yagba East district, according to the Kogi State Police Command."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e75093b46ec8e06a7c",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://en.apa.az/africa/teacher-killed-students-abducted-in-school-attack-in-central-nigeria-541249",
+     "quote": "The gunmen attacked Ogga-Ogbom Grammar School in Yagba West Local Government Area on Tuesday while classes were underway, Afusat Saliu, a spokesperson for the Kogi State police, told Xinhua by telephone, adding that an investigation was underway."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e65093b46ec8e06a7b",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://en.apa.az/africa/teacher-killed-19-students-abducted-in-armed-attack-on-school-in-nigeria-updated-541249",
+     "quote": "The gunmen attacked Ogga-Ogbom Grammar School in Yagba West Local Government Area on Tuesday while classes were underway, Afusat Saliu, a spokesperson for the Kogi State police, told Xinhua by telephone, adding that an investigation was underway."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e65093b46ec8e06a75",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://dailyadvertiser.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher",
+     "quote": "Kogi police command on Wednesday said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue \u200coperations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32de5093b46ec8e06a59",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://ourhomelandghana.com/gunmen-abduct-at-least-25-students-kill-teacher-in-nigeria",
+     "quote": "A federal lawmaker from the region, Leke Abejide, said \u200bearlier that some teachers were injured."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a715093b46ec8df2b02",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://ourhomelandghana.com/gunmen-abduct-at-least-25-students-kill-teacher-in-nigeria",
+     "quote": "A federal lawmaker from the region, Leke Abejide, said \u200bearlier that some teachers were injured."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6c5093b46ec8df2ae6",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://thesourceng.com/kogi-schools-abduction-teacher-killed-25-students-four-farmers-missing",
+     "quote": "18 students were abducted from Ogga-Ogbom Grammar School in Ogga, while seven others were kidnapped during a separate operation at a primary school in Ogbom community."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a675093b46ec8df2ac8",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://dailyasset.ng/gunmen-strike-kogi-adamawa-kill-15-abduct-20-students",
+     "quote": "In Kogi State, the police confirmed that 19 students were abducted when unidentified armed men invaded Agunbelewo Secondary School on Tuesday, December 8, 2026, at about noon."
+    }
+   ]
+  },
+  {
+   "row": "6b19e2805093b46ec8ddec59",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://thenightly.com.au/world/gunmen-in-nigeria-kidnap-25-students-kill-teacher-c-23278025",
+     "quote": "Kogi police command on Wednesday said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue operations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b19e27c5093b46ec8ddec2b",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://yahoo.com/news/world/articles/25-students-kidnapped-teacher-killed-204013670.html",
+     "quote": "Kogi police command said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue operations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b19e27a5093b46ec8ddec1b",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://trtafrika.com/english/article/026ff90f23e6",
+     "quote": "Several other teachers were wounded in Tuesday's raid on Ogga-Ogbom Grammar School in the town of Ogga, after which the gunmen fled with the abducted students to a nearby forest, said Leke Abejide, who serves in Nigeria's House of Representatives."
+    }
+   ]
+  },
+  {
+   "row": "6b19e2715093b46ec8ddebd0",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://malaysia.news.yahoo.com/gunmen-kidnap-students-kill-teacher-130714098.html",
+     "quote": "Kogi police \u200bcommand said the students were kidnapped on Tuesday from Ogga community in Yagba West district and Ogbom in Yagba East district, and that search and rescue operations were ongoing."
+    }
+   ]
+  },
+  {
+   "row": "6b19386552a96a85c9e3e30d",
+   "case": "same_event",
+   "record": "6b188f7acdf8d03dcc4a170b",
+   "note": "Reports the 8 December school attack at Ogga/Ogbom, Yagba, Kogi, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/kogi-school-attack-gunmen-kill-teacher-shoot-student-abduct-others",
+     "quote": "Gunmen suspected to be bandits have attacked Ogga/Ogbom Grammar School in Ogga, Yagba West Local Government Area of Kogi State, killing a teacher, shooting a student and abducting several others."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbe95093b46ec8e1b0c4",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://johninengland.substack.com/p/nigerias-christians",
+     "quote": "On the night of 3 December 2026, armed men entered the villages of Gindi Akwati and Gashish in Barkin Ladi, Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32eb5093b46ec8e06a9c",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://opendoors.org.au/frontline-faith/nigeria-devastating-attacks-claim-over-80-lives",
+     "quote": "On Thursday night, 3 December, armed Islamic extremists attacked communities outside of Jos, Plateau State, Nigeria ."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32de5093b46ec8e06a58",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://johninengland.substack.com/p/nigerias-christians",
+     "quote": "On the night of 3 December 2026, armed men entered the villages of Gindi Akwati and Gashish in Barkin Ladi, Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6d5093b46ec8df2af2",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://legit.ng/nigeria/1745145-plateau-attack-death-toll-rises-80-bodies-communities",
+     "quote": "Violence broke out on Thursday, December 3 and Friday, December 4, 2026, in the Barkin Ladi local government area."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6a5093b46ec8df2add",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://theeagleonline.com.ng/plateau-attacks-elderly-woman-trapped-among-corpses-rescued-alive-after-three-days",
+     "quote": "An elderly woman was rescued alive after spending three days trapped without food in the rubble of her burnt house surrounded by corpses in Kuzen village, Barkin Ladi Local Government Area of Plateau State, according to the Berom Youth Moulders Association (BYM)."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6a5093b46ec8df2adc",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://thesun.ng/plateau-attacks-how-elderly-woman-survived-while-trapped-among-corpses",
+     "quote": "An elderly woman has survived three days trapped in the rubble of her burnt home, surrounded by corpses, after gunmen attacked communities in Barkin Ladi Local Government Area of Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6a5093b46ec8df2ad7",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
+     "quote": "The death toll from coordinated attacks on communities in Nigeria\u2019s central Plateau State has risen to at least 98, with 11 people still missing, according to a community leader."
+    }
+   ]
+  },
+  {
+   "row": "6b188f9f52a96a85c9e2bf3b",
+   "case": "same_event",
+   "record": "6b1696f4071c85699b7e185e",
+   "note": "Reports the 3-4 December attacks on Barkin Ladi communities, which the record holds.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/nscea-condemns-plateau-killings-warns-against-reprisal-attacks",
+     "quote": "The Nigerian Supreme Council for Ecclesiastical Affairs (NSCEA) on Tuesday condemned the coordinated attacks on communities in Barkin Ladi Local Government Area of Plateau State between Thursday, December 3, and Friday, December 4, 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32ec5093b46ec8e06a9d",
+   "case": "same_event",
+   "record": "6b1b32d699d3f1acef8c175b",
+   "note": "Same attack on Enanjile, Otukpo: a woman and two sons killed.",
+   "quotes": [
+    {
+     "url": "https://naijanews.com/2026/12/10/bandits-invade-benue-kill-mother-two-children",
+     "quote": "A woman and her two sons have reportedly been killed by suspected bandits after an attack on the Enanjile community in Ugboju-Icho council ward, Otukpo Local Government Area of Benue State."
+    }
+   ]
+  },
+  {
+   "row": "6b1bd8995093b46ec8e1a8f7",
+   "case": "same_event",
+   "record": "6b0ffdd5c0fc12dca3bf50bd",
+   "note": "Same 30 November-1 December raids on Borgu villages (Kokoji, Kajara, Kwanan Rijiya).",
+   "quotes": [
+    {
+     "url": "https://dailynigerian.com/bandits-reportedly-kill-2",
+     "quote": "The attacks, suspected to be reprisal attacks targeting members of the Kambari ethnic group, were carried out in Kokoji, Kajara and Kwanan Rijiya communities between Monday and Tuesday."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32ef5093b46ec8e06aa9",
+   "case": "same_event",
+   "record": "6b15ecf8b40e6ebd65e02364",
+   "note": "Same raid on Kufom, Gashala Mamuda and Gashala Zugba, Hong.",
+   "quotes": [
+    {
+     "url": "https://gazettengr.com/the-governor-described-the-incident-as-barbaric-cowardly-and-an-assault-on-peace-loving-citizens",
+     "quote": "According to the statement, the suspects attacked three communities including Kufom, Gashala Mamuda and Gashala Zugba, where seven persons were confirmed killed and six others abducted."
+    }
+   ]
+  },
+  {
+   "row": "6b19e2825093b46ec8ddec69",
+   "case": "same_event",
+   "record": "6b1b32cd99d3f1acef8c16b4",
+   "note": "Same mob violence at Tsurutawa, Lere: two killed, palace burnt.",
+   "quotes": [
+    {
+     "url": "https://blueprint.ng/mob-kills-2-burns-police-vehicle-district-head-s-palace-in-kaduna",
+     "quote": "Two persons have been killed after a mob attacked police operatives, burnt a police operational vehicle and set the palace of the District Head of Tsurutawa ablaze in Lere Local Government Area (LGA) of Kaduna state."
+    }
+   ]
+  },
+  {
+   "row": "6b1b2f375093b46ec8e06424",
+   "case": "same_event",
+   "record": "6b364604b722035f5a757165",
+   "note": "Jol forest guard killing and the Kafi Abu/Rakwok killings are both recorded.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/gunmen-kill-newly-recruited-forest-guard-five-others-in-plateau-communities",
+     "quote": "GUNMEN have killed a newly-recruited Federal Forest Guard officer and five others in coordinated attacks in Jol, Riyom Local Government Area, and Kafi Abu and Rakwok communities in Barkin Ladi Local Government Area of Plateau State."
+    }
+   ]
+  },
+  {
+   "row": "6b1b2f2f5093b46ec8e06405",
+   "case": "same_event",
+   "record": "6b36474c4be28d35178c33f6",
+   "note": "Kafi Abu/Rakwok and Jol attacks of 30 November are both recorded.",
+   "quotes": [
+    {
+     "url": "https://newscentraltv.com/six-killed-two-abducted-in-plateau-community-attacks",
+     "quote": "The incidents occurred on Monday in Jol, Riyom District, as well as Kafi Abu in Gashish District and Rakwok in Ropp District, both in Barkin Ladi."
+    }
+   ]
+  },
+  {
+   "row": "6b1d2d2f5093b46ec8e40f8f",
+   "case": "not_incident",
+   "note": "Amnesty International report on election violence over ten months; a study, not a single incident.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+     "quote": "The organisation disclosed that at least 132 incidents of campaign-related violence were recorded between January and October 2026, including 70 brutal attacks and 27 deaths across 19 states and the Federal Capital Territory (FCT)."
+    }
+   ]
+  },
+  {
+   "row": "6b1bdbf85093b46ec8e1b112",
+   "case": "not_incident",
+   "note": "Amnesty International report on election violence over ten months; a study, not a single incident.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+     "quote": "The organisation disclosed that at least 132 incidents of campaign-related violence were recorded between January and October 2026, including 70 brutal attacks and 27 deaths across 19 states and the Federal Capital Territory (FCT)."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32eb5093b46ec8e06a9b",
+   "case": "not_incident",
+   "note": "Amnesty International report on election violence over ten months; a study, not a single incident.",
+   "quotes": [
+    {
+     "url": "https://tribuneonlineng.com/electoral-violence-amnesty-international-records-27-deaths-70-attacks-in-19-states/amp",
+     "quote": "The organisation disclosed that at least 132 incidents of campaign-related violence were recorded between January and October 2026, including 70 brutal attacks and 27 deaths across 19 states and the Federal Capital Territory (FCT)."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e65093b46ec8e06a78",
+   "case": "not_incident",
+   "note": "Announcement of a planned army barracks.",
+   "quotes": [
+    {
+     "url": "https://thewillnews.com/tinubu-approves-new-army-barracks-in-jigawa-to-strengthen-border-security",
+     "quote": "President Bola Tinubu of Nigeria has approved the establishment of a new Nigerian Army barracks in Gwaram Local Government Area of Jigawa State as part of efforts to strengthen security and address emerging threats in the country's North-East region."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32e05093b46ec8e06a5e",
+   "case": "not_incident",
+   "note": "Court sentencing report.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/imo-court-sentences-five-kidnap-convicts-to-death-over-nysc-members-abduction",
+     "quote": "An Imo State High Court has sentenced five persons convicted in separate kidnapping cases to death by hanging, including three found guilty of abducting 20 prospective National Youth Service Corps (NYSC) members along the Owerri-Onitsha Expressway."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a6e5093b46ec8df2af5",
+   "case": "not_incident",
+   "note": "Court sentencing report.",
+   "quotes": [
+    {
+     "url": "https://leadership.ng/3-sentenced-to-death-in-imo-for-kidnap-of-nysc-members",
+     "quote": "Justice Emeka Orafu of the Imo high court on Tuesday sentenced three suspects to death after finding them guilty in the kidnap of 20 prospective National Youth Service Corp members on October 1st, 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b1b32de5093b46ec8e06a57",
+   "case": "not_incident",
+   "note": "Court arraignment over attacks dated 2024-2025.",
+   "quotes": [
+    {
+     "url": "https://citypost.ng/fg-arraigns-yobe-village-head-ganga-over-alleged-terrorism-attacks-on-community",
+     "quote": "The Federal Government has arraigned the village head of Azare community in Gujba Local Government Area of Yobe State, Lawan Aliyu Ganga, before the Federal High Court in Abuja over alleged terrorism, conspiracy and attacks on residents of Zango community."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a755093b46ec8df2b23",
+   "case": "not_incident",
+   "note": "Multi-year conflict analysis of Benue; a study of past violence.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+     "quote": "At least 2,228 people were killed, 500 injured and 371 kidnapped in violent attacks in Benue State between June 2020 and October 2026, while 452,175 people were internally displaced in the state, a new conflict analysis has shown."
+    }
+   ]
+  },
+  {
+   "row": "6b19386852a96a85c9e3e31d",
+   "case": "not_incident",
+   "note": "Multi-year conflict analysis of Benue; a study of past violence.",
+   "quotes": [
+    {
+     "url": "https://parrotnigeria.com/2026/12/09/benue-2228-killed-452175-displaced-in-six-years-report",
+     "quote": "At least 2,228 people were killed, 500 injured and 371 kidnapped in violent attacks in Benue State between June 2020 and October 2026, while 452,175 people were internally displaced in the state, a new conflict analysis has shown."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a755093b46ec8df2b22",
+   "case": "not_incident",
+   "note": "Multi-year conflict analysis of Benue; a study of past violence.",
+   "quotes": [
+    {
+     "url": "https://ng.headtopics.com/news/benue-2-228-killed-452-175-displaced-in-six-years-90572406",
+     "quote": "A Nextier and UNHCR Benue conflict analysis says 2,228 people were killed and 452,175 displaced between June 2020 and October 2026."
+    }
+   ]
+  },
+  {
+   "row": "6b1a8a665093b46ec8df2ac3",
+   "case": "not_incident",
+   "note": "Opinion column on state governance.",
+   "quotes": [
+    {
+     "url": "https://ripplesnigeria.com/opinion-a-word-for-governor-adeleke",
+     "quote": "Governor Ademola Adeleke of Osun State has just been inaugurated for a second term in office."
+    }
+   ]
+  }
+ ],
+ "leave": [
+  "6b1bdbe95093b46ec8e1b0c0",
+  "6b1bdbe85093b46ec8e1b0bf",
+  "6b1bdbe85093b46ec8e1b0bd",
+  "6b1bdbe85093b46ec8e1b0ba",
+  "6b1b32ee5093b46ec8e06aa3",
+  "6b1b32ed5093b46ec8e06aa1",
+  "6b1b32ea5093b46ec8e06a97",
+  "6b1b32e85093b46ec8e06a82",
+  "6b1b32e25093b46ec8e06a66",
+  "6b1b32db5093b46ec8e06a43",
+  "6b1a8a755093b46ec8df2b21",
+  "6b1a8a755093b46ec8df2b20",
+  "6b1a8a735093b46ec8df2b14",
+  "6b1a8a705093b46ec8df2afc",
+  "6b1a8a705093b46ec8df2af9",
+  "6b1a8a6b5093b46ec8df2ae2",
+  "6b1a8a675093b46ec8df2aca",
+  "6b1a8a655093b46ec8df2ac0",
+  "6b19e2815093b46ec8ddec65",
+  "6b19e27f5093b46ec8ddec55",
+  "6b19e27f5093b46ec8ddec54",
+  "6b19e27e5093b46ec8ddec41",
+  "6b19e2785093b46ec8ddec0b",
+  "6b19e2765093b46ec8ddebfc",
+  "6b19e2755093b46ec8ddebf4",
+  "6b19e2745093b46ec8ddebe3",
+  "6b19386b52a96a85c9e3e32d"
+ ]
+}
